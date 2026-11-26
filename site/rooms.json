@@ -1520,7 +1520,7 @@
         ],
         "size": [
           8.0,
-          5.74,
+          8.54,
           8.0
         ]
       },
@@ -1528,57 +1528,57 @@
         {
           "eye": [
             0.0,
-            36.31,
+            40.51,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
             0.0,
-            0.57,
+            1.97,
             0.0
           ]
         },
         {
           "eye": [
             0.0,
-            -0.45,
-            -2.6
+            -0.42,
+            -3.15
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "Axial offering niche beneath paired painted columns",
           "target": [
             0.0,
-            -0.45,
-            5.4
+            1.2,
+            2.4
           ]
         },
         {
           "eye": [
-            -1.333,
-            -0.45,
-            1.333
+            0.0,
+            -0.42,
+            -3.15
           ],
           "file": "interior-2.webp",
-          "label": "Interior",
+          "label": "Eight-metre ceiling and structural beam coffers from player height",
           "target": [
             0.0,
-            -0.7,
-            0.0
+            4.8,
+            1.5
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 19,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "95598398b0fc2afbe703c9a700488d796a265757b8ca2fe3431d75e59809290a",
+      "source_hash": "aef36041a10178f2551d5726892aa6e79d44fd86e585d7952a237f5e60ad090a",
       "image_hashes": {
-        "top.webp": "ae2ad2ce255c5d4a0164a1e57532cc157bf938e38794ebbece5ce4370732fdd6",
-        "interior-1.webp": "646fd2582d3fb20ba32435a29e16dacb64fd58150c648a0aeccaf9448b353b32",
-        "interior-2.webp": "54bd2cc57009b7736b228cbd3ce723b9dbdafa7afbfd0948923f83ff729bc088"
+        "top.webp": "0c7e992fe4ec9562926b37c44b1ad6f36425aed41d57d24d1326cb54374f1b81",
+        "interior-1.webp": "e6466c5db9822ac62d55fbaecaa8f180aa0b9cfc24b3570b06d9a19a23a5da28",
+        "interior-2.webp": "05db231891ca7f5519f4b2b764a41cdb286dc67d823c37ecbf2e67f750203bf8"
       },
       "name": "Fuel Shrine",
       "kind": "Room",
