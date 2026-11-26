@@ -374,11 +374,11 @@
       },
       "doors": 3,
       "id": "burial_descent",
-      "source_hash": "52a8b9a536d65ce23d1ce5dd8c7cc0d7ad6e75bf9681d9feee0249c29ce94bf5",
+      "source_hash": "2d54677a04baff5510f022a577470f1e5b7c84180d72c2d9c3f6a67baf06b9a8",
       "image_hashes": {
-        "top.webp": "4b74bae0fa7547bfa202e81bba18755c8aa28875fc794c23523afba2afa5fd22",
+        "top.webp": "fddc3e2f58b983554874218c51e8d7d66b3a28222955acff6729c472d2825c2b",
         "interior-1.webp": "4b657ee36fd832c1a0013680e63c83584be0eaa573c33195b337eed5f2de9cc6",
-        "interior-2.webp": "269c1ac97d47f9eaaafe569c05f82c971cd69af26826f494988dd5fdc30734a4"
+        "interior-2.webp": "f408e8f5c3620c4820203607417a4f94284b4c226f16e6d5be6df7a198cabdb1"
       },
       "name": "Burial Descent",
       "kind": "Room",
@@ -1949,11 +1949,11 @@
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "023c82c49bb96fcb3e840cfe3085c518a244d12a5181e7ebe518bba50fbd282a",
+      "source_hash": "acafb93983893c7be25fb6a16695030ac7adcb210b5fe1cf1e01aa380fce3f49",
       "image_hashes": {
-        "top.webp": "2cebe8a0db99b9b670b3f088bc7f9c2344cf8f8f50f046e766c0b849b9b487aa",
-        "interior-1.webp": "86e1b84b37553e65565a6439acb247be888a3a9e0df8ee87a04ecc1e0d34467d",
-        "interior-2.webp": "71eae021eefb2a8525190ad66f5859f39dc40fcb8da1607cc5750cf275b7df36"
+        "top.webp": "703c0a8e47ed6d7e44e72fcf5fc87ba94910963479614467033cbc634d78b196",
+        "interior-1.webp": "d515ce600b160bca54fa8a8907e3091b35f7429edf88ff1c790a88a66bfb806e",
+        "interior-2.webp": "fecb795afceea618dd64fe06afbff9e4a235807a9656f68fdf9a68e5c31f3410"
       },
       "name": "Hypostyle Hall",
       "kind": "Room",
@@ -2924,10 +2924,10 @@
       },
       "doors": 4,
       "id": "obelisk_junction",
-      "source_hash": "c70e5571cf29f6f2c7419706854c5db31e8a56e72f661c4fa62d9670bd6f9ae6",
+      "source_hash": "62ead3b56839c43e494bec3ed478338f511b08d637f167e89702f4fca3914192",
       "image_hashes": {
-        "top.webp": "c99d57ae6b8e6c9ae223f6540c070289fc225e8089d3966b5f10350304a8e755",
-        "interior-1.webp": "8601bfecf3fdbbf5bc1490ab15e6135ff258f2685c071f914093f6e958a5d46b",
+        "top.webp": "05f967702e269ca4de113d62b3d6bf7683d7864d2b96ddf3418df6824965b12f",
+        "interior-1.webp": "564940b1bfcb25c74bb0d4bb37eee22ff6a4621e3b92b9212ae459fa19e21c83",
         "interior-2.webp": "08579f3ff868bfac17c74c0aee06cf768ca3a557f50138156fe6d5ca0ad3c8cc"
       },
       "name": "Obelisk Junction",
