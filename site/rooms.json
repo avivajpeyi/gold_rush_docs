@@ -84,7 +84,9 @@
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/anubis_trial.tscn",
-      "map": "res://levels/trenchbroom/maps/anubis_trial.map"
+      "map": "res://levels/trenchbroom/maps/anubis_trial.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -159,7 +161,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/BlackPitCausewayChamber.tscn",
-      "map": "res://levels/trenchbroom/maps/black_pit_causeway_chamber.map"
+      "map": "res://levels/trenchbroom/maps/black_pit_causeway_chamber.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -234,7 +238,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/boulder_descent.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/boulder_descent.map"
+      "map": "res://levels/trenchbroom/maps/migrated/boulder_descent.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -309,7 +315,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/broken_bridge_chamber.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/broken_bridge_chamber.map"
+      "map": "res://levels/trenchbroom/maps/migrated/broken_bridge_chamber.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -384,7 +392,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/burial_descent.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/burial_descent.map"
+      "map": "res://levels/trenchbroom/maps/migrated/burial_descent.map",
+      "image_revision": "5816f4d299b49eb7f9754c981e16b8b4a8deb60c",
+      "images_updated_on": "2026-11-26"
     },
     {
       "bounds": {
@@ -459,7 +469,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/burial_hall_complex.tscn",
-      "map": "res://levels/trenchbroom/maps/burial_hall_complex.map"
+      "map": "res://levels/trenchbroom/maps/burial_hall_complex.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -534,7 +546,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/burial_hall_complex_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/burial_hall_complex_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/burial_hall_complex_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -609,7 +623,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/canopic_passage.map"
+      "map": "res://levels/trenchbroom/maps/migrated/canopic_passage.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -684,7 +700,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage_chicane.tscn",
-      "map": "res://levels/trenchbroom/maps/canopic_passage_chicane.map"
+      "map": "res://levels/trenchbroom/maps/canopic_passage_chicane.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -759,7 +777,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage_islands.tscn",
-      "map": "res://levels/trenchbroom/maps/canopic_passage_islands.map"
+      "map": "res://levels/trenchbroom/maps/canopic_passage_islands.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -834,7 +854,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/collapse_passage.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/collapse_passage.map"
+      "map": "res://levels/trenchbroom/maps/migrated/collapse_passage.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -909,7 +931,9 @@
       "kind": "Corridor",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/corridor/corridor.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/corridor.map"
+      "map": "res://levels/trenchbroom/maps/migrated/corridor.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -984,7 +1008,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/counterweight_well.tscn",
-      "map": "res://levels/trenchbroom/maps/counterweight_well.map"
+      "map": "res://levels/trenchbroom/maps/counterweight_well.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1059,7 +1085,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dart_court.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/dart_court.map"
+      "map": "res://levels/trenchbroom/maps/migrated/dart_court.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1134,7 +1162,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dart_court_v2.tscn",
-      "map": "res://levels/trenchbroom/maps/dart_court_v2.map"
+      "map": "res://levels/trenchbroom/maps/dart_court_v2.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1209,7 +1239,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/DartGalleryGauntlet.tscn",
-      "map": "res://levels/trenchbroom/maps/dart_gallery_gauntlet.map"
+      "map": "res://levels/trenchbroom/maps/dart_gallery_gauntlet.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1284,7 +1316,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/diagonal_tribune.tscn",
-      "map": "res://levels/trenchbroom/maps/diagonal_tribune.map"
+      "map": "res://levels/trenchbroom/maps/diagonal_tribune.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1359,7 +1393,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dogleg_climb.tscn",
-      "map": "res://levels/trenchbroom/maps/dogleg_climb.map"
+      "map": "res://levels/trenchbroom/maps/dogleg_climb.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1434,7 +1470,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dual_route_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/dual_route_gallery.map"
+      "map": "res://levels/trenchbroom/maps/migrated/dual_route_gallery.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1509,7 +1547,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/falling_causeway.tscn",
-      "map": "res://levels/trenchbroom/maps/falling_causeway.map"
+      "map": "res://levels/trenchbroom/maps/falling_causeway.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1584,7 +1624,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/fuel_shrine.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/fuel_shrine.map"
+      "map": "res://levels/trenchbroom/maps/migrated/fuel_shrine.map",
+      "image_revision": "169ba48c3c6389502ceaef58f5e2abd7393b8653",
+      "images_updated_on": "2026-11-26"
     },
     {
       "bounds": {
@@ -1659,7 +1701,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/grand_hypostyle_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/grand_hypostyle_hall.map"
+      "map": "res://levels/trenchbroom/maps/migrated/grand_hypostyle_hall.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1734,7 +1778,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/hall_of_pendulums.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/hall_of_pendulums.map"
+      "map": "res://levels/trenchbroom/maps/migrated/hall_of_pendulums.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1809,7 +1855,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall_baffles.tscn",
-      "map": "res://levels/trenchbroom/maps/pillar_hall_baffles.map"
+      "map": "res://levels/trenchbroom/maps/pillar_hall_baffles.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1884,7 +1932,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/hundred_pillars.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/hundred_pillars.map"
+      "map": "res://levels/trenchbroom/maps/migrated/hundred_pillars.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -1959,7 +2009,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/hypostyle_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/hypostyle_hall.map"
+      "map": "res://levels/trenchbroom/maps/migrated/hypostyle_hall.map",
+      "image_revision": "5816f4d299b49eb7f9754c981e16b8b4a8deb60c",
+      "images_updated_on": "2026-11-26"
     },
     {
       "bounds": {
@@ -2034,7 +2086,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/inner_route_landing.tscn",
-      "map": "res://levels/trenchbroom/maps/inner_route_landing.map"
+      "map": "res://levels/trenchbroom/maps/inner_route_landing.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2109,7 +2163,9 @@
       "kind": "Entrance",
       "category": "standard",
       "scene": "res://scenes/dungeon/intro/intro_room_spikes.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/intro_room_spikes.map"
+      "map": "res://levels/trenchbroom/maps/migrated/intro_room_spikes.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2184,7 +2240,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/jackal_measure.tscn",
-      "map": "res://levels/trenchbroom/maps/jackal_measure.map"
+      "map": "res://levels/trenchbroom/maps/jackal_measure.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2259,7 +2317,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/jackals_jaw.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/jackals_jaw.map"
+      "map": "res://levels/trenchbroom/maps/migrated/jackals_jaw.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2334,7 +2394,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/jackals_jaw_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/jackals_jaw_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/jackals_jaw_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2409,7 +2471,9 @@
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/judgment_path.tscn",
-      "map": "res://levels/trenchbroom/maps/judgment_path.map"
+      "map": "res://levels/trenchbroom/maps/judgment_path.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2484,7 +2548,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/junction_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/junction_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/junction_room.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2559,7 +2625,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/keyed_route_threshold.tscn",
-      "map": "res://levels/trenchbroom/maps/keyed_route_threshold.map"
+      "map": "res://levels/trenchbroom/maps/keyed_route_threshold.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2634,7 +2702,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/l_shaped_passage.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/l_shaped_passage.map"
+      "map": "res://levels/trenchbroom/maps/migrated/l_shaped_passage.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2709,7 +2779,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/long_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/long_gallery.map"
+      "map": "res://levels/trenchbroom/maps/migrated/long_gallery.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2784,7 +2856,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/long_gallery_encounters.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/long_gallery_encounters.map"
+      "map": "res://levels/trenchbroom/maps/migrated/long_gallery_encounters.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2859,7 +2933,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/long_trap_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/long_trap_gallery.map"
+      "map": "res://levels/trenchbroom/maps/migrated/long_trap_gallery.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -2934,7 +3010,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/obelisk_junction.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/obelisk_junction.map"
+      "map": "res://levels/trenchbroom/maps/migrated/obelisk_junction.map",
+      "image_revision": "5816f4d299b49eb7f9754c981e16b8b4a8deb60c",
+      "images_updated_on": "2026-11-26"
     },
     {
       "bounds": {
@@ -3009,7 +3087,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/obelisk_terrace.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/obelisk_terrace.map"
+      "map": "res://levels/trenchbroom/maps/migrated/obelisk_terrace.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3084,7 +3164,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/pillar_hall.map"
+      "map": "res://levels/trenchbroom/maps/migrated/pillar_hall.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3159,7 +3241,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/offset_terrace_complex.tscn",
-      "map": "res://levels/trenchbroom/maps/offset_terrace_complex.map"
+      "map": "res://levels/trenchbroom/maps/offset_terrace_complex.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3234,7 +3318,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/offset_terrace_complex_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/offset_terrace_complex_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/offset_terrace_complex_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3309,7 +3395,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pendulum_court.tscn",
-      "map": "res://levels/trenchbroom/maps/pendulum_court.map"
+      "map": "res://levels/trenchbroom/maps/pendulum_court.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3384,7 +3472,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_room.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3459,7 +3549,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pit_planks_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/pit_planks_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/pit_planks_room.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3534,7 +3626,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/procession_of_stone.tscn",
-      "map": "res://levels/trenchbroom/maps/procession_of_stone.map"
+      "map": "res://levels/trenchbroom/maps/procession_of_stone.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3609,7 +3703,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/processional_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/processional_hall.map"
+      "map": "res://levels/trenchbroom/maps/migrated/processional_hall.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3684,7 +3780,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/relic_encounter_playground.tscn",
-      "map": "res://levels/trenchbroom/maps/relic_encounter_playground.map"
+      "map": "res://levels/trenchbroom/maps/relic_encounter_playground.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3759,7 +3857,9 @@
       "kind": "Corridor",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/corridor/rhythm_corridor.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/rhythm_corridor.map"
+      "map": "res://levels/trenchbroom/maps/migrated/rhythm_corridor.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3834,7 +3934,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/rising_procession.tscn",
-      "map": "res://levels/trenchbroom/maps/rising_procession.map"
+      "map": "res://levels/trenchbroom/maps/rising_procession.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3909,7 +4011,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/RiskRewardShrineChamber.tscn",
-      "map": "res://levels/trenchbroom/maps/risk_reward_shrine_chamber.map"
+      "map": "res://levels/trenchbroom/maps/risk_reward_shrine_chamber.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -3984,7 +4088,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/rolling_suns_quarry.tscn",
-      "map": "res://levels/trenchbroom/maps/rolling_suns_quarry.map"
+      "map": "res://levels/trenchbroom/maps/rolling_suns_quarry.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4059,7 +4165,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall_ring.tscn",
-      "map": "res://levels/trenchbroom/maps/pillar_hall_ring.map"
+      "map": "res://levels/trenchbroom/maps/pillar_hall_ring.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4134,7 +4242,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/scarab_switchback.tscn",
-      "map": "res://levels/trenchbroom/maps/scarab_switchback.map"
+      "map": "res://levels/trenchbroom/maps/scarab_switchback.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4209,7 +4319,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/skyless_ziggurat.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/skyless_ziggurat.map"
+      "map": "res://levels/trenchbroom/maps/migrated/skyless_ziggurat.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4284,7 +4396,9 @@
       "kind": "Entrance",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/spawn_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/spawn_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/spawn_room.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4359,7 +4473,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/SplitLevelKillbox.tscn",
-      "map": "res://levels/trenchbroom/maps/split_level_killbox.map"
+      "map": "res://levels/trenchbroom/maps/split_level_killbox.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4434,7 +4550,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/split_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/split_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/split_room.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4509,7 +4627,9 @@
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/sun_shadow.tscn",
-      "map": "res://levels/trenchbroom/maps/sun_shadow.map"
+      "map": "res://levels/trenchbroom/maps/sun_shadow.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4584,7 +4704,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sundered_processional_court.tscn",
-      "map": "res://levels/trenchbroom/maps/sundered_processional_court.map"
+      "map": "res://levels/trenchbroom/maps/sundered_processional_court.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4659,7 +4781,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sundered_processional_court_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sundered_processional_court_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/sundered_processional_court_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4734,7 +4858,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sunken_hourglass.tscn",
-      "map": "res://levels/trenchbroom/maps/sunken_hourglass.map"
+      "map": "res://levels/trenchbroom/maps/sunken_hourglass.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4809,7 +4935,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sunken_shrine.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/sunken_shrine.map"
+      "map": "res://levels/trenchbroom/maps/migrated/sunken_shrine.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4884,7 +5012,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/sunken_sun.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/sunken_sun.map"
+      "map": "res://levels/trenchbroom/maps/migrated/sunken_sun.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -4959,7 +5089,9 @@
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sunken_sun_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sunken_sun_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/sunken_sun_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5034,7 +5166,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sunwheel_arena.tscn",
-      "map": "res://levels/trenchbroom/maps/sunwheel_arena.map"
+      "map": "res://levels/trenchbroom/maps/sunwheel_arena.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5109,7 +5243,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sunwheel_arena_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_arena_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_arena_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5184,7 +5320,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sunwheel_guardians_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_guardians_sprawling.map"
+      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_guardians_sprawling.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5259,7 +5397,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/switchback_ascent.tscn",
-      "map": "res://levels/trenchbroom/maps/switchback_ascent.map"
+      "map": "res://levels/trenchbroom/maps/switchback_ascent.map",
+      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5334,7 +5474,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/terraced_court.tscn",
-      "map": "res://levels/trenchbroom/maps/terraced_court.map"
+      "map": "res://levels/trenchbroom/maps/terraced_court.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5409,7 +5551,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/trap_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/trap_gallery.map"
+      "map": "res://levels/trenchbroom/maps/migrated/trap_gallery.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5484,7 +5628,9 @@
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/treasure_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/treasure_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/treasure_room.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5559,7 +5705,9 @@
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/treasury_of_weights.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/treasury_of_weights.map"
+      "map": "res://levels/trenchbroom/maps/migrated/treasury_of_weights.map",
+      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5634,7 +5782,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/trenchbroom_fuel_shrine.tscn",
-      "map": "res://levels/trenchbroom/maps/fuel_shrine.map"
+      "map": "res://levels/trenchbroom/maps/fuel_shrine.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5709,7 +5859,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/twin_court_crypt.tscn",
-      "map": "res://levels/trenchbroom/maps/twin_court_crypt.map"
+      "map": "res://levels/trenchbroom/maps/twin_court_crypt.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5784,7 +5936,9 @@
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/vault_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/vault_room.map"
+      "map": "res://levels/trenchbroom/maps/migrated/vault_room.map",
+      "image_revision": "15b15703fc3b8190861b45bc7a6cd33a6462cb7b",
+      "images_updated_on": "2026-11-19"
     },
     {
       "bounds": {
@@ -5859,7 +6013,9 @@
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/SpikeWheelChamber.tscn",
-      "map": "res://levels/trenchbroom/maps/spike_wheel_chamber.map"
+      "map": "res://levels/trenchbroom/maps/spike_wheel_chamber.map",
+      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
+      "images_updated_on": "2026-11-19"
     }
   ]
 }
