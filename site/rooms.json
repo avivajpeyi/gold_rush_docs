@@ -1842,19 +1842,18 @@
       },
       "doors": 4,
       "id": "pillar_hall_baffles",
-      "source_hash": "835d38bf3367c6e8324e1fd02d1bfce038249e878df444aa3a4fda5caa1c2352",
+      "source_hash": "9892acbb7856800cd44c49d861160b1c95e2990b7b29e3039fce8854fb0363d3",
       "image_hashes": {
-        "top.webp": "43a1b87b4d3bcd49babfbe66fd302dd4d896111643630dc3d7e4f3b17cd75e50",
-        "interior-1.webp": "2599c6b0892536ff9ee12212481449fe4e78757ac3b0719fb6a44b85c51e7c42",
-        "interior-2.webp": "8cb6421606bc264a75ce8f291a559f804ff8154fc704bcff31e23da876f534bd"
+        "top.webp": "53f85961cca72ebf7b92be6dddc8148e205d2cff8d5e0147b744ab709ed4d7d4",
+        "interior-1.webp": "9b4f4500e9ddc5800f9b2b5402da8d42bd7e02b92e58a90f87fda984a6b85663",
+        "interior-2.webp": "713bb9b63b9e910c96d692480342e345286420c2cd2573340617e00d12bf5aa0"
       },
+      "images_updated_on": "2026-11-27",
       "name": "Hall of Two Jaws",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall_baffles.tscn",
-      "map": "res://levels/trenchbroom/maps/pillar_hall_baffles.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/pillar_hall_baffles.map"
     },
     {
       "bounds": {
