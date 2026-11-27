@@ -2153,19 +2153,18 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "093ea2ce3d5c6134128a01d89ec2c5ae5d67ff53d06d567ed2287a00b598e6a4",
+      "source_hash": "b2fa814be0ed670ee40c864df23edde0f770db81ea1d349e67436456b99038a1",
       "image_hashes": {
-        "top.webp": "0fece8a8f6e44056fa09950cfbb85a48310779078b492993534c00ba38e1ceed",
-        "interior-1.webp": "ced4ed66b1f98a0b488f043c34195a14025223303f61b507b876731fbfe0afc6",
-        "interior-2.webp": "69d1b7e9139976db50602b26ddc38a6d8d36611f041de398785726d09f6735c8"
+        "top.webp": "bf996396f94162691bf754192263377777e9c6436c4bc03b3fae45f246f6c121",
+        "interior-1.webp": "c267d695ca0640b4b8af582a3133c9707fe8ccf86ab07ed0348a8989ec3fef03",
+        "interior-2.webp": "bb7a478c6b48b2dac7086b3e540de3111a9852b60f42d5c65f7a7bb375d1ab55"
       },
+      "images_updated_on": "2026-11-27",
       "name": "Intro Room Spikes",
       "kind": "Entrance",
       "category": "standard",
       "scene": "res://scenes/dungeon/intro/intro_room_spikes.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/intro_room_spikes.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/intro_room_spikes.map"
     },
     {
       "bounds": {
