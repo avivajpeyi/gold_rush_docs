@@ -377,24 +377,23 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 8,
+        "hidden_overhead_nodes": 7,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "burial_descent",
-      "source_hash": "2d54677a04baff5510f022a577470f1e5b7c84180d72c2d9c3f6a67baf06b9a8",
+      "source_hash": "6a5722ee0063fdf5b562c2ab0600734084c4fbfac2a4bf56528ca11aa463deb2",
       "image_hashes": {
-        "top.webp": "fddc3e2f58b983554874218c51e8d7d66b3a28222955acff6729c472d2825c2b",
-        "interior-1.webp": "4b657ee36fd832c1a0013680e63c83584be0eaa573c33195b337eed5f2de9cc6",
-        "interior-2.webp": "f408e8f5c3620c4820203607417a4f94284b4c226f16e6d5be6df7a198cabdb1"
+        "top.webp": "d80ba3d15ce302c98934ecdd44598d57a5fa9ac55a6936372ae2ac5423efb5a3",
+        "interior-1.webp": "bdefe086dfd6cc0c9bc7713fa83b678e77f9f3aaf82a67ffeb2809df10f1ed0c",
+        "interior-2.webp": "ea46778b89846c205739ff2a0578c22aa1fee04ada986b9e6b89b4561e39075b"
       },
+      "images_updated_on": "2026-11-27",
       "name": "Burial Descent",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/burial_descent.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/burial_descent.map",
-      "image_revision": "5816f4d299b49eb7f9754c981e16b8b4a8deb60c",
-      "images_updated_on": "2026-11-26"
+      "map": "res://levels/trenchbroom/maps/migrated/burial_descent.map"
     },
     {
       "bounds": {
