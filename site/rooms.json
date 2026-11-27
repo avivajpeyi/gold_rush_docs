@@ -1228,19 +1228,18 @@
       },
       "doors": 2,
       "id": "DartGalleryGauntlet",
-      "source_hash": "566be40c475cf20058fd524ae80e991bc7bf55d5f1d9b3a0af3053bff4aa8ebc",
+      "source_hash": "4dc14fb285317909ce1488ed608877669d38b8b915e1dee64bebf1449dd217af",
       "image_hashes": {
-        "top.webp": "a4cff0e1c2c0df666164294c63eb86c2ef65bb0effbc69d5fdac175109852101",
-        "interior-1.webp": "c8bb92aaf5a099f82d0a3ea4f3d4602c6c5151feb94423f81436a2bc0ea80f94",
-        "interior-2.webp": "764e37ac792bd6d13efa1eebe402e17cf4d76e5aa0b592bf3d90ed94b4324ac5"
+        "top.webp": "e104b811aeea5ab308cd20d1c770477da522f5d0e77ce76941a3d4d667388eb7",
+        "interior-1.webp": "d94be27bb0a909be32945ebd040619017dfda325475e84e856c19d8f85c1fe2a",
+        "interior-2.webp": "779a1b97fd861fa557db6a3046c902c3ef66db36e1c9e5da3ab60ac67a4b59e4"
       },
+      "images_updated_on": "2026-11-27",
       "name": "Dart Gallery Gauntlet",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/DartGalleryGauntlet.tscn",
-      "map": "res://levels/trenchbroom/maps/dart_gallery_gauntlet.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/dart_gallery_gauntlet.map"
     },
     {
       "bounds": {
