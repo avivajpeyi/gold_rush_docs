@@ -382,11 +382,11 @@
       },
       "doors": 3,
       "id": "burial_descent",
-      "source_hash": "59f4d3f7e6549b4e3ee4e70f79016ae90e68ffa43517146de4ed09d3d8908b4f",
+      "source_hash": "23f09ee63a5ee731a49137ba56e1a8313d0f510f3f000f9e0063bdaec80914e3",
       "image_hashes": {
-        "top.webp": "d80ba3d15ce302c98934ecdd44598d57a5fa9ac55a6936372ae2ac5423efb5a3",
-        "interior-1.webp": "bdefe086dfd6cc0c9bc7713fa83b678e77f9f3aaf82a67ffeb2809df10f1ed0c",
-        "interior-2.webp": "ea46778b89846c205739ff2a0578c22aa1fee04ada986b9e6b89b4561e39075b"
+        "top.webp": "e009423800df063ebf6f89adaf00edc1fd3dffc4e6e090fb13ce13743dca14ec",
+        "interior-1.webp": "cd3228f2176d2b4048810b2df10b1db40e8cc8d39da3c7dc356c39b1af662a82",
+        "interior-2.webp": "110a40f0ba24de660874b9d394fb47ce432937387e402a9c5569049f0373c188"
       },
       "images_updated_on": "2026-11-27",
       "name": "Burial Descent",
