@@ -1458,19 +1458,18 @@
       },
       "doors": 2,
       "id": "dual_route_gallery",
-      "source_hash": "d736440b4cfb2605404235e53bc45b7a60778f576ab8d8f4e62a32e00f57389b",
+      "source_hash": "fef2c53c091035e2c199751847770d1eaa1d60dd7f51611204fea6c484b7c022",
       "image_hashes": {
-        "top.webp": "3e70d78c08fc67831ac8bee8702d5aaf2d00ad6469d47a0a85222a9c1d5d5d17",
-        "interior-1.webp": "8d85b9c6edbb19cf09aeb5a683c677bc1934e12eefdd16e949dde59e01ff863b",
-        "interior-2.webp": "1855100e48f59d5327894586aaff337d075ad83578b50b8325ce45cb03d17e0e"
+        "top.webp": "919472be964dd4b977c4d1b900fdd93017fd246ffd6f0d5ce28f654537d74a02",
+        "interior-1.webp": "bbf41f3178ce4f3c5e3cb6b4a8ed5b3432a85f9aef8cbca74129af9b5d1b0417",
+        "interior-2.webp": "c69d09c94be12f79a00ae6b11d0d5d156c7397e048164826385f53a0019bb9c1"
       },
+      "images_updated_on": "2026-11-27",
       "name": "Dual Route Gallery",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dual_route_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/dual_route_gallery.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/dual_route_gallery.map"
     },
     {
       "bounds": {
