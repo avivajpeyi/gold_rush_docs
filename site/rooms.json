@@ -3210,19 +3210,18 @@
       },
       "doors": 4,
       "id": "pillar_hall",
-      "source_hash": "d751fb72573adc782f02cd184342238bdbff4ed988100b84525d23141e812376",
+      "source_hash": "978c46516ab50572772366ed773fa002ede0ba4963c1b08e3c1d7f0892755363",
       "image_hashes": {
         "top.webp": "dd5991f618c7a88f158a502439e87115f2fd0ce52e8c9304f24cff90736352cf",
-        "interior-1.webp": "21bd68fe5f05add488bf60232f61ef9aad02b24a6dfaaa74131aad9410804077",
-        "interior-2.webp": "eb3f4172cb55d8598cdf38825a957b4b4f5f745282cbc18a795ed252821d4396"
+        "interior-1.webp": "1da39a3a5ba8cc0206ed22ee16f3206e3c4f1f7fcf159e9ca860d2f5156d7ffa",
+        "interior-2.webp": "54f4258adee0639ec52f6e134d45b3acb2616a76a7b08065454d53586b9d3690"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Offering Court",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/pillar_hall.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/pillar_hall.map"
     },
     {
       "bounds": {
