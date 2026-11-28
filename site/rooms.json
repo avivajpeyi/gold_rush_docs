@@ -379,19 +379,18 @@
       },
       "doors": 2,
       "id": "broken_bridge_chamber",
-      "source_hash": "958fc173ffd405cfc628e73c6ee1420872df43eb4630456b11273f1faf5808c9",
+      "source_hash": "7060a1ad5d238c73910a16f81bada566d064dfa7c72e9dbba4fc880e9fa111bd",
       "image_hashes": {
-        "top.webp": "5cebaecc984bf55d1e6da68c642d159866c76de1837a84d3f679e89f5f26095c",
-        "interior-1.webp": "540097a857f5dca05ed5e5c629fbef1c051510aadedc766400e06f22cc8b97c6",
-        "interior-2.webp": "5c33f83f15ec19a26a0184b82e24993a5d8f80e8363aaca986bda04b5ec4453d"
+        "top.webp": "b79b5eb0cdfb2125d3c1dd62d29b44f68d10f337d84235bc39901774e1093897",
+        "interior-1.webp": "45be2f96ccc124bdd0ba80c2854d40f67762e17d9015b530881efa1f979dc673",
+        "interior-2.webp": "c91b90d3442be5c56d1d3318856d53e3820569ead300b95c8878d4a344cebcdb"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Broken Bridge Chamber",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/broken_bridge_chamber.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/broken_bridge_chamber.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/broken_bridge_chamber.map"
     },
     {
       "bounds": {
