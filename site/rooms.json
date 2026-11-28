@@ -687,19 +687,18 @@
       },
       "doors": 2,
       "id": "canopic_passage",
-      "source_hash": "2d30e1a7c76dcf3ff5149be0107c1a96400bdcb1d1ce2ff7b0f35c72ca2c5863",
+      "source_hash": "7bfbd8fc21eadcac85c26937f74b47fbf5012a30e3e9e51d41cedb3fbc9afa69",
       "image_hashes": {
-        "top.webp": "9feeb5aa52aacedaf7b033704733b3bab4c35ffe17cd253e27f3526605df7b04",
-        "interior-1.webp": "0f803abed6d373cc8585466d08ab22d2f17857cb18ecce734da8c9249281e2b3",
-        "interior-2.webp": "363169c7cafb351b5af45825871e7949c2ac111df468a1c6b073fc0c5e6bc571"
+        "top.webp": "53aefa80114542679840665deb8b09da75e4c83e2b4665512f97d84997996a95",
+        "interior-1.webp": "777161a3508764ff4d37590197523be3260daa99f8a32d0074f9287a96508383",
+        "interior-2.webp": "48cdcf7d185623a94354b4e75d9699ba7c268a61096afa1a1875f0b9f2eb27ba"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Canopic Passage",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/canopic_passage.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/canopic_passage.map"
     },
     {
       "bounds": {
