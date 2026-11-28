@@ -764,19 +764,18 @@
       },
       "doors": 2,
       "id": "canopic_passage_chicane",
-      "source_hash": "bdb29ec6b54e1252eef5894d6037394b0d5b156bfd506db172f56e7a6294a3af",
+      "source_hash": "6835e5d5c25ec522293a423035a26394ad4e1e635ab3f0017a65cb9a8aa83adc",
       "image_hashes": {
-        "top.webp": "03ed8f89130058256790b99bc4916ebc6e48f1a9db75220135511e9e00fdc2ee",
-        "interior-1.webp": "93bf9022ab1087b6cb408056fc20d74eb9274f94ced4f227416067fb41ed8d0b",
-        "interior-2.webp": "eaf3ec9f7eec10d4590a1176db0f9e37365b27e83ad318bc76611ad3aa1473f4"
+        "top.webp": "bb635cc8838a377fdc68a84a217fd94e3fead628116cc4eb9246f2045c0345ad",
+        "interior-1.webp": "a5e285eb56092704cd1b9cf15e06a0b85a4d139f322fd9393ac63bfe94950de3",
+        "interior-2.webp": "239beb003453e65c591b28c948c9ceadd218d8f75ca9da335ce4384e30298580"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Canopic Passage Chicane",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage_chicane.tscn",
-      "map": "res://levels/trenchbroom/maps/canopic_passage_chicane.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/canopic_passage_chicane.map"
     },
     {
       "bounds": {
