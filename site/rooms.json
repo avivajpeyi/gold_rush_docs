@@ -5901,11 +5901,11 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "be617f0ea3304d9bbdd83f241cec4d91200a780b7520e44b03732f9fd8349581",
+      "source_hash": "bc8df1f9006ca1ddb00e5ddfa21ae97d427ff303623666f4308712e4281a6607",
       "image_hashes": {
-        "top.webp": "65ee284575a8ec940a8e202bd2cd9883d8c2c08abc368b9c854e48e7a758ef66",
-        "interior-1.webp": "74c98b15514e8818dfdc960c4f8e18bfad273a39730b5219f1b7b9627c95b028",
-        "interior-2.webp": "5b5f5447c46d5c3f8e80b6eac45c2d40c18bdfc1db065e382997ed4fa748baff"
+        "top.webp": "65178ac27c16c59e6b421af495b32dbe9f37a1393602e4c3425b66cac8fcd63e",
+        "interior-1.webp": "72a06b080a00e0b257490a45bc09c5041fe7813ae8e049a9e50d7f5fa9218df4",
+        "interior-2.webp": "401036354ef53e20a4de1d67ded04216ca9ff3a0508e9e043ce1e999a6870311"
       },
       "images_updated_on": "2026-11-28",
       "name": "Vault Room",
