@@ -226,19 +226,18 @@
       },
       "doors": 2,
       "id": "BlackPitCausewayChamber",
-      "source_hash": "96289dd01ac0739d5540ef536573acff3bbf5db639eb270133b0967791ce6dd5",
+      "source_hash": "a975ec4b253f0e93949e669f177753231151bbde50fb3290bd422833defd3615",
       "image_hashes": {
-        "top.webp": "290c615a60359867c51796f6c59f821045e76c9f2cd1cf85e394a2b12966c900",
-        "interior-1.webp": "88947935fcf7dffd0d8324314fe8ddecae5c0543fdace4dfcec498a6fd43707c",
-        "interior-2.webp": "6f98bade41d2a62bdb54ade4fd41df1f9a7dd319b7a053baffc25c48b1a1a7a0"
+        "top.webp": "d0d4625a5a63345098872869e3efd63084eff9119c2ad2816d846d4326cdaa66",
+        "interior-1.webp": "839b5878f55a18ba80c8bb32c7d47cce61ad72d956dadfab025913603df34ac0",
+        "interior-2.webp": "e184c78e98633b74d8aa2909a90aad2d6d1b248d6dbfb5a2a1fcae83d33d9970"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Black Pit Causeway Chamber",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/BlackPitCausewayChamber.tscn",
-      "map": "res://levels/trenchbroom/maps/black_pit_causeway_chamber.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/black_pit_causeway_chamber.map"
     },
     {
       "bounds": {
