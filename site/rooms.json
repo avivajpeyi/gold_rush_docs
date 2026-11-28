@@ -5910,19 +5910,18 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "4396102732c220f12e66464dad2f3bbe159ea78c6f6c3d477faac9a95f2cfbfd",
+      "source_hash": "be617f0ea3304d9bbdd83f241cec4d91200a780b7520e44b03732f9fd8349581",
       "image_hashes": {
-        "top.webp": "395cef900f7579e4720145f3feebc3fd05b9dab70fa34ecb35eb1520b639c49f",
-        "interior-1.webp": "a05cb5264eb4cefc09c0434697bfb3846b99ae1b821882d97bca943bb9cc0554",
-        "interior-2.webp": "246304a8e69ee33baae3775a5cd65d659dfc3f6914968a7f1267f41f672f5f15"
+        "top.webp": "65ee284575a8ec940a8e202bd2cd9883d8c2c08abc368b9c854e48e7a758ef66",
+        "interior-1.webp": "74c98b15514e8818dfdc960c4f8e18bfad273a39730b5219f1b7b9627c95b028",
+        "interior-2.webp": "5b5f5447c46d5c3f8e80b6eac45c2d40c18bdfc1db065e382997ed4fa748baff"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Vault Room",
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/vault_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/vault_room.map",
-      "image_revision": "15b15703fc3b8190861b45bc7a6cd33a6462cb7b",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/vault_room.map"
     },
     {
       "bounds": {
