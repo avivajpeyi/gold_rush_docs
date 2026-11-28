@@ -1368,19 +1368,18 @@
       },
       "doors": 2,
       "id": "diagonal_tribune",
-      "source_hash": "bbd411fb8bffee5999c5a0fcf38ed0cc15f2395bd7b4a6e27fcf2f490e7481eb",
+      "source_hash": "455904d8b10e43fb58b6128fe557478d1fa0eb0e9dfa6ad0bdfd5d77abd67e4a",
       "image_hashes": {
-        "top.webp": "25efc977c4536c1828de3005618249e1fe1fe18603867fd1da6a9ab0d007b4c0",
-        "interior-1.webp": "a288446596c5f161ba43038ac675b423bca5c1e904926fa00a61e63aa912b319",
-        "interior-2.webp": "22009ced4c627b3194da155229f16e45e206d68354709bd19ab50b181807a63f"
+        "top.webp": "a2e34f65b29ec8705e2d55c55ae4e1d63ab8a9c48b5780a4651343b953763e9b",
+        "interior-1.webp": "3f1d8415f3299d377e2091260ba9569959f2bf18766d107e67c41f371fb7627c",
+        "interior-2.webp": "dcec095e7781dec1f1b05fdf1db0ad9aa350d5bce07a51f7d7c336530e49fb63"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Diagonal Tribune",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/diagonal_tribune.tscn",
-      "map": "res://levels/trenchbroom/maps/diagonal_tribune.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/diagonal_tribune.map"
     },
     {
       "bounds": {
