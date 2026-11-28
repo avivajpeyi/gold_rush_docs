@@ -1596,19 +1596,18 @@
       },
       "doors": 2,
       "id": "falling_causeway",
-      "source_hash": "57344fb1d2f14e448b9e4a449b63bff9613ae69b505414cb42190c42e9c100a1",
+      "source_hash": "9dd0abf951a260c1b9614e169fef0ca9b8322c6bc0a96f18ddad57ee11840bfe",
       "image_hashes": {
-        "top.webp": "82263ba7a37f64a4698b368d0566bf2479d3144deaac3eba94d3e222a7870368",
-        "interior-1.webp": "ea792550c4e7fe226b63e07e1ed2bfa367d949d002e6d1fb2c4935758fcbf226",
-        "interior-2.webp": "92dd50e9dd583fafed6c5437f4343fcd3015938fe98a4f1b309f34be705e5801"
+        "top.webp": "25edfb5439c94d703eeaab5b1885bd6db98ebcfab61b04d1bfcc9f7e1f1d82e1",
+        "interior-1.webp": "3bf762a6853367a4e1287d7ff541eb2ac0031dba28a8e8474b61dc714495c9b8",
+        "interior-2.webp": "d27dacac5b477a790f54596bf2ef924c32dc6b509b0c6cf8d8a2977c8bac9545"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Falling Causeway",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/falling_causeway.tscn",
-      "map": "res://levels/trenchbroom/maps/falling_causeway.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/falling_causeway.map"
     },
     {
       "bounds": {
