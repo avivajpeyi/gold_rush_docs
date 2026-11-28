@@ -1820,24 +1820,23 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "hall_of_pendulums",
-      "source_hash": "ff15e6f0db5d6769b4f61fe3e36ed5d50733fcd7f5b1ee01ac99956459c6bd5b",
+      "source_hash": "1c296dfac147cabb190d22b9255259162ad3fcde0a3b4c8023f40e8eb8a6b1ff",
       "image_hashes": {
         "top.webp": "f2663b1d59d59ee32dafb4133d39b30d45121803b4ea22a6c98c890df12404b8",
-        "interior-1.webp": "91dca3e8f9a4d6cf7d0ff3bfb10b40948eff8eb2b2f6fb4180fcf8c5ade43746",
-        "interior-2.webp": "9515c403b0502dda452b38565056edc5aef00733ae24c1d8472100fe08b6d0a5"
+        "interior-1.webp": "8fca8da15463dfca5f522cdf2a8015da16809ce4ff635e173532c6e6feb905d3",
+        "interior-2.webp": "af000d52e97e339cd040cc3a6cdeaf0483eadae468a144dd6c5cfb6a31987eee"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Hall Of Pendulums",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/hall_of_pendulums.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/hall_of_pendulums.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/hall_of_pendulums.map"
     },
     {
       "bounds": {
