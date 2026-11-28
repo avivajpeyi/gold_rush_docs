@@ -3748,19 +3748,18 @@
       },
       "doors": 2,
       "id": "processional_hall",
-      "source_hash": "72045c381444795b36605c01295562b2f182cdb5849e6d79f57e4fbed4515d07",
+      "source_hash": "8f87d99fc4b9b0b360b7343585992c8c68e8075669eee58c631bf1d3c189dfbc",
       "image_hashes": {
-        "top.webp": "d3b9506c61cef0f2f9c93eb09ce75369988b172d27a2f7bedb29586232248580",
-        "interior-1.webp": "2fdb7bed9623bcdfb4d4acfcb50a58e6cc997e4766bfc02f3f258367c71a9652",
-        "interior-2.webp": "12d79292a2f8d9728dbfdf36da60a456a489fc876aaed6c9a6c6c1a7d617311a"
+        "top.webp": "64a368bc27b5bf9810e0b93540dd182a4455f8ee81b368c30b4c3673823f065e",
+        "interior-1.webp": "fc17b2f2ec206bb4471bfc6810b26c7439fd14e3a55002515edf1b51ea7a446a",
+        "interior-2.webp": "6b0102934aabd53b292fe23396226d9a98c0097a78253618b8eff2fba7130714"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Processional Hall",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/processional_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/processional_hall.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/processional_hall.map"
     },
     {
       "bounds": {
