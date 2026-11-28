@@ -3065,19 +3065,18 @@
       },
       "doors": 4,
       "id": "obelisk_junction",
-      "source_hash": "62ead3b56839c43e494bec3ed478338f511b08d637f167e89702f4fca3914192",
+      "source_hash": "bfed688f5f40c32364fe2329655a0fc3988218c4a2dd4a34975636ddf20cf0ef",
       "image_hashes": {
-        "top.webp": "05f967702e269ca4de113d62b3d6bf7683d7864d2b96ddf3418df6824965b12f",
-        "interior-1.webp": "564940b1bfcb25c74bb0d4bb37eee22ff6a4621e3b92b9212ae459fa19e21c83",
-        "interior-2.webp": "08579f3ff868bfac17c74c0aee06cf768ca3a557f50138156fe6d5ca0ad3c8cc"
+        "top.webp": "4f8eaf378d6724e03691430a5ea618e4359aec5ea67487ab55b619073a72e5b6",
+        "interior-1.webp": "b33cf79624528e8d64a3d0b8ff32fe6f55aaeca03c0467735065c6c920d468be",
+        "interior-2.webp": "b4ae6f519a2911b193e529ba757c06665e320aad66ebf5ccd446f34a43dc4283"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Obelisk Junction",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/obelisk_junction.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/obelisk_junction.map",
-      "image_revision": "5816f4d299b49eb7f9754c981e16b8b4a8deb60c",
-      "images_updated_on": "2026-11-26"
+      "map": "res://levels/trenchbroom/maps/migrated/obelisk_junction.map"
     },
     {
       "bounds": {
