@@ -2662,19 +2662,18 @@
       },
       "doors": 3,
       "id": "keyed_route_threshold",
-      "source_hash": "28942c2b3bc3f83a6ded6e4ce6f800c39eff20d1698bf3bc53ec2749a1e69ca5",
+      "source_hash": "4e6fec1078b28ed522c3d997632fd116075e93f5bd2f8fdc607c04d01daf7fc7",
       "image_hashes": {
-        "top.webp": "e076576189b6ddf4300a71f9fe6dd8ed9b1b2a6f9e4d24d5d30ab62f46a6473e",
-        "interior-1.webp": "c0ad922f4abbab0f0ed23195b0f241f78bac5e98a16f48ae19aad2757a61224f",
-        "interior-2.webp": "60bca20fe7468c9a740f558fd79ca889252a2047c930df131319e40f2a272176"
+        "top.webp": "32d973af7b16dd4df3f58f778d5fe64968623daa767d6a5e950e81b218850fde",
+        "interior-1.webp": "c0e3ceb4758b4352d9f799315408b503c3f5a4030ab4550d225567371eb244df",
+        "interior-2.webp": "a0d05f05bcda3d97f0b6676de8e944e0266f7f813feb9bd031537dd3ed63670c"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Keyed Route Threshold",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/keyed_route_threshold.tscn",
-      "map": "res://levels/trenchbroom/maps/keyed_route_threshold.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/keyed_route_threshold.map"
     },
     {
       "bounds": {
