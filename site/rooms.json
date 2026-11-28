@@ -2225,19 +2225,18 @@
       },
       "doors": 2,
       "id": "jackal_measure",
-      "source_hash": "4b1ff85859914d1b46eee775070469cc02e2d9659fef727451bfa1609202c779",
+      "source_hash": "bf250e9fdb3dab0d21713795d8e2e55309cc8356196f9c509bd94f6a8c0ffbea",
       "image_hashes": {
-        "top.webp": "087cd6d3e4b20f4cc68e2f5ad23be487d7dffb696fe32b44cf588ce4e561568a",
-        "interior-1.webp": "aae1c08e7d90f0c2c2917911451524df9345e03df30866bdb34fd4912a8867dc",
-        "interior-2.webp": "3efcd6094fbf2cd101b57580ed2300d0dba13e75c0b49f9e04c38a3fb9e1e4a0"
+        "top.webp": "a46722daa5c34542446415b438a4c0f4943253805185ab6931d3257cf775e21c",
+        "interior-1.webp": "ee33b1397c9155b647108366a0a3649d24c4eb77ba36f9c2fe1ac2c3629d895b",
+        "interior-2.webp": "fb28d115845f6b8ddb2c87c43e16a4315481e8419b898dbfcdd1bb0603fe5a47"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Jackal Measure",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/jackal_measure.tscn",
-      "map": "res://levels/trenchbroom/maps/jackal_measure.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/jackal_measure.map"
     },
     {
       "bounds": {
