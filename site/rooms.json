@@ -5588,19 +5588,18 @@
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "f017602d2dd94d444b99b7d230eb45c9d3b95b6a0fcdd7ed3751c4fd9bec8c7c",
+      "source_hash": "036cb2133b35e59a31e546bb34c85f2d319d9ee9475cb5418793f0f7d8ef7f28",
       "image_hashes": {
-        "top.webp": "6f492e82f684a6c0b3f5425b51eeb4ee7ee96d7dda2e0fcfff1d91d642ac619c",
-        "interior-1.webp": "bc453a655edc265609b6b63dd39e34c8f63554c4ce0083e7761f24b8014013dd",
-        "interior-2.webp": "2c68d7d0111a5e5f0507cfee52062c162a57efa33c5075080f75048b129625d7"
+        "top.webp": "d160f961f78879dd8e17a8dbef7d306f444fa0cdd2504fd42ce38947593c392b",
+        "interior-1.webp": "48f950066e62c48ccbac0485fd4d40550d0ad350cdb7bbf44f13adef8ca5ae5b",
+        "interior-2.webp": "a371e7f82126f319f7d5dbf0f3162a3fa000dc09d7cce3ffa891a31ad6b32418"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Trap Gallery",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/trap_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/trap_gallery.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/trap_gallery.map"
     },
     {
       "bounds": {
