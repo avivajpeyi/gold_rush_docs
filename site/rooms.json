@@ -1456,13 +1456,13 @@
       },
       "doors": 2,
       "id": "dual_route_gallery",
-      "source_hash": "fef2c53c091035e2c199751847770d1eaa1d60dd7f51611204fea6c484b7c022",
+      "source_hash": "4e0780678219570de748c48bb1778e4ef87cbaa96ff3deb4bdb3aa3174aa1917",
       "image_hashes": {
-        "top.webp": "919472be964dd4b977c4d1b900fdd93017fd246ffd6f0d5ce28f654537d74a02",
-        "interior-1.webp": "bbf41f3178ce4f3c5e3cb6b4a8ed5b3432a85f9aef8cbca74129af9b5d1b0417",
-        "interior-2.webp": "c69d09c94be12f79a00ae6b11d0d5d156c7397e048164826385f53a0019bb9c1"
+        "top.webp": "aabf81cbf3c6200e6b86e82a0a9dccf308dc746a57567c83a0aa2b581edc2a4d",
+        "interior-1.webp": "2284753f2415105652a174c562f746c2c7c4c312bc855ae8999e15cb99d1b2bf",
+        "interior-2.webp": "a10cea07194ef6b03e0701521fdaf729d76ddf97481379bdb7add2100a0530fc"
       },
-      "images_updated_on": "2026-11-27",
+      "images_updated_on": "2026-11-28",
       "name": "Dual Route Gallery",
       "kind": "Room",
       "category": "standard",
