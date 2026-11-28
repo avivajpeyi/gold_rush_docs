@@ -2966,19 +2966,18 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "b176472c00d2c12ca1784b0943952031466b9301565fceb4ef098007e0314c78",
+      "source_hash": "1347fd25af346f72afb2904f4ac5d2e49381c6bb3a867885c8b917eabb906231",
       "image_hashes": {
-        "top.webp": "a27caf265579020f98edf08d2c5699917d048825222d1c81996121d8cd06b4e8",
-        "interior-1.webp": "e58fe089bde1d9347b46dae7e2ef8f6ebab0970baf30e0c9e9a47be8500bb5d7",
-        "interior-2.webp": "d5fcc78ab0414e9c53ca7944d2b82e57f55fc490a54ea142117f65a4b5523b29"
+        "top.webp": "55643b4cae23ec5ee298a79c0bd52a4cbd345d61f6e64fb8301d2490f6a6dc01",
+        "interior-1.webp": "f8ec91ef81955a05f65a4c6219a88ce3b7b696a213039d0dfa2bdfc7f5571ac3",
+        "interior-2.webp": "6947c0d9888903c48d5a6707e37eb09fc5931c6a6cb5e5be1137b5d590d7d25e"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Long Trap Gallery",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/long_trap_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/long_trap_gallery.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/long_trap_gallery.map"
     },
     {
       "bounds": {
