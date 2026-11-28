@@ -2505,24 +2505,23 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 17,
+        "hidden_overhead_nodes": 18,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "judgment_path",
-      "source_hash": "1a5151fa579dfbedb82e4d9a427f630b30f649172ecbd84299111c5d80a9b9d6",
+      "source_hash": "579f54a74d73ff85c16633c30f5212c285f28036172affc7f2f6b8325d6df817",
       "image_hashes": {
-        "top.webp": "d289108bfce64b12d07cd64da2d1b7f7906fba91eebc39cd8fcc87607a229ac2",
-        "interior-1.webp": "78d467e366d081e330bf6faf42c79b839ad520a99507eb81e86da1e1dc8a05f5",
-        "interior-2.webp": "572047dfa4a4e0bc7632817a25dfa0cc41f58e085a0e4bd05ea94ee9b402df79"
+        "top.webp": "7f88b3cf74cb6b24fdb2c08f380ce1505b1142bc20d99dd7313e34e028033230",
+        "interior-1.webp": "f6d650bf5f34c6b80da6a619de008661e801d92f2593c525e0e843793db7f09f",
+        "interior-2.webp": "827f68fd93109f3467ac9afd8f608c4090075761201998ef521868eefcc29262"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Judgment Path",
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/judgment_path.tscn",
-      "map": "res://levels/trenchbroom/maps/judgment_path.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/judgment_path.map"
     },
     {
       "bounds": {
