@@ -1444,19 +1444,18 @@
       },
       "doors": 2,
       "id": "dogleg_climb",
-      "source_hash": "5162541235fff00749d154095fb02996c6dbaa114925a241894b3fe77cb84a7a",
+      "source_hash": "7881f5f62e24092e2e9b21a965621864fe1f670e560b935111eb4f559956bc16",
       "image_hashes": {
-        "top.webp": "2dc84180fb52999675a532072b1b4028ee987057a9bceceb8ec49c7e56c6704b",
-        "interior-1.webp": "19010dd5d2eff43b543051e940bf95fad4c1b406bddd1e0ef0160b696508994d",
-        "interior-2.webp": "863f969afa00a5528bc3505bf89386c0b65aa98d280a7dfae5c47479c57b5e5d"
+        "top.webp": "aadc5e000991d6abd939896ac25169147dd161eaa2d2e4c2954f161cb654cee3",
+        "interior-1.webp": "4a20ac7585fadd5b680733589a8af3836601c1910deb341f0957b99f1372a073",
+        "interior-2.webp": "1fdcc037a7f4efd91bf61f9ee47f90a9fd5e3864160127221dd8a686beaf3831"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Dogleg Climb",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dogleg_climb.tscn",
-      "map": "res://levels/trenchbroom/maps/dogleg_climb.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/dogleg_climb.map"
     },
     {
       "bounds": {
