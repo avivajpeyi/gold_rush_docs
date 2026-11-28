@@ -4146,19 +4146,18 @@
       },
       "doors": 4,
       "id": "pillar_hall_ring",
-      "source_hash": "bf592f03156d35a40e7c087ff7ded2277abf0454d81decc964a41085870d99ee",
+      "source_hash": "62716dc887e38fd1f1f1c8aebdeee6c34406dc58bb66abf0f5920c9045fdc4a7",
       "image_hashes": {
-        "top.webp": "ab9e942c474f4abe7eaefc565b08e26a4c9e8b75ff3ed435cfaf2d54b58cb806",
-        "interior-1.webp": "8a827c3f3fff1fe2547cbd7017b51afbaa8aebb29b372590b0136c3d69e4848c",
-        "interior-2.webp": "5a0bb3d2c2c765487ae27146a0a047b73cb61a21b554beeacb19b925661d9a90"
+        "top.webp": "19f0165dede724e85ca53adb837c06ef767e27ee0ea5700a91ea9efa43fa100d",
+        "interior-1.webp": "0a17448da40961f2286dcb7c3697c1a12104534d9eb72a8675582da57327cae5",
+        "interior-2.webp": "a680c8357b516d84396479f4b1f76a04c93a4dd4ce1bd5bd451659554e69dced"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Scarab Chasm",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall_ring.tscn",
-      "map": "res://levels/trenchbroom/maps/pillar_hall_ring.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/pillar_hall_ring.map"
     },
     {
       "bounds": {
