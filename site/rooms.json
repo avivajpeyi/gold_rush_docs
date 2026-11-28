@@ -1992,19 +1992,18 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "9b8e2740e0dde2f3def07213d37c4d0f947c008e11803778533588e801d2fb50",
+      "source_hash": "33590b9bd2c86be2f67faff27df6758c7ea02a1c92a51590404bafa15ccbfaf3",
       "image_hashes": {
-        "top.webp": "ccc70c81630bda494a11bc15f71305c9c9f67aa7f4d22edf008dd09391878f9d",
-        "interior-1.webp": "0dc3c52f3cdad744b00ee729952b05ff56653462270fa08d65632b7cbd3bb235",
-        "interior-2.webp": "d5fe0e01c0f976f903deb96eed65fea3e0f9b47bddb78754a3acdb930d08093f"
+        "top.webp": "724b63e48f844a6104a77466cf5a3ed212002a0e83c126df61ba18ceacef00cf",
+        "interior-1.webp": "fc27483094fe35f9148296347ed3189f9537868379524ee0392e791e24da3d92",
+        "interior-2.webp": "2016ef6a4446c08e1a0b3a78cb677ac6ec382a0d2900199e242a8e1cf2cbf3fc"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Hundred Pillars",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/hundred_pillars.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/hundred_pillars.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/hundred_pillars.map"
     },
     {
       "bounds": {
