@@ -843,19 +843,18 @@
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "745a0baa9fa2ebb4c09a2d1f8dc36c1a93f42610c97fd4d3b8e55f3969d0cf98",
+      "source_hash": "883aca9ef55be5da7793fd5f79165b0ce594833c2e54dde17d1b3be93062f60d",
       "image_hashes": {
-        "top.webp": "bcf92932299d4fbb1449d87f8744f1a06ce07ea45b1c74b6e8cb1c0144fdd2b7",
-        "interior-1.webp": "717e6662dea0ace58d43a77187c96a269162d40ec1e2e5a67b98cb83efc9b8b8",
-        "interior-2.webp": "a405a3e108d864cfe00b3bed81ce21e3242e0937eae7a399d376acb3048aca10"
+        "top.webp": "ca1fc1f622ca50956b6f926c78e68aae648b517b10197b7b3cae94625b431720",
+        "interior-1.webp": "e20fa5a7555fe22325f56d0ca98ae616aa008ce57db9e916669787dbac09922f",
+        "interior-2.webp": "2123212c28867cb31c76cb69924483ed117b2d236376281a1f0cec0f3940b08a"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Collapse Passage",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/collapse_passage.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/collapse_passage.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/collapse_passage.map"
     },
     {
       "bounds": {
