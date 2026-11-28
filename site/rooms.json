@@ -74,11 +74,11 @@
       },
       "doors": 0,
       "id": "anubis_burial_chamber",
-      "source_hash": "f8975bfd2cbfa6d63aed1590668b0c75d3829c62fad4c895d0984abd8dbe0f9b",
+      "source_hash": "2dfc95abcbab8b9f24a40338b6b83d71a3184dd35507c1acd643f91ad74fcac3",
       "image_hashes": {
-        "top.webp": "280cd6a9eab3f600f390ca343ca9b7bde6b1d2a44ca23ebc5e46d615f6249add",
-        "interior-1.webp": "130a384bcab56bebb013ab28c09feb3198fcf309e077db53371616be9bf39e1b",
-        "interior-2.webp": "d8c7bd565c7a2a0f2fc9407d8e113ec2b8babd4dbbed88558790330693121587"
+        "top.webp": "f86f6452ecd45f03966a733e35b0f2a0ac90b240bdbff48fa14dfb51c8aa6834",
+        "interior-1.webp": "7d7a1430df490de1416b0b45373ca7e1b2a6833403ed3b6111dd648cbf19cc03",
+        "interior-2.webp": "40149e1624f2a0b77e05c22848de0857b00d3f0f7d7f8bff7add7b10a6c78894"
       },
       "images_updated_on": "2026-11-28",
       "name": "Anubis Burial Chamber (Playable Study)",
