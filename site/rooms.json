@@ -150,19 +150,18 @@
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "6f4b0c35e031637dab35190a858ae09dc223743fea3c51a653f2e9eb469f52c6",
+      "source_hash": "34574c7404f838baba97e904c1123573acf2044cfbb012e1a62381e37e932ba8",
       "image_hashes": {
-        "top.webp": "cde4709df65ec787e90348d62463b4b7f4bda96535d3437a421b6531c84257b3",
-        "interior-1.webp": "f67e7102e2dcf416c78cd4de69d1227ca71d57f6cf8d8a75bc47e491b97b461c",
-        "interior-2.webp": "742098247f264dfe605cb694128d04abaf6fc66caf0fd176fe66d985b6ceb17c"
+        "top.webp": "1d642d55a599adaf04f67877e6a9063a457fc22a69f9565aab884fc76e97b202",
+        "interior-1.webp": "e9ce724f146b52ae599e17dd313e3d7e180871fdc94e51a8bd0978041dea77cb",
+        "interior-2.webp": "d0c748a3395878f82084483811d43120d5082c5676603755e840cd4e50514faf"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Anubis Trial",
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/anubis_trial.tscn",
-      "map": "res://levels/trenchbroom/maps/anubis_trial.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/anubis_trial.map"
     },
     {
       "bounds": {
