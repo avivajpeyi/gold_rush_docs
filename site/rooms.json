@@ -3270,19 +3270,18 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex",
-      "source_hash": "39260c108f1a8480c551224c1c4a48e86da9c5ac616b69a9fb139c0d5c5e022d",
+      "source_hash": "750df4686d03c5a72ab917873db0abeb0d77c228f48413e2c29d2c543381494a",
       "image_hashes": {
-        "top.webp": "b5ed53890dfa3f8b05a9151c5cd37ea5ff0c0b6450f11bd2e4a460f83ed0c0a7",
-        "interior-1.webp": "43dc2969b722f3f2ca0128a813c4d386ea15744b998d6d0191d8fdbace307f43",
-        "interior-2.webp": "7c741fa36d59ec6a632496a4e1cf7bd0bd7d44759ffb61461bc6d0810b4e4ca3"
+        "top.webp": "074839620428c4d8759b0613b36ee0a1d35c0010fa2692cf3d290e88189bd5aa",
+        "interior-1.webp": "7acb7cfa52c3d5540101f3fe4615d22a7e9af2b212b6d646041aa3a4f5009ca2",
+        "interior-2.webp": "29851864a8e0ddd1d127997459a74bd994865e7fec395c31651d7da624ddcb8a"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Offset Terrace Complex",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/offset_terrace_complex.tscn",
-      "map": "res://levels/trenchbroom/maps/offset_terrace_complex.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/offset_terrace_complex.map"
     },
     {
       "bounds": {
