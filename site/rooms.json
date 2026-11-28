@@ -1150,19 +1150,18 @@
       },
       "doors": 3,
       "id": "dart_court_v2",
-      "source_hash": "b247b433e2f4f5eda5c06c14a2f704d31caa4c5eace72ad55a34834519ae99e5",
+      "source_hash": "d1355de7ee8d62905cad976d8928b1e9589fabfa9f03335c52b7072860d9c57d",
       "image_hashes": {
-        "top.webp": "a8adf2dbceee30162c4310915c2650ef73b7acd28c4bbd6a12bf9a6c6862ed76",
-        "interior-1.webp": "a1ec2cc45f53076261a857bc0d80cd2345cb271b4904ff387d5484fcf680d589",
+        "top.webp": "136fae4f645e49c8bdf612e10a48a309f8ad9649816e23e7abd9ea9b8c92e6f4",
+        "interior-1.webp": "213727d9f5f781d5918b75ac436fd1d96f548558c67408a5b80361cfe4ba87b8",
         "interior-2.webp": "0ceef8b7cfa829b92183aaf0fdcafc72004538e2f1a146654795fc6da25c25eb"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Dart Court V2",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dart_court_v2.tscn",
-      "map": "res://levels/trenchbroom/maps/dart_court_v2.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/dart_court_v2.map"
     },
     {
       "bounds": {
