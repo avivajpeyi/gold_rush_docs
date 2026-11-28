@@ -1596,11 +1596,11 @@
       },
       "doors": 2,
       "id": "falling_causeway",
-      "source_hash": "9dd0abf951a260c1b9614e169fef0ca9b8322c6bc0a96f18ddad57ee11840bfe",
+      "source_hash": "ab155e02a89a65b99319df6003d2ae784f51576ff9e08ae77d374475d52d6787",
       "image_hashes": {
         "top.webp": "25edfb5439c94d703eeaab5b1885bd6db98ebcfab61b04d1bfcc9f7e1f1d82e1",
-        "interior-1.webp": "3bf762a6853367a4e1287d7ff541eb2ac0031dba28a8e8474b61dc714495c9b8",
-        "interior-2.webp": "d27dacac5b477a790f54596bf2ef924c32dc6b509b0c6cf8d8a2977c8bac9545"
+        "interior-1.webp": "79755e6b0c8039e00a1fda4269bda31fea530739005188888f1fcc2809577f27",
+        "interior-2.webp": "ed7623ad8ac0a1730cad0ec4bbaf6c9cc8c54f51a9f732e62b6c4da3ef2e837d"
       },
       "images_updated_on": "2026-11-28",
       "name": "Falling Causeway",
