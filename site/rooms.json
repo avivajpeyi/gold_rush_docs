@@ -2754,19 +2754,18 @@
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "7a80ec764eade2890d4d745cf9ee481f8d18a4955300ccb609755fbcbd7f26d6",
+      "source_hash": "73529a04e18204a9fadac65e29865bf80debbdbf228939755c8d15bf2f01a070",
       "image_hashes": {
-        "top.webp": "8ac04b67b6ffca3d7c874990caf97a76d0fdee7d63ab4e878e7815242d26410f",
-        "interior-1.webp": "d1d81113671d5cb0567a829ff1069cf404ea97a2979537c7f5f324bac49334a0",
-        "interior-2.webp": "7fe9331774085206ed5dfd718ebcc958c9808fa952fae3a0ed7eeb1d4ca142f5"
+        "top.webp": "b2cbee956ee96aad933cc983a79467b0cd6a9b17ab6153330a3e2c641f3145c5",
+        "interior-1.webp": "7afcf0bcc0d16fbb3fd136c104dbe34df99b0fdc9e177516c8c64355dd2b87c9",
+        "interior-2.webp": "110ef7e8115348b603ea74bb4ad1d5351c330a8509638321e0feff30ca136680"
       },
+      "images_updated_on": "2026-11-28",
       "name": "L Shaped Passage",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/l_shaped_passage.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/l_shaped_passage.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/l_shaped_passage.map"
     },
     {
       "bounds": {
