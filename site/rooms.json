@@ -324,12 +324,12 @@
         "origin": [
           -4.0,
           -6.3,
-          -12.0
+          -16.0
         ],
         "size": [
           8.0,
           9.74,
-          24.0
+          32.0
         ]
       },
       "captures": [
@@ -351,44 +351,44 @@
           "eye": [
             0.0,
             -0.45,
-            -10.6
+            -14.6
           ],
           "file": "interior-1.webp",
           "label": "Stair descent",
           "target": [
             0.0,
             -5.0,
-            8.0
+            4.0
           ]
         },
         {
           "eye": [
             -0.8,
             -4.45,
-            6.3
+            2.3
           ],
           "file": "interior-2.webp",
-          "label": "Lower burial preparation and offering bays",
+          "label": "Enlarged pharaoh and quiet side preparation — updated inspection aim, same old eye/FOV",
           "target": [
-            -1.5,
-            -4.9,
-            9.5
+            0.0,
+            -2.3,
+            11.5
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "burial_descent",
-      "source_hash": "8c01f3dcf30bec398ba75a031fc1ac68cd128986f88027a24c4aa6e6c09bcd0f",
+      "source_hash": "b033a6ab2908139f0441141b323138b54bffad813a6919b4c24ef1976d535cfe",
       "image_hashes": {
-        "top.webp": "4722098d8c892776be88f7582c0b29304d912c00cebf63dedaf956f064993fbd",
-        "interior-1.webp": "3caf278e822bc5506336fb2fd37b6a3f0405351604aeda68fd597ec9c9b9d8aa",
-        "interior-2.webp": "a898ec0e3cfbe7c5ab865e6ff5979e1c68c611145b6f3fe22aaff57d33ef4075"
+        "top.webp": "4899969ca13825f6f0d0d6b091239ca5dd5873c4129afdd723ea22a4f136fbfa",
+        "interior-1.webp": "e5d1e87e4cc8cf068ccf13b9fe6e39d871830f558459ee9db1d53d261df4da83",
+        "interior-2.webp": "bb781bda7e1963f02a67b605b91ebbc5266c6368c85d7f8ec593b1a0de0ca615"
       },
-      "images_updated_on": "2026-11-27",
+      "images_updated_on": "2026-11-28",
       "name": "Burial Descent",
       "kind": "Room",
       "category": "relic",
