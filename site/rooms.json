@@ -5063,19 +5063,18 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "3d2540ad4495e63cab3f98d8d6b41703437bfd60abb225ef724d2bf0e5aaa387",
+      "source_hash": "d32f73bf4da1979e2a8bf4b8aebdb7da8f0a1eaf0ce636041fd99172e678421d",
       "image_hashes": {
-        "top.webp": "40f860e42780faf64caabfdc71582f8ad9c25efc7963caaa0e94d15937beb3d3",
-        "interior-1.webp": "a36a85613aeceb03d3e6badbf3d127bc7fc9cae189d3f4be76cd8f3246b38c4c",
-        "interior-2.webp": "a5aaf8d9454f655a934f20b5f0c7d9591c51cb461a5f28bbbd274ee6d47acbd5"
+        "top.webp": "8584bee7bad445b0ede96c60cd2197b0aa7d5e16acead3c1edcbe6f9ae525e40",
+        "interior-1.webp": "63b494de2c5aa152dc6c6912d2c4ef0f0b34c05b8cf168797e3e5412a441baf6",
+        "interior-2.webp": "3c63c7fd4eb6d1248942a45fca367c8356a1b7d3902b598417f5d36448b17672"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Sunken Sun",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/sunken_sun.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/sunken_sun.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/sunken_sun.map"
     },
     {
       "bounds": {
