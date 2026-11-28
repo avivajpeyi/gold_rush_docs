@@ -1825,11 +1825,11 @@
       },
       "doors": 2,
       "id": "hall_of_pendulums",
-      "source_hash": "1c296dfac147cabb190d22b9255259162ad3fcde0a3b4c8023f40e8eb8a6b1ff",
+      "source_hash": "35ab9df974182b974f78618d6d1cc13442da684e7085ddcc207662b738bfb242",
       "image_hashes": {
         "top.webp": "f2663b1d59d59ee32dafb4133d39b30d45121803b4ea22a6c98c890df12404b8",
-        "interior-1.webp": "8fca8da15463dfca5f522cdf2a8015da16809ce4ff635e173532c6e6feb905d3",
-        "interior-2.webp": "af000d52e97e339cd040cc3a6cdeaf0483eadae468a144dd6c5cfb6a31987eee"
+        "interior-1.webp": "22f79fefe06f1b2311fde40434571443d495c0731ebefc143dda32f1473515d5",
+        "interior-2.webp": "9647b64dbe66dfe570b804529b9ba10c2c10fa5c4eb9139aa9596e3a2528494d"
       },
       "images_updated_on": "2026-11-28",
       "name": "Hall Of Pendulums",
