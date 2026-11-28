@@ -2586,19 +2586,18 @@
       },
       "doors": 4,
       "id": "junction_room",
-      "source_hash": "d779b915bad14e95acaa9f6d3479d36d005a4f980937ede01b33517e990f6ee2",
+      "source_hash": "bc4ac62979ef12321a5ab61405e4cc4ac01cb9875368154ae4f7a78a31e9aa7d",
       "image_hashes": {
-        "top.webp": "2d6c10a8acf7ecf23f6b8d18e64cb79b2230b728d9b2c3250c1bdc2958de18b0",
-        "interior-1.webp": "ef9306fa8d46122441c8a247f61ac3544a04aaf9d4271691d811178b85663b75",
-        "interior-2.webp": "14818a4962a7c3e8520c52b0e9dd3f3dc388617ededfaf6f147ccd99d0571710"
+        "top.webp": "83f188a516e7b86d1ee3991f4beff17baa98c21aecd90387663f7608375a61c8",
+        "interior-1.webp": "2743f878b712893de0fbd9d49d00352746d6469d979b6f39f10177daece17ef5",
+        "interior-2.webp": "ad01c7187b577ac7d0f5ef1bf8c3069c90c23fade7ff8dff408a1321ddbb5668"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Junction Room",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/junction_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/junction_room.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/junction_room.map"
     },
     {
       "bounds": {
