@@ -4438,19 +4438,18 @@
       },
       "doors": 3,
       "id": "spawn_room",
-      "source_hash": "f7479ad1b01f606c345e90cdae877fe15210628c4e559c3617e9c9c70159bfb2",
+      "source_hash": "4464df90c312d65815bf7eac6d6cec6ce8919f9aefb54446d523b4c9737f75f6",
       "image_hashes": {
-        "top.webp": "680be07ec0e12ccf238c85120dfea98dbf36e5f669c1afddd50a1b0d39c866b8",
-        "interior-1.webp": "bec0351bcaa562317c0c9cbc30468803db958231670e63b0a9a85f5627dbab0e",
-        "interior-2.webp": "723beb53f34cae90843f322ed33a46fa17215fd3c322ea775576c1853c09f6af"
+        "top.webp": "9cc387bc57936297e4a1404e9af954bd3595366dddc597ea507c1bce23f944ef",
+        "interior-1.webp": "215ee2c35dda6dbd71532a8b1cef7d0da68b4e3326fc7b8fa02d6709f98ad018",
+        "interior-2.webp": "6ed5fc914f480893e5461311a6aebde82ff4fb23432f2529fbeb4585c19749ee"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Spawn Room",
       "kind": "Entrance",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/spawn_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/spawn_room.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/spawn_room.map"
     },
     {
       "bounds": {
