@@ -533,11 +533,11 @@
       },
       "doors": 2,
       "id": "burial_hall_complex",
-      "source_hash": "7cfc633233ab9003e3e81f0c11bbf91dc46707e418f820fd4c794683c2cb57a5",
+      "source_hash": "3c093d6493c8a717566afe34c07a23fd05a32363b23009bf69baf99256a09903",
       "image_hashes": {
-        "top.webp": "eaa75744a94c6e5fa9110c226508f79f2b9811b085182cd710b6794c0b445a29",
-        "interior-1.webp": "defc6e5ab196417291e30b5650ed43aef419957b8bfa44a98ad5aad33dfb4b77",
-        "interior-2.webp": "921744599d358cb0ef991712600217ec78316a29cc95f4e4fc3c2424b2ff12b9"
+        "top.webp": "1a3ecaaeb4cb877420ae52d6c09c887d63f938bafbc7a40864d28288602fcdf7",
+        "interior-1.webp": "798659d387ab5ab039d47a728510c881cfb9eb8731edeffb2352ccc75fce4893",
+        "interior-2.webp": "af97c4a55ae9456142d11d8df2201957182bd628b731a5d7b0458b6b0eae1f88"
       },
       "images_updated_on": "2026-11-28",
       "name": "Burial Hall Complex",
