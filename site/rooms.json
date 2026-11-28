@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 77,
-  "image_count": 231,
+  "room_count": 78,
+  "image_count": 234,
   "capture": {
     "size": [
       960,
@@ -11,6 +11,82 @@
     "geometry": "Saved room meshes and fixed-seed inert edge dressing; gameplay lifecycle disabled, door seals open; roof/overhead hidden for top view only"
   },
   "rooms": [
+    {
+      "bounds": {
+        "origin": [
+          -8.8,
+          -0.3,
+          -12.25
+        ],
+        "size": [
+          18.85,
+          7.98,
+          23.45
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.625,
+            41.67,
+            -0.525
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.625,
+            3.69,
+            -0.525
+          ]
+        },
+        {
+          "eye": [
+            -5.2,
+            1.585,
+            8.16
+          ],
+          "file": "interior-1.webp",
+          "label": "Processional aisle from the entry threshold",
+          "target": [
+            -5.15,
+            1.45,
+            -3.5
+          ]
+        },
+        {
+          "eye": [
+            4.5,
+            1.585,
+            -1.9
+          ],
+          "file": "interior-2.webp",
+          "label": "Burial stair and the Anubis bay",
+          "target": [
+            5.5,
+            3.1,
+            -9.5
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 5,
+        "removed_roof_triangles": 0
+      },
+      "doors": 0,
+      "id": "anubis_burial_chamber",
+      "source_hash": "cfd2db4f8d6cf607374efcfae48e22b7ba3e9a669016d069e24daff21338700e",
+      "image_hashes": {
+        "top.webp": "9001974110ca2594f373621c7905d0b225f41f764ff22f65b9fcb7cbe138cf5c",
+        "interior-1.webp": "c4c7e0bfdfa3c0ccf89dcd5a91ff63bbd015d49c591968fde03b11000dbf1bea",
+        "interior-2.webp": "ed12b77b48e87e87e505368ac67a3ee319423985d3507b55dee4b1bac026b840"
+      },
+      "images_updated_on": "2026-11-28",
+      "name": "Anubis Burial Chamber (Playable Study)",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/experimental/anubis_burial_chamber.tscn",
+      "map": "res://levels/trenchbroom/maps/experimental/anubis_burial_chamber.map"
+    },
     {
       "bounds": {
         "origin": [
