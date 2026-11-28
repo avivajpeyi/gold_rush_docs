@@ -2890,11 +2890,11 @@
       },
       "doors": 2,
       "id": "long_gallery_encounters",
-      "source_hash": "90835e4eb9335f8ea0065140ec01483b739255bb1dac4cef6dba93eddcf830e0",
+      "source_hash": "31e5244df34325fb2d35155816401420990079c6b5134358149ea783a343c060",
       "image_hashes": {
         "top.webp": "4f0ef4c85804a78cd6bce6193d748dfe19d916443f67967cf99c5240e921ffd5",
-        "interior-1.webp": "f0ee02c57cefc5ad2848819c6194e1b1948774401e6e8e53e45ff5258ad81d6d",
-        "interior-2.webp": "6e4833a578d50b59b476fd903b3b4bf56d592e3541bfc11f97b1fba4cc212ea2"
+        "interior-1.webp": "b56b491bda019f6ca90742ce3f728d334f7f79aedb56673d7181c93283acb2d0",
+        "interior-2.webp": "4211392aca1d818ab1e5b924963758842bfe204cae5b8ba4cc3fcf7716418da9"
       },
       "images_updated_on": "2026-11-28",
       "name": "Long Gallery Encounters",
