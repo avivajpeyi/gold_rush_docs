@@ -1758,19 +1758,18 @@
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "7c285d96dea473eb2d195e5b7fd91b18f0102a8e4584ca868257af42482d54e3",
+      "source_hash": "9631b7e2e144617940a197e84764fd353ab5221cbbc49161d772f682305041fc",
       "image_hashes": {
-        "top.webp": "b92dae9ab10ca9be350ba2585d9e4e7aee093a7f6eb85fa4ca36bd085509e784",
-        "interior-1.webp": "9951903f33bbb9d4c8379660afb23dd3b764e2805f8e04508b9f586de134a0f9",
-        "interior-2.webp": "d928e8783c7272270355b886a7acaadac82a9778033a54a8086723b60307a4ac"
+        "top.webp": "92f00f80429d1815a68cbb7170fceae0d314ce2ff292768ba7b3cb5b63d931be",
+        "interior-1.webp": "3dfdb82fad5e9e1922f7e5f804bb2ca75361bdea902716503fc82515af261935",
+        "interior-2.webp": "da0a3565c336faa11122eaf0db60137bdf27d8dd095682f25e7697f4833b3fe3"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Grand Hypostyle Hall",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/grand_hypostyle_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/grand_hypostyle_hall.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/grand_hypostyle_hall.map"
     },
     {
       "bounds": {
