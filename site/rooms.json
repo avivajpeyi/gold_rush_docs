@@ -3418,24 +3418,23 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 13,
+        "hidden_overhead_nodes": 17,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "pendulum_court",
-      "source_hash": "2f4fac1bcc096a34bb26422eaef4bdbde34b597fc567fa2c6f15ce6220711858",
+      "source_hash": "88b365b12d09b3caa87f53b62f237217ef5f725669c5f085d14a83fc7745a90b",
       "image_hashes": {
-        "top.webp": "8145e43148bf3990d3c1da44837f69656b9efee396bfb69701074dd61d0a41c6",
-        "interior-1.webp": "5b1d4cea70f74198beb1502b19944927fdca226fb904611eda35018af1b9264a",
-        "interior-2.webp": "51efaf3c96c54bb009e68ddf8bc2ee26458f8b64e45ddc7f1855f55a4634a5be"
+        "top.webp": "83e1e4cfa4e5e86d7c82ec684bb3a207cd2c2f086ac95c69f5967de2cfc11c63",
+        "interior-1.webp": "44cc9977fcd764560ab20fc6096bab8ea73828431c2239d872c861efa4691777",
+        "interior-2.webp": "f5bf6d1a8f05b3c82b41b985ae9bc5db95bdb8f3edfb6651deade067328c0267"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Pendulum Court",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pendulum_court.tscn",
-      "map": "res://levels/trenchbroom/maps/pendulum_court.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/pendulum_court.map"
     },
     {
       "bounds": {
