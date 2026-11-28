@@ -269,30 +269,30 @@
         },
         {
           "eye": [
-            -4.0,
-            -0.35,
-            -10.6
+            -6.24,
+            -1.3,
+            -4.0
           ],
           "file": "interior-1.webp",
-          "label": "Entry",
+          "label": "Boulder launch from the side refuge (warning pose)",
           "target": [
-            -3.0,
-            -3.0,
-            5.0
+            -3.25,
+            -0.78,
+            -7.6
           ]
         },
         {
           "eye": [
             4.0,
-            -0.35,
+            -0.45,
             10.6
           ],
           "file": "interior-2.webp",
-          "label": "Return",
+          "label": "Return landing, bypass divider and descent lane",
           "target": [
             -3.0,
-            -4.0,
-            6.0
+            -3.15,
+            5.8
           ]
         }
       ],
@@ -302,19 +302,18 @@
       },
       "doors": 3,
       "id": "boulder_descent",
-      "source_hash": "0b34140c9e2ed26c249df87e653c355f590fb38870448edc5a3df659bd6836e8",
+      "source_hash": "7f7a7c1f5fd85c8359951e3f1dee2ea84bbd0fbfcf01d877ab817f0e07bbd428",
       "image_hashes": {
-        "top.webp": "32bc593b748a715386726617c14cc7f279fdbf533ec71246c67d8c255b5c2789",
-        "interior-1.webp": "e0f50cf9e54b51fe1d317edb768e08ddbc7b1049f53ea6f1fc10dff396476906",
-        "interior-2.webp": "e7862df4b08b2d2d4b6ac33f4e27e52fcc2ef9ce4eeb4109de4cb1abded0f4c4"
+        "top.webp": "0a6886c111f061c8b7c6438dcad097a3cf68794d09bcefea857877b959b04df7",
+        "interior-1.webp": "bc00fb9b4ad3d8dae4d9aae247cfc471309a9ddd67b73d36edc1b80154fd1418",
+        "interior-2.webp": "67aae7812598d83022fc191f3c950b59c12f1c57381744d8231831ce7caddd5d"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Boulder Descent",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/boulder_descent.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/boulder_descent.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/boulder_descent.map"
     },
     {
       "bounds": {
