@@ -3652,19 +3652,18 @@
       },
       "doors": 2,
       "id": "procession_of_stone",
-      "source_hash": "51f4dcbcbf7ea74c70041ab96cc4b1a5dae14278fd723ae04232379516e3fdd2",
+      "source_hash": "734623fb58b4e133f054a2ed56dd36613cc9a86f5c90df2407a9af565e835915",
       "image_hashes": {
-        "top.webp": "89a739660ad9f118dc0a69ea11b4d32a05b6f45214370ba86ab3b8702b4ed776",
-        "interior-1.webp": "305bd4bc2bc4d6be4bfeeec3b41559ef560ad821765c923ed6a37c480563e46d",
-        "interior-2.webp": "71140334a87448217d43c919d8e5fa90f0d2690c9c30ba017a41463abbf1db81"
+        "top.webp": "ca96f22f6d4cd90ccebfe7681540ba9a3fcaf7f175a63ab27d09276705df6ad4",
+        "interior-1.webp": "acc99cbf9755571b2cd1bfc1fc6deb10370699b28be8a54ff3d8d9ade9fb5e44",
+        "interior-2.webp": "32321221115d147ce9a637950e95681de5027b61dfc2123338f01b3c7f715947"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Procession Of Stone",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/procession_of_stone.tscn",
-      "map": "res://levels/trenchbroom/maps/procession_of_stone.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/procession_of_stone.map"
     },
     {
       "bounds": {
