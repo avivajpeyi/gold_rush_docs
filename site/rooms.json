@@ -4299,19 +4299,18 @@
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "60bab4daae16989b5ef9d6ba20e3133ba499525d3c87cc5e35004152094ed988",
+      "source_hash": "f7e40bed65db08916ce3a2986bd7404168a2c946f04d8e0282d509a7deed3538",
       "image_hashes": {
-        "top.webp": "deebf09fa7c1674faa9098e8f11cc805219614bd2b6ac0e956ab0ace77a6f85d",
-        "interior-1.webp": "0ce0768c2d2030273f198cfa22cdaa44d202e05e4d515ee44d69b331f48be776",
-        "interior-2.webp": "6e58e405035dbc5a7af212dfb5957edf1c9e7407e128289895d5da43c7b35476"
+        "top.webp": "9e19d61be6579ae71cd5b7f82d4f4405d49f6e27d69a52012997ad6a39867b44",
+        "interior-1.webp": "8eb8e77540cba6b1ac081498300051c55a1d1becc43ea2e12496f879e0322564",
+        "interior-2.webp": "db3b4b78aa645ab4902b1f689f44adf26f05c0b21769078aa1ae36e7770e862e"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Skyless Ziggurat",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/skyless_ziggurat.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/skyless_ziggurat.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/skyless_ziggurat.map"
     },
     {
       "bounds": {
