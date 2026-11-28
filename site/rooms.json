@@ -4682,19 +4682,18 @@
       },
       "doors": 1,
       "id": "sun_shadow",
-      "source_hash": "64a11b48b81e37b78905a25a42f806f7362e5cdfe9de05d97f3c3b5cd64e5bbb",
+      "source_hash": "2d7e7cabc1521de391ae1a344967d2e2959624b5d6ff7ae0122c02ff0eec2070",
       "image_hashes": {
-        "top.webp": "e1e8b295c88267443ad35a79ee342d02d6c12dc17b7127582598368e74b5c240",
-        "interior-1.webp": "2ccd4367b936b2a9ed86a60d8a276194e60675312468ab7609d42247bcd542b5",
-        "interior-2.webp": "9680cb46e724c7c475fdc2929c4090bd44d055fe212f8669006c5a942ee5cb63"
+        "top.webp": "c78d2763ce2eb02f6ce3e755a5cafd8a29d6e84dd8df3df3b846cf13ee648924",
+        "interior-1.webp": "0f675bab1086f5e285c028ff878cf450487125778260972b0164e8699fd26319",
+        "interior-2.webp": "b448c8fbe62429cbd3fce0f69ed472b0e644d5ac2f57acabb6c818dc67439e7c"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Sun Shadow",
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/sun_shadow.tscn",
-      "map": "res://levels/trenchbroom/maps/sun_shadow.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/sun_shadow.map"
     },
     {
       "bounds": {
