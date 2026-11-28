@@ -4914,19 +4914,18 @@
       },
       "doors": 4,
       "id": "sunken_shrine",
-      "source_hash": "29236589b70d40b28a4561d2e03b47dccbd336f71c3747615580fcab5862fab4",
+      "source_hash": "39fa93e0af670d283f84dd972c8704b189ba56767de4cb122adb7a8daa12aec4",
       "image_hashes": {
-        "top.webp": "3594cb251a0644bd684ecb99e400bd1544e1cdb6176e38e0dfe2b11f7bead637",
-        "interior-1.webp": "74f673cc0228ce0365dedcf6cffed54025ed6d0b5a9137f748cae31b887340e5",
-        "interior-2.webp": "012ddf0857b7bbc809f745b5c432f97e5012e8585eaa84e09a34ff61f6569c1f"
+        "top.webp": "e756e73f1c66db19fdf870a4f539ff3726dbb53d5ecbdd821cf970adb22f55fe",
+        "interior-1.webp": "758cdcef33160d1191d0f0e17d64be1a6c92f7d48069178df1f112c1995c1cdc",
+        "interior-2.webp": "c4794cc63422239afab26994c1ae106eaa82b2c84964fc77c67e4752da6505fd"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Sunken Shrine",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sunken_shrine.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/sunken_shrine.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/sunken_shrine.map"
     },
     {
       "bounds": {
