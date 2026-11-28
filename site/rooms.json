@@ -2063,19 +2063,18 @@
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "acafb93983893c7be25fb6a16695030ac7adcb210b5fe1cf1e01aa380fce3f49",
+      "source_hash": "af19154056428a72949ef1bf2ee1779edd85ff62fd03da0a434c500a3d42e5fa",
       "image_hashes": {
-        "top.webp": "703c0a8e47ed6d7e44e72fcf5fc87ba94910963479614467033cbc634d78b196",
-        "interior-1.webp": "d515ce600b160bca54fa8a8907e3091b35f7429edf88ff1c790a88a66bfb806e",
-        "interior-2.webp": "fecb795afceea618dd64fe06afbff9e4a235807a9656f68fdf9a68e5c31f3410"
+        "top.webp": "32b282f533b9a0a5f6752c8be2e8f648c95d22b8a11db4291d0de727213666d7",
+        "interior-1.webp": "8183c1c3c850d4169c00f29ae78ab8772b0861b8fcd4275a09aad7383f2bf512",
+        "interior-2.webp": "577aa0ab1c574a056b9a83e1ca61ef0b0b9861418c729e9afdf9ebc83d425b5b"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Hypostyle Hall",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/hypostyle_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/hypostyle_hall.map",
-      "image_revision": "5816f4d299b49eb7f9754c981e16b8b4a8deb60c",
-      "images_updated_on": "2026-11-26"
+      "map": "res://levels/trenchbroom/maps/migrated/hypostyle_hall.map"
     },
     {
       "bounds": {
