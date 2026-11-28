@@ -2124,24 +2124,23 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 4,
+        "hidden_overhead_nodes": 5,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "inner_route_landing",
-      "source_hash": "d642be40a571f94500d5c73ee20db090ab8f62a6420c702c109d9658d4ab44a4",
+      "source_hash": "6d1d957c81274212d2a13197c14844e29531c44f12b8a944e6defe6b0d7d7873",
       "image_hashes": {
         "top.webp": "12d0ad2dea62d49b79acbac178e0a1de73706283183a4b1effc210d1cc7d3d6a",
-        "interior-1.webp": "de4912f53b1f5d2729dbcf9d1aaaec238cfacea27178a95c4000f19c178bbe11",
-        "interior-2.webp": "de7be4c66c6b528053b4e3fcd08ff042e78cd278d8145a66dc4f4e86703a321e"
+        "interior-1.webp": "ef30bc45cb76dd805654570ecd417dd0d2e3f135036ca71d23e92700e141bdfb",
+        "interior-2.webp": "246fd802b2f26365f68f97ad1be376208342b50ced558a0746e7af833fd0b7bf"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Inner Route Landing",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/inner_route_landing.tscn",
-      "map": "res://levels/trenchbroom/maps/inner_route_landing.map",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/inner_route_landing.map"
     },
     {
       "bounds": {
