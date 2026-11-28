@@ -3141,19 +3141,18 @@
       },
       "doors": 4,
       "id": "obelisk_terrace",
-      "source_hash": "73db58c65145cabd294d80f39c3e15c9ca7d752403dcc9707e06b5d2f2b3db89",
+      "source_hash": "0ee4105f839e0a9efcc08a119e8270bc52db34d426359c891596725913ebe816",
       "image_hashes": {
-        "top.webp": "51a308e2b0781c8c82a7dd5e88bc3703e4fd4c13574c36237ce4904be0ea29d7",
-        "interior-1.webp": "4cb0d70c9af8ba9473fa23459d23a99c1c6d51560f40ba9de2ba063c014e17fc",
-        "interior-2.webp": "2706110ac8c79dff1775182281ea1ea2b8604c4b8c64c5c8cc26e1dabbab09ea"
+        "top.webp": "7b92d575fa2b3350b1967d2481f8963713738ebbde495b2724322eef587c0238",
+        "interior-1.webp": "9ce3c0d0380cdd501955cdc33c797518a479a0432f2a3d7df7ab6562a7b0c365",
+        "interior-2.webp": "efca2d090a1002d480d0ffa2bd360ccc6f7a92959f3ffb9256b0cd3ae81e50af"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Obelisk Terrace",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/obelisk_terrace.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/obelisk_terrace.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/obelisk_terrace.map"
     },
     {
       "bounds": {
