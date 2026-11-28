@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 78,
-  "image_count": 234,
+  "room_count": 77,
+  "image_count": 231,
   "capture": {
     "size": [
       960,
@@ -5702,83 +5702,6 @@
     {
       "bounds": {
         "origin": [
-          -4.0,
-          -2.3,
-          -4.0
-        ],
-        "size": [
-          8.0,
-          5.74,
-          8.0
-        ]
-      },
-      "captures": [
-        {
-          "eye": [
-            0.0,
-            36.31,
-            0.0
-          ],
-          "file": "top.webp",
-          "label": "Top down · roof removed",
-          "target": [
-            0.0,
-            0.57,
-            0.0
-          ]
-        },
-        {
-          "eye": [
-            0.0,
-            -0.45,
-            -2.6
-          ],
-          "file": "interior-1.webp",
-          "label": "From F doorway",
-          "target": [
-            0.0,
-            -0.45,
-            5.4
-          ]
-        },
-        {
-          "eye": [
-            -1.333,
-            -0.45,
-            1.333
-          ],
-          "file": "interior-2.webp",
-          "label": "Interior",
-          "target": [
-            0.0,
-            -0.7,
-            0.0
-          ]
-        }
-      ],
-      "cutaway": {
-        "hidden_overhead_nodes": 3,
-        "removed_roof_triangles": 0
-      },
-      "doors": 2,
-      "id": "trenchbroom_fuel_shrine",
-      "source_hash": "e477d8a7ecf28d1afb8ff5a26a46ee2730e62631daf364cf66bfc617550a0bc7",
-      "image_hashes": {
-        "top.webp": "220224dbb98bb398dc16e801402186557f7ea50f75f3976d8e037ee64d4b3f2a",
-        "interior-1.webp": "39540d3dbce06cca54b5e4ae14ffba81309620e58e275728e0137c5e0546bbce",
-        "interior-2.webp": "dab8524c31faf2dfc7856e1f5da01c09d16ef8f9cee1d49dd49ed0baef2277f6"
-      },
-      "name": "Trenchbroom Fuel Shrine",
-      "kind": "Room",
-      "category": "standard",
-      "scene": "res://scenes/dungeon/procedural/rooms/trenchbroom_fuel_shrine.tscn",
-      "map": "res://levels/trenchbroom/maps/fuel_shrine.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
-    },
-    {
-      "bounds": {
-        "origin": [
           -20.0,
           -2.4,
           -16.0
@@ -6006,6 +5929,19 @@
       "map": "res://levels/trenchbroom/maps/spike_wheel_chamber.map",
       "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
       "images_updated_on": "2026-11-19"
+    }
+  ],
+  "retired_rooms": [
+    {
+      "id": "trenchbroom_fuel_shrine",
+      "name": "Trenchbroom Fuel Shrine",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/trenchbroom_fuel_shrine.tscn",
+      "map": "res://levels/trenchbroom/maps/fuel_shrine.map",
+      "replacement_id": "fuel_shrine",
+      "replacement_name": "Fuel Shrine",
+      "reason": "Retired from fresh tomb selection. This comparative variant remains available for debug authoring and compatible older saved tombs."
     }
   ]
 }
