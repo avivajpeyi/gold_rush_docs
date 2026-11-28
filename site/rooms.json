@@ -1031,52 +1031,51 @@
         },
         {
           "eye": [
-            0.0,
-            -0.45,
-            -10.5
+            -0.75,
+            -0.42,
+            -8.45
           ],
           "file": "interior-1.webp",
-          "label": "Entry",
+          "label": "Lower lift, timber head and counterweight guides",
           "target": [
-            0.0,
-            -0.3,
-            -4.0
+            -1.8,
+            1.1,
+            -5.25
           ]
         },
         {
           "eye": [
             4.0,
-            3.55,
-            6.5
+            1.58,
+            1.25
           ],
           "file": "interior-2.webp",
-          "label": "Return",
+          "label": "Upper lift and the gallery mechanism",
           "target": [
-            0.0,
-            -2.0,
-            -10.5
+            2.1,
+            2.05,
+            3.75
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 12,
+        "hidden_overhead_nodes": 15,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "counterweight_well",
-      "source_hash": "bacac3152748a3b3c5abb830b112e1328544475faba99dcb2e4213a1f93c80fb",
+      "source_hash": "2b05d34c19aeb99fdb82061b149de19ae00c7dff6d0116ee4d6c49aa20986201",
       "image_hashes": {
-        "top.webp": "5a837c9ae40371c809237ca3b5d74fbf4cd12e683f87f40a84d06e58fb4c3d0f",
-        "interior-1.webp": "dde1fa06c8d20c3c8170208aa6756276301492ae9f80642474ec9e206a241ec2",
-        "interior-2.webp": "37dbfe00b00a156a7b3a481f331af221768debacaf7b11fc111a5306698ceeae"
+        "top.webp": "409641509a641536a765464c55e02274a27e3c9ac00b091697899f2e2a21829e",
+        "interior-1.webp": "8762c1654fd013015dcf6ca0a8ed6813d84a438863127c68d1721571a8ec1aab",
+        "interior-2.webp": "a5c7a1ad454e00463479ce4abc5bab999b4b0801852892e44bc3ec9740b0bc84"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Counterweight Well",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/counterweight_well.tscn",
-      "map": "res://levels/trenchbroom/maps/counterweight_well.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/counterweight_well.map"
     },
     {
       "bounds": {
