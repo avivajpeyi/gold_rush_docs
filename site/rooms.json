@@ -2373,19 +2373,18 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "2ce7d2aa0f4cb44783a86b66e0a4577d6dc6c7a5434b847af350853513443a13",
+      "source_hash": "cbefbda875a443bc6c6435f2641f640bbaf0823e273856e745501c1bd0adc440",
       "image_hashes": {
-        "top.webp": "a878091cafc7accc379614642084ae857d081e5bc4a19af0a806ed66cc103178",
-        "interior-1.webp": "dba28f04eaacfb613e2dfc16daca8d4ac8070cb7b380b13c21e0cfe529f34767",
-        "interior-2.webp": "78091cffd0c7086dea5f01856e2b9188283a93fd5bb3eee066532848b586a9a9"
+        "top.webp": "b592ac3a0efcd17facdab925c7e5718610a49405ecb5f5a920bc601aeeca9de3",
+        "interior-1.webp": "ea43dc601fdaef36e33b026c7b0be8d28b8e41e4ba727427848458100651b396",
+        "interior-2.webp": "b410312ac9839c32801fa9b21ef9e5bccb46816ea63c2864955a7885730e1876"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Jackals Jaw",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/jackals_jaw.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/jackals_jaw.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/jackals_jaw.map"
     },
     {
       "bounds": {
