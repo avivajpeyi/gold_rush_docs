@@ -2662,11 +2662,11 @@
       },
       "doors": 3,
       "id": "keyed_route_threshold",
-      "source_hash": "4e6fec1078b28ed522c3d997632fd116075e93f5bd2f8fdc607c04d01daf7fc7",
+      "source_hash": "a89feb6113ab0fcc6ffe6e587e5162ee175c63d6023514440f0660433cd172b4",
       "image_hashes": {
-        "top.webp": "32d973af7b16dd4df3f58f778d5fe64968623daa767d6a5e950e81b218850fde",
-        "interior-1.webp": "c0e3ceb4758b4352d9f799315408b503c3f5a4030ab4550d225567371eb244df",
-        "interior-2.webp": "a0d05f05bcda3d97f0b6676de8e944e0266f7f813feb9bd031537dd3ed63670c"
+        "top.webp": "23bf834c0c7a35e9410a6f05a92b881900a4b54486f0a545eb2c14c30c3c73be",
+        "interior-1.webp": "40aa08604d4d90f763f6cea8751693d251199768c640571d01596128bac3b575",
+        "interior-2.webp": "8fb4c589a375ab916cb19469e084a11a1653b55ec304a5a45105c42a6a618b65"
       },
       "images_updated_on": "2026-11-28",
       "name": "Keyed Route Threshold",
