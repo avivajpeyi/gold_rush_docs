@@ -840,19 +840,18 @@
       },
       "doors": 2,
       "id": "canopic_passage_islands",
-      "source_hash": "d87a8e28608e2512893c3d6b298578dc097515e9f0521ff30b9b12bea7c7581a",
+      "source_hash": "0b7f0ebaf6c7de28dafcb58608c7cfed3090a25591c61b37a0d8be9885bb6352",
       "image_hashes": {
-        "top.webp": "c4e5e1cf1ca2f6d50214116b04af47b09af78f902472d63d60599873014a07e1",
-        "interior-1.webp": "1159c704fee7ea9198fb8aca23fad03837397e57e08cab9dae423f3d30a9f535",
-        "interior-2.webp": "a71544f33c34dd61b6d258496451a040c1cf9e1d737a3a29142f69d72c02d04a"
+        "top.webp": "bcc26d1d4dae0047e6e0129c99573f8b876a646be2bb859b298e2744a67fab39",
+        "interior-1.webp": "d6fcb7885f851165fdf2895778b8e51bb2880aa3dbd1571124e63c0d309bf7de",
+        "interior-2.webp": "c84898056450df81dd18d911144fc15c7a8b43b734ba2b695871618c97f0a9d9"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Canopic Passage Islands",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage_islands.tscn",
-      "map": "res://levels/trenchbroom/maps/canopic_passage_islands.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/canopic_passage_islands.map"
     },
     {
       "bounds": {
