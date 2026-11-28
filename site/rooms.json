@@ -2828,19 +2828,18 @@
       },
       "doors": 2,
       "id": "long_gallery",
-      "source_hash": "1e7baea1906622f2c780596fcfaef7b776e5a15ecea11f66325e200f8397cca3",
+      "source_hash": "f08f6f086c03550a5f0d84efe4c565f00a0eca80b22079308b24868268dfc305",
       "image_hashes": {
-        "top.webp": "9e1dfdebf152b8873bc3df56871e6ad6204e94e061c2af364b1b3deb6d32abd5",
-        "interior-1.webp": "00394cc2c05131cb3ef4dab105df4afbaf4abaf5c7d7f5c37817cb9b1e30f0fb",
-        "interior-2.webp": "3377562691ea3a77ca9b7e5fb6cba813b2351cfd499532afd88d618166ba3ad8"
+        "top.webp": "3fa326c2a739d293d7f5b71182ce9032a6aab9440e81ef06e227356059910097",
+        "interior-1.webp": "c37923c28ec6a1168b3264c533cce7b5f5f491b2e7e54edb901bf48dcf1cb525",
+        "interior-2.webp": "e574f9d3665bad1b2c03f5f2ec20da0aab3c2bd9c27643aaf7b337683c0d29c7"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Long Gallery",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/long_gallery.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/long_gallery.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/long_gallery.map"
     },
     {
       "bounds": {
