@@ -2129,11 +2129,11 @@
       },
       "doors": 3,
       "id": "inner_route_landing",
-      "source_hash": "6d1d957c81274212d2a13197c14844e29531c44f12b8a944e6defe6b0d7d7873",
+      "source_hash": "b8ca0b5ea88c9fe6fa1f6d5ff75d4b98d350e0ac17ba8981cfc16cbb245225ad",
       "image_hashes": {
         "top.webp": "12d0ad2dea62d49b79acbac178e0a1de73706283183a4b1effc210d1cc7d3d6a",
-        "interior-1.webp": "ef30bc45cb76dd805654570ecd417dd0d2e3f135036ca71d23e92700e141bdfb",
-        "interior-2.webp": "246fd802b2f26365f68f97ad1be376208342b50ced558a0746e7af833fd0b7bf"
+        "interior-1.webp": "146a5ee7ad7bef6b77d02d326a75cbc62d7dbc0e4624c2b1d8ea27cf99b123f8",
+        "interior-2.webp": "b20fa966db92880c6c6cc9448312770c95a028d0f29375cbc76da9b0ee3ccd67"
       },
       "images_updated_on": "2026-11-28",
       "name": "Inner Route Landing",
