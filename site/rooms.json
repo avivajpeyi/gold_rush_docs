@@ -21,7 +21,7 @@
         "size": [
           18.85,
           7.98,
-          23.45
+          23.25
         ]
       },
       "captures": [
@@ -29,14 +29,14 @@
           "eye": [
             0.625,
             41.67,
-            -0.525
+            -0.625
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
             0.625,
             3.69,
-            -0.525
+            -0.625
           ]
         },
         {
@@ -74,11 +74,11 @@
       },
       "doors": 0,
       "id": "anubis_burial_chamber",
-      "source_hash": "cfd2db4f8d6cf607374efcfae48e22b7ba3e9a669016d069e24daff21338700e",
+      "source_hash": "f8975bfd2cbfa6d63aed1590668b0c75d3829c62fad4c895d0984abd8dbe0f9b",
       "image_hashes": {
-        "top.webp": "9001974110ca2594f373621c7905d0b225f41f764ff22f65b9fcb7cbe138cf5c",
-        "interior-1.webp": "c4c7e0bfdfa3c0ccf89dcd5a91ff63bbd015d49c591968fde03b11000dbf1bea",
-        "interior-2.webp": "ed12b77b48e87e87e505368ac67a3ee319423985d3507b55dee4b1bac026b840"
+        "top.webp": "280cd6a9eab3f600f390ca343ca9b7bde6b1d2a44ca23ebc5e46d615f6249add",
+        "interior-1.webp": "130a384bcab56bebb013ab28c09feb3198fcf309e077db53371616be9bf39e1b",
+        "interior-2.webp": "d8c7bd565c7a2a0f2fc9407d8e113ec2b8babd4dbbed88558790330693121587"
       },
       "images_updated_on": "2026-11-28",
       "name": "Anubis Burial Chamber (Playable Study)",
