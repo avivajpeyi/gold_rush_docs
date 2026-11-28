@@ -1108,15 +1108,15 @@
         {
           "eye": [
             3.0,
-            -0.35,
+            -0.42,
             -10.5
           ],
           "file": "interior-1.webp",
-          "label": "Alternating dart rows and pylon cover",
+          "label": "Arrival inscription beside the first launcher lane",
           "target": [
-            0.0,
-            -0.35,
-            0.0
+            0.2,
+            -0.1,
+            -4.8
           ]
         },
         {
@@ -1126,7 +1126,7 @@
             -3.9
           ],
           "file": "interior-2.webp",
-          "label": "Six-slot pillar bank and receiving face",
+          "label": "Six-slot launcher and receiving face in bare masonry",
           "target": [
             -1.05,
             -0.95,
@@ -1140,19 +1140,18 @@
       },
       "doors": 3,
       "id": "dart_court",
-      "source_hash": "9803c00ee469526dfb3d6acfc281b979904b9bae5e485e1e55b466dcbc81da01",
+      "source_hash": "010e122c2b67a0c0a1ea7ecc959b823da3a99bbf758077251c1652680f679a0c",
       "image_hashes": {
         "top.webp": "609d373063e7453e34db6ee6e8decaf4dff3d973576d36220cd8a20cd8137963",
-        "interior-1.webp": "cb4096656aa19b8e636a7b112c881d4dce564f216b55453fbe429d7a90671a39",
-        "interior-2.webp": "04cbfc4be31215d2de0e521a62d0a4f08bbacc59d1922cc346b7165f100b5f19"
+        "interior-1.webp": "1cb7a2074d643262a8fe6b38db714262e223281e59a519a95cca62e55bccb61a",
+        "interior-2.webp": "3feba43938a93533fc02fe4d77a28c3369ba0fc43b3588ee8d5f41c38413d006"
       },
+      "images_updated_on": "2026-11-28",
       "name": "Dart Court",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dart_court.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/dart_court.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/dart_court.map"
     },
     {
       "bounds": {
