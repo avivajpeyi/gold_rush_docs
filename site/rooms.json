@@ -2223,11 +2223,11 @@
       },
       "doors": 2,
       "id": "jackal_measure",
-      "source_hash": "bf250e9fdb3dab0d21713795d8e2e55309cc8356196f9c509bd94f6a8c0ffbea",
+      "source_hash": "e25b3957d86b5dc4c4f2addfcd845c2ae8aa7d24af442e241f84fb325f8baed7",
       "image_hashes": {
-        "top.webp": "a46722daa5c34542446415b438a4c0f4943253805185ab6931d3257cf775e21c",
-        "interior-1.webp": "ee33b1397c9155b647108366a0a3649d24c4eb77ba36f9c2fe1ac2c3629d895b",
-        "interior-2.webp": "fb28d115845f6b8ddb2c87c43e16a4315481e8419b898dbfcdd1bb0603fe5a47"
+        "top.webp": "087cd6d3e4b20f4cc68e2f5ad23be487d7dffb696fe32b44cf588ce4e561568a",
+        "interior-1.webp": "b9bad275712b16350b3b230c6d7777c3a6098257da8795dfc5fb005db8ec58b4",
+        "interior-2.webp": "98db0485e75e77f511c3a4a63d704fd17c607d2cbe7e6306e8fd0898ac5d6187"
       },
       "images_updated_on": "2026-11-28",
       "name": "Jackal Measure",
