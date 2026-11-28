@@ -2147,13 +2147,13 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "b2fa814be0ed670ee40c864df23edde0f770db81ea1d349e67436456b99038a1",
+      "source_hash": "f18277dcd359a9183c080a606b623abe7cd38e4a64af4cfc1c3af99c84f553d8",
       "image_hashes": {
         "top.webp": "bf996396f94162691bf754192263377777e9c6436c4bc03b3fae45f246f6c121",
         "interior-1.webp": "c267d695ca0640b4b8af582a3133c9707fe8ccf86ab07ed0348a8989ec3fef03",
-        "interior-2.webp": "bb7a478c6b48b2dac7086b3e540de3111a9852b60f42d5c65f7a7bb375d1ab55"
+        "interior-2.webp": "a4e7f2854f22e9752503caee9ed92249dfdb2d942de4ed2b44b9e03f18306394"
       },
-      "images_updated_on": "2026-11-27",
+      "images_updated_on": "2026-11-28",
       "name": "Intro Room Spikes",
       "kind": "Entrance",
       "category": "standard",
