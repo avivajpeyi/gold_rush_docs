@@ -4262,19 +4262,18 @@
       },
       "doors": 2,
       "id": "scarab_switchback",
-      "source_hash": "cc32155a26fc6aa3c62dce8bde1371ef82ff54fb5e598109cf9c9fb8566678af",
+      "source_hash": "a32f35495d1ad31ddb8d454ff0023e41b896bf268cd46f7ee104053cc008f8c4",
       "image_hashes": {
-        "top.webp": "b676fa9baeed6529283ec47966423642395568d05bf2deee463fbc3da8845091",
-        "interior-1.webp": "afce02883036dac2041ac3203358fa890456976b72ba86512d7e6e6674d2d089",
-        "interior-2.webp": "44a135ad0711bf9cecb96e2a967b60fc00730d3b921777d27cdaf89a8ea92c18"
+        "top.webp": "f53f7f202f9554afd6119f5389827911680ce3d4a43a1d57df936d1a10209438",
+        "interior-1.webp": "b61ebc21108593a174a31a9b768d21fc7d2bf126095a5593829b509714d52bc1",
+        "interior-2.webp": "4e8e8fa0b0fa7e1dd101dfaed034cc850adbebcaa7467768397540170e9df1ab"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Scarab Switchback",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/scarab_switchback.tscn",
-      "map": "res://levels/trenchbroom/maps/scarab_switchback.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/scarab_switchback.map"
     },
     {
       "bounds": {
