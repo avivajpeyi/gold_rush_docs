@@ -4034,19 +4034,18 @@
       },
       "doors": 2,
       "id": "RiskRewardShrineChamber",
-      "source_hash": "6992fd826e4f6f03c8dd10ae96c10afb1574832791656e80b2fceff4a0851b2b",
+      "source_hash": "cf36f13637ca376cc6d5edd0093703be66a42584b09cf18443ebb552598de238",
       "image_hashes": {
-        "top.webp": "9c9aa4f8f6ee19a03250ffe461ee34dbc79d61991eb4f80d7c3a4d653fc776e7",
+        "top.webp": "579cef921f1be4a41e55c288c146f50e7e30289bc45c7f1f188312df0698ba1b",
         "interior-1.webp": "fae7ee8b8e13516304173096112fb319235f545be49750abdd6526cf2d98d889",
-        "interior-2.webp": "ded8e650c4bae5963363d1a49df1936329de9a86798855f913736e611c5db68c"
+        "interior-2.webp": "0d111148dabc51f24b44e7f8a018e58521c9b7ba73a07d3aae84e005d6dbea68"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Risk Reward Shrine Chamber",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/RiskRewardShrineChamber.tscn",
-      "map": "res://levels/trenchbroom/maps/risk_reward_shrine_chamber.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/risk_reward_shrine_chamber.map"
     },
     {
       "bounds": {
