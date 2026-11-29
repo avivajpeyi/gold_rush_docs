@@ -530,13 +530,13 @@
       },
       "doors": 2,
       "id": "burial_hall_complex",
-      "source_hash": "3c093d6493c8a717566afe34c07a23fd05a32363b23009bf69baf99256a09903",
+      "source_hash": "8a5aaaa64dad70f5ec0f7da4ed4c52d29d28649b6d4fbb8e8d04fd08427d22f1",
       "image_hashes": {
-        "top.webp": "1a3ecaaeb4cb877420ae52d6c09c887d63f938bafbc7a40864d28288602fcdf7",
-        "interior-1.webp": "798659d387ab5ab039d47a728510c881cfb9eb8731edeffb2352ccc75fce4893",
-        "interior-2.webp": "af97c4a55ae9456142d11d8df2201957182bd628b731a5d7b0458b6b0eae1f88"
+        "top.webp": "e5da2385e27a3958de86243bb3f79cec014da154f507b3930b260b0d9b63dd3a",
+        "interior-1.webp": "f1ee8079e15d211229103e2b6bb5b184d330eb97f964ab8e551c1f4a841c5304",
+        "interior-2.webp": "4adc079c3f33dffc6095e32aac7b9aee7e98e1eda9b975068c21f6b87ee634c4"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-29",
       "name": "Burial Hall Complex",
       "kind": "Room",
       "category": "standard",
