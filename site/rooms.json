@@ -5777,11 +5777,11 @@
       },
       "doors": 4,
       "id": "twin_court_crypt",
-      "source_hash": "e5eeeecd069666a007c36988a9810d4cd88ef213e324d7e8bb97b7c5dac9f1c8",
+      "source_hash": "de2654a9fce009e3815ca058b019690cd3585a9abf1febb2739dbcdc42831bf1",
       "image_hashes": {
         "top.webp": "04eb02fb50c88716c0ebb5d2b1e4794674cb8be7a329a397560a2a95a04979d8",
         "interior-1.webp": "dff3cb927eaeac5a987c66e231c235ef37ad4108cb44547f45f19510091509c6",
-        "interior-2.webp": "28a799904ab3be28ecdc8164c20d7df7ba5ed20e738f9ce59e31140b63f8d0be"
+        "interior-2.webp": "3b41d612c2ad23215b8de0a14d3ca88598d2f35380ffb0e7b68751acee0c7a9e"
       },
       "images_updated_on": "2026-11-29",
       "name": "Twin Court Crypt",
