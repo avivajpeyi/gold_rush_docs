@@ -5710,19 +5710,18 @@
       },
       "doors": 2,
       "id": "treasury_of_weights",
-      "source_hash": "c18c43c789921ef254d3589523f6cdfcb43be8d67ecb86518d1c40685a5f9735",
+      "source_hash": "0d3247a4f9523ed9c6894b9502f4171bff568d415722d6267a83ebd97dbd2525",
       "image_hashes": {
-        "top.webp": "12da74c03552718fb009d74eefdf76c62df1b8dc2ef9c7f68c2dba594ef124ef",
-        "interior-1.webp": "ad7de48d378f50dc0d31261cec344966a54adf37a3153fb0797dd5d7f8562222",
-        "interior-2.webp": "7af65cf7cb4920735e21d30a8e717f03637fe509c2f992e1bd1b65abe51be3d7"
+        "top.webp": "5b73c59fc524c05444ce8c1640cab019f2b41978f2c38d31d1d82e3ef7bcf4ac",
+        "interior-1.webp": "db3e120955e7e118f13a36138dcf1514cec5200597f980ba9728ddc4d01ced44",
+        "interior-2.webp": "5992043d37ee86db041c3372a91e873e2c501daf7bc3b1e25864450fbbb216a3"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Treasury Of Weights",
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/treasury_of_weights.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/treasury_of_weights.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/treasury_of_weights.map"
     },
     {
       "bounds": {
