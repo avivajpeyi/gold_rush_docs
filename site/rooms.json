@@ -4077,30 +4077,30 @@
         },
         {
           "eye": [
-            -8.0,
+            -7.6,
             -0.45,
-            -10.5
+            -1.85
           ],
           "file": "interior-1.webp",
-          "label": "Entry",
+          "label": "Boulder at the recessed middle quarry mouth",
           "target": [
-            0.0,
+            -10.68,
             -0.8,
-            -6.0
+            0.0
           ]
         },
         {
           "eye": [
-            8.0,
+            -4.0,
             -0.45,
-            10.5
+            3.8
           ],
           "file": "interior-2.webp",
-          "label": "Return",
+          "label": "Worn boulder channel from the last crossing refuge",
           "target": [
-            -8.0,
-            -2.0,
-            -10.5
+            -6.1,
+            -1.35,
+            6.4
           ]
         }
       ],
@@ -4110,19 +4110,18 @@
       },
       "doors": 3,
       "id": "rolling_suns_quarry",
-      "source_hash": "4d68a14a37f977d869345e2287a37d4bfc21c85374537fdaee6ad5f8a1afaf30",
+      "source_hash": "681bfa8be4205af1c657d3583e9f509d4351be2f492f4f3f062882ec53ed83e3",
       "image_hashes": {
-        "top.webp": "e43765fcc6cabe4c275d9a94e512d614d6ddfc267e1ad490217486dc713f8705",
-        "interior-1.webp": "a0a974cbe0612699c3f21353b51d3af0a4a54cad2ddbca53a3a31968b40beb36",
-        "interior-2.webp": "ff7edb702b83a5b9edb52e897ea00d1e8eeba075af787a1470ab206389af976d"
+        "top.webp": "4c7e3dc0981426e49b2fb26cd3343e2ed1a433d4fb0aa577e61c9f2ba9e78898",
+        "interior-1.webp": "cc13d2bdf3d6a9bef76586115f8d36dd6b975d12f79e0fc4daa82f7b72796340",
+        "interior-2.webp": "791367364c6358ca1a9ac10c659aef645c1953b8b5b0715741891004a877d484"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Rolling Suns Quarry",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/rolling_suns_quarry.tscn",
-      "map": "res://levels/trenchbroom/maps/rolling_suns_quarry.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/rolling_suns_quarry.map"
     },
     {
       "bounds": {
