@@ -5786,19 +5786,18 @@
       },
       "doors": 4,
       "id": "twin_court_crypt",
-      "source_hash": "3b0bb47c9826192404982a1e9854cd82846b603f474c21b1a8a506d277c30cfc",
+      "source_hash": "e5eeeecd069666a007c36988a9810d4cd88ef213e324d7e8bb97b7c5dac9f1c8",
       "image_hashes": {
-        "top.webp": "1d56733a65e3333746863d66be8f8271d3a8c30b717d09e586db7ed38aa95d05",
+        "top.webp": "04eb02fb50c88716c0ebb5d2b1e4794674cb8be7a329a397560a2a95a04979d8",
         "interior-1.webp": "dff3cb927eaeac5a987c66e231c235ef37ad4108cb44547f45f19510091509c6",
-        "interior-2.webp": "efc28dcde4ffc61811e043e34a6fe142f22a723e0551142356e4d2344b4c5760"
+        "interior-2.webp": "28a799904ab3be28ecdc8164c20d7df7ba5ed20e738f9ce59e31140b63f8d0be"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Twin Court Crypt",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/twin_court_crypt.tscn",
-      "map": "res://levels/trenchbroom/maps/twin_court_crypt.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/twin_court_crypt.map"
     },
     {
       "bounds": {
