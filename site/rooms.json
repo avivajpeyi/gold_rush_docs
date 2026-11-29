@@ -4713,24 +4713,23 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "sundered_processional_court",
-      "source_hash": "e9afcefe7b5c20dca1de03c73a9e36234d449841876651c184eff3048cd52c97",
+      "source_hash": "7dafacee11851c892ba9a355da5c9230f721a02a03f0d2651fd422b25bdbd56c",
       "image_hashes": {
-        "top.webp": "8d19570e5eb31cab2b7fee12aadbe250351c3da304804896d1f527cd109bc7c5",
-        "interior-1.webp": "61bff548ea4b11975eb5d375b72917d28790066b162acb11346d9758047c94b1",
-        "interior-2.webp": "04bf1cd3834d35f0e65787f09879f7037223544103b9bac3e015ec00a4579380"
+        "top.webp": "dbe32e96fefa8acbd02be308863fbec6d9ba2a49daac445b1295a34e3a3825f8",
+        "interior-1.webp": "6381b4103a34fc695079f4132d085c88618ecf870f52f6d10cccbcacce62f714",
+        "interior-2.webp": "09524b9b5206a2ac8be197784aaff3da974759777c232db2cd6d86610d959b87"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Sundered Processional Court",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sundered_processional_court.tscn",
-      "map": "res://levels/trenchbroom/maps/sundered_processional_court.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/sundered_processional_court.map"
     },
     {
       "bounds": {
