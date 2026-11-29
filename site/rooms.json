@@ -4490,19 +4490,18 @@
       },
       "doors": 2,
       "id": "SplitLevelKillbox",
-      "source_hash": "bfae16846755bde80cef6e942fc5405df0d898f55a5b36abdd74a44498e7fc02",
+      "source_hash": "a108d3321cf2ed0eafc24a507c398e09fb031f801a351756bdc17debab56732c",
       "image_hashes": {
-        "top.webp": "a9c3a0f9334cec8187ba73aa9bc158b7750dd47d9833af4f5d58f1a0ea1ad3d9",
-        "interior-1.webp": "67ce973fb631ff667d339b79740dac21b166f5759f76dea24796d8329d8fddc7",
-        "interior-2.webp": "3c839f1d9ce2d716367ee17e3e10acfae4aa67ba69f38f107958f27b218ae57a"
+        "top.webp": "d4e88ba6600753dbbb081416ee6e5cec43aa9a6fed23264f4fdb6dc325d46708",
+        "interior-1.webp": "13e33f6e9b30cf4960c11c115ebb7dcb0f4c350388eb5cdaacaa86b240c404c0",
+        "interior-2.webp": "e0665f84e93af1c76d2446e40e5df46eac87f2ead1fb6c0b316d2fc9d9ff10a6"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Split Level Killbox",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/SplitLevelKillbox.tscn",
-      "map": "res://levels/trenchbroom/maps/split_level_killbox.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/split_level_killbox.map"
     },
     {
       "bounds": {
