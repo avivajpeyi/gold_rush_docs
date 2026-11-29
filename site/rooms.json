@@ -5093,19 +5093,18 @@
       },
       "doors": 4,
       "id": "sunken_sun_sprawling",
-      "source_hash": "9372dd1314b74c5618451981eaa650ac0f3880900691a3c0c4d77bbcb24451e4",
+      "source_hash": "cea2b1f1a29351f69870eacf6fcc970f9ac1dc8421d6bab81a0497a1fa1c325c",
       "image_hashes": {
-        "top.webp": "91df82e37ede88de00b1e5be15bf671c3358c47e092c0d2d5e60ae89d400eddb",
-        "interior-1.webp": "1aca9207b38b9dad9474a9e0505daa51450dec3915a587cf67d83a7fed63d8fb",
-        "interior-2.webp": "a3af269057b8fa2014fdf40bd1282dd428b183515fb3c244cc3cf02123493ebc"
+        "top.webp": "0a5f470463c84901b1edabcba9e539eefc6e3398139ee8ff35f57be8c7b0691d",
+        "interior-1.webp": "9534b3b01e96011009b056167126b8296bf78a301c92322c900bf4cfee2beee8",
+        "interior-2.webp": "97756305747df23cbe6a5862a208728c37f3902e9db5047a2843eb2cf299b455"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Sunken Sun · Experimental",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sunken_sun_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sunken_sun_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/sunken_sun_sprawling.map"
     },
     {
       "bounds": {
