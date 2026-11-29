@@ -5176,10 +5176,10 @@
       },
       "doors": 4,
       "id": "sunwheel_arena",
-      "source_hash": "8c55cb1a9b746d008e3b44e60bcd2c4d7567152e1072ffbf03e735272a98b279",
+      "source_hash": "e2642c8a7bede5aa254c8eb9d7be1048c6ec18189bdee5ff5e1df921d6b0520e",
       "image_hashes": {
-        "top.webp": "ab443efb20cf5a9aacd40cb9eae00b536453578fc43fdc7e9db705e368dc55f3",
-        "interior-1.webp": "d94b7b7d112ad0bcba2c92c5062fd403bdc3fcf34666f1129accd69f9aea3f5a",
+        "top.webp": "17dd0d8145d9d42c48ea45e34e6e577534c7cb8a8050f1186ddb87f70ddcb194",
+        "interior-1.webp": "7adb2c7b4052388ed71dab384704d4ddd69e2d23c523bb7e97a0e992feda82e5",
         "interior-2.webp": "d00223de37e6c3f6648861131aa6d9fe8fcf769167a97f16cccc2c6879a2be4e"
       },
       "name": "Sunwheel Arena",
@@ -5187,8 +5187,7 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sunwheel_arena.tscn",
       "map": "res://levels/trenchbroom/maps/sunwheel_arena.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "images_updated_on": "2026-11-29"
     },
     {
       "bounds": {
