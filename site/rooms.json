@@ -3958,19 +3958,18 @@
       },
       "doors": 2,
       "id": "rising_procession",
-      "source_hash": "f7c0fe473cf9d41d6567f4c6699038f359e8d863a1be2dec7ce2c5d5481b7c68",
+      "source_hash": "d4d048d35c2a164b75c0cf734ebd1e666a2adbc5ed298cd8d6095eaa48e792e3",
       "image_hashes": {
-        "top.webp": "2f954bc632b56354051dcaf044eb2b89f3340c5f38779b285b77b08b0bd332dc",
-        "interior-1.webp": "f3d46a75cff5893a4f2680e82da1921b0319f3d6bbf49020a0401ac502568959",
-        "interior-2.webp": "419588eeb65bd18e1a6316b0d4e9d7b1c8593d08b5903c22ef6258ebe1f30cbc"
+        "top.webp": "58f6ec844389bec246d211d10a5f2c87f07d017e89845d96126c4738a03277b1",
+        "interior-1.webp": "e8169affab8094fd9d8bcbd4f18c98f572d2b7006f788463c8c93aa9351a29ea",
+        "interior-2.webp": "67a93b52ef18f76bbbf36632d247b2ebecfc80fe563f060a401be8337592f964"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Rising Procession",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/rising_procession.tscn",
-      "map": "res://levels/trenchbroom/maps/rising_procession.map",
-      "image_revision": "456114aef0cc892ccf3cb6749449ccd2985e5b70",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/rising_procession.map"
     },
     {
       "bounds": {
