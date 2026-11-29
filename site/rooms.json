@@ -4229,30 +4229,30 @@
         },
         {
           "eye": [
-            -4.0,
-            -0.4,
-            11.0
+            6.0,
+            -0.445,
+            4.6
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "East refuge, carved divider end and the central court",
           "target": [
-            0.0,
-            -1.5,
-            0.0
+            2.35,
+            -1.15,
+            0.1
           ]
         },
         {
           "eye": [
-            4.0,
-            0.1,
-            -11.0
+            -6.0,
+            -0.445,
+            -3.2
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "West refuge and its turn-facing carving",
           "target": [
-            0.0,
-            -2.0,
-            2.0
+            -1.95,
+            -1.18,
+            -7.05
           ]
         }
       ],
@@ -4262,11 +4262,11 @@
       },
       "doors": 2,
       "id": "scarab_switchback",
-      "source_hash": "a32f35495d1ad31ddb8d454ff0023e41b896bf268cd46f7ee104053cc008f8c4",
+      "source_hash": "4a4c6a03c830712cd9a502f22f7d5c57bde19b84918b30e9b42e460cbd891ac4",
       "image_hashes": {
-        "top.webp": "f53f7f202f9554afd6119f5389827911680ce3d4a43a1d57df936d1a10209438",
-        "interior-1.webp": "b61ebc21108593a174a31a9b768d21fc7d2bf126095a5593829b509714d52bc1",
-        "interior-2.webp": "4e8e8fa0b0fa7e1dd101dfaed034cc850adbebcaa7467768397540170e9df1ab"
+        "top.webp": "75ce586ad9bd9f043ad795f4b79ebe6963b73581b8cc0d59f43a9d112e5724b7",
+        "interior-1.webp": "eb86002bfda98408190835ff69e3852486f0447e1cb78d41fdd5369e6248036a",
+        "interior-2.webp": "761551127ae565bcc6fda235c70f8bc6f0fe55fde0474ed6a840710a5864b885"
       },
       "images_updated_on": "2026-11-29",
       "name": "Scarab Switchback",
