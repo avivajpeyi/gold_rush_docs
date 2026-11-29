@@ -4789,19 +4789,18 @@
       },
       "doors": 4,
       "id": "sundered_processional_court_sprawling",
-      "source_hash": "f31a61efba74f3cf46fd4c282addc8573e841b19d8fe45b7478ad62d4f5e9286",
+      "source_hash": "e8ae659039db2130ec90416c643bb2edcbf14635ab98afe0acf0010b69629649",
       "image_hashes": {
-        "top.webp": "d12048ff5b340f23f4133b0bf5d9f0524e456f5ee2da00b71d60ca1eb715d36b",
-        "interior-1.webp": "c32f5a1a28e938936d3eb01b023acad0c48c32f33292ad8d7e84af4b7f5bf930",
-        "interior-2.webp": "570db434cd8ddbb95f141be7d80270a64333e5b38c250c920c65ddababcffc7e"
+        "top.webp": "d9c9871c90b56f3249e1029e8ab6e647f0dc7221b75e9b2c1d989404081a9264",
+        "interior-1.webp": "06fbad4dc0b694c38a470e4aa1415400c554b503b803a8a01099ee9ee887063b",
+        "interior-2.webp": "ad99c69acbd1b93ae96a61c8b0e6d9d50b8a61008862bf8de91de86ceed99efe"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Sundered Processional Court · Experimental",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sundered_processional_court_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sundered_processional_court_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/sundered_processional_court_sprawling.map"
     },
     {
       "bounds": {
