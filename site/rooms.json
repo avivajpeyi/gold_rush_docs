@@ -4840,29 +4840,29 @@
         {
           "eye": [
             -8.0,
-            -0.4,
+            -0.45,
             11.0
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "Capped entrance ramp, sunken spike court and stone clock",
           "target": [
-            0.0,
-            -1.5,
-            0.0
+            -4.3,
+            -2.95,
+            7.2
           ]
         },
         {
           "eye": [
-            -8.0,
-            0.1,
-            -11.0
+            -3.2,
+            -1.7,
+            6.65
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "Stone refuge and its dark perimeter at the first crossing",
           "target": [
-            0.0,
-            -2.0,
-            2.0
+            1.4,
+            -2.64,
+            5.65
           ]
         }
       ],
@@ -4872,19 +4872,18 @@
       },
       "doors": 2,
       "id": "sunken_hourglass",
-      "source_hash": "c1c20d54c7a28ffdb34ef62256e7676ce5db59f3122ea9cd1aea9b80762af64d",
+      "source_hash": "183f43506afc16a3f6e9869235ad91d553b7edaf82da76f9d9b02c8949183a06",
       "image_hashes": {
-        "top.webp": "683d80a26ebbf495bc3cb6ad6c999be79381033563d837fbfa9dc4fb20596e91",
-        "interior-1.webp": "8a464bc5b8baab2b1cc736f8eecd483bc0a17e8b7474776e36900721c12fc815",
-        "interior-2.webp": "4b0cb176827c2e31d3d56eeec7604279ea674c107953f0be30a1d70eac0635ca"
+        "top.webp": "687ed597af90b8800a05315630c5143edbd055a10fd8e4c98f70f626ce343d8f",
+        "interior-1.webp": "bb531d76fe6c114ddf7aafbfdac793cb8f45fce5a2915c25bb1cf823a06ef771",
+        "interior-2.webp": "7fc76aaa0266dcf369364fedcfdc8432e50bf137750d504b97eefb81545b0ff0"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Sunken Hourglass",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/sunken_hourglass.tscn",
-      "map": "res://levels/trenchbroom/maps/sunken_hourglass.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/sunken_hourglass.map"
     },
     {
       "bounds": {
