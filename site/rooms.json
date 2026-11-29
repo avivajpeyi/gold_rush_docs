@@ -5701,11 +5701,11 @@
       },
       "doors": 2,
       "id": "treasury_of_weights",
-      "source_hash": "0d3247a4f9523ed9c6894b9502f4171bff568d415722d6267a83ebd97dbd2525",
+      "source_hash": "0e128ff141f565bf75dd977deea35e399e35ec97b6e2b11a12b1984ddc85c1f3",
       "image_hashes": {
         "top.webp": "5b73c59fc524c05444ce8c1640cab019f2b41978f2c38d31d1d82e3ef7bcf4ac",
-        "interior-1.webp": "db3e120955e7e118f13a36138dcf1514cec5200597f980ba9728ddc4d01ced44",
-        "interior-2.webp": "5992043d37ee86db041c3372a91e873e2c501daf7bc3b1e25864450fbbb216a3"
+        "interior-1.webp": "6623e6c33e4753dc5b7046dc88a823fe9202436fca9370a1012b2981449f5c2c",
+        "interior-2.webp": "01c2e07ec51d2309353850b1a1d14d5dacbc9c3e71a94fc6a347a1c96287523c"
       },
       "images_updated_on": "2026-11-29",
       "name": "Treasury Of Weights",
