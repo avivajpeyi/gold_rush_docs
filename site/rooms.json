@@ -4872,11 +4872,11 @@
       },
       "doors": 2,
       "id": "sunken_hourglass",
-      "source_hash": "183f43506afc16a3f6e9869235ad91d553b7edaf82da76f9d9b02c8949183a06",
+      "source_hash": "f1b5f30bb9c23fbc251bd70d57ce602afe6bd5ece2abbd626f9dbf2c637abeaf",
       "image_hashes": {
-        "top.webp": "687ed597af90b8800a05315630c5143edbd055a10fd8e4c98f70f626ce343d8f",
-        "interior-1.webp": "bb531d76fe6c114ddf7aafbfdac793cb8f45fce5a2915c25bb1cf823a06ef771",
-        "interior-2.webp": "7fc76aaa0266dcf369364fedcfdc8432e50bf137750d504b97eefb81545b0ff0"
+        "top.webp": "ab188048297746813f4b6d6ffb7167abee12a20847ba61d615a5be76c36f86f4",
+        "interior-1.webp": "5075275f00043591fe9a24dd4830db1623e4b5581b6737c6e2140de1b80c99e4",
+        "interior-2.webp": "039eefbda68833d93f940f70d4b6999081246435db0b16cc0dd7dac49bb3a9e5"
       },
       "images_updated_on": "2026-11-29",
       "name": "Sunken Hourglass",
