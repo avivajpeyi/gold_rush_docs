@@ -3495,7 +3495,7 @@
       },
       "doors": 2,
       "id": "pit_ledge_room",
-      "source_hash": "944e71c05f2a36ea3a5b8185d3ca9e7e13de8a711eafe8efb08410d4dd60eba3",
+      "source_hash": "88ccbdf62238d7550fc802fad1e632f08ed4561e78f47816b2154bfeed276d11",
       "image_hashes": {
         "top.webp": "1407f11897f1df018b460465041434d07228bcd97de8bdeacac174725dd9243d",
         "interior-1.webp": "232ad1772cf65dd22157bb8b9686fa0657e3955de59b3147bb63e46ef143e8c2",
