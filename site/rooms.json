@@ -1900,13 +1900,13 @@
       },
       "doors": 4,
       "id": "pillar_hall_baffles",
-      "source_hash": "9892acbb7856800cd44c49d861160b1c95e2990b7b29e3039fce8854fb0363d3",
+      "source_hash": "f41a9f319b0b26c99695988cceedf6d5d89e10ecfc7cc95ecba45edbb73d6e31",
       "image_hashes": {
         "top.webp": "53f85961cca72ebf7b92be6dddc8148e205d2cff8d5e0147b744ab709ed4d7d4",
-        "interior-1.webp": "9b4f4500e9ddc5800f9b2b5402da8d42bd7e02b92e58a90f87fda984a6b85663",
-        "interior-2.webp": "713bb9b63b9e910c96d692480342e345286420c2cd2573340617e00d12bf5aa0"
+        "interior-1.webp": "63b4f08db4cf66179cc68768df5acbcc3a1ce9fea211aea167ffc9cee3a943f2",
+        "interior-2.webp": "e43ad23fa2dd074d1d720bd66ee25e591ecc04b96b1e661e752d4141e32b1e33"
       },
-      "images_updated_on": "2026-11-27",
+      "images_updated_on": "2026-11-29",
       "name": "Hall of Two Jaws",
       "kind": "Room",
       "category": "standard",
