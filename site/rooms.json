@@ -5473,18 +5473,18 @@
       },
       "doors": 2,
       "id": "terraced_court",
-      "source_hash": "aa46e4de74e31750b6d75934dfa119efbc90c374b6888f985c4a27424e5ce2a5",
+      "source_hash": "e10533b4a9872355e58a49f393872a840a9d1d32de7eb4314001e5bb8a0e9205",
       "image_hashes": {
-        "top.webp": "c4ae2e6aa240e7c04120e0e4b3b5a9b5c726e7d1d716ccabe7619dbf998aefc4",
-        "interior-1.webp": "fbea4b03de2a9cd917aa07c647f60395ed779383d7395bc51e9e5e3ce4808070",
-        "interior-2.webp": "67ffe2a182cbb698f3571c45c1e71efe365b0e0487b19255322cedee206db6b9"
+        "top.webp": "ba47da31462a4b9997be50bbae46e75736ab7a57cbd9caefb71ea4494537f28c",
+        "interior-1.webp": "472d48e27af0c73917d12642aa7a5d5da3c186bdf2d4278107f7abcfde404f09",
+        "interior-2.webp": "e0fc6d59b4356df1d4433ca7d999c8e65b333e10cdece10bb7df2ea968c8472f"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Terraced Court",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/terraced_court.tscn",
-      "map": "res://levels/trenchbroom/maps/terraced_court.map",
-      "images_updated_on": "2026-11-29"
+      "map": "res://levels/trenchbroom/maps/terraced_court.map"
     },
     {
       "bounds": {
