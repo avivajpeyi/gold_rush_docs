@@ -5321,19 +5321,18 @@
       },
       "doors": 4,
       "id": "sunwheel_guardians_sprawling",
-      "source_hash": "ff5d3953da1fbfed49848efadbd2c92bd94eee91e5e6523cd2693c2bf12a8360",
+      "source_hash": "b1f540ab9daf988b624ed1750ac407213be78a254c7720d20f0c22a1048c6135",
       "image_hashes": {
-        "top.webp": "e945581a19da0b8ebe1af065f86d44b9d085cba7f90ee80191096887512955d9",
-        "interior-1.webp": "87dd2c85ad787963b25b6194b126ddad7ce11b73e5a65e8b0589709c55f7588f",
-        "interior-2.webp": "986c43e24eab437eb4aa9f63116bd9f7ac5d58dc359085faccc3faa356bef1ab"
+        "top.webp": "049c80307e7276b82c27fa6bc6045fbf6e7e62118660e059417a2038c5f236f2",
+        "interior-1.webp": "700eae8432daac36fdd4a89e2de8fe8059639e270e109125d30ea335f0c91d4b",
+        "interior-2.webp": "dd9907d84ae058d9913d8326ab03b4b9c813f1ac893d15c9fea4e4f5c3a10d33"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Sunwheel Guardians · Experimental",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sunwheel_guardians_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_guardians_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_guardians_sprawling.map"
     },
     {
       "bounds": {
