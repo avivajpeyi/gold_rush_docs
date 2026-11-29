@@ -378,13 +378,13 @@
       },
       "doors": 2,
       "id": "broken_bridge_chamber",
-      "source_hash": "7060a1ad5d238c73910a16f81bada566d064dfa7c72e9dbba4fc880e9fa111bd",
+      "source_hash": "7016fcd2fa199fea5ee7dcd9b82fa794456748483d8cb072307cb8b429b693ff",
       "image_hashes": {
         "top.webp": "b79b5eb0cdfb2125d3c1dd62d29b44f68d10f337d84235bc39901774e1093897",
-        "interior-1.webp": "45be2f96ccc124bdd0ba80c2854d40f67762e17d9015b530881efa1f979dc673",
-        "interior-2.webp": "c91b90d3442be5c56d1d3318856d53e3820569ead300b95c8878d4a344cebcdb"
+        "interior-1.webp": "534445255adb7876021af87951482deec5cc6bb110a5572bd80475e5c1d7e85e",
+        "interior-2.webp": "5995b583bac81830ba04c9bd41f54315428df116150bf44674e2ef7c5dd6575c"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-29",
       "name": "Broken Bridge Chamber",
       "kind": "Room",
       "category": "standard",
