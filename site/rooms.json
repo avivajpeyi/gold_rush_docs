@@ -4184,13 +4184,13 @@
       },
       "doors": 4,
       "id": "pillar_hall_ring",
-      "source_hash": "62716dc887e38fd1f1f1c8aebdeee6c34406dc58bb66abf0f5920c9045fdc4a7",
+      "source_hash": "766ae7034dea1692e179dbe4890a1dd87aa3b9631bd5e591be99fd1256bb6a2f",
       "image_hashes": {
-        "top.webp": "19f0165dede724e85ca53adb837c06ef767e27ee0ea5700a91ea9efa43fa100d",
-        "interior-1.webp": "0a17448da40961f2286dcb7c3697c1a12104534d9eb72a8675582da57327cae5",
-        "interior-2.webp": "a680c8357b516d84396479f4b1f76a04c93a4dd4ce1bd5bd451659554e69dced"
+        "top.webp": "9e004b8a33b0bff91abc9617506a710c7d74c29871821a17c414fbd8fe4bd219",
+        "interior-1.webp": "9712c2c00c8c0eba6b36d665b00fba95bb7bcac767870cbe13868f22c2612c4d",
+        "interior-2.webp": "46974c740cbe36cde2ad3b700545d985750ee2e58300bb769aac4d101ef466c4"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-29",
       "name": "Scarab Chasm",
       "kind": "Room",
       "category": "standard",
