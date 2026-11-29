@@ -5634,19 +5634,18 @@
       },
       "doors": 1,
       "id": "treasure_room",
-      "source_hash": "5a630d1292c89499d84ba83dcb94916e5e68bb39faa4f59ed350c8662bf3d1a3",
+      "source_hash": "0aba26de22fce1247b0c383e12c3341ebc8aa88a9a40a047001663f6b4b34e6c",
       "image_hashes": {
-        "top.webp": "fc94d441254138d113846d97fec35ee4750b68fa843fbf9db932fce75ab429b4",
-        "interior-1.webp": "03adacafc3a06384d8acb32c4e39a663e38c621e24b1e104702c07741b77905f",
-        "interior-2.webp": "28c0f7f2147e4d99703bd02c325b5b7c572d2a2c336092f398396e1357472bb1"
+        "top.webp": "464af8c3d44e0eb372c5afbc0948315a4017f42afab86b1a08f03a1e043cd77d",
+        "interior-1.webp": "051f6b63003bf10fa2e1b991decd188b9fa66731470945c34e6058280302f037",
+        "interior-2.webp": "5bb12eb25b39fc6db22a69bd93838e03427e56e9abc8a60dfd15177d4134ba4c"
       },
       "name": "Treasure Room",
       "kind": "Room",
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/treasure_room.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/treasure_room.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "images_updated_on": "2026-11-29"
     },
     {
       "bounds": {
