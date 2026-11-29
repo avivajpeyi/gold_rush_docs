@@ -3575,19 +3575,18 @@
       },
       "doors": 2,
       "id": "pit_planks_room",
-      "source_hash": "2ccf0fb0c5785ebf1f5875f4ba45ff711ed894c50d6eb17ef4a42205ec73cbe0",
+      "source_hash": "8d7dc2da16bc5ceac5a24ffb787a86fa5004602b81fe8718772fdec90a497604",
       "image_hashes": {
-        "top.webp": "315543ad5f185f41b7c48640fe721a7401a754081b0c3ad16fc55d28e980264d",
-        "interior-1.webp": "4bce03dbd5760a31e67457f77666c7198910d0640196029536d9a660eb46c6b3",
-        "interior-2.webp": "669b629a204d77201b5cf32d26fb280391adb769359f0e336d06bc4a1e3111e4"
+        "top.webp": "76cc9e5699ae7ef0b0f8bba737d25ba56d7b0f0c6e0c35ebbbde8e18ad539ad9",
+        "interior-1.webp": "9bafb7f1585d3e6e9e17e5ac969c14aa1ea24d7ec0a6e86cfdde207d53c05ee4",
+        "interior-2.webp": "2c3c9ee4b429cb9205c46dd75b84d303b0506484b1056da98a11b2ea640d26dd"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Pit Planks Room",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pit_planks_room.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/pit_planks_room.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/migrated/pit_planks_room.map"
     },
     {
       "bounds": {
