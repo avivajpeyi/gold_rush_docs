@@ -3343,19 +3343,18 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex_sprawling",
-      "source_hash": "ada5260edcd7e58bc5a3b72d11c59b93b6957403d5b82f7aed8cd4e4707f1354",
+      "source_hash": "48b9c0866041233ba43626ec31fe73aa5bb8e1e25092d406a74c3fdacd8553b4",
       "image_hashes": {
         "top.webp": "064283284d2e5ee20ec88c9850fad0bfd521032db2e2b501514bdac2d1d5fd03",
         "interior-1.webp": "77dd15923bb2b4e526422c000b2928e57a646f55fe222c74b2973f42a8de7225",
-        "interior-2.webp": "32fabbdfab1bd5c617ab0b5f704cbd73eac78b1a71d4e95755bec929246b2827"
+        "interior-2.webp": "72aa9aac1e54a583f5f8efee1cfb76a6185ddbf572d9cb0d02012e5f28bceb61"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Offset Terrace Complex · Experimental",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/offset_terrace_complex_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/offset_terrace_complex_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/offset_terrace_complex_sprawling.map"
     },
     {
       "bounds": {
