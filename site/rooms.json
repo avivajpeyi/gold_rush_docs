@@ -5397,18 +5397,18 @@
       },
       "doors": 2,
       "id": "switchback_ascent",
-      "source_hash": "da6bba5c14bfedc1e71b1b7967d3f3d8426ab299c596448b12acec981e51baed",
+      "source_hash": "4d94e90984f0f485263438b1eb1a53d307e7c1b2a332edbca24443f6ceb78b3c",
       "image_hashes": {
-        "top.webp": "410701a81966dbd876dc9c39b6da23cb6cf8f173be0a40eb3b835ab57ea80102",
-        "interior-1.webp": "85c50c11b2658f1ced2c37f0ce8714402bb11a82772d06f8041b1c0d27dd01e5",
-        "interior-2.webp": "3c3f868c3761cfcc219a91063c613cdd8f78a45f5aa5da7c78a3614266e38e03"
+        "top.webp": "2f4ac393b00108895953f25d8ce150fceae8ad902e80bc42afb6e607796ad11c",
+        "interior-1.webp": "e97aea339c558462f6e8b422bbf46eb61da354384cd29308df745cb5b0b7c90e",
+        "interior-2.webp": "770bfdcfde264d4b78886e4252b815b21e45d504e0d2464a4b1a889173120f1c"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Switchback Ascent",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/switchback_ascent.tscn",
-      "map": "res://levels/trenchbroom/maps/switchback_ascent.map",
-      "images_updated_on": "2026-11-29"
+      "map": "res://levels/trenchbroom/maps/switchback_ascent.map"
     },
     {
       "bounds": {
