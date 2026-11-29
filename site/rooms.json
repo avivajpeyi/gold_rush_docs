@@ -606,19 +606,18 @@
       },
       "doors": 2,
       "id": "burial_hall_complex_sprawling",
-      "source_hash": "7cb673a20091ee76c1e7f361d05569ac5c1aa1e9e3e5de6f29568732253af734",
+      "source_hash": "cef3df71464ab7befc29614960cb79ded6a19c93289365b64e4d259c69bf6729",
       "image_hashes": {
-        "top.webp": "714ee51bca178a74e78b04b840476433386285ff0790f93b98f7bbf5f37d838b",
-        "interior-1.webp": "f8fd458f149dc76aaf7254f93c873993679635117522b109e4c9a524caa4ed9f",
-        "interior-2.webp": "084eacb6f2f09fdaeeba1f3df36e1dbb8d487c5bd28004c98cac1779afaee2c0"
+        "top.webp": "c4b72c3f4dbe32965a3f3ac5a3c80767b76b3ecdbc4b49be403d338c31b4897c",
+        "interior-1.webp": "631480f15950f73f2bf502cee3e40379e775e7ad066ded4bc1c1e64991001ea6",
+        "interior-2.webp": "f90523259b25866f15fef0c725025541b6785dd9e6865790f6ed0d040faa065c"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Burial Hall Complex · Experimental",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/burial_hall_complex_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/burial_hall_complex_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/burial_hall_complex_sprawling.map"
     },
     {
       "bounds": {
