@@ -5936,11 +5936,11 @@
       },
       "doors": 3,
       "id": "SpikeWheelChamber",
-      "source_hash": "4459c1bbb2114ad0fa98a1bff8f16eb9c3c0b227e7feb4f85eeffc88de43a3e8",
+      "source_hash": "922420cc8bcfcc0f076ed0f24f4f0a9f85a4cec607b5259bbadc0b2cfb969c97",
       "image_hashes": {
         "top.webp": "d3dfb9caea34675c870a82b3fc7b85337cf3d5c2e6f25f5cac2cabce6fe97e95",
         "interior-1.webp": "2c6723bae8381b9a4b576d45d48a97fc492029ca92e9e3a602ea20b585e4a272",
-        "interior-2.webp": "b8c234edc9c4da54c4d92402d657ca8fc72860691741afdddf06ee655b0e4306"
+        "interior-2.webp": "cde81855d1f73c72f92a4cc99f48cd82a4caeaa8798d33efda4291deadd0c7ec"
       },
       "images_updated_on": "2026-11-29",
       "name": "Wheel Chamber",
