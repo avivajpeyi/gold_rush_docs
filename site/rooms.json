@@ -5245,19 +5245,18 @@
       },
       "doors": 4,
       "id": "sunwheel_arena_sprawling",
-      "source_hash": "57f4b077d3ee2d554ccdcb5002500f2c1cf8f62deb7d6a60bc8cc153557940a2",
+      "source_hash": "ece48eccabb2cf6e4ca67bfad3b4385d999e18ff8fc41af188360e3fa6aab178",
       "image_hashes": {
-        "top.webp": "943704191346027b240693ee08c4c8943fab7a5e052e0a992c7e7a62c743794a",
-        "interior-1.webp": "9979277e3a7c8ac0e1ca66c8054ff3cf0d6dc959a4cc14f9defe9747637696b1",
-        "interior-2.webp": "deee941702c19d67f70e8df5aef9699d78b4ebdbf1ecfc07973938627a093d53"
+        "top.webp": "7a1c4f8977b056be4e4e35053ba372257bed4d18efd9ab8138accd8f5ae69802",
+        "interior-1.webp": "426013b136d5df03cc225892361f7b19dcc9a57aaefe0d73c324fb17a33259ff",
+        "interior-2.webp": "9e4c5c69ce33c4b781707344d6fbdd32fe55c38270de7b98d4e2f491ef472de3"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Sunwheel Arena · Experimental",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/sunwheel_arena_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_arena_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/sunwheel_arena_sprawling.map"
     },
     {
       "bounds": {
