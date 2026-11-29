@@ -911,13 +911,13 @@
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "883aca9ef55be5da7793fd5f79165b0ce594833c2e54dde17d1b3be93062f60d",
+      "source_hash": "5088482a7ab1c08f1d63c6e4c833d42dd5a1c18db19533fa9ecbf43aee6678b4",
       "image_hashes": {
         "top.webp": "ca1fc1f622ca50956b6f926c78e68aae648b517b10197b7b3cae94625b431720",
-        "interior-1.webp": "e20fa5a7555fe22325f56d0ca98ae616aa008ce57db9e916669787dbac09922f",
-        "interior-2.webp": "2123212c28867cb31c76cb69924483ed117b2d236376281a1f0cec0f3940b08a"
+        "interior-1.webp": "45f7d5c1a781c93d46f2c5ff00464a6024e9f02291261892ce5eab6c5c3b651c",
+        "interior-2.webp": "0f89cd42902be3c4c7fc31db7a8a8313330be32afe9f4e444c8c637dedad6366"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-29",
       "name": "Collapse Passage",
       "kind": "Room",
       "category": "standard",
