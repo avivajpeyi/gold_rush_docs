@@ -1672,19 +1672,18 @@
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "aef36041a10178f2551d5726892aa6e79d44fd86e585d7952a237f5e60ad090a",
+      "source_hash": "60ccbd86a1085ac0d118fd29e7982e2d7792afd21d54b25dc66416f71d1aef79",
       "image_hashes": {
         "top.webp": "0c7e992fe4ec9562926b37c44b1ad6f36425aed41d57d24d1326cb54374f1b81",
-        "interior-1.webp": "e6466c5db9822ac62d55fbaecaa8f180aa0b9cfc24b3570b06d9a19a23a5da28",
-        "interior-2.webp": "05db231891ca7f5519f4b2b764a41cdb286dc67d823c37ecbf2e67f750203bf8"
+        "interior-1.webp": "9ae2a153876cbf510dfd9c855f4f40682d6b314e51309db701df2057bc7ac5f4",
+        "interior-2.webp": "e040738ce24897d16ffc4a9feb1c05007cfb1336b9a8c5d6b990d819172d2215"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Fuel Shrine",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/fuel_shrine.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/fuel_shrine.map",
-      "image_revision": "169ba48c3c6389502ceaef58f5e2abd7393b8653",
-      "images_updated_on": "2026-11-26"
+      "map": "res://levels/trenchbroom/maps/migrated/fuel_shrine.map"
     },
     {
       "bounds": {
@@ -5862,13 +5861,13 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "bc8df1f9006ca1ddb00e5ddfa21ae97d427ff303623666f4308712e4281a6607",
+      "source_hash": "6f1bba4a61af2fe2bbdbfa332760b18d4cb08b26c5d699ea40cf697d98e9bc08",
       "image_hashes": {
         "top.webp": "65178ac27c16c59e6b421af495b32dbe9f37a1393602e4c3425b66cac8fcd63e",
         "interior-1.webp": "72a06b080a00e0b257490a45bc09c5041fe7813ae8e049a9e50d7f5fa9218df4",
-        "interior-2.webp": "401036354ef53e20a4de1d67ded04216ca9ff3a0508e9e043ce1e999a6870311"
+        "interior-2.webp": "7904770d98ca467d45e1996a09f6f70c51852a1b5bd4ec79783c1098fddc7fb1"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-29",
       "name": "Vault Room",
       "kind": "Room",
       "category": "treasure",
