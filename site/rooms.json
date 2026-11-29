@@ -5906,29 +5906,29 @@
         {
           "eye": [
             0.0,
-            -0.35,
-            -10.7
+            -0.45,
+            -7.6
           ],
           "file": "interior-1.webp",
-          "label": "Entry",
+          "label": "Scarab tablet and interrupted cornice at the north threshold",
           "target": [
-            7.0,
-            -1.5,
-            -5.0
+            0.0,
+            0.85,
+            -11.13
           ]
         },
         {
           "eye": [
-            10.6,
-            -0.35,
-            0.0
+            8.6,
+            -0.45,
+            -1.6
           ],
           "file": "interior-2.webp",
-          "label": "Side Exit",
+          "label": "East side exit and the original continuous ring",
           "target": [
-            0.0,
-            -1.5,
-            -7.4
+            11.16,
+            0.65,
+            0.0
           ]
         }
       ],
@@ -5938,19 +5938,18 @@
       },
       "doors": 3,
       "id": "SpikeWheelChamber",
-      "source_hash": "3cbcdbcf69b24f7a88babc6af63a8532b4e89dfaf51a9f586c8db6c457ca4b9c",
+      "source_hash": "4459c1bbb2114ad0fa98a1bff8f16eb9c3c0b227e7feb4f85eeffc88de43a3e8",
       "image_hashes": {
-        "top.webp": "c0e9b2e43f1e39dcf5d0f44884626850f834a1d46c828fa531f86a40c082b313",
-        "interior-1.webp": "c82eee7e708e4b0a2468d0c4113a9d1f1b2b84c12771a92c0ac15faf6f1641e1",
-        "interior-2.webp": "617edde29fa8423755cd783ab471577c7546bffcc20e34e1e0cd7a22718127c8"
+        "top.webp": "d3dfb9caea34675c870a82b3fc7b85337cf3d5c2e6f25f5cac2cabce6fe97e95",
+        "interior-1.webp": "2c6723bae8381b9a4b576d45d48a97fc492029ca92e9e3a602ea20b585e4a272",
+        "interior-2.webp": "b8c234edc9c4da54c4d92402d657ca8fc72860691741afdddf06ee655b0e4306"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Wheel Chamber",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/SpikeWheelChamber.tscn",
-      "map": "res://levels/trenchbroom/maps/spike_wheel_chamber.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/spike_wheel_chamber.map"
     }
   ],
   "retired_rooms": [
