@@ -2431,19 +2431,18 @@
       },
       "doors": 4,
       "id": "jackals_jaw_sprawling",
-      "source_hash": "08db4e1561b8427571a37c9045ae6a3afcd7357147f02939fabda8adb9c037ce",
+      "source_hash": "30729983d97927104d8f579567eaa01e3f7af589866052f547095a1180a8f0f5",
       "image_hashes": {
-        "top.webp": "ed9197e681c0f41a2567503369d0a81f5bc32d9057e8cc40b52eba004ae9ea68",
-        "interior-1.webp": "619f26d851984cd67d545fa384f06946069f1f6677218c5d4693e409a64e8b12",
+        "top.webp": "b7fc659a2a0d0086b55b2612e2a2e58552fe6d9eebaaba0c02f8be839241ad2f",
+        "interior-1.webp": "4c4dfa0a0d1b062d05ff6ed625d3d828033a03f5170e2ce1d8bbc415672f48d2",
         "interior-2.webp": "7f6b320617ab98c80049e015297927c2737d467f6fbb4fdd342ede8ced09ae12"
       },
+      "images_updated_on": "2026-11-29",
       "name": "Jackals Jaw · Experimental",
       "kind": "Room",
       "category": "relic",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/jackals_jaw_sprawling.tscn",
-      "map": "res://levels/trenchbroom/maps/experimental/jackals_jaw_sprawling.map",
-      "image_revision": "a657f047c6b89c8ff47ff73ab541936956615e92",
-      "images_updated_on": "2026-11-19"
+      "map": "res://levels/trenchbroom/maps/experimental/jackals_jaw_sprawling.map"
     },
     {
       "bounds": {
