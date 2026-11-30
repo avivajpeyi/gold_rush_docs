@@ -150,11 +150,11 @@
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "0d443c68b3fc3443e8c0b55b85901c76fc30eea233340d8d66fbf519f620ef24",
+      "source_hash": "8d31e047cc2e218a48228034b1ebc7f4bb76dd55942fbc596215a8e3dd40501a",
       "image_hashes": {
-        "top.webp": "4ea156af25417e804e61ffd66cbf7482bf8c2348ce3b912a2885743312f5fc4b",
-        "interior-1.webp": "f405e859b4e46bd9e843cf59363e7437a863ca781748033dd9410d7ec82c12a6",
-        "interior-2.webp": "39f7aabce93d6588069dc76368771dfae6ee86166fb69c61256663405412eed4"
+        "top.webp": "dc3ff86f8eb30a8d1473fd5ff26b8d77720ca2f7e445b1cf1208dca7a72ccea7",
+        "interior-1.webp": "88897e39d98fbc1ddefd3d90122d626b6872eefb9c94796a03a85599c79d9e89",
+        "interior-2.webp": "f61c9a1163d98026155e0d1293dff1748e2926d154ae2315ed95a2933a8f0da5"
       },
       "images_updated_on": "2026-11-30",
       "name": "Anubis Trial",
