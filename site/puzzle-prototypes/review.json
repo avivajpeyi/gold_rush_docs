@@ -127,6 +127,27 @@
           "Open treasury after the learned sequence"
         ]
       ]
+    },
+    {
+      "id": "breathing_walls",
+      "title": "The Breathing Walls",
+      "footprint": "16 × 24 m",
+      "description": "Recall travelling stone partitions and cross between sheltered alcoves. Reach the far release to retract the walls permanently and open a clear return route.",
+      "validation": "40 focused checks and the shared 166-check passage suite; 19 native checks. Production movement, all rotations, occupied-wall safety and real mummy clearance. 19-second input demonstration.",
+      "images": [
+        [
+          "breathing_walls_unsolved_100.png",
+          "Entry control and successive stone partitions"
+        ],
+        [
+          "breathing_walls_refuge_8.png",
+          "A sheltered refuge at eight fuel"
+        ],
+        [
+          "breathing_walls_solved_100.png",
+          "Permanent open procession and treasury"
+        ]
+      ]
     }
   ]
 }
