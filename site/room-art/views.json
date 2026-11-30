@@ -108,6 +108,150 @@
       "sha256": "523e51404ba11fb5fb3d00a1f396e3ad4cf1b59f283490a555a3cadafa85a684",
       "fov": 78.0,
       "seed": 1
+    },
+    {
+      "room": "obelisk_junction",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/obelisk_junction-before-full.webp",
+      "sha256": "8db40c9e1a8daad9640c9dbc4dcd6ad04036a07d535f1d6e4345b6af62c6eb8d",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "obelisk_junction",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/obelisk_junction-after-full.webp",
+      "sha256": "c6d58cc756da83cd3e2b30c1a7e4fff42fbf664a3bca558731356cb6e0a00ec5",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "obelisk_junction",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/obelisk_junction-before-low.webp",
+      "sha256": "e64e36681e82ee565a9a37c2d3c1d6040df15ce98be325bb14ce26e88b2d6dab",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "obelisk_junction",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/obelisk_junction-after-low.webp",
+      "sha256": "6303b2f2c886a62503579939120340b710d7f072f17edba6f5ed8b6107ddc152",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "canopic_passage",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage-before-full.webp",
+      "sha256": "37bd830419f6fbddcd8fa38d96e9ae7ed6cba57b86855e656924a67f95d01019",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "canopic_passage",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage-after-full.webp",
+      "sha256": "4c488c75c7e97c52ecc806a5d960747f052e9b247d910ddc32c54933bff30ce8",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "canopic_passage",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage-before-low.webp",
+      "sha256": "99c4932b236345bd8d3285328a7119f087381bfc91afa6da564bb3706559f522",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "canopic_passage",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage-after-low.webp",
+      "sha256": "4257e125611e93f234a2f55c546a2f33d2a80a3a2b8eee830234e9eca627bf76",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane-before-full.webp",
+      "sha256": "812b866e2f821d635797fd0530d24d290f15347764933fc4861d47fe1d9facb8",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane-after-full.webp",
+      "sha256": "4d454b7c565a336e99c50244f9826a5fb98d1f1c1715bce752f7e3cd4722941d",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane-before-low.webp",
+      "sha256": "f355176bd6f2d35442d864472ba8c5b3f91aaf41bc8b72e82a04abb1758d41f2",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane-after-low.webp",
+      "sha256": "c099e589f12b06abf7ae4e2706dce589a63368b2a70480c57d33302fc754ed7e",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands-before-full.webp",
+      "sha256": "7a12faae9049234e32f81c803b65634db3a69505ffc563e890ac8da3815573e6",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands-after-full.webp",
+      "sha256": "4fcce0d04f10ef468c6f5f14b9873d2051e6bcb9b7561e9199cab574f3455f03",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands-before-low.webp",
+      "sha256": "a8a9e6d7f26907aaca2d35d2985d1558b3f19c1734b3a14890b0f4a56c95e883",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands-after-low.webp",
+      "sha256": "e9c657c8638a99dc42f039ebe80275a0e81e4050e0cdf04b18f113a28ce70fe1",
+      "fov": 78.0,
+      "seed": 4
     }
   ]
 }
