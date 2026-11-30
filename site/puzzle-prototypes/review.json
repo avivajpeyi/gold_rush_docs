@@ -152,7 +152,7 @@
     {
       "id": "chamber_silence",
       "title": "Chamber of Silence",
-      "footprint": "16 × 24 m",
+      "footprint": "8 × 24 m",
       "description": "Observe the safe warning bay, then use quiet movement past vibration-sensitive mechanisms. Moving weights and rattling chains show danger visually; the far release disarms the passage.",
       "validation": "26 focused checks and the shared 166-check passage suite; 15 native checks. Quiet, ordinary and jumping inputs, temporary nonlethal stun, all rotations and zero-sand retreat. 17-second input demonstration.",
       "images": [
@@ -209,6 +209,27 @@
         [
           "sands_of_time_solved_100.png",
           "Permanent bridge and open treasury"
+        ]
+      ]
+    },
+    {
+      "id": "awakening_gods",
+      "title": "Awakening of the Gods",
+      "footprint": "16 × 24 m",
+      "description": "Awaken the lower guardian, follow the newly opened court to the river deity, then climb its revealed processional ramp. The final falcon shrine opens the elevated treasury.",
+      "validation": "205 checks in four rotations, 52 native checks and 57 independent review checks. Physical sequence gates, partial-movement rewind, zero-sand course and stable return. 19-second continuous input demonstration.",
+      "images": [
+        [
+          "awakening_gods_unsolved_100.png",
+          "First guardian and sealed processional threshold"
+        ],
+        [
+          "awakening_gods_unsolved_8.png",
+          "Carved guardian and conduit at eight fuel"
+        ],
+        [
+          "awakening_gods_solved_8.png",
+          "Final shrine and elevated treasury at eight fuel"
         ]
       ]
     }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 88,
-  "image_count": 264,
+  "room_count": 89,
+  "image_count": 267,
   "capture": {
     "size": [
       960,
@@ -162,6 +162,82 @@
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/anubis_trial.tscn",
       "map": "res://levels/trenchbroom/maps/anubis_trial.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -2.4,
+          -12.0
+        ],
+        "size": [
+          16.0,
+          9.3,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            41.55,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            2.25,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -4.0,
+            -0.35,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            -3.0,
+            -0.2,
+            6.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            1.55,
+            -8.0
+          ],
+          "file": "interior-2.webp",
+          "label": "Interior",
+          "target": [
+            0.0,
+            1.3,
+            0.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 10,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "awakening_gods",
+      "source_hash": "da6fad682c3d6cf6c984390717e606aed1468dc9bc56d9aeb11cf69fa831bd9b",
+      "image_hashes": {
+        "top.webp": "19e7fcc63e6fe3ad14e35370d16caa74a0079366ebf86f470614cbf2337180ad",
+        "interior-1.webp": "c0ea810f3b01af789a3b7cf01715483f35d645f064ab95a5d56270967158b67b",
+        "interior-2.webp": "f6b2087050f5c01614cbdee04f1937b705a43e6c92aa557c38cb8e30ff17b315"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Awakening of the Gods",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/awakening_gods.tscn",
+      "map": "res://levels/trenchbroom/maps/awakening_gods.map"
     },
     {
       "bounds": {
