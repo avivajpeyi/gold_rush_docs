@@ -74,13 +74,13 @@
       },
       "doors": 0,
       "id": "anubis_burial_chamber",
-      "source_hash": "2dfc95abcbab8b9f24a40338b6b83d71a3184dd35507c1acd643f91ad74fcac3",
+      "source_hash": "24a0974d8ad72ac6f6b8e2a20d78406d22c332796b21d6672eda3e790328ce8c",
       "image_hashes": {
         "top.webp": "f86f6452ecd45f03966a733e35b0f2a0ac90b240bdbff48fa14dfb51c8aa6834",
-        "interior-1.webp": "7d7a1430df490de1416b0b45373ca7e1b2a6833403ed3b6111dd648cbf19cc03",
-        "interior-2.webp": "40149e1624f2a0b77e05c22848de0857b00d3f0f7d7f8bff7add7b10a6c78894"
+        "interior-1.webp": "4114867a12d68cfa2da41ccd7379a785f04afb9d7bb04a3b48cf8ace00f346bc",
+        "interior-2.webp": "71f47f96d91f28b6b5a6b840406dd0c7d1062dde5788cf129ac4bb77c5136f12"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Anubis Burial Chamber (Playable Study)",
       "kind": "Room",
       "category": "standard",
@@ -288,7 +288,7 @@
             10.5
           ],
           "file": "interior-2.webp",
-          "label": "Complete terminal pharaoh beside the breakaway doorway",
+          "label": "Terminal pharaoh facing into the lower landing beside the breakaway doorway",
           "target": [
             -6.5,
             -1.8,
@@ -302,11 +302,11 @@
       },
       "doors": 3,
       "id": "boulder_descent",
-      "source_hash": "729b7dcf5d25d40ebefb53a4b2335e82dc147057bdac9cbc25aba09714827f18",
+      "source_hash": "dbe32e7ca775be011121143ba4e768aed452305928a4740568bd63b819fc82a2",
       "image_hashes": {
-        "top.webp": "8786ffc33db379fcc338f04443bc0679b529945d638f6f3e2d4178d33b47d3bb",
-        "interior-1.webp": "18036711c51f20253b0bb4cbafdf8d2899124a93f4a15c38542204c5b01898a7",
-        "interior-2.webp": "37ff11a97ec9933926a112ecbdc29d37b8daa66b21153c5126e492b4143b046a"
+        "top.webp": "e09765917096470c7ee7b384d427e6ecf7b56aa5f5099f7d995fc0df69683d3b",
+        "interior-1.webp": "efe5626825815a778f481f3d2e7ff3426b7c1581a9ecaf9c9d67e4251d6353f3",
+        "interior-2.webp": "da2f589ba1704bab605d29dd5e013d348cd41b437682c870d5e0f50a2c919269"
       },
       "images_updated_on": "2026-11-30",
       "name": "Boulder Descent",
@@ -2507,13 +2507,13 @@
       },
       "doors": 1,
       "id": "judgment_path",
-      "source_hash": "579f54a74d73ff85c16633c30f5212c285f28036172affc7f2f6b8325d6df817",
+      "source_hash": "5086ea47541bc183a0767c28835efbba79385c3bffcef50b41f6732b6301ec47",
       "image_hashes": {
-        "top.webp": "7f88b3cf74cb6b24fdb2c08f380ce1505b1142bc20d99dd7313e34e028033230",
-        "interior-1.webp": "f6d650bf5f34c6b80da6a619de008661e801d92f2593c525e0e843793db7f09f",
-        "interior-2.webp": "827f68fd93109f3467ac9afd8f608c4090075761201998ef521868eefcc29262"
+        "top.webp": "bff78a70de9016856d94c7bd3f42906e2ddf93f03e91e82ea34472441d268d59",
+        "interior-1.webp": "f3981acf259f31fe1918e7e0103e5d9657f3dda6be66516b836eea784c7e682b",
+        "interior-2.webp": "53c0434fa85098fa257d2ad758d10d4c69d73770ddf3a1b86550213c5934d492"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Judgment Path",
       "kind": "Room",
       "category": "treasure",
@@ -3647,13 +3647,13 @@
       },
       "doors": 2,
       "id": "procession_of_stone",
-      "source_hash": "734623fb58b4e133f054a2ed56dd36613cc9a86f5c90df2407a9af565e835915",
+      "source_hash": "b1f561896c1c47b25e19122fdc932620c5bef67a06e1319b918e8a0233388392",
       "image_hashes": {
-        "top.webp": "ca96f22f6d4cd90ccebfe7681540ba9a3fcaf7f175a63ab27d09276705df6ad4",
-        "interior-1.webp": "acc99cbf9755571b2cd1bfc1fc6deb10370699b28be8a54ff3d8d9ade9fb5e44",
-        "interior-2.webp": "32321221115d147ce9a637950e95681de5027b61dfc2123338f01b3c7f715947"
+        "top.webp": "bc6cf4e382e45ad66a6c224f7cb3a5f10b5fe3c8ecde87f8a5565f7567372f3f",
+        "interior-1.webp": "ecbf7839da4fde03d577d6275a58bb31fdc937492213de5dd24f5f5f089722d3",
+        "interior-2.webp": "a8005ea24555bbaf587357a6808924feec2fc26edd140db2e60a5ca6e2908df9"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Procession Of Stone",
       "kind": "Room",
       "category": "standard",
@@ -4029,13 +4029,13 @@
       },
       "doors": 2,
       "id": "RiskRewardShrineChamber",
-      "source_hash": "cf36f13637ca376cc6d5edd0093703be66a42584b09cf18443ebb552598de238",
+      "source_hash": "3f24fa561c89292a3f80b31626a89d63cf48229b45cb4d9f023c97dbe9471075",
       "image_hashes": {
-        "top.webp": "579cef921f1be4a41e55c288c146f50e7e30289bc45c7f1f188312df0698ba1b",
-        "interior-1.webp": "fae7ee8b8e13516304173096112fb319235f545be49750abdd6526cf2d98d889",
-        "interior-2.webp": "0d111148dabc51f24b44e7f8a018e58521c9b7ba73a07d3aae84e005d6dbea68"
+        "top.webp": "ec4809c266f6307b6d4b5dc2a4c47c76408339efb37ffbaedff6cfeb8168331d",
+        "interior-1.webp": "b6a2c85243512e5dbece39a43bdb1693b72e244efe278144916d65f847c002be",
+        "interior-2.webp": "bc8184e5340f55fbda8802af6205fdc3335ad8cbe9b927df6477b126c4f3bcb1"
       },
-      "images_updated_on": "2026-11-29",
+      "images_updated_on": "2026-11-30",
       "name": "Risk Reward Shrine Chamber",
       "kind": "Room",
       "category": "standard",
