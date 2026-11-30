@@ -1,0 +1,90 @@
+{
+  "title": "Environmental puzzle prototypes",
+  "status": "Isolated playable prototypes; human discovery, difficulty and enjoyment testing pending.",
+  "rooms": [
+    {
+      "id": "eternal_flame",
+      "title": "Trial of the Eternal Flame",
+      "footprint": "24 × 24 m",
+      "description": "Light four fading ritual flames. Choose the safe perimeter or a shorter warned court crossing; completion retracts the traps and opens the treasury.",
+      "validation": "321 headless checks across four rotations; 81 native checks. Safe route about 15.5 seconds against a 28-second flame lifetime.",
+      "images": [
+        [
+          "eternal_flame_arrival_full.png",
+          "Unsolved arrival in normal torch light"
+        ],
+        [
+          "eternal_flame_solved_full.png",
+          "Solved court and open treasury"
+        ],
+        [
+          "eternal_flame_solved_low.png",
+          "Permanent flames and channels at eight fuel"
+        ]
+      ]
+    },
+    {
+      "id": "hall_echoes",
+      "title": "Hall of Echoes",
+      "footprint": "16 × 16 m",
+      "description": "Listen to an original four-note phrase, or watch the altar's matching carved symbols, then reproduce it at the four instrument niches. Replay freely after a mistake.",
+      "validation": "113 focused and authored checks, including four rotations. Continuous input demonstration solves the phrase and collects the reward.",
+      "images": [
+        [
+          "hall_echoes_arrival_full.png",
+          "Unsolved arrival and instrument niches"
+        ],
+        [
+          "hall_echoes_solved_full.png",
+          "Solved treasury"
+        ],
+        [
+          "hall_echoes_altar_8.png",
+          "All four visual clues from the altar at eight fuel"
+        ]
+      ]
+    },
+    {
+      "id": "guardians_bell",
+      "title": "Guardian's Bell",
+      "footprint": "24 × 24 m",
+      "description": "Lure an existing guardian with the gong, use cover, and time the stone restraint. The offering also permits a stealth-only approach. The mummy recovers alive.",
+      "validation": "124 headless and 56 native checks. Real hearing, pathfinding, nonlethal six-second restraint, theft and solid cover before recovery; four rotated circulation routes.",
+      "images": [
+        [
+          "guardians_bell_arrival_100.png",
+          "Arrival and two cover loops"
+        ],
+        [
+          "guardians_bell_offering_100.png",
+          "Offering and sanctuary threshold"
+        ],
+        [
+          "guardians_bell_controls_8.png",
+          "Gong, lever and restraint lane at eight fuel"
+        ]
+      ]
+    },
+    {
+      "id": "two_moments",
+      "title": "Chamber of Two Moments",
+      "footprint": "16 × 16 m",
+      "description": "Stand on the blue seal, awaken the gold anchor, and rewind to the earlier moment. Walking back cannot solve it. Only the anchor's attempt memory survives restoration.",
+      "validation": "68 controlled checks; 72 authored checks at 60 and 20 Hz; 76 native checks. Actual rewind, reward depletion, save/reload and zero-sand retreat.",
+      "images": [
+        [
+          "two_moments_unsolved_100.png",
+          "Unsolved blue seal and gold anchor"
+        ],
+        [
+          "two_moments_solved_100.png",
+          "Connected moments and open treasury"
+        ],
+        [
+          "two_moments_unsolved_8.png",
+          "The same approach at eight fuel"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 78,
-  "image_count": 234,
+  "room_count": 82,
+  "image_count": 246,
   "capture": {
     "size": [
       960,
@@ -74,11 +74,11 @@
       },
       "doors": 0,
       "id": "anubis_burial_chamber",
-      "source_hash": "24a0974d8ad72ac6f6b8e2a20d78406d22c332796b21d6672eda3e790328ce8c",
+      "source_hash": "2dfc95abcbab8b9f24a40338b6b83d71a3184dd35507c1acd643f91ad74fcac3",
       "image_hashes": {
         "top.webp": "f86f6452ecd45f03966a733e35b0f2a0ac90b240bdbff48fa14dfb51c8aa6834",
-        "interior-1.webp": "4114867a12d68cfa2da41ccd7379a785f04afb9d7bb04a3b48cf8ace00f346bc",
-        "interior-2.webp": "71f47f96d91f28b6b5a6b840406dd0c7d1062dde5788cf129ac4bb77c5136f12"
+        "interior-1.webp": "7d7a1430df490de1416b0b45373ca7e1b2a6833403ed3b6111dd648cbf19cc03",
+        "interior-2.webp": "40149e1624f2a0b77e05c22848de0857b00d3f0f7d7f8bff7add7b10a6c78894"
       },
       "images_updated_on": "2026-11-30",
       "name": "Anubis Burial Chamber (Playable Study)",
@@ -846,6 +846,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage_islands.tscn",
       "map": "res://levels/trenchbroom/maps/canopic_passage_islands.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -2.4,
+          -8.0
+        ],
+        "size": [
+          16.0,
+          7.3,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.55,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.25,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -4.0,
+            -0.35,
+            6.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -5.0
+          ]
+        },
+        {
+          "eye": [
+            6.0,
+            -0.35,
+            1.0
+          ],
+          "file": "interior-2.webp",
+          "label": "View 1",
+          "target": [
+            0.0,
+            -0.4,
+            -2.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 10,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "two_moments",
+      "source_hash": "10efa421cc44c28fc35bbbe9f37a36ce9f5674eca8477df864e193f57295a69f",
+      "image_hashes": {
+        "top.webp": "75ae0be09e8a7af6135c4952a3f70ac62d4598e735c1a303592619ed9200ec6c",
+        "interior-1.webp": "a99ca245aed08f9798cdbc60ee5146dcea3abbb6333e6d6bbd192c47bfb29c4f",
+        "interior-2.webp": "1d54634e1c94439e671ecdc55ea55bbab923ba54abcf8b663242fcfef4d60e13"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Chamber of Two Moments",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/two_moments.tscn",
+      "map": "res://levels/trenchbroom/maps/two_moments.map"
     },
     {
       "bounds": {
@@ -1759,6 +1835,158 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/grand_hypostyle_hall.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/grand_hypostyle_hall.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -2.4,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          7.3,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.55,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.25,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.35,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -9.0
+          ]
+        },
+        {
+          "eye": [
+            10.0,
+            -0.35,
+            1.0
+          ],
+          "file": "interior-2.webp",
+          "label": "View 1",
+          "target": [
+            0.0,
+            -0.4,
+            -2.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 6,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "guardians_bell",
+      "source_hash": "fd0a5235f3c1c4a8052344c347a5e4c54339478945b30cf99a314cca65e99fef",
+      "image_hashes": {
+        "top.webp": "e2f1105fa3c7666cf871f253052ee2391a81e9330d92430aa5660f52c102b3b9",
+        "interior-1.webp": "4a824c4677fa5576c61f4105d30fbfdfcc6224006ba7187e70d762fa704b22c9",
+        "interior-2.webp": "587aea55ccb3813f5fad6755b3fdb137942e26f70187374733c843698575d073"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Guardian's Bell",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/guardians_bell.tscn",
+      "map": "res://levels/trenchbroom/maps/guardians_bell.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -2.4,
+          -8.0
+        ],
+        "size": [
+          16.0,
+          7.3,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.55,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.25,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.35,
+            6.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -5.0
+          ]
+        },
+        {
+          "eye": [
+            6.0,
+            -0.35,
+            1.0
+          ],
+          "file": "interior-2.webp",
+          "label": "View 1",
+          "target": [
+            0.0,
+            -0.4,
+            -2.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 13,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "hall_echoes",
+      "source_hash": "aae45a9b0dece65e6fe39f0de63633e36da922040dc39d9ea8111960da6bbe46",
+      "image_hashes": {
+        "top.webp": "d8260ab0bf3153cdf633dff8836aa1a4fb8623aa637c65c5a56d25125b81d430",
+        "interior-1.webp": "624cc4fcf18e8628abac5d393014c3dc264a52d92bfa94b9be4c951311d44ae2",
+        "interior-2.webp": "349ebbea08564602a53850fc4df02dd49f1a2cf2bc8e49547d642790396d8c3c"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Hall of Echoes",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/hall_echoes.tscn",
+      "map": "res://levels/trenchbroom/maps/hall_echoes.map"
     },
     {
       "bounds": {
@@ -5713,6 +5941,82 @@
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/treasury_of_weights.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/treasury_of_weights.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -3.2,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          8.1,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.95,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            0.85,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.35,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -9.0
+          ]
+        },
+        {
+          "eye": [
+            10.5,
+            -0.35,
+            -2.0
+          ],
+          "file": "interior-2.webp",
+          "label": "View 1",
+          "target": [
+            0.0,
+            -0.2,
+            0.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 5,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "eternal_flame",
+      "source_hash": "40f1d0f830a32f0758e95835755ad1b87066fb263832b72e4cbdba1f81b79f94",
+      "image_hashes": {
+        "top.webp": "9eb82d51a5c11611f98c21dcf550f158d22618aaeb9c42e88a5de93501af8a4f",
+        "interior-1.webp": "7f48ab0d7ddc850a7c0238431b3da7a1709dffedde4433f2f2061b3f0c5e24f9",
+        "interior-2.webp": "6fc3f0405600b469ec5ad6d42c46fa0a179948f2fe796861d0eab8c17b573d05"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Trial of the Eternal Flame",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/eternal_flame.tscn",
+      "map": "res://levels/trenchbroom/maps/eternal_flame.map"
     },
     {
       "bounds": {
