@@ -3799,13 +3799,13 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex",
-      "source_hash": "0af55db37d807cbb8f182bddff2795826fae2b10b7c025cdf53055fcc5ef2dd5",
+      "source_hash": "c24382a26645f9c5851fae66a3c29b18a2e0a3c5b2d384ec684857eaaa5f01ee",
       "image_hashes": {
-        "top.webp": "074839620428c4d8759b0613b36ee0a1d35c0010fa2692cf3d290e88189bd5aa",
+        "top.webp": "558bd6fda63c165fcf1e4f8fb066cd4c15e0bd6c67f6bdf045721c757d874ea9",
         "interior-1.webp": "7acb7cfa52c3d5540101f3fe4615d22a7e9af2b212b6d646041aa3a4f5009ca2",
-        "interior-2.webp": "29851864a8e0ddd1d127997459a74bd994865e7fec395c31651d7da624ddcb8a"
+        "interior-2.webp": "5b25eda754a8581bd34fc6f464e70e1c303ee1a80cf38a4f82c2a3198c5b5987"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Offset Terrace Complex",
       "kind": "Room",
       "category": "standard",

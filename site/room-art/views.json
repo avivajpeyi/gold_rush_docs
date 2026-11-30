@@ -866,6 +866,42 @@
       "seed": 42
     },
     {
+      "room": "offset_terrace_complex",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/offset_terrace_complex-before-full.webp",
+      "sha256": "8f8f98b89da1b7b90c60a8c792d78321015fce9ade57be2617034d425add53d6",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "offset_terrace_complex",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/offset_terrace_complex-after-full.webp",
+      "sha256": "4cc8b48b6667daf7ad058e17dec7cf9b16b77f6a3bdc9a3ded7bd5719dc94e60",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "offset_terrace_complex",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/offset_terrace_complex-before-low.webp",
+      "sha256": "063cdbd8bff73e38729d44927d03bdea1f21333a8e8d353146b600df35a8fe20",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "offset_terrace_complex",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/offset_terrace_complex-after-low.webp",
+      "sha256": "e6afe647194b731571aa6d147670aeecaa7a3b475d36c7e286bd48d7265f3fc6",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -1276,6 +1312,24 @@
       "fuel": 8,
       "file": "images/burial_hall_complex-player-low.webp",
       "sha256": "d3e7141c9e796abf843cd4f9d44dddfeeb14c135273f1dd4c9f80ca8a561552d",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "offset_terrace_complex",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/offset_terrace_complex-player-full.webp",
+      "sha256": "49f6a30667b091c5d0f458413da750f89eff04b0165331ddcc08a0c32cbcc8e1",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "offset_terrace_complex",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/offset_terrace_complex-player-low.webp",
+      "sha256": "30984d3adb023ff7d181fede8403014b056064fdad3b512d074790209c8e9ff2",
       "fov": 78.0,
       "seed": 42
     },
@@ -1856,6 +1910,114 @@
       "sha256": "fd12abdfd99b2923e38e77641aafbfc1ee46837f4b2883abbdd58d2f4b672238",
       "fov": 78.0,
       "seed": 922046530
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/sunken_hourglass-player-full.webp",
+      "sha256": "b2641490ada7adea001c956ad3ece97463a4a8a171313669f5a8e07bd9edcac8",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/sunken_hourglass-player-low.webp",
+      "sha256": "83cb26908580ec4fdba739e6cf808009458f06a6ccf157758047d5e98acf4a0c",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "keyed_route_threshold",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/keyed_route_threshold-player-full.webp",
+      "sha256": "0da40dee93146ba21b8865d44356d519338e4bfb626fe401773642fc182b2446",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "keyed_route_threshold",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/keyed_route_threshold-player-low.webp",
+      "sha256": "5691ec34238a84bb717076cd792120862b8e3ee7bbbba9c3744a937aad83e748",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "sunken_sun_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/sunken_sun_sprawling-player-full.webp",
+      "sha256": "e4153e013c8e289677b85799157ed8edd22460b4acdbab988db3c05105a7ebfe",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "sunken_sun_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/sunken_sun_sprawling-player-low.webp",
+      "sha256": "235bb8d13ef60e4ec29a310e5b6a6cb87d1706848250166069d256b5a26b9396",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "sunwheel_arena_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/sunwheel_arena_sprawling-player-full.webp",
+      "sha256": "0a3e606609764ccc7fecfce77a0a4404c79709c5076989325edf980fbecd8235",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "sunwheel_arena_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/sunwheel_arena_sprawling-player-low.webp",
+      "sha256": "d22790f6a0d456a0fdc1a4bd221184e4bc4c06009ed3d38c61a6be1bf7e367a1",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "jackals_jaw_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/jackals_jaw_sprawling-player-full.webp",
+      "sha256": "4a06b567443aeada545c3be63aaca5cfe43b3c1833c32a13c13506f421ca743a",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "jackals_jaw_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/jackals_jaw_sprawling-player-low.webp",
+      "sha256": "4fe8a11514f45ce95d9d02b656cbebe9f9dfb101e3cd19502c684bfcbbfa6545",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "sundered_processional_court",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/sundered_processional_court-player-full.webp",
+      "sha256": "64c62e0ed65911f748c4117135aae9e0ea973eadf271a3f685637ad50995ed88",
+      "fov": 78.0,
+      "seed": 3597781034
+    },
+    {
+      "room": "sundered_processional_court",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/sundered_processional_court-player-low.webp",
+      "sha256": "cc39e076da34fe11a5cd12c54a69dcbdb2cf3da5b3740ad8b5844ce44775b95c",
+      "fov": 78.0,
+      "seed": 3597781034
     }
   ]
 }
