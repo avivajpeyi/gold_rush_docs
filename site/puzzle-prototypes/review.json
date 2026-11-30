@@ -169,6 +169,27 @@
           "Disarmed passage and open reward chamber"
         ]
       ]
+    },
+    {
+      "id": "turning_causeway",
+      "title": "The Turning Causeway",
+      "footprint": "24 × 24 m",
+      "description": "Turn a radial stone causeway between mechanical islands, release its bearings and reach the treasury. Every landing can recall the bridge; completion deploys a permanent return span.",
+      "validation": "162 checks at 60/20 Hz and 166 native checks. All rotations, full-arc obstruction guard, safe rider pauses, recovery controls, rewind and persistence. 33-second input demonstration; dynamic mummy boarding remains pending.",
+      "images": [
+        [
+          "turning_causeway_unsolved_100.png",
+          "Central hub, causeway and mechanical islands"
+        ],
+        [
+          "turning_causeway_unsolved_8.png",
+          "Unsolved bridge and landing clues at eight fuel"
+        ],
+        [
+          "turning_causeway_solved_100.png",
+          "Treasury approach and stable return span"
+        ]
+      ]
     }
   ]
 }
