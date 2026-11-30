@@ -253,6 +253,27 @@
           "Revealed carved eye and joined light path at eight fuel"
         ]
       ]
+    },
+    {
+      "id": "chamber_counterweights",
+      "title": "Chamber of Counterweights",
+      "footprint": "24 × 24 m",
+      "description": "Call fixed counterweighted lifts from either landing, ride the connected platforms to an upper offering, then release a permanent return staircase. A protected mechanical variant of the existing well.",
+      "validation": "129 checks at both 60 and 20 Hz, 135 native checks and a 29-check capped-render course. Real platform carriage and mummy underside safety; full moving-platform mummy navigation remains unverified, so production selection is disabled. 25-second input demonstration.",
+      "images": [
+        [
+          "chamber_counterweights_unsolved_100.png",
+          "Mechanical shaft and first fixed winch"
+        ],
+        [
+          "chamber_counterweights_solved_8.png",
+          "Elevated offering at eight fuel"
+        ],
+        [
+          "chamber_counterweights_return_100.png",
+          "Released permanent return staircase"
+        ]
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 90,
-  "image_count": 270,
+  "room_count": 91,
+  "image_count": 273,
   "capture": {
     "size": [
       960,
@@ -922,6 +922,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/canopic_passage_islands.tscn",
       "map": "res://levels/trenchbroom/maps/canopic_passage_islands.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -6.4,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          11.3,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            40.55,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            -0.75,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "Entry",
+          "target": [
+            0.0,
+            -0.3,
+            -4.0
+          ]
+        },
+        {
+          "eye": [
+            4.0,
+            3.55,
+            6.5
+          ],
+          "file": "interior-2.webp",
+          "label": "Return",
+          "target": [
+            0.0,
+            -2.0,
+            -10.5
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 15,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "chamber_counterweights",
+      "source_hash": "7c6bc3f3551ffb9d6d655ac52611c1c399a531fbca0c8bc5082d148ce8cf4433",
+      "image_hashes": {
+        "top.webp": "1e87e69e8b23d393d1c7a27583cbeb70b20fb7f798770878fc6e2db836fe07ef",
+        "interior-1.webp": "d564977f94f37d3a0ce107dfda0650757e55471a481a18edeb7fd62ac9d50a86",
+        "interior-2.webp": "b9ef7af2c1b2a62703a937232ed40bb663d7499383f0ce7926e2c9d63fd9dd88"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Chamber of Counterweights",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/chamber_counterweights.tscn",
+      "map": "res://levels/trenchbroom/maps/chamber_counterweights.map"
     },
     {
       "bounds": {
