@@ -3691,15 +3691,15 @@
         {
           "eye": [
             0.0,
-            -0.45,
-            -10.6
+            -0.42,
+            0.0
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "Complete inscription bay with native frieze and capital returns",
           "target": [
-            0.0,
-            -0.45,
-            13.4
+            -3.69,
+            0.02,
+            2.0
           ]
         },
         {
@@ -3709,7 +3709,7 @@
             10.6
           ],
           "file": "interior-2.webp",
-          "label": "From B doorway",
+          "label": "Guardian threshold, central spike crossing and return sightline",
           "target": [
             0.0,
             -0.45,
@@ -3723,18 +3723,18 @@
       },
       "doors": 2,
       "id": "processional_hall",
-      "source_hash": "8f87d99fc4b9b0b360b7343585992c8c68e8075669eee58c631bf1d3c189dfbc",
-      "image_hashes": {
-        "top.webp": "64a368bc27b5bf9810e0b93540dd182a4455f8ee81b368c30b4c3673823f065e",
-        "interior-1.webp": "fc17b2f2ec206bb4471bfc6810b26c7439fd14e3a55002515edf1b51ea7a446a",
-        "interior-2.webp": "6b0102934aabd53b292fe23396226d9a98c0097a78253618b8eff2fba7130714"
-      },
-      "images_updated_on": "2026-11-28",
       "name": "Processional Hall",
       "kind": "Room",
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/processional_hall.tscn",
-      "map": "res://levels/trenchbroom/maps/migrated/processional_hall.map"
+      "map": "res://levels/trenchbroom/maps/migrated/processional_hall.map",
+      "source_hash": "44a08b1623b243f93d9fe70f1c53a14bdfb35d351aafea837790a236c8d1c41b",
+      "image_hashes": {
+        "top.webp": "cc93175c3ea1a779a6971b0ac5adfcac9ce6ca5dfa97ede062dc2316c51c481f",
+        "interior-1.webp": "dc08607cbab3d1df6d406bc637c267b2b5518bcb58a686866432f43cbad833af",
+        "interior-2.webp": "56d6e1b8b34b3047d8b7cf92033f58897816537e7204266bd5e286b2d7fa59d4"
+      },
+      "images_updated_on": "2026-11-30"
     },
     {
       "bounds": {
