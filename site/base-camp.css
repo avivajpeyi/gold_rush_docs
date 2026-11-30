@@ -56,6 +56,10 @@
   margin-top: 14px;
 }
 
+.camp-grid + .camp-grid {
+  margin-top: 22px;
+}
+
 .camp-grid-concepts {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
