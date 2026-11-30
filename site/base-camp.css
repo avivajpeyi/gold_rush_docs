@@ -1,0 +1,223 @@
+.camp-atlas {
+  max-width: 1456px;
+}
+
+.camp-atlas .atlas-nav {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+.camp-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 24px;
+  font-size: 14px;
+}
+
+.camp-section {
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 16px;
+}
+
+.camp-section h2 {
+  margin: 0 0 12px;
+  font-size: clamp(24px, 3.4vw, 34px);
+  letter-spacing: -.03em;
+}
+
+.camp-section > h3 {
+  margin: 28px 0 10px;
+  font-size: 20px;
+  letter-spacing: -.015em;
+}
+
+.camp-section p {
+  max-width: 68ch;
+  margin: 0 0 20px;
+  color: #c2c7c9;
+  line-height: 1.6;
+}
+
+.camp-section p code {
+  display: inline;
+  margin: 0;
+  font-size: .9em;
+}
+
+.camp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.camp-grid + p {
+  margin-top: 14px;
+}
+
+.camp-grid-concepts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.camp-grid figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.camp-image {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #30383f;
+  border-radius: 5px;
+  background: #181b20;
+}
+
+.camp-image:hover,
+.camp-chosen .camp-image {
+  border-color: var(--gold);
+}
+
+.camp-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.camp-grid figcaption {
+  margin-top: 9px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.camp-grid figcaption span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.camp-chosen figcaption strong {
+  color: var(--gold);
+}
+
+.camp-note {
+  padding: 16px 18px;
+  border-left: 2px solid #635238;
+  background: #1a1f23;
+}
+
+.camp-note h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.camp-note p {
+  margin: 0;
+}
+
+.camp-section .camp-link {
+  margin: 18px 0 0;
+  font-size: 14px;
+}
+
+.camp-details {
+  margin-top: 18px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #181c20;
+  color: #c2c7c9;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.camp-details summary {
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.camp-details[open] summary {
+  margin-bottom: 12px;
+}
+
+.camp-details > :last-child {
+  margin-bottom: 0;
+}
+
+.camp-table {
+  max-width: 100%;
+  margin: 0 0 20px;
+  overflow-x: auto;
+}
+
+.camp-table table {
+  display: table;
+  min-width: 760px;
+  table-layout: auto;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.camp-table thead {
+  display: table-header-group;
+}
+
+.camp-table tbody {
+  display: table-row-group;
+}
+
+.camp-table tr {
+  display: table-row;
+}
+
+.camp-table th,
+.camp-table td {
+  display: table-cell;
+  width: auto;
+  padding: 12px 9px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.camp-table th:first-child,
+.camp-table td:first-child {
+  padding-left: 0;
+}
+
+.camp-table tbody th {
+  font-size: inherit;
+}
+
+.camp-table td::before {
+  content: none;
+}
+
+@media (max-width: 980px) {
+  .camp-grid-concepts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 630px) {
+  .camp-grid,
+  .camp-grid-concepts {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .camp-section {
+    padding: 26px 0;
+  }
+
+  .camp-table table {
+    font-size: 12px;
+  }
+
+  .camp-table th,
+  .camp-table td {
+    padding: 9px 5px;
+    overflow-wrap: anywhere;
+  }
+}
