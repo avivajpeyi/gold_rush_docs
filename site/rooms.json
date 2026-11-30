@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 89,
-  "image_count": 267,
+  "room_count": 90,
+  "image_count": 270,
   "capture": {
     "size": [
       960,
@@ -1759,6 +1759,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/dual_route_gallery.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/dual_route_gallery.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -2.4,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          7.3,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.55,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.25,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.35,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -9.0
+          ]
+        },
+        {
+          "eye": [
+            10.0,
+            -0.35,
+            1.0
+          ],
+          "file": "interior-2.webp",
+          "label": "View 1",
+          "target": [
+            0.0,
+            -0.4,
+            -2.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 5,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "eye_ra",
+      "source_hash": "4f433cac437cc0fe3489b905cceef549acd5c75566fcfd24f6a9832f4a906faa",
+      "image_hashes": {
+        "top.webp": "bd8ba60172d1076c5013a3d190c7b90b2a48e533432375e0cdcd87448968a4df",
+        "interior-1.webp": "2060189cd6b78baa591ded51a1576da00fd0a3c1e61549548fe99b4e786131c3",
+        "interior-2.webp": "811e5f6afa566e3e527591991e6969b7b1642c701c474028e0c0fc2f7b487c30"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "Eye of Ra",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/eye_ra.tscn",
+      "map": "res://levels/trenchbroom/maps/eye_ra.map"
     },
     {
       "bounds": {
