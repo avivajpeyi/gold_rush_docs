@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 82,
-  "image_count": 246,
+  "room_count": 83,
+  "image_count": 249,
   "capture": {
     "size": [
       960,
@@ -5713,6 +5713,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/terraced_court.tscn",
       "map": "res://levels/trenchbroom/maps/terraced_court.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -6.2,
+          -12.0
+        ],
+        "size": [
+          16.0,
+          11.1,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            40.45,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            -0.65,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -4.0,
+            -0.35,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -9.0
+          ]
+        },
+        {
+          "eye": [
+            -3.8,
+            -0.4,
+            -3.3
+          ],
+          "file": "interior-2.webp",
+          "label": "Far Landing View",
+          "target": [
+            1.0,
+            -1.1,
+            0.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 7,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "fractured_timeline",
+      "source_hash": "5a38e37baa5ebe8a00beb6a66cff394179fcb09d5e72727e6e00c454f46129ef",
+      "image_hashes": {
+        "top.webp": "683c26e4c3af8e67ca4b0b419f4a6e6a9f428dddc8ebd3fffacad81056c1db46",
+        "interior-1.webp": "068e6cd0eca39a50608666467063e5735d2c2e71f535093e1cd4f651cfb67a49",
+        "interior-2.webp": "841ae99385ef89f2d76ecb808225f4a745087f2b23812455356f70cccd77089a"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "The Fractured Timeline",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/fractured_timeline.tscn",
+      "map": "res://levels/trenchbroom/maps/fractured_timeline.map"
     },
     {
       "bounds": {

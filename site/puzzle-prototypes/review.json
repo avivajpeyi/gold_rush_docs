@@ -85,6 +85,27 @@
           "The same approach at eight fuel"
         ]
       ]
+    },
+    {
+      "id": "fractured_timeline",
+      "title": "The Fractured Timeline",
+      "footprint": "16 × 24 m",
+      "description": "Cross a fragile causeway, awaken its anchor and genuinely rewind to the earlier landing. A second permanent bridge opens the treasury; a safe cloister and reset remain available.",
+      "validation": "117 checks at 60/20 Hz and 122 native checks. All four rotations, actual rewind, zero-sand retreat, reward depletion and persistence. 15-second continuous input demonstration.",
+      "images": [
+        [
+          "fractured_timeline_unsolved_100.png",
+          "Fragile crossing and paired temporal landmarks"
+        ],
+        [
+          "fractured_timeline_collapsed_100.png",
+          "Collapsed causeway and safe recovery route"
+        ],
+        [
+          "fractured_timeline_solved_8.png",
+          "Permanent return bridge at eight fuel"
+        ]
+      ]
     }
   ]
 }
