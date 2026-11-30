@@ -213,6 +213,27 @@
       ]
     },
     {
+      "id": "waters_nile",
+      "title": "The Waters of the Nile",
+      "footprint": "24 × 24 m",
+      "description": "Trace the source through three physical sluice forks. Wrong turns drain visibly; a connected route fills the monumental basin and releases its counterweighted treasury gate.",
+      "validation": "219 authored checks in four rotations, ordinary rewind and zero-sand recovery. Actual channel topology and basin heights, normal fuel and repeated visits. 29-second continuous input demonstration; dynamic incoming pursuit remains pending.",
+      "images": [
+        [
+          "waters_nile_arrival_full.png",
+          "Source, carved channel forks and basin"
+        ],
+        [
+          "waters_nile_basin_partial_8.png",
+          "Water reaching the monumental basin at eight fuel"
+        ],
+        [
+          "waters_nile_hoist_open_8.png",
+          "Counterweighted open gate and joined rigging at eight fuel"
+        ]
+      ]
+    },
+    {
       "id": "awakening_gods",
       "title": "Awakening of the Gods",
       "footprint": "16 × 24 m",
@@ -236,7 +257,7 @@
     {
       "id": "eye_ra",
       "title": "Eye of Ra",
-      "footprint": "16 × 24 m",
+      "footprint": "24 × 24 m",
       "description": "Turn two architectural stone apertures so real light passes through their openings. Align the lower bearing to illuminate a carved receiver and reveal the treasury.",
       "validation": "199 checks across four rotations. Physical mesh apertures, independent blocker control, ordinary rewind and zero-sand recovery. 23-second continuous input demonstration with four real interactions.",
       "images": [

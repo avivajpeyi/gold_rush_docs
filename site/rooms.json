@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 91,
-  "image_count": 273,
+  "room_count": 92,
+  "image_count": 276,
   "capture": {
     "size": [
       960,
@@ -6397,6 +6397,82 @@
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/turning_causeway.tscn",
       "map": "res://levels/trenchbroom/maps/turning_causeway.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -3.55,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          8.45,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            39.125,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            0.675,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.35,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.1,
+            -9.0
+          ]
+        },
+        {
+          "eye": [
+            10.0,
+            -0.35,
+            1.0
+          ],
+          "file": "interior-2.webp",
+          "label": "View 1",
+          "target": [
+            0.0,
+            -0.4,
+            -2.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 7,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "waters_nile",
+      "source_hash": "87de5085ad52636d107e26c6351c271a9004e672385eaed91b3953ae9847dd92",
+      "image_hashes": {
+        "top.webp": "93995a52f67ffb9d5ae5155463a515d33819f3f091f2f8b98b4cddf4ec1aedf8",
+        "interior-1.webp": "f0f5e4eac965e3e261e8b68f2ed20731154e1de13df20eac033c7a8d17af1519",
+        "interior-2.webp": "2b8b53bee6c605308804483b632f92391eef568892fb80c613065775935805c1"
+      },
+      "images_updated_on": "2026-11-30",
+      "name": "The Waters of the Nile",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/waters_nile.tscn",
+      "map": "res://levels/trenchbroom/maps/waters_nile.map"
     },
     {
       "bounds": {
