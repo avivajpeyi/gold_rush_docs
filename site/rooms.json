@@ -5822,28 +5822,28 @@
           "eye": [
             -4.0,
             -0.45,
-            -2.6
+            -3.0
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "Paired guardians, burial dais and upright royal coffin from the threshold",
           "target": [
-            -4.0,
-            -0.45,
-            13.4
+            -3.95,
+            0.55,
+            2.8
           ]
         },
         {
           "eye": [
-            5.333,
+            -2.1,
             -0.45,
-            1.333
+            -1.6
           ],
           "file": "interior-2.webp",
-          "label": "Interior",
+          "label": "Layered royal burial bay and complete painted side mural",
           "target": [
-            0.0,
-            -0.7,
-            0.0
+            -4.0,
+            0.25,
+            2.1
           ]
         }
       ],
@@ -5853,13 +5853,13 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "6f1bba4a61af2fe2bbdbfa332760b18d4cb08b26c5d699ea40cf697d98e9bc08",
+      "source_hash": "a819d1b9abe57382c0f14291bba651c486d543e8f7e666b5b8e7d49228cf3753",
       "image_hashes": {
-        "top.webp": "65178ac27c16c59e6b421af495b32dbe9f37a1393602e4c3425b66cac8fcd63e",
-        "interior-1.webp": "72a06b080a00e0b257490a45bc09c5041fe7813ae8e049a9e50d7f5fa9218df4",
-        "interior-2.webp": "7904770d98ca467d45e1996a09f6f70c51852a1b5bd4ec79783c1098fddc7fb1"
+        "top.webp": "9bdb27d8d8ba56e1bfa7601e498de93ebc8a993c16e4dc6b4d0d8dda977d455e",
+        "interior-1.webp": "9f165dd5f23b50ab90019dbbfcec39b4e6e72f721f96341327c58aceb0df66d3",
+        "interior-2.webp": "321720874b166591f613a28444dd41d6d052a6aa745d4e28b5044fe2ceebc42c"
       },
-      "images_updated_on": "2026-11-29",
+      "images_updated_on": "2026-11-30",
       "name": "Vault Room",
       "kind": "Room",
       "category": "treasure",
