@@ -360,6 +360,42 @@
       "sha256": "42bc6a805b73330f3e107d4141494ae19f7eb478b183dc0ea762fc733397678b",
       "fov": 78.0,
       "seed": 20
+    },
+    {
+      "room": "hundred_pillars",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/hundred_pillars-before-full.webp",
+      "sha256": "e72faf56af49ae7afc46d38c89c583b242ef7b7fa67ad8507bb3a630b9b57f05",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "hundred_pillars",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/hundred_pillars-after-full.webp",
+      "sha256": "6f9cb0156c07898560c7c17febc4ec6fd3b75c5e070a7f75b1b22ed30050b865",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "hundred_pillars",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/hundred_pillars-before-low.webp",
+      "sha256": "a459742b475e9a8c46e4691d0eb201545221669d42397470a2103adac144c084",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "hundred_pillars",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/hundred_pillars-after-low.webp",
+      "sha256": "9f22c7e00782c849aaf41e1a0d7b854a2c0b2217a1b33a8ed988305a94c27631",
+      "fov": 78.0,
+      "seed": 1
     }
   ]
 }

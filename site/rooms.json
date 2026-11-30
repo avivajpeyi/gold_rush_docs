@@ -2507,9 +2507,9 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "7c82f1352ec5fbcc81e514603e7b5a817172ea18fcaa2d8817689bcddd8c7f1e",
+      "source_hash": "2f346625750239d0919d5d290f79f929c1bf5612222a7cba266d786f25cb976e",
       "image_hashes": {
-        "top.webp": "541115815d89badf3c43890ffd50821341ad4e165f6ae06cf7ef72098308e438",
+        "top.webp": "724b63e48f844a6104a77466cf5a3ed212002a0e83c126df61ba18ceacef00cf",
         "interior-1.webp": "fc27483094fe35f9148296347ed3189f9537868379524ee0392e791e24da3d92",
         "interior-2.webp": "2016ef6a4446c08e1a0b3a78cb677ac6ec382a0d2900199e242a8e1cf2cbf3fc"
       },
