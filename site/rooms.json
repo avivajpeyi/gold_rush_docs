@@ -1795,7 +1795,7 @@
             -10.6
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "Danger route toward the guardian",
           "target": [
             -4.0,
             -0.45,
@@ -1804,16 +1804,16 @@
         },
         {
           "eye": [
-            -4.0,
+            2.5,
             -0.45,
-            10.6
+            8.8
           ],
           "file": "interior-2.webp",
-          "label": "From B doorway",
+          "label": "Complete divider course and safe-route return",
           "target": [
-            -4.0,
-            -0.45,
-            -13.4
+            1.0,
+            0.3,
+            6.0
           ]
         }
       ],
@@ -1823,13 +1823,13 @@
       },
       "doors": 2,
       "id": "dual_route_gallery",
-      "source_hash": "73c404af8d3dc4ba138b56c1764132322dc070144534a7d438f8a73e2377095d",
+      "source_hash": "6f4790ef17f5f42a3bf6230cc09e5cdaa8a11b3aa5a84207a5ea38b614a559f1",
       "image_hashes": {
-        "top.webp": "aabf81cbf3c6200e6b86e82a0a9dccf308dc746a57567c83a0aa2b581edc2a4d",
-        "interior-1.webp": "ea5c0c5f56708170beeb5dc67fcaa2848497594502798240f55a596e9214dcd9",
-        "interior-2.webp": "65398c9be112b658192e28c5f68e534e4d0aa5816d1009fa26cfd8643988b3eb"
+        "top.webp": "876aa1d77e337506ea6d31b117e79c1ee750dee83f9c3851d757df7e9fac0cea",
+        "interior-1.webp": "840cf49cb4200c420267018fc131872cbf50458f37ed291b8a922d73b645e1ab",
+        "interior-2.webp": "e0a2ff7a780a72d52d575e67c8691fe90c4fb3d71f4af4163a1294a1038293df"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Dual Route Gallery",
       "kind": "Room",
       "category": "standard",
@@ -3267,11 +3267,11 @@
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "92909d7b6e713b2cf256a6a8863ec604dc3fb70ae2bde8c0a492cc918941273f",
+      "source_hash": "2a6d57f22e244c5cee7749cd7339de894a56d4bd5b79404a58f8d324bd1934e9",
       "image_hashes": {
-        "top.webp": "bc7520b24f2dda5404879180bf11a830d399c161d26278dcb6da5fc4c704af33",
-        "interior-1.webp": "7afcf0bcc0d16fbb3fd136c104dbe34df99b0fdc9e177516c8c64355dd2b87c9",
-        "interior-2.webp": "110ef7e8115348b603ea74bb4ad1d5351c330a8509638321e0feff30ca136680"
+        "top.webp": "b2cbee956ee96aad933cc983a79467b0cd6a9b17ab6153330a3e2c641f3145c5",
+        "interior-1.webp": "e1cbbde889388784b7af92808e977e2cf29e3b2b7257e28af71cd5d161e17122",
+        "interior-2.webp": "93fcbf5216eccf2c7e9ee6bf90be9945a89b0b2347e33457429bb7552a846d3b"
       },
       "images_updated_on": "2026-11-30",
       "name": "L Shaped Passage",
@@ -3723,13 +3723,13 @@
       },
       "doors": 4,
       "id": "pillar_hall",
-      "source_hash": "7bcaf6138e67877fb10b01c2b0bb1b1ec9e400c4c8605af3db662eb46db3d6c5",
+      "source_hash": "7021703034d120c5e501c07d9d2f0e5e2effd5db918c360d35768b9f5db6a5a7",
       "image_hashes": {
         "top.webp": "dd5991f618c7a88f158a502439e87115f2fd0ce52e8c9304f24cff90736352cf",
-        "interior-1.webp": "1da39a3a5ba8cc0206ed22ee16f3206e3c4f1f7fcf159e9ca860d2f5156d7ffa",
-        "interior-2.webp": "54f4258adee0639ec52f6e134d45b3acb2616a76a7b08065454d53586b9d3690"
+        "interior-1.webp": "c5fca57cfd2c18a1300b6f42f4c2bd94e9937242aa1c3ea2f3b3ea288070e5da",
+        "interior-2.webp": "f9fac3868cee03155e8d09721f641fd2671463098d5a95b5529b548e8aac6cb7"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Offering Court",
       "kind": "Room",
       "category": "standard",

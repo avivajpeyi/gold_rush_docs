@@ -252,6 +252,114 @@
       "sha256": "e9c657c8638a99dc42f039ebe80275a0e81e4050e0cdf04b18f113a28ce70fe1",
       "fov": 78.0,
       "seed": 4
+    },
+    {
+      "room": "pillar_hall",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/pillar_hall-before-full.webp",
+      "sha256": "2c40dfcab2d043c43011d98c73c900d6d998fb50b480258bb80b6d790028e7a3",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "pillar_hall",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/pillar_hall-after-full.webp",
+      "sha256": "4116d24f703479e1805798ad0df7df3967c6a24abd2c44aaec1853a87fe27ae6",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "pillar_hall",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/pillar_hall-before-low.webp",
+      "sha256": "1e4367d5066c641a74637d97405f6b3f625cf8f5e9909992bfe0f810fc235793",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "pillar_hall",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/pillar_hall-after-low.webp",
+      "sha256": "696e556baf4b97a1bf98fe64352d210335ff16aa19e0869c0f66648d0bfe9d9a",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/dual_route_gallery-before-full.webp",
+      "sha256": "27a935623d240ee2b8861ae40ea5e723a14fb0b00338421a4d83bac4a23884ca",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/dual_route_gallery-after-full.webp",
+      "sha256": "3d6f106e149ebfb205250c29ed30a84a88ac76ee07080bd642597f3d8962511c",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/dual_route_gallery-before-low.webp",
+      "sha256": "8c85cf4f2bb39a9d92e2322f2c6e2790f78258a185b61e4f58e3da8b68f412a9",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/dual_route_gallery-after-low.webp",
+      "sha256": "5f698cd68c394ab96e304eaa8f44ffbf306db132fbaca45255a6313adeae9369",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "l_shaped_passage",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/l_shaped_passage-before-full.webp",
+      "sha256": "f6e632ac2d98ad3bf3701594666c4e0df36cfa696ed49b9f384ea3481692e630",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "l_shaped_passage",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/l_shaped_passage-after-full.webp",
+      "sha256": "6ef9fb407ae0075eddd8e07347d4ac72dc38228fae3b1332aaacce33f8e76e82",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "l_shaped_passage",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/l_shaped_passage-before-low.webp",
+      "sha256": "0c285f0d56f21dc493bb9b414632ffc0726f858554fe5b860d4e2a927c53b893",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "l_shaped_passage",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/l_shaped_passage-after-low.webp",
+      "sha256": "42bc6a805b73330f3e107d4141494ae19f7eb478b183dc0ea762fc733397678b",
+      "fov": 78.0,
+      "seed": 20
     }
   ]
 }
