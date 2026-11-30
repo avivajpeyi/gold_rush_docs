@@ -794,6 +794,78 @@
       "seed": 3659198405
     },
     {
+      "room": "rising_procession",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/rising_procession-before-full.webp",
+      "sha256": "2ebad0d7a9ddfd71533b7a4025976b56705ca09bd7bc6a00a061fc415ea3d906",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "rising_procession",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/rising_procession-after-full.webp",
+      "sha256": "c0cfac7db36b4a73af3e8cfe25346c86394e3690c4c59aefd0bb61a33e2cee16",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "rising_procession",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/rising_procession-before-low.webp",
+      "sha256": "08fe841fa73f2699c010ac3194112c358b6d6791478178b9e7f113b653658bf6",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "rising_procession",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/rising_procession-after-low.webp",
+      "sha256": "7de878ea0c4cc71b3ad5d826b633fda9187547e7674b36112f3a82ff875677a4",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "burial_hall_complex",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/burial_hall_complex-before-full.webp",
+      "sha256": "a8d8626f133c578718b47a1e162c2aa994f5a52969632a7193aeb222deac4fc0",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "burial_hall_complex",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/burial_hall_complex-after-full.webp",
+      "sha256": "c8f94865dc79aeb6164d41bce2a0aa5ecc4ba648ac49374524a3775f7c1f975d",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "burial_hall_complex",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/burial_hall_complex-before-low.webp",
+      "sha256": "d569b9fa571f854257e2410bb6ba56d9c39bf6adfa9f4aed6994f9c486442326",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "burial_hall_complex",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/burial_hall_complex-after-low.webp",
+      "sha256": "d3e7141c9e796abf843cd4f9d44dddfeeb14c135273f1dd4c9f80ca8a561552d",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -1172,6 +1244,42 @@
       "seed": 3659198405
     },
     {
+      "room": "rising_procession",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/rising_procession-player-full.webp",
+      "sha256": "c0cfac7db36b4a73af3e8cfe25346c86394e3690c4c59aefd0bb61a33e2cee16",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "rising_procession",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/rising_procession-player-low.webp",
+      "sha256": "7de878ea0c4cc71b3ad5d826b633fda9187547e7674b36112f3a82ff875677a4",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "burial_hall_complex",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/burial_hall_complex-player-full.webp",
+      "sha256": "c8f94865dc79aeb6164d41bce2a0aa5ecc4ba648ac49374524a3775f7c1f975d",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "burial_hall_complex",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/burial_hall_complex-player-low.webp",
+      "sha256": "d3e7141c9e796abf843cd4f9d44dddfeeb14c135273f1dd4c9f80ca8a561552d",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
       "room": "fuel_shrine",
       "state": "player",
       "fuel": 100,
@@ -1512,6 +1620,242 @@
       "sha256": "5feaf7b32cb48bd150d08de08a4aaadd35a3c07fdb483dfac716b5353ef5ccde",
       "fov": 78.0,
       "seed": 3794801157
+    },
+    {
+      "room": "judgment_path",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/judgment_path-player-full.webp",
+      "sha256": "37c3d78445a8bfafed619c7e1e42c0225566e4c46addf0ee4eb1c48fd1b5f517",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "judgment_path",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/judgment_path-player-low.webp",
+      "sha256": "a4aaa17764d1f587a6ee9a4bd5eea6606f90b6bad0ad37bc6f7812182b94554d",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "procession_of_stone",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/procession_of_stone-player-full.webp",
+      "sha256": "4100d65d252044514b099af08750b07f14176dffb67ce17d6ba5893675911cf5",
+      "fov": 78.0,
+      "seed": 42,
+      "context": "isolated_room"
+    },
+    {
+      "room": "procession_of_stone",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/procession_of_stone-player-low.webp",
+      "sha256": "5f7b4229c09a11cc1509f197d232315ea5a043050c2e5b325b4881fece48ced5",
+      "fov": 78.0,
+      "seed": 42,
+      "context": "isolated_room"
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/scarab_switchback-player-full.webp",
+      "sha256": "dca7509034a0e170cafbab0c64536fb5f1026f3b581fc0b20658a3d267357395",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/scarab_switchback-player-low.webp",
+      "sha256": "2db51b327b352eaf1ce88d2f38858586009c2c095b00228e3b8375b031d7912a",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "switchback_ascent",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/switchback_ascent-player-full.webp",
+      "sha256": "33de6814e18f1a50da03ab04fa393a125041511e0fed97fbf48758894e4e7277",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "switchback_ascent",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/switchback_ascent-player-low.webp",
+      "sha256": "672d7bed027aca2626d9d7371b89e5711efc5cb5a4c182efc897ea94abca47e1",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "terraced_court",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/terraced_court-player-full.webp",
+      "sha256": "896eae01facb9d1940dd0c2ab6266a3567e93afcfc6a6f8019b24d7adf437e7d",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "terraced_court",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/terraced_court-player-low.webp",
+      "sha256": "572804ad87b3de21d08bf7b322f3106830c713f5df59f2d8311ae6ce46151cf9",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "burial_hall_complex_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/burial_hall_complex_sprawling-player-full.webp",
+      "sha256": "7fa49adaff253da3557a9ba4f54386d88c8edf6ec4e19f3ed4df76597896cfba",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "burial_hall_complex_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/burial_hall_complex_sprawling-player-low.webp",
+      "sha256": "308b0b189b4e2a96c043397cd96e2acb817f603bb74849ec89784ea7c6f1cefc",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "offset_terrace_complex_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/offset_terrace_complex_sprawling-player-full.webp",
+      "sha256": "546f68d812b7c2b021c3d42f55e2dbadc87af7da4435b1298a025a4d72e050c4",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "offset_terrace_complex_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/offset_terrace_complex_sprawling-player-low.webp",
+      "sha256": "be5f6a906435d325271a82f0dc7ccf7dc825eebfc73e76e65ac962b474e2ae6f",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "sundered_processional_court_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/sundered_processional_court_sprawling-player-full.webp",
+      "sha256": "198e91360aa42f2e8b055f2d5b06dcc1ff3128791b2cec794913cfa19d174e16",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "sundered_processional_court_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/sundered_processional_court_sprawling-player-low.webp",
+      "sha256": "4ede6f51900c2773f6df75aca3b516834f7578beb87c4afa95f9214d3bd813c1",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "sunwheel_guardians_sprawling",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/sunwheel_guardians_sprawling-player-full.webp",
+      "sha256": "ec73f7f479990156dcfe783b9c87f70449eba088c66f3c8b56b08bb2500dc2d8",
+      "fov": 78.0,
+      "seed": 44
+    },
+    {
+      "room": "sunwheel_guardians_sprawling",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/sunwheel_guardians_sprawling-player-low.webp",
+      "sha256": "2b68d056afd84e30370a761850e6d552f22844e0cf3ef5acf012acc68ec14d9e",
+      "fov": 78.0,
+      "seed": 44
+    },
+    {
+      "room": "BlackPitCausewayChamber",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/BlackPitCausewayChamber-player-full.webp",
+      "sha256": "494bc34b46f60bb5c0412d51cba78671ce3c12fb42185ece39a0bc1ab65f1458",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "BlackPitCausewayChamber",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/BlackPitCausewayChamber-player-low.webp",
+      "sha256": "cbed902e83ce1807d89b59bb7205494c603cc05600c525f1cbb5ec8297851c9b",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "pendulum_court",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/pendulum_court-player-full.webp",
+      "sha256": "244cf471dd03d11a8c743b6d377a9244893f683bb8ed58f42a459969409c9194",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "pendulum_court",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/pendulum_court-player-low.webp",
+      "sha256": "62356bbb7172816d66d7a524f01da427a612c20a5ef748b0fd78b29468ea3450",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "SplitLevelKillbox",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/SplitLevelKillbox-player-full.webp",
+      "sha256": "235881f4ba805337e44a9fcb56deaa784c2e0ac7394519f6e317cdb891109558",
+      "fov": 78.0,
+      "seed": 3649043772
+    },
+    {
+      "room": "SplitLevelKillbox",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/SplitLevelKillbox-player-low.webp",
+      "sha256": "d2774b50c0b4ff26aba8d678fd08341f361cf62e372d1b71184f4a2e088f6994",
+      "fov": 78.0,
+      "seed": 3649043772
+    },
+    {
+      "room": "SpikeWheelChamber",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/SpikeWheelChamber-player-full.webp",
+      "sha256": "b2a0a4f8b988e84b9350ac098fe4b70ad547e5ccb23779a8061ffcffdc7ab8b3",
+      "fov": 78.0,
+      "seed": 922046530
+    },
+    {
+      "room": "SpikeWheelChamber",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/SpikeWheelChamber-player-low.webp",
+      "sha256": "fd12abdfd99b2923e38e77641aafbfc1ee46837f4b2883abbdd58d2f4b672238",
+      "fov": 78.0,
+      "seed": 922046530
     }
   ]
 }

@@ -44,8 +44,12 @@ async function loadPlayerViews() {
       const lighting = view.fuel === 100 ? "full" : view.fuel === 8 ? "low" : null;
       // Exact canonical filenames exclude detail comparisons and unsafe paths.
       if (!lighting || view.file !== `images/${view.room}-${view.state}-${lighting}.webp`) continue;
+      if (view.context != null && view.context !== "isolated_room") continue;
       const states = pairs.get(view.room) || {after: {}, player: {}};
       const pair = states[view.state];
+      const context = view.context === "isolated_room" ? "isolated_room" : "dungeon";
+      if (pair.context && pair.context !== context) pair.duplicate = true;
+      pair.context = context;
       if (pair[lighting]) pair.duplicate = true;
       const revision = typeof view.sha256 === "string" && /^[a-f0-9]{64}$/.test(view.sha256) ? `?v=${view.sha256.slice(0, 12)}` : "";
       pair[lighting] = `room-art/${view.file}${revision}`;
@@ -79,7 +83,7 @@ async function loadPlayerViews() {
       link.textContent = row.dataset.name;
       heading.appendChild(link);
       const description = document.createElement("p");
-      description.textContent = `${row.dataset.kind} · Player view`;
+      description.textContent = `${row.dataset.kind} · ${images.context === "isolated_room" ? "Isolated room study" : "Player view"}`;
       body.append(heading, description);
       if (after) {
         const comparison = document.createElement("a");

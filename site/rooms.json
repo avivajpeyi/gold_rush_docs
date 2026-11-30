@@ -606,11 +606,11 @@
       },
       "doors": 2,
       "id": "burial_hall_complex",
-      "source_hash": "65192c0427e6c9dc2634720a88a232aaec325831c341fb0ddc0cb4edaf8b2062",
+      "source_hash": "65a5a992510118f3126aa77f8ee17a1eabc9f722766029536ed26b8b2f6a5b26",
       "image_hashes": {
-        "top.webp": "c9fab341a9517d2ed757993152d17dd4957da44bf885d2d0e6378e902c8772cd",
-        "interior-1.webp": "f1ee8079e15d211229103e2b6bb5b184d330eb97f964ab8e551c1f4a841c5304",
-        "interior-2.webp": "4adc079c3f33dffc6095e32aac7b9aee7e98e1eda9b975068c21f6b87ee634c4"
+        "top.webp": "7bb467ea49994b52a284ceb846c6f0fb57719176e8aa40fb8463427c86f40e60",
+        "interior-1.webp": "5f390b1040316c4d0c7cc4cb78a014af503b55079a2b34341c697d20e246b866",
+        "interior-2.webp": "1cb614b8b9ba7416480714ba6d362935c4b47fb7a51c0aebf0a6046b62920546"
       },
       "images_updated_on": "2026-11-30",
       "name": "Burial Hall Complex",
@@ -4485,13 +4485,13 @@
       },
       "doors": 2,
       "id": "rising_procession",
-      "source_hash": "1a38c7a93843842c6400744f77d18db69b7376530fed71cd86c69e9d818209a5",
+      "source_hash": "3cac9c1b9a4cecbd7b88c7bf91cfc19f98d4949afd05a389ef870575c1230bb6",
       "image_hashes": {
-        "top.webp": "58f6ec844389bec246d211d10a5f2c87f07d017e89845d96126c4738a03277b1",
-        "interior-1.webp": "e8169affab8094fd9d8bcbd4f18c98f572d2b7006f788463c8c93aa9351a29ea",
+        "top.webp": "df68445be92eea587f84dbbe5c11230a317fd5684ec9e02dd3b91bc327cfc441",
+        "interior-1.webp": "60098b1351fe6f0dc6b1af7cf09000c06876d3ff5aee1e781291c28fdc0f60b7",
         "interior-2.webp": "67a93b52ef18f76bbbf36632d247b2ebecfc80fe563f060a401be8337592f964"
       },
-      "images_updated_on": "2026-11-29",
+      "images_updated_on": "2026-11-30",
       "name": "Rising Procession",
       "kind": "Room",
       "category": "standard",
