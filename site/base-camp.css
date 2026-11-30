@@ -65,6 +65,10 @@
   min-width: 0;
 }
 
+.camp-portrait .camp-image {
+  max-width: 330px;
+}
+
 .camp-image {
   display: block;
   overflow: hidden;
@@ -143,6 +147,19 @@
 
 .camp-details > :last-child {
   margin-bottom: 0;
+}
+
+.camp-history .camp-section {
+  padding: 22px 0;
+}
+
+.camp-history .camp-section > h3 {
+  margin-top: 0;
+}
+
+.camp-history h4 {
+  margin: 24px 0 8px;
+  font-size: 16px;
 }
 
 .camp-table {

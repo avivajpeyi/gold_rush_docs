@@ -19,163 +19,491 @@
   <header>
     <p class="eyebrow">Gold Rush / Environment art</p>
     <h1>Base camp<span class="accent">.</span></h1>
-    <p class="intro">An expedition settles into the ruins above the tomb. The camp and title share a live Synty diorama in Godot.</p>
+    <p class="intro">A closer view of the expedition above the tomb, with a clearer route through the camp and more room for the crew to inhabit it.</p>
     <nav class="camp-jump" aria-label="On this page">
-      <a href="#final">The outpost</a><a href="#before">Earlier screens</a><a href="#references">Synty references</a>
-      <a href="#concepts">Layout studies</a><a href="#lighting">Lighting</a><a href="#performance">Desktop and web</a>
+      <a href="#final">The expedition camp</a><a href="#before">Before and after</a><a href="#concepts">Camera studies</a>
+      <a href="#lighting">Lighting studies</a><a href="#performance">Desktop and web</a>
+      <a href="#references">Synty references</a><a href="#history">Earlier reviews</a>
     </nav>
   </header>
   <section class="camp-section" id="final">
-    <h2>The outpost</h2>
-    <p>A broken processional path leads to the tomb. Ruins shelter the supply bay and survey terrace, with the hearth in open ground beside the path.</p>
+    <h2>The expedition camp</h2>
+    <p>The intimate study set the distance to the hearth and crew. The three-quarter study informed the angle through the approach, with enough shift to show the tomb’s depth and separate the crew stations.</p>
     <div class="camp-grid">
       <figure>
-        <a class="camp-image" href="images/base-camp/final-camp.webp"><img src="images/base-camp/final-camp.webp" width="1280" height="720" loading="lazy" alt="Five crew members occupy a shaded supply bay, a hearth, the tomb approach, and a survey table at night."></a>
-        <figcaption>Crew Camp with game UI</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/final/center-ui.webp"><img src="images/base-camp/art-pass/final/center-ui.webp" width="1280" height="720" fetchpriority="high" alt="The five crew members occupy the awning, hearth, tomb approach and working table under a twilight sky. The smaller action rail sits along the lower edge."></a>
+        <figcaption>Crew Camp · game UI</figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/final-title.webp"><img src="images/base-camp/final-title.webp" width="1280" height="720" loading="lazy" alt="Gold Rush title and the New Game action sit against dark open space beside the torchlit entrance."></a>
-        <figcaption>Title screen using the same outpost</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/final/title.webp"><img src="images/base-camp/art-pass/final/title.webp" width="1280" height="720" loading="lazy" alt="The title and menu sit beside the courtyard in the same live 3D scene."></a>
+        <figcaption>Gold Rush title</figcaption>
       </figure>
     </div>
-    <p class="camp-link">A single Godot scene holds the courtyard, landscape, lights and crew. The title and camp use different camera marks. Pointer movement shifts the camera slightly, and touch holds it at the authored framing. The UI stays on its own canvas. Greetings follow projected speaker anchors and move sideways or up to clear nearby faces and the expedition readout.</p>
+    <p class="camp-link">A fallen column frames the near edge. An awning shelters supplies against the surviving west wall, and the survey table has room to work around the recovered objects. Worn sand and stone link the stations to the tomb, with dunes, palms and a distant ruin showing the layers beyond the courtyard.</p>
+    <p class="camp-link">The condensed action rail leaves the fire and crew in view. Contextual prompts mark the station under the pointer, and greetings follow their speaker within the screen edges. Touch and reduced-motion settings retain the authored camera position.</p>
     <details class="camp-details">
-      <summary>Selection, preparation, descent and camera limits</summary>
-    <div class="camp-grid">
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-samira.webp"><img src="images/base-camp/final-samira.webp" width="1280" height="720" loading="lazy" alt="Samira is highlighted beside the supply brazier with her greeting."></a>
-        <figcaption>Samira · supply bay</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-nadia.webp"><img src="images/base-camp/final-nadia.webp" width="1280" height="720" loading="lazy" alt="Nadia is selected beside the hearth and sleeping rolls."></a>
-        <figcaption>Nadia · hearth</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-zahir.webp"><img src="images/base-camp/final-zahir.webp" width="1280" height="720" loading="lazy" alt="Zahir is selected on the paved approach."></a>
-        <figcaption>Zahir · tomb approach</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-malik.webp"><img src="images/base-camp/final-malik.webp" width="1280" height="720" loading="lazy" alt="Malik is selected beside the recovered jar and open scroll."></a>
-        <figcaption>Malik · research</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-farid.webp"><img src="images/base-camp/final-farid.webp" width="1280" height="720" loading="lazy" alt="Farid is selected beside the scales and coins."></a>
-        <figcaption>Farid · trading</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-dialogue.webp"><img src="images/base-camp/final-dialogue.webp" width="1280" height="720" loading="lazy" alt="The story speaker bubble is projected above Zahir while the rest of the crew remains visible."></a>
-        <figcaption>Opening dialogue</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-prepare.webp"><img src="images/base-camp/final-prepare.webp" width="1280" height="720" loading="lazy" alt="The equipment ledger uses the Shop view of the courtyard."></a>
-        <figcaption>Preparing a descent</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-descent.webp"><img src="images/base-camp/final-descent.webp" width="1280" height="720" loading="lazy" alt="The camera pushes toward the torchlit gate before loading the dungeon."></a>
-        <figcaption>Entering the tomb</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-drift-left.webp"><img src="images/base-camp/final-drift-left.webp" width="1280" height="720" loading="lazy" alt="The northwest pointer limit shows the offset of the foreground masonry."></a>
-        <figcaption>Pointer at upper left</figcaption>
-      </figure>
-      <figure>
-        <a class="camp-image" href="images/base-camp/final-drift-right.webp"><img src="images/base-camp/final-drift-right.webp" width="1280" height="720" loading="lazy" alt="The southeast pointer limit shows the opposing offset with the UI anchored."></a>
-        <figcaption>Pointer at lower right</figcaption>
-      </figure>
-    </div>
+      <summary>Scene-only and overhead views, pointer limits and crew interactions</summary>
+      <div class="camp-grid">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/center-world.webp"><img src="images/base-camp/art-pass/final/center-world.webp" width="1280" height="720" loading="lazy" alt="The camp without UI, with the hearth in the foreground and the tomb beyond the broken paved approach."></a>
+          <figcaption>Crew Camp · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/top-down.webp"><img src="images/base-camp/art-pass/final/top-down.webp" width="1280" height="720" loading="lazy" alt="An overhead view shows the path turning past the hearth and survey table toward the stairs."></a>
+          <figcaption>Top-down layout</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/upper-left-ui.webp"><img src="images/base-camp/art-pass/final/upper-left-ui.webp" width="1280" height="720" loading="lazy" alt="The authored camp at the upper-left pointer limit. The foreground shifts relative to the stairs while the UI remains fixed."></a>
+          <figcaption>Upper-left pointer limit</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/upper-left-world.webp"><img src="images/base-camp/art-pass/final/upper-left-world.webp" width="1280" height="720" loading="lazy" alt="The upper-left pointer limit with UI hidden shows the foreground alignment and depth of the tomb approach."></a>
+          <figcaption>Upper-left pointer limit · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/lower-right-ui.webp"><img src="images/base-camp/art-pass/final/lower-right-ui.webp" width="1280" height="720" loading="lazy" alt="The opposing pointer limit shows the nearer ruins from a slightly different angle. The UI remains fixed."></a>
+          <figcaption>Lower-right pointer limit</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/lower-right-world.webp"><img src="images/base-camp/art-pass/final/lower-right-world.webp" width="1280" height="720" loading="lazy" alt="The lower-right pointer limit with UI hidden shows the foreground alignment and separation of the crew areas."></a>
+          <figcaption>Lower-right pointer limit · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/dialogue.webp"><img src="images/base-camp/art-pass/final/flow/dialogue.webp" width="1280" height="720" loading="lazy" alt="A story dialogue follows the speaker while the nearby crew stations remain visible."></a>
+          <figcaption>Opening dialogue</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/samira.webp"><img src="images/base-camp/art-pass/final/flow/samira.webp" width="1280" height="720" loading="lazy" alt="Samira is highlighted under the awning alongside stacked supplies and a small brazier."></a>
+          <figcaption>Samira at the supply bay</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/nadia.webp"><img src="images/base-camp/art-pass/final/flow/nadia.webp" width="1280" height="720" loading="lazy" alt="A greeting follows the seated crew member beside the fire."></a>
+          <figcaption>Nadia at the hearth</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/zahir.webp"><img src="images/base-camp/art-pass/final/flow/zahir.webp" width="1280" height="720" loading="lazy" alt="Zahir is highlighted between the camp and the torchlit stairs."></a>
+          <figcaption>Zahir at the tomb approach</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/malik.webp"><img src="images/base-camp/art-pass/final/flow/malik.webp" width="1280" height="720" loading="lazy" alt="The scholar is highlighted beside the survey table and recovered objects."></a>
+          <figcaption>Malik at the survey table</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/farid.webp"><img src="images/base-camp/art-pass/final/flow/farid.webp" width="1280" height="720" loading="lazy" alt="Farid is highlighted beside the scales, scrolls and recovered objects."></a>
+          <figcaption>Farid at the survey table</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/prepare.webp"><img src="images/base-camp/art-pass/final/flow/prepare.webp" width="1280" height="720" loading="lazy" alt="The equipment panel opens over the shared diorama at the survey area."></a>
+          <figcaption>Preparing a descent</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/final/flow/descent.webp"><img src="images/base-camp/art-pass/final/flow/descent.webp" width="1280" height="720" loading="lazy" alt="The expedition goes from the torchlit gate into the descent transition."></a>
+          <figcaption>Entering the tomb</figcaption>
+        </figure>
+      </div>
     </details>
   </section>
   <section class="camp-section" id="before">
-    <h2>Earlier screens</h2>
-    <p>The illustrated camp established the torchlit entrance and the five crew stations. The first Synty version brought those elements into a shared Godot scene.</p>
+    <h2>Before and after</h2>
+    <p>The live Godot baseline records the prior camera, lighting and layout. The pale sandstone of the tomb, the warm hearth and the five crew stations set the starting composition.</p>
     <div class="camp-grid">
       <figure>
-        <a class="camp-image" href="images/base-camp/illustrated-camp.webp"><img src="images/base-camp/illustrated-camp.webp" width="1280" height="720" loading="lazy" alt="Five illustrated expedition crew members gather around the fire in front of the tomb."></a>
-        <figcaption>Original illustrated camp</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/baseline/center-ui.webp"><img src="images/base-camp/art-pass/baseline/center-ui.webp" width="1280" height="720" loading="lazy" alt="The previous crew camp with the expedition readout and two action buttons over the scene."></a>
+        <figcaption>Baseline · game UI</figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/illustrated-title.webp"><img src="images/base-camp/illustrated-title.webp" width="1280" height="720" loading="lazy" alt="The original Gold Rush menu above the illustrated expedition camp."></a>
-        <figcaption>Original illustrated title</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/final/center-ui.webp"><img src="images/base-camp/art-pass/final/center-ui.webp" width="1280" height="720" loading="lazy" alt="The five crew members occupy the awning, hearth, tomb approach and working table under a twilight sky. The smaller action rail sits along the lower edge."></a>
+        <figcaption>Current camp · game UI</figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/previous-camp.webp"><img src="images/base-camp/previous-camp.webp" width="1280" height="720" loading="lazy" alt="The first Synty camp with two tents near a broad, open tomb entrance."></a>
-        <figcaption>Previous Synty camp</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/baseline/center-world.webp"><img src="images/base-camp/art-pass/baseline/center-world.webp" width="1280" height="720" loading="lazy" alt="The previous crew camp without UI, showing the full approach, hearth and survey area."></a>
+        <figcaption>Baseline · scene only</figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/previous-title.webp"><img src="images/base-camp/previous-title.webp" width="1280" height="720" loading="lazy" alt="The earlier title uses the same open-desert Synty camp."></a>
-        <figcaption>Previous Synty title</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/final/center-world.webp"><img src="images/base-camp/art-pass/final/center-world.webp" width="1280" height="720" loading="lazy" alt="The camp without UI, with the hearth in the foreground and the tomb beyond the broken paved approach."></a>
+        <figcaption>Current camp · scene only</figcaption>
       </figure>
     </div>
-  </section>
-  <section class="camp-section" id="references">
-    <h2>Synty references</h2>
-    <div class="camp-grid">
-      <article class="camp-note"><h3>Demo</h3><p>The processional route stays clear between carved walls. Market props sit in clusters beside awnings, with open lanes between them. Palms, dunes and pyramids mark successive layers of depth.</p></article>
-      <article class="camp-note"><h3>Overview</h3><p>The asset catalogue showed three canopy silhouettes, several scales of ruins and trim, and a range of rugs, baskets, pots and crew accessories. It helped set the scale of each work station.</p></article>
-    </div>
-    <p class="camp-link"><a href="https://syntystore.com/products/polygon-ancient-egypt">Official POLYGON Ancient Egypt gallery</a></p>
+    <details class="camp-details">
+      <summary>Baseline title, inspection angles and parallax limits</summary>
+      <div class="camp-grid">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/title.webp"><img src="images/base-camp/art-pass/baseline/title.webp" width="1280" height="720" loading="lazy" alt="The Gold Rush title in open sky next to the earlier outpost."></a>
+          <figcaption>Baseline title screen</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/elevated.webp"><img src="images/base-camp/art-pass/baseline/elevated.webp" width="1280" height="720" loading="lazy" alt="An elevated perspective over the crew stations and tomb approach."></a>
+          <figcaption>Elevated view</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/west.webp"><img src="images/base-camp/art-pass/baseline/west.webp" width="1280" height="720" loading="lazy" alt="A side view past the supply station toward the temple."></a>
+          <figcaption>View from the west</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/east.webp"><img src="images/base-camp/art-pass/baseline/east.webp" width="1280" height="720" loading="lazy" alt="A side view past the survey table and surrounding stonework."></a>
+          <figcaption>View from the east</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/top-down.webp"><img src="images/base-camp/art-pass/baseline/top-down.webp" width="1280" height="720" loading="lazy" alt="Overhead view of the courtyard, tomb, hearth and the two working areas."></a>
+          <figcaption>Top-down layout</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/upper-left-ui.webp"><img src="images/base-camp/art-pass/baseline/upper-left-ui.webp" width="1280" height="720" loading="lazy" alt="At the upper-left limit, the nearest stonework moves farther than the tomb and horizon."></a>
+          <figcaption>Upper-left pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/upper-left-world.webp"><img src="images/base-camp/art-pass/baseline/upper-left-world.webp" width="1280" height="720" loading="lazy" alt="At the upper-left limit, the nearest stonework moves farther than the tomb and horizon."></a>
+          <figcaption>Upper-left pointer limit · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/lower-right-ui.webp"><img src="images/base-camp/art-pass/baseline/lower-right-ui.webp" width="1280" height="720" loading="lazy" alt="At the lower-right limit, the survey table remains within the frame."></a>
+          <figcaption>Lower-right pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/baseline/lower-right-world.webp"><img src="images/base-camp/art-pass/baseline/lower-right-world.webp" width="1280" height="720" loading="lazy" alt="At the lower-right limit, the survey table remains within the frame."></a>
+          <figcaption>Lower-right pointer limit · scene only</figcaption>
+        </figure>
+      </div>
+    </details>
   </section>
   <section class="camp-section" id="concepts">
-    <h2>Three layout studies</h2>
-    <p>Each study was captured in Godot with the five crew members and the game controls.</p>
+    <h2>Three camera studies</h2>
+    <p>All three use the same camp layout and lighting. The centre frames below include game UI.</p>
     <div class="camp-grid camp-grid-concepts">
       <figure>
-        <a class="camp-image" href="images/base-camp/concept-a.webp"><img src="images/base-camp/concept-a.webp" width="1280" height="720" loading="lazy" alt="A close scene with the crew gathered near the hearth between two awnings."></a>
-        <figcaption><strong>A · Intimate expedition camp</strong><span>Close framing brings the hearth and crew forward. Canvas shelters group the supplies and table.</span></figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/center-ui.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/center-ui.webp" width="1280" height="720" loading="lazy" alt="The tomb faces the viewer with the hearth and survey table on opposite sides of the approach."></a>
+        <figcaption><strong>A · Refined frontal</strong><span>The clear axial route makes the entrance immediately recognisable. Both work areas sit at similar distances from the camera.</span></figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/concept-b.webp"><img src="images/base-camp/concept-b.webp" width="1280" height="720" loading="lazy" alt="A tall paired pylon, banners and sphinxes overlook the camp."></a>
-        <figcaption><strong>B · Monumental entrance</strong><span>The wide approach and large façade give the tomb the most weight.</span></figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/center-ui.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/center-ui.webp" width="1280" height="720" loading="lazy" alt="An angled view shows the side of the approach wall and the depth between the crew stations."></a>
+        <figcaption><strong>B · Three-quarter</strong><span>The offset shows the thickness of the tomb walls and gives the approach and crew stations more depth.</span></figcaption>
       </figure>
       <figure class="camp-chosen">
-        <a class="camp-image" href="images/base-camp/concept-c.webp"><img src="images/base-camp/concept-c.webp" width="1280" height="720" loading="lazy" alt="A broken stone path runs between crew stations toward the tomb, framed by partial walls."></a>
-        <figcaption><strong>C · Sheltered archaeological outpost</strong><span>Chosen direction. The crew uses existing structures, with a clear route between the stations.</span></figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/center-ui.webp"><img src="images/base-camp/art-pass/cameras/intimate/center-ui.webp" width="1280" height="720" loading="lazy" alt="The hearth is large in the foreground while the tomb and survey area sit farther behind."></a>
+        <figcaption><strong>C · Intimate</strong><span>The closer framing gives the fire and seated crew member more weight. The foreground column crowds the supply bay.</span></figcaption>
       </figure>
     </div>
+    <details class="camp-details">
+      <summary>A · Refined frontal · compare the UI, scene and pointer limits</summary>
+      <div class="camp-grid">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/center-ui.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/center-ui.webp" width="1280" height="720" loading="lazy" alt="The tomb faces the viewer with the hearth and survey table on opposite sides of the approach."></a>
+          <figcaption>Centre · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/center-world.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/center-world.webp" width="1280" height="720" loading="lazy" alt="The tomb faces the viewer with the hearth and survey table on opposite sides of the approach. The interface is hidden."></a>
+          <figcaption>Centre · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/upper-left-ui.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/upper-left-ui.webp" width="1280" height="720" loading="lazy" alt="Frontal study shifted toward the upper-left pointer limit, with the left column close to the supply crew. The game controls are visible."></a>
+          <figcaption>Upper-left pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/upper-left-world.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/upper-left-world.webp" width="1280" height="720" loading="lazy" alt="Frontal study shifted toward the upper-left pointer limit, with the left column close to the supply crew. The interface is hidden."></a>
+          <figcaption>Upper-left pointer limit · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/lower-right-ui.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/lower-right-ui.webp" width="1280" height="720" loading="lazy" alt="Frontal study shifted toward the lower-right pointer limit, with the path remaining near the middle. The game controls are visible."></a>
+          <figcaption>Lower-right pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/refined-frontal/lower-right-world.webp"><img src="images/base-camp/art-pass/cameras/refined-frontal/lower-right-world.webp" width="1280" height="720" loading="lazy" alt="Frontal study shifted toward the lower-right pointer limit, with the path remaining near the middle. The interface is hidden."></a>
+          <figcaption>Lower-right pointer limit · scene only</figcaption>
+        </figure>
+      </div>
+    </details>
+    <details class="camp-details">
+      <summary>B · Three-quarter · compare the UI, scene and pointer limits</summary>
+      <div class="camp-grid">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/center-ui.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/center-ui.webp" width="1280" height="720" loading="lazy" alt="An angled view shows the side of the approach wall and the depth between the crew stations."></a>
+          <figcaption>Centre · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/center-world.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/center-world.webp" width="1280" height="720" loading="lazy" alt="An angled view shows the side of the approach wall and the depth between the crew stations. The interface is hidden."></a>
+          <figcaption>Centre · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/upper-left-ui.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/upper-left-ui.webp" width="1280" height="720" loading="lazy" alt="Three-quarter study at the upper-left pointer limit, showing the low wall and survey table. The game controls are visible."></a>
+          <figcaption>Upper-left pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/upper-left-world.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/upper-left-world.webp" width="1280" height="720" loading="lazy" alt="Three-quarter study at the upper-left pointer limit, showing the low wall and survey table. The interface is hidden."></a>
+          <figcaption>Upper-left pointer limit · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/lower-right-ui.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/lower-right-ui.webp" width="1280" height="720" loading="lazy" alt="Three-quarter study at the lower-right pointer limit, with near stonework moving across the right edge. The game controls are visible."></a>
+          <figcaption>Lower-right pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/three-quarter/lower-right-world.webp"><img src="images/base-camp/art-pass/cameras/three-quarter/lower-right-world.webp" width="1280" height="720" loading="lazy" alt="Three-quarter study at the lower-right pointer limit, with near stonework moving across the right edge. The interface is hidden."></a>
+          <figcaption>Lower-right pointer limit · scene only</figcaption>
+        </figure>
+      </div>
+    </details>
+    <details class="camp-details">
+      <summary>C · Intimate · compare the UI, scene and pointer limits</summary>
+      <div class="camp-grid">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/center-ui.webp"><img src="images/base-camp/art-pass/cameras/intimate/center-ui.webp" width="1280" height="720" loading="lazy" alt="The hearth is large in the foreground while the tomb and survey area sit farther behind."></a>
+          <figcaption>Centre · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/center-world.webp"><img src="images/base-camp/art-pass/cameras/intimate/center-world.webp" width="1280" height="720" loading="lazy" alt="The hearth is large in the foreground while the tomb and survey area sit farther behind. The interface is hidden."></a>
+          <figcaption>Centre · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/upper-left-ui.webp"><img src="images/base-camp/art-pass/cameras/intimate/upper-left-ui.webp" width="1280" height="720" loading="lazy" alt="Intimate study at the upper-left pointer limit. The closest carved column moves across the supply area. The game controls are visible."></a>
+          <figcaption>Upper-left pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/upper-left-world.webp"><img src="images/base-camp/art-pass/cameras/intimate/upper-left-world.webp" width="1280" height="720" loading="lazy" alt="Intimate study at the upper-left pointer limit. The closest carved column moves across the supply area. The interface is hidden."></a>
+          <figcaption>Upper-left pointer limit · scene only</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/lower-right-ui.webp"><img src="images/base-camp/art-pass/cameras/intimate/lower-right-ui.webp" width="1280" height="720" loading="lazy" alt="Intimate study at the lower-right pointer limit. The campfire remains prominent in the foreground. The game controls are visible."></a>
+          <figcaption>Lower-right pointer limit · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/cameras/intimate/lower-right-world.webp"><img src="images/base-camp/art-pass/cameras/intimate/lower-right-world.webp" width="1280" height="720" loading="lazy" alt="Intimate study at the lower-right pointer limit. The campfire remains prominent in the foreground. The interface is hidden."></a>
+          <figcaption>Lower-right pointer limit · scene only</figcaption>
+        </figure>
+      </div>
+    </details>
   </section>
   <section class="camp-section" id="lighting">
-    <h2>Lighting and atmosphere</h2>
-    <p>The afternoon study showed the sandstone’s planes and long shadows. Evening made the lanterns and hearth part of the composition and preserved the mood of the original camp.</p>
-    <div class="camp-grid">
+    <h2>Lighting studies</h2>
+    <p>The studies use the same selected camera and layout. The final palette carries twilight’s residual warmth into the horizon, with cool shade behind the crew and local light at the hearth.</p>
+    <div class="camp-grid camp-grid-concepts">
       <figure>
-        <a class="camp-image" href="images/base-camp/final-early-light.webp"><img src="images/base-camp/final-early-light.webp" width="1280" height="720" loading="lazy" alt="The same courtyard under warm long-angle sunlight, with the fire and lanterns out."></a>
-        <figcaption>Golden afternoon study</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/lighting/evening/world.webp"><img src="images/base-camp/art-pass/lighting/evening/world.webp" width="1280" height="720" loading="lazy" alt="The courtyard under blue evening light, with a crescent moon and orange firelight."></a>
+        <figcaption><strong>A · Refined evening</strong><span>Cool blue light softens the architecture and leaves the braziers and hearth as the warm accents.</span></figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/final-night-light.webp"><img src="images/base-camp/final-night-light.webp" width="1280" height="720" loading="lazy" alt="The courtyard without UI, with cool sky fill and separate warm pools at the hearth and gate."></a>
-        <figcaption>Selected evening lighting</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/lighting/golden-hour/world.webp"><img src="images/base-camp/art-pass/lighting/golden-hour/world.webp" width="1280" height="720" loading="lazy" alt="A gold sky and peach light over the sandstone outpost without firelight."></a>
+        <figcaption><strong>B · Golden hour</strong><span>Low sun makes the sandstone planes and long shadows easy to read. The lamps and fire are out.</span></figcaption>
+      </figure>
+      <figure class="camp-chosen">
+        <a class="camp-image" href="images/base-camp/art-pass/lighting/twilight/world.webp"><img src="images/base-camp/art-pass/lighting/twilight/world.webp" width="1280" height="720" loading="lazy" alt="Pink light remains on the horizon while a deep blue sky and warm hearth frame the crew."></a>
+        <figcaption><strong>C · Sunset into twilight</strong><span>Selected. A warm horizon and practical lights frame the sand and red cloth, while blue shade keeps depth between the structures.</span></figcaption>
       </figure>
     </div>
+    <details class="camp-details">
+      <summary>Compare the same lighting with the game UI</summary>
+      <div class="camp-grid camp-grid-concepts">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/lighting/evening/ui.webp"><img src="images/base-camp/art-pass/lighting/evening/ui.webp" width="1280" height="720" loading="lazy" alt="The courtyard under blue evening light, with a crescent moon and orange firelight. The expedition interface remains visible."></a>
+          <figcaption>A · Refined evening · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/lighting/golden-hour/ui.webp"><img src="images/base-camp/art-pass/lighting/golden-hour/ui.webp" width="1280" height="720" loading="lazy" alt="A gold sky and peach light over the sandstone outpost without firelight. The expedition interface remains visible."></a>
+          <figcaption>B · Golden hour · game UI</figcaption>
+        </figure>
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/lighting/twilight/ui.webp"><img src="images/base-camp/art-pass/lighting/twilight/ui.webp" width="1280" height="720" loading="lazy" alt="Pink light remains on the horizon while a deep blue sky and warm hearth frame the crew. The expedition interface remains visible."></a>
+          <figcaption>C · Sunset into twilight · game UI</figcaption>
+        </figure>
+      </div>
+    </details>
   </section>
   <section class="camp-section" id="performance">
     <h2>Desktop and web</h2>
-    <p>Local measurements at 1280 × 720 on one Apple M5 Max. Desktop used the Metal Forward+ renderer at a 60 FPS cap. Chrome used WebGL2 through ANGLE Metal. Browser frame samples used three seconds of <code>requestAnimationFrame</code>, and the load column measures engine readiness over localhost in a fresh context.</p>
-    <div class="camp-table" tabindex="0" aria-label="Scrollable desktop and web measurements">
+    <p>Local samples at 1280 × 720 on an Apple M5 Max. Godot ran in Forward+ over Metal at a 60 FPS cap. Chrome ran WebGL2 through ANGLE Metal and sampled browser frame callbacks for three seconds. Browser readiness was measured over localhost in a fresh context.</p>
+    <div class="camp-table" tabindex="0" aria-label="Scrollable before and after performance measurements">
       <table>
-        <thead><tr><th scope="col">Camp</th><th scope="col">Web FPS</th><th scope="col">Web p95</th><th scope="col">Web ready</th><th scope="col">Web data and runtime</th><th scope="col">Desktop FPS / p95</th><th scope="col">Desktop draws</th><th scope="col">Desktop textures / buffers</th></tr></thead>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Before this pass</th><th scope="col">Current camp</th></tr></thead>
         <tbody>
-        <tr><th scope="row">Illustrated reference</th><td>60.0</td><td>16.7 ms</td><td>0.76 s</td><td>160.5 MiB</td><td>60.0 / 22.3 ms</td><td>136</td><td>217.2 / 15.6 MiB</td></tr>
-        <tr><th scope="row">Previous Synty camp</th><td>60.0</td><td>16.8 ms</td><td>0.76 s</td><td>167.5 MiB</td><td>60.0 / 22.3 ms</td><td>216</td><td>288.6 / 21.9 MiB</td></tr>
-        <tr><th scope="row">Sheltered outpost</th><td>60.0</td><td>16.8 ms</td><td>0.58 s</td><td>129.5 MiB</td><td>60.0 / 22.1 ms</td><td>260</td><td>229.5 / 25.5 MiB</td></tr>
+          <tr><th scope="row">Desktop FPS / p95 frame interval</th><td>60.1 / 21.7 ms</td><td>60.1 / 21.3 ms</td></tr>
+          <tr><th scope="row">Desktop draws / primitives</th><td>260 / 153,285</td><td>262 / 150,909</td></tr>
+          <tr><th scope="row">Desktop textures / buffers</th><td>229.5 / 25.5 MiB</td><td>229.6 / 25.7 MiB</td></tr>
+          <tr><th scope="row">Chrome FPS / p95 frame interval</th><td>60.0 / 16.7 ms</td><td>60.0 / 16.8 ms</td></tr>
+          <tr><th scope="row">Chrome engine ready over localhost</th><td>0.77 s</td><td>0.62 s</td></tr>
+          <tr><th scope="row">Web WASM + game data</th><td>129.9 MiB</td><td>130.1 MiB</td></tr>
         </tbody>
       </table>
     </div>
-    <p>During pointer movement, the outpost measured 60.0 FPS in Chrome and 59.8 FPS on desktop. The desktop dialogue sample measured 60.1 FPS. The emulated 844 × 390 touch session measured 60.0 FPS. These measurements describe this machine. Mobile Chrome emulation exercised touch and resizing, while physical-device performance remains to be measured.</p>
+    <p>The current desktop camp sampled 59.9 FPS during pointer movement and 60.0 FPS during dialogue, with p95 frame intervals of 23.0 and 23.4 ms. Chrome’s emulated 844 × 390 touch viewport sampled 60.0 FPS with a p95 frame interval of 16.8 ms. These runs describe short samples on one machine.</p>
+    <p>The packaged macOS build opened. The web build passed crew selection, preparation, return to a saved camp and the first descent flow. Native and headless validation covered 634 focused checks.</p>
     <div class="camp-grid">
       <figure>
-        <a class="camp-image" href="images/base-camp/final-web.webp"><img src="images/base-camp/final-web.webp" width="1280" height="720" loading="lazy" alt="The selected outpost running from the local WebGL2 export."></a>
-        <figcaption>Chrome WebGL2 at 1280 × 720</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/web/desktop.webp"><img src="images/base-camp/art-pass/web/desktop.webp" width="1280" height="720" loading="lazy" alt="Gold Rush camp in Chrome with the compact expedition readout and action rail."></a>
+        <figcaption>Chrome WebGL2 · 1280 × 720</figcaption>
       </figure>
       <figure>
-        <a class="camp-image" href="images/base-camp/final-touch.webp"><img src="images/base-camp/final-touch.webp" width="844" height="390" loading="lazy" alt="A crew greeting above Samira in landscape phone emulation."></a>
-        <figcaption>Touch selection at 844 × 390</figcaption>
+        <a class="camp-image" href="images/base-camp/art-pass/web/touch.webp"><img src="images/base-camp/art-pass/web/touch.webp" width="844" height="390" loading="lazy" alt="A greeting marks the selected crew member in landscape touch emulation."></a>
+        <figcaption>Landscape touch selection · 844 × 390</figcaption>
       </figure>
     </div>
-    <h3>Rendering choice</h3>
-    <p>A native study compared the scene without UI against one static image of the same frame. The image took one draw call and a median of 0.085 ms of viewport GPU time. The live scene took 248 draw calls and 2.740 ms in that study. Both held the 60 FPS cap. The image was a cost floor for a layered alternative. A usable plate system would need depth-separated foreground layers, live crew and shadows, fire effects and camera-specific renders.</p>
-    <p>The live scene keeps edits and interaction anchors together and provides depth parallax and the shared camera transition. It reuses the existing Synty library. Nadia uses the seated rig pose. The fire, sand and sky use small shaders, and the UI trim uses vector geometry.</p>
+    <details class="camp-details">
+      <summary>Touch preparation and portrait resize</summary>
+      <div class="camp-grid">
+        <figure>
+          <a class="camp-image" href="images/base-camp/art-pass/web/touch-prepare.webp"><img src="images/base-camp/art-pass/web/touch-prepare.webp" width="844" height="390" loading="lazy" alt="The equipment ledger open over the camp in landscape touch emulation."></a>
+          <figcaption>Landscape touch preparation · 844 × 390</figcaption>
+        </figure>
+        <figure class="camp-portrait">
+          <a class="camp-image" href="images/base-camp/art-pass/web/portrait.webp"><img src="images/base-camp/art-pass/web/portrait.webp" width="390" height="844" loading="lazy" alt="A portrait browser viewport shows the landscape camp beneath a prompt to rotate the device."></a>
+          <figcaption>Portrait resize · 390 × 844</figcaption>
+        </figure>
+      </div>
+    </details>
     <h3>Known limits</h3>
-    <p>Chrome showed intermittent WebGL buffer warnings on greetings and an occlusion warning on entering the dungeon. The captured greetings, highlighted crew and descent remained visible. The studio splash is a separate supplied logo. Its original creation method is undocumented. Facial expressions, lip sync and progression-dependent camp dressing remain future work.</p>
+    <p>The browser flow still records WebGL buffer warnings during crew selection and an occlusion warning during descent. The tested dialogue and transitions remained visible. Physical-device performance, facial expressions and lip synchronisation remain for future work.</p>
+  </section>
+  <section class="camp-section" id="references">
+    <h2>Synty references</h2>
+    <p>In the example village, canopies turn away from one another and sit just outside the paved approach. Pots and sacks gather below the tables, with shelves behind the work. Sand partly covers the bases of outlying ruins. Those relationships inform the expedition’s working areas and its route into the tomb. <a href="https://syntystore.com/products/polygon-ancient-egypt">Official POLYGON Ancient Egypt gallery</a></p>
+  </section>
+  <section class="camp-section" id="history">
+    <h2>Earlier reviews</h2>
+    <p>The illustrated camp established the five crew stations. The first Synty camp and the sheltered outpost brought those stations into a shared 3D world.</p>
+    <details class="camp-details camp-history">
+      <summary>Earlier artwork, layout and lighting studies, and performance results</summary>
+      <section class="camp-section" id="history-final">
+        <h3>The outpost</h3>
+        <p>A broken processional path leads to the tomb. Ruins shelter the supply bay and survey terrace, with the hearth in open ground beside the path.</p>
+        <div class="camp-grid">
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-camp.webp"><img src="images/base-camp/final-camp.webp" width="1280" height="720" loading="lazy" alt="Five crew members occupy a shaded supply bay, a hearth, the tomb approach, and a survey table at night."></a>
+            <figcaption>Crew Camp with game UI</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-title.webp"><img src="images/base-camp/final-title.webp" width="1280" height="720" loading="lazy" alt="Gold Rush title and the New Game action sit against dark open space beside the torchlit entrance."></a>
+            <figcaption>Title screen using the same outpost</figcaption>
+          </figure>
+        </div>
+        <p class="camp-link">A single Godot scene holds the courtyard, landscape, lights and crew. The title and camp use different camera marks. Pointer movement shifts the camera slightly, and touch holds it at the authored framing. The UI stays on its own canvas. Greetings follow projected speaker anchors and move sideways or up to clear nearby faces and the expedition readout.</p>
+        <details class="camp-details">
+          <summary>Earlier crew interactions and camera limits</summary>
+        <div class="camp-grid">
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-samira.webp"><img src="images/base-camp/final-samira.webp" width="1280" height="720" loading="lazy" alt="Samira is highlighted beside the supply brazier with her greeting."></a>
+            <figcaption>Samira · supply bay</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-nadia.webp"><img src="images/base-camp/final-nadia.webp" width="1280" height="720" loading="lazy" alt="Nadia is selected beside the hearth and sleeping rolls."></a>
+            <figcaption>Nadia · hearth</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-zahir.webp"><img src="images/base-camp/final-zahir.webp" width="1280" height="720" loading="lazy" alt="Zahir is selected on the paved approach."></a>
+            <figcaption>Zahir · tomb approach</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-malik.webp"><img src="images/base-camp/final-malik.webp" width="1280" height="720" loading="lazy" alt="Malik is selected beside the recovered jar and open scroll."></a>
+            <figcaption>Malik · research</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-farid.webp"><img src="images/base-camp/final-farid.webp" width="1280" height="720" loading="lazy" alt="Farid is selected beside the scales and coins."></a>
+            <figcaption>Farid · trading</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-dialogue.webp"><img src="images/base-camp/final-dialogue.webp" width="1280" height="720" loading="lazy" alt="The story speaker bubble is projected above Zahir while the rest of the crew remains visible."></a>
+            <figcaption>Opening dialogue</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-prepare.webp"><img src="images/base-camp/final-prepare.webp" width="1280" height="720" loading="lazy" alt="The equipment ledger uses the Shop view of the courtyard."></a>
+            <figcaption>Preparing a descent</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-descent.webp"><img src="images/base-camp/final-descent.webp" width="1280" height="720" loading="lazy" alt="The camera pushes toward the torchlit gate before loading the dungeon."></a>
+            <figcaption>Entering the tomb</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-drift-left.webp"><img src="images/base-camp/final-drift-left.webp" width="1280" height="720" loading="lazy" alt="The northwest pointer limit shows the offset of the foreground masonry."></a>
+            <figcaption>Pointer at upper left</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-drift-right.webp"><img src="images/base-camp/final-drift-right.webp" width="1280" height="720" loading="lazy" alt="The southeast pointer limit shows the opposing offset with the UI anchored."></a>
+            <figcaption>Pointer at lower right</figcaption>
+          </figure>
+        </div>
+        </details>
+      </section>
+      <section class="camp-section" id="history-before">
+        <h3>Earlier screens</h3>
+        <p>The illustrated camp established the torchlit entrance and the five crew stations. The first Synty version brought those elements into a shared Godot scene.</p>
+        <div class="camp-grid">
+          <figure>
+            <a class="camp-image" href="images/base-camp/illustrated-camp.webp"><img src="images/base-camp/illustrated-camp.webp" width="1280" height="720" loading="lazy" alt="Five illustrated expedition crew members gather around the fire in front of the tomb."></a>
+            <figcaption>Original illustrated camp</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/illustrated-title.webp"><img src="images/base-camp/illustrated-title.webp" width="1280" height="720" loading="lazy" alt="The original Gold Rush menu above the illustrated expedition camp."></a>
+            <figcaption>Original illustrated title</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/previous-camp.webp"><img src="images/base-camp/previous-camp.webp" width="1280" height="720" loading="lazy" alt="The first Synty camp with two tents near a broad, open tomb entrance."></a>
+            <figcaption>Previous Synty camp</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/previous-title.webp"><img src="images/base-camp/previous-title.webp" width="1280" height="720" loading="lazy" alt="The earlier title uses the same open-desert Synty camp."></a>
+            <figcaption>Previous Synty title</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="camp-section" id="history-concepts">
+        <h3>Three layout studies</h3>
+        <p>Each study was captured in Godot with the five crew members and the game controls.</p>
+        <div class="camp-grid camp-grid-concepts">
+          <figure>
+            <a class="camp-image" href="images/base-camp/concept-a.webp"><img src="images/base-camp/concept-a.webp" width="1280" height="720" loading="lazy" alt="A close scene with the crew gathered near the hearth between two awnings."></a>
+            <figcaption><strong>A · Intimate expedition camp</strong><span>Close framing brings the hearth and crew forward. Canvas shelters group the supplies and table.</span></figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/concept-b.webp"><img src="images/base-camp/concept-b.webp" width="1280" height="720" loading="lazy" alt="A tall paired pylon, banners and sphinxes overlook the camp."></a>
+            <figcaption><strong>B · Monumental entrance</strong><span>The wide approach and large façade give the tomb the most weight.</span></figcaption>
+          </figure>
+          <figure class="camp-chosen">
+            <a class="camp-image" href="images/base-camp/concept-c.webp"><img src="images/base-camp/concept-c.webp" width="1280" height="720" loading="lazy" alt="A broken stone path runs between crew stations toward the tomb, framed by partial walls."></a>
+            <figcaption><strong>C · Sheltered archaeological outpost</strong><span>Chosen direction. The crew uses existing structures, with a clear route between the stations.</span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="camp-section" id="history-lighting">
+        <h3>Lighting and atmosphere</h3>
+        <p>The afternoon study showed the sandstone’s planes and long shadows. Evening made the lanterns and hearth part of the composition and preserved the mood of the original camp.</p>
+        <div class="camp-grid">
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-early-light.webp"><img src="images/base-camp/final-early-light.webp" width="1280" height="720" loading="lazy" alt="The same courtyard under warm long-angle sunlight, with the fire and lanterns out."></a>
+            <figcaption>Golden afternoon study</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-night-light.webp"><img src="images/base-camp/final-night-light.webp" width="1280" height="720" loading="lazy" alt="The courtyard without UI, with cool sky fill and separate warm pools at the hearth and gate."></a>
+            <figcaption>Selected evening lighting</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="camp-section" id="history-performance">
+        <h3>Desktop and web</h3>
+        <p>Local measurements at 1280 × 720 on one Apple M5 Max. Desktop used the Metal Forward+ renderer at a 60 FPS cap. Chrome used WebGL2 through ANGLE Metal. Browser frame samples used three seconds of <code>requestAnimationFrame</code>, and the load column measures engine readiness over localhost in a fresh context.</p>
+        <div class="camp-table" tabindex="0" aria-label="Scrollable desktop and web measurements">
+          <table>
+            <thead><tr><th scope="col">Camp</th><th scope="col">Web FPS</th><th scope="col">Web p95</th><th scope="col">Web ready</th><th scope="col">Web data and runtime</th><th scope="col">Desktop FPS / p95</th><th scope="col">Desktop draws</th><th scope="col">Desktop textures / buffers</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Illustrated reference</th><td>60.0</td><td>16.7 ms</td><td>0.76 s</td><td>160.5 MiB</td><td>60.0 / 22.3 ms</td><td>136</td><td>217.2 / 15.6 MiB</td></tr>
+            <tr><th scope="row">Previous Synty camp</th><td>60.0</td><td>16.8 ms</td><td>0.76 s</td><td>167.5 MiB</td><td>60.0 / 22.3 ms</td><td>216</td><td>288.6 / 21.9 MiB</td></tr>
+            <tr><th scope="row">Sheltered outpost</th><td>60.0</td><td>16.8 ms</td><td>0.58 s</td><td>129.5 MiB</td><td>60.0 / 22.1 ms</td><td>260</td><td>229.5 / 25.5 MiB</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>During pointer movement, the outpost measured 60.0 FPS in Chrome and 59.8 FPS on desktop. The desktop dialogue sample measured 60.1 FPS. The emulated 844 × 390 touch session measured 60.0 FPS. These measurements describe this machine. Mobile Chrome emulation exercised touch and resizing, while physical-device performance remains to be measured.</p>
+        <div class="camp-grid">
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-web.webp"><img src="images/base-camp/final-web.webp" width="1280" height="720" loading="lazy" alt="The selected outpost running from the local WebGL2 export."></a>
+            <figcaption>Chrome WebGL2 at 1280 × 720</figcaption>
+          </figure>
+          <figure>
+            <a class="camp-image" href="images/base-camp/final-touch.webp"><img src="images/base-camp/final-touch.webp" width="844" height="390" loading="lazy" alt="A crew greeting above Samira in landscape phone emulation."></a>
+            <figcaption>Touch selection at 844 × 390</figcaption>
+          </figure>
+        </div>
+        <h4>Rendering choice</h4>
+        <p>A native study compared the scene without UI against one static image of the same frame. The image took one draw call and a median of 0.085 ms of viewport GPU time. The live scene took 248 draw calls and 2.740 ms in that study. Both held the 60 FPS cap. The image was a cost floor for a layered alternative. A usable plate system would need depth-separated foreground layers, live crew and shadows, fire effects and camera-specific renders.</p>
+        <p>The live scene keeps edits and interaction anchors together and provides depth parallax and the shared camera transition. It reuses the existing Synty library. Nadia uses the seated rig pose. The fire, sand and sky use small shaders, and the UI trim uses vector geometry.</p>
+        <h4>Known limits</h4>
+        <p>Chrome showed intermittent WebGL buffer warnings on greetings and an occlusion warning on entering the dungeon. The captured greetings, highlighted crew and descent remained visible. The studio splash is a separate supplied logo. Its original creation method is undocumented. Facial expressions, lip sync and progression-dependent camp dressing remain future work.</p>
+      </section>
+    </details>
   </section>
   <footer><p>Gold Rush captures rendered in Godot with Synty POLYGON Ancient Egypt assets.</p></footer>
 </main>
