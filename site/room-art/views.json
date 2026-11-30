@@ -758,6 +758,42 @@
       "seed": 2
     },
     {
+      "room": "diagonal_tribune",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/diagonal_tribune-before-full.webp",
+      "sha256": "6c09663b6a0c1f699939db9c8bd7e700d5ce4f0c22f519beb164908e721042a9",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "diagonal_tribune",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/diagonal_tribune-after-full.webp",
+      "sha256": "f4dc8ccbffd29af8361e1e519247c02def369bdd1a71ecf7242b660ed28d25a7",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "diagonal_tribune",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/diagonal_tribune-before-low.webp",
+      "sha256": "ff51017bd8f44257d2b96259d1c3a19f990ed5af2abf78d42008537653661779",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "diagonal_tribune",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/diagonal_tribune-after-low.webp",
+      "sha256": "b13cebf7de5f2be9a4ac646137fd379165f4486cf0f05b109cf9c8bef123ce63",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -1118,6 +1154,24 @@
       "seed": 2
     },
     {
+      "room": "diagonal_tribune",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/diagonal_tribune-player-full.webp",
+      "sha256": "4f32646ba7c9e26e36631e89444f750eeefe3037e8d317533109bcf79a4a3671",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "diagonal_tribune",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/diagonal_tribune-player-low.webp",
+      "sha256": "991e7d70f2fc8dbe122d8ae4a64371df919c6f02ff17340ca4393cdfe6c19861",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
       "room": "fuel_shrine",
       "state": "player",
       "fuel": 100,
@@ -1368,6 +1422,96 @@
       "sha256": "1502320589a8c0fe052c8132dfc80a71a2c54c9c86427c369b24c7b0ee078ad8",
       "fov": 78.0,
       "seed": 42
+    },
+    {
+      "room": "dogleg_climb",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/dogleg_climb-player-full.webp",
+      "sha256": "a08e76026329b98dd033419ce6faaf49fbcfb21d00f1d0ea61acf1dc4e9a53a8",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "dogleg_climb",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/dogleg_climb-player-low.webp",
+      "sha256": "873ec04dbbd1a9908f3d7293602abf129fdef5723a2c1a48fc68195834e327d4",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "inner_route_landing",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/inner_route_landing-player-full.webp",
+      "sha256": "093f0f8418d4a26ed1c5cd072f13beb41fcea29fff1a251cf37e235e287c1303",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "inner_route_landing",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/inner_route_landing-player-low.webp",
+      "sha256": "1d1e039335a4d850174d5693888808ffada98c5be426405df81cfd8c6e8ed5d4",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "junction_room",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/junction_room-player-full.webp",
+      "sha256": "3ba24091972b7a8c718929f9df92d567b7b6da34c376d80745c9f0263ad7abd2",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "junction_room",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/junction_room-player-low.webp",
+      "sha256": "239f7d85079c0fd33fff1cf5032dee76063a784011cfa6b1ac243e255efeae86",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "treasure_room",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/treasure_room-player-full.webp",
+      "sha256": "caa0ed08c4c46ce19c24ff76990738eeed8384fae5066d7c6fc42f9a768fad52",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "treasure_room",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/treasure_room-player-low.webp",
+      "sha256": "7ffddaf13fdee99e5bac324af230d18256d64240d538b79981224c99486a9925",
+      "fov": 78.0,
+      "seed": 3659198405
+    },
+    {
+      "room": "twin_court_crypt",
+      "state": "player",
+      "fuel": 100,
+      "file": "images/twin_court_crypt-player-full.webp",
+      "sha256": "e2e0b9c7f4868f973c96efc12067bdd4e502be55de2eb98b76b8dfff2bafded4",
+      "fov": 78.0,
+      "seed": 3794801157
+    },
+    {
+      "room": "twin_court_crypt",
+      "state": "player",
+      "fuel": 8,
+      "file": "images/twin_court_crypt-player-low.webp",
+      "sha256": "5feaf7b32cb48bd150d08de08a4aaadd35a3c07fdb483dfac716b5353ef5ccde",
+      "fov": 78.0,
+      "seed": 3794801157
     }
   ]
 }

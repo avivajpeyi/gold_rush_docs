@@ -1671,11 +1671,11 @@
       },
       "doors": 2,
       "id": "diagonal_tribune",
-      "source_hash": "794e2fa80759af9ff3920431ad6af5a439bed1b9441f7af6d1dea8fb6e2c0723",
+      "source_hash": "f6886d7eaff84976598658a5fe69be108f74691324d5247c5d810e3fc3faea0a",
       "image_hashes": {
-        "top.webp": "94f7a6f4ab18c3387b5dbdbdcf8619815603ef752dfd0fd449392b827e89cb98",
-        "interior-1.webp": "164c8d63206ae5ed28e0c2b61a329f53d2d58f0920ab03af593b9b3d15782caf",
-        "interior-2.webp": "32ace090faf33b717eaa93dc7faa2ebf86f05c8952c0ee2b6089e0958232b228"
+        "top.webp": "a2e34f65b29ec8705e2d55c55ae4e1d63ab8a9c48b5780a4651343b953763e9b",
+        "interior-1.webp": "3f1d8415f3299d377e2091260ba9569959f2bf18766d107e67c41f371fb7627c",
+        "interior-2.webp": "dcec095e7781dec1f1b05fdf1db0ad9aa350d5bce07a51f7d7c336530e49fb63"
       },
       "images_updated_on": "2026-11-30",
       "name": "Diagonal Tribune",
