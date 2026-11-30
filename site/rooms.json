@@ -150,11 +150,11 @@
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "300a63f90e5199081552f4d679c37d816e3525093973b1d269186e23a0504a43",
+      "source_hash": "c645708b97b84ce7321ac9e91788bc122980a8a4315bcba5dc5da69159eef9ef",
       "image_hashes": {
-        "top.webp": "4ea156af25417e804e61ffd66cbf7482bf8c2348ce3b912a2885743312f5fc4b",
-        "interior-1.webp": "f405e859b4e46bd9e843cf59363e7437a863ca781748033dd9410d7ec82c12a6",
-        "interior-2.webp": "39f7aabce93d6588069dc76368771dfae6ee86166fb69c61256663405412eed4"
+        "top.webp": "43a18c064addb902c17c65eacfc054a5014fbea89002d5bfb768b3634a85fac9",
+        "interior-1.webp": "28eeb3062e313cc22550aa0c292057862a52c6ed8e3e505bfb0e1ab22ccd67e8",
+        "interior-2.webp": "6d5be4bec9263007f94d1c2abfe9fc11913e7bf01ca3da61adbc8f86b5215e0a"
       },
       "images_updated_on": "2026-11-30",
       "name": "Anubis Trial",
@@ -2583,11 +2583,11 @@
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "c687fd139e8633f15009f96ad7f793182f455f37a51f82a0f0dc20ee02f7c38a",
+      "source_hash": "cd8b377435f8b2559f34c00d1b97bf5ec129194b0a29801125a9cca634499aa2",
       "image_hashes": {
-        "top.webp": "32b282f533b9a0a5f6752c8be2e8f648c95d22b8a11db4291d0de727213666d7",
-        "interior-1.webp": "ec7a89ff01ce90955d1f3653eb2abe1016287c897fff456422c1c76c14843c3c",
-        "interior-2.webp": "577aa0ab1c574a056b9a83e1ca61ef0b0b9861418c729e9afdf9ebc83d425b5b"
+        "top.webp": "e01d313f195df955715fc6df2657bfb0df823b83d03fde37fc289a9e3a9f8ee7",
+        "interior-1.webp": "e128faa9739e14a4616067233140a31b976e7635b6a3a0b83a8bcbd77545ddf1",
+        "interior-2.webp": "398a6ccc6297981a2e6b559a015f54c5158d6d4166f48a98ed4182fc69b6204a"
       },
       "images_updated_on": "2026-11-30",
       "name": "Hypostyle Hall",
@@ -4408,7 +4408,7 @@
       },
       "doors": 4,
       "id": "rhythm_corridor",
-      "source_hash": "c4fd03fcd151f41cd20488b05de2f424ed0450208d2c2355428aacfc531bae6f",
+      "source_hash": "0c7c60d4465ab2bb99898b85d9b5ef0bd14d2df0c4dbc92df1ceb3fe9740cbc9",
       "image_hashes": {
         "top.webp": "dc4bbbacb37dfaddeb9161413ee0eb959b52624bfc6f05cd8ed357b88de0c4b3",
         "interior-1.webp": "f271177e62589f827949d60540b233f2d6286f01ee4648a7b1a919b2d30c5b12",
