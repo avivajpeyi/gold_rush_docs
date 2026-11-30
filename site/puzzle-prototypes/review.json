@@ -106,6 +106,27 @@
           "Permanent return bridge at eight fuel"
         ]
       ]
+    },
+    {
+      "id": "oracle_chamber",
+      "title": "The Oracle’s Chamber",
+      "footprint": "16 × 16 m",
+      "description": "Consult a monumental oracle and read four large symbols before its stone shutter closes. Use the knowledge after ordinary rewind or a slower free reset; the world keeps no special memory.",
+      "validation": "448 authored checks across four rotations. Interaction-position clue visibility, wrong answers, reset, partial movement rewind, normal fuel and reward revisit. 29-second input demonstration.",
+      "images": [
+        [
+          "oracle_chamber_arrival_full.png",
+          "Oracle statue, shutter and surrounding controls"
+        ],
+        [
+          "oracle_chamber_vision_8.png",
+          "All four revealed symbols at eight fuel"
+        ],
+        [
+          "oracle_chamber_solved_full.png",
+          "Open treasury after the learned sequence"
+        ]
+      ]
     }
   ]
 }
