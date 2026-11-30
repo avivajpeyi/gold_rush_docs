@@ -190,6 +190,27 @@
           "Treasury approach and stable return span"
         ]
       ]
+    },
+    {
+      "id": "sands_of_time",
+      "title": "The Sands of Time",
+      "footprint": "16 × 24 m",
+      "description": "Turn a ceremonial hourglass to extend a stone crossing. Sand drains while the bridge withdraws; reach the permanent release or use the safe lower reset ramp and try again.",
+      "validation": "147 authored checks across four rotations and 15 native checks. Expiration, occupied-platform brake, real rewind, safe reset, normal fuel and zero-sand return. 15-second input demonstration.",
+      "images": [
+        [
+          "sands_of_time_unsolved_100.png",
+          "Hourglass and changing bridge from the entry"
+        ],
+        [
+          "sands_of_time_hourglass_draining_8.png",
+          "Visible draining sand at eight fuel"
+        ],
+        [
+          "sands_of_time_solved_100.png",
+          "Permanent bridge and open treasury"
+        ]
+      ]
     }
   ]
 }
