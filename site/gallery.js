@@ -4,6 +4,101 @@ const search = document.querySelector("#search");
 const kind = document.querySelector("#kind");
 const category = document.querySelector("#category");
 const sort = document.querySelector("#sort");
+const playerSection = document.querySelector("#player-views");
+const playerGrid = document.querySelector("#player-grid");
+const playerLighting = document.querySelector("#player-lighting");
+const playerCards = new Map();
+function syncPlayerCards() {
+  if (!playerSection || !playerGrid) return;
+  let visible = 0;
+  for (const row of document.querySelectorAll("tbody tr")) {
+    const card = playerCards.get(row.id);
+    if (!card) continue;
+    card.element.hidden = row.hidden;
+    playerGrid.appendChild(card.element);
+    if (!row.hidden) visible++;
+  }
+  playerSection.hidden = visible === 0;
+}
+function updatePlayerLighting() {
+  const lighting = playerLighting.value === "low" ? "low" : "full";
+  const label = lighting === "low" ? "Low torch" : "Full torch";
+  for (const card of playerCards.values()) {
+    card.image.src = card.images[lighting];
+    card.photo.href = card.images[lighting];
+    card.image.alt = `${card.name} — player view, ${label.toLowerCase()}`;
+    card.label.textContent = label;
+  }
+}
+async function loadPlayerViews() {
+  if (!playerSection || !playerGrid || !playerLighting) return;
+  try {
+    const response = await fetch("room-art/views.json", {cache: "no-cache"});
+    if (!response.ok) return;
+    const metadata = await response.json();
+    if (!Array.isArray(metadata.views)) return;
+    const roomRows = new Map(rows.filter(row => /^[A-Za-z0-9_]+$/.test(row.id)).map(row => [row.id, row]));
+    const pairs = new Map();
+    for (const view of metadata.views) {
+      if (!view || (view.state !== "after" && view.state !== "player") || !roomRows.has(view.room)) continue;
+      const lighting = view.fuel === 100 ? "full" : view.fuel === 8 ? "low" : null;
+      // Exact canonical filenames exclude detail comparisons and unsafe paths.
+      if (!lighting || view.file !== `images/${view.room}-${view.state}-${lighting}.webp`) continue;
+      const states = pairs.get(view.room) || {after: {}, player: {}};
+      const pair = states[view.state];
+      if (pair[lighting]) pair.duplicate = true;
+      const revision = typeof view.sha256 === "string" && /^[a-f0-9]{64}$/.test(view.sha256) ? `?v=${view.sha256.slice(0, 12)}` : "";
+      pair[lighting] = `room-art/${view.file}${revision}`;
+      pairs.set(view.room, states);
+    }
+    const completePair = pair => pair.full && pair.low && !pair.duplicate;
+    for (const [id, states] of pairs) {
+      const after = completePair(states.after) ? states.after : null;
+      const images = completePair(states.player) ? states.player : after;
+      if (!images) continue;
+      const row = roomRows.get(id);
+      const element = document.createElement("article");
+      element.className = "player-card";
+      const photo = document.createElement("a");
+      photo.className = "player-photo";
+      photo.setAttribute("aria-label", `Open full-size player view of ${row.dataset.name}`);
+      const image = document.createElement("img");
+      image.width = 1280;
+      image.height = 720;
+      image.loading = "lazy";
+      image.decoding = "async";
+      const label = document.createElement("span");
+      label.className = "player-photo-label";
+      label.setAttribute("aria-hidden", "true");
+      photo.append(image, label);
+      const body = document.createElement("div");
+      body.className = "player-card-body";
+      const heading = document.createElement("h3");
+      const link = document.createElement("a");
+      link.href = `#${id}`;
+      link.textContent = row.dataset.name;
+      heading.appendChild(link);
+      const description = document.createElement("p");
+      description.textContent = `${row.dataset.kind} · Player view`;
+      body.append(heading, description);
+      if (after) {
+        const comparison = document.createElement("a");
+        comparison.className = "player-compare";
+        comparison.href = `room-art/#${id}`;
+        comparison.textContent = "Compare art ↗";
+        body.appendChild(comparison);
+      }
+      element.append(photo, body);
+      playerCards.set(id, {element, photo, image, label, images, name: row.dataset.name});
+    }
+    updatePlayerLighting();
+    filterRooms();
+  } catch {
+    // Optional photos must not prevent browsing the full inspection atlas.
+    playerSection.hidden = true;
+  }
+}
+if (playerLighting) playerLighting.addEventListener("change", updatePlayerLighting);
 function filterRooms() {
   const terms = search.value.toLowerCase().replaceAll("_", " ").trim().split(/\s+/);
   let count = 0;
@@ -14,6 +109,7 @@ function filterRooms() {
   }
   document.querySelector("#count").textContent = `${count} of ${rows.length} spaces`;
   document.querySelector("#empty").hidden = count !== 0;
+  syncPlayerCards();
 }
 search.addEventListener("input", filterRooms);
 kind.addEventListener("change", filterRooms);
@@ -27,6 +123,7 @@ sort.addEventListener("change", () => {
     return difference || a.dataset.name.localeCompare(b.dataset.name);
   });
   for (const row of ordered) document.querySelector("tbody").appendChild(row);
+  syncPlayerCards();
 });
 const dialog = document.querySelector("#viewer");
 const full = document.querySelector("#full-image");
@@ -152,3 +249,4 @@ for (const link of document.querySelectorAll(".feedback")) {
 }
 dialog.addEventListener("close", () => { panel.hidden = true; });
 updateBadges();
+loadPlayerViews();

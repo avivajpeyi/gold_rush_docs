@@ -1214,11 +1214,11 @@
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "27993951b963fd5079f8b2403c2a4c851046992aa4f79cedad8163fcbf46d7e3",
+      "source_hash": "403e5847f00ed3ec234290627ceb09d0fd1a824042e6143d39357e0ea9c95fff",
       "image_hashes": {
-        "top.webp": "5c1d222f430379326d0eea89c45f167936cbd07dd82f050ee5e86681cf9b4aec",
-        "interior-1.webp": "45f7d5c1a781c93d46f2c5ff00464a6024e9f02291261892ce5eab6c5c3b651c",
-        "interior-2.webp": "0f89cd42902be3c4c7fc31db7a8a8313330be32afe9f4e444c8c637dedad6366"
+        "top.webp": "ca1fc1f622ca50956b6f926c78e68aae648b517b10197b7b3cae94625b431720",
+        "interior-1.webp": "c9be0897bb5da181b67795a27a5b27b0dad0772cdc50bc472eb0a82063a27eb8",
+        "interior-2.webp": "2123212c28867cb31c76cb69924483ed117b2d236376281a1f0cec0f3940b08a"
       },
       "images_updated_on": "2026-11-30",
       "name": "Collapse Passage",
@@ -2431,11 +2431,11 @@
       },
       "doors": 4,
       "id": "pillar_hall_baffles",
-      "source_hash": "5a3ac50512168d341cff4fc6e013ac14b8c51c22dbe42058a11a746014dd3e68",
+      "source_hash": "519596446e6992fa792ec7be98445fff7a97e40d33ef8ab7072a1008a4ca52ed",
       "image_hashes": {
-        "top.webp": "7e18f1f9f6658ceace4d94f6f1f072d70f823d84adefca3d2cbfb57e6352fba9",
-        "interior-1.webp": "63b4f08db4cf66179cc68768df5acbcc3a1ce9fea211aea167ffc9cee3a943f2",
-        "interior-2.webp": "5eb23e3e8aa1d79411b095342dd2ba978a748697c047be62a5076169d0e9dfc8"
+        "top.webp": "53f85961cca72ebf7b92be6dddc8148e205d2cff8d5e0147b744ab709ed4d7d4",
+        "interior-1.webp": "9b4f4500e9ddc5800f9b2b5402da8d42bd7e02b92e58a90f87fda984a6b85663",
+        "interior-2.webp": "bdbdc8bd7c4543cfe86c75b423cf9620d1bdbc64119633d6bd2f49f5f4bd9b8b"
       },
       "images_updated_on": "2026-11-30",
       "name": "Hall of Two Jaws",
@@ -3647,13 +3647,13 @@
       },
       "doors": 4,
       "id": "obelisk_terrace",
-      "source_hash": "d0d4f9710914887c9ff7a4fa7be19d647f669400545226932c76abba2c1674ed",
+      "source_hash": "486bb70040d0d4aca24f4ba3d0f2884cf202992a865b9ca3e0350e161ac4eef6",
       "image_hashes": {
-        "top.webp": "7b92d575fa2b3350b1967d2481f8963713738ebbde495b2724322eef587c0238",
-        "interior-1.webp": "9ce3c0d0380cdd501955cdc33c797518a479a0432f2a3d7df7ab6562a7b0c365",
-        "interior-2.webp": "efca2d090a1002d480d0ffa2bd360ccc6f7a92959f3ffb9256b0cd3ae81e50af"
+        "top.webp": "1d5300837051dddb7ca386f11ebeef0feb3a1a91a8d71f0a238b57ad2295a5e9",
+        "interior-1.webp": "5b4d7c7bf4c46104d9f2fb690d52c0e7c3a930461080b605dd51440b21a6dbf9",
+        "interior-2.webp": "a9786d5eec429c59f41cb51a927ae5d430566455854df6d7dae6190fafe96e74"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Obelisk Terrace",
       "kind": "Room",
       "category": "standard",
@@ -4713,11 +4713,11 @@
       },
       "doors": 4,
       "id": "pillar_hall_ring",
-      "source_hash": "daaedaf1a33fe6a48b0c63ae78a7557a76c8d29e68b6b721e0a6ece4f711e891",
+      "source_hash": "cf209d188117c60a9088630956985580d62f1a2aacddd32b32c319a82dd8ba5c",
       "image_hashes": {
-        "top.webp": "439b470e2538d24f2e0cecb1d8184667bb7a2428c9262a58c852d3721c6da9ed",
-        "interior-1.webp": "9712c2c00c8c0eba6b36d665b00fba95bb7bcac767870cbe13868f22c2612c4d",
-        "interior-2.webp": "46974c740cbe36cde2ad3b700545d985750ee2e58300bb769aac4d101ef466c4"
+        "top.webp": "d139fc9f316b42f085890f1b6a8e16a53f7cbd5c56c10c830f787810b426f952",
+        "interior-1.webp": "07ec7e4cf23cca8bcc23b1eccfb7d9d82c9afaaf5f3f41b2af4d0ab9ac7f9223",
+        "interior-2.webp": "524f34c2b660af8072be68d7a363b7aaef176bc04de8650179bfbe178646cb7b"
       },
       "images_updated_on": "2026-11-30",
       "name": "Scarab Chasm",
@@ -5169,11 +5169,11 @@
       },
       "doors": 1,
       "id": "sun_shadow",
-      "source_hash": "3f9174cb15efa01709c384e3366cc547c67ede43befd2c81bc688208eb6999aa",
+      "source_hash": "32e34a5450535e4cd2d690f597c76eae11c7b7c9d034897eef093255c3b51d4f",
       "image_hashes": {
         "top.webp": "0648b1bacf038d38a48fbc99f9bbc2c050243f1619bae17818a739ff0b186de9",
-        "interior-1.webp": "0f675bab1086f5e285c028ff878cf450487125778260972b0164e8699fd26319",
-        "interior-2.webp": "b448c8fbe62429cbd3fce0f69ed472b0e644d5ac2f57acabb6c818dc67439e7c"
+        "interior-1.webp": "2f3216d821b2337be0e72c8d299bd82681d8b176bed59d8929e9e915dde82e44",
+        "interior-2.webp": "cbd72501c45c54529d8673261e31c84819fbb551681f7c4360805265b4fecba7"
       },
       "images_updated_on": "2026-11-30",
       "name": "Sun Shadow",
