@@ -2779,15 +2779,15 @@
         {
           "eye": [
             0.0,
-            -0.45,
-            -10.6
+            0.38,
+            2.5
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "Native shelf fascia returning into the wall above the cache inscription",
           "target": [
-            0.0,
-            -0.45,
-            13.4
+            -3.1,
+            1.35,
+            0.0
           ]
         },
         {
@@ -2797,7 +2797,7 @@
             10.6
           ],
           "file": "interior-2.webp",
-          "label": "From B doorway",
+          "label": "Raised central bays and clear return route",
           "target": [
             0.0,
             -0.45,
@@ -2811,13 +2811,13 @@
       },
       "doors": 2,
       "id": "long_gallery",
-      "source_hash": "f08f6f086c03550a5f0d84efe4c565f00a0eca80b22079308b24868268dfc305",
+      "source_hash": "7cc95cb575a217cc541cb8619f8158adc0fe16b0f3f316880ea2718bca632345",
       "image_hashes": {
-        "top.webp": "3fa326c2a739d293d7f5b71182ce9032a6aab9440e81ef06e227356059910097",
-        "interior-1.webp": "c37923c28ec6a1168b3264c533cce7b5f5f491b2e7e54edb901bf48dcf1cb525",
-        "interior-2.webp": "e574f9d3665bad1b2c03f5f2ec20da0aab3c2bd9c27643aaf7b337683c0d29c7"
+        "top.webp": "3dd28bf7f951dd0ac775f6925fbd0f1bd8cdda5475bda7b3597012d7330379dd",
+        "interior-1.webp": "1214f14b4ce2d4768d96ecb89f2bd5b59ee4548ba6abb832195cea9e85e9f00a",
+        "interior-2.webp": "fff89b01b22b3e56bf7385bddc8b2bbe2503e9703c420f51f3350402ad0c9772"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Long Gallery",
       "kind": "Room",
       "category": "standard",
@@ -4998,16 +4998,16 @@
         },
         {
           "eye": [
-            -4.0,
+            -1.0,
             -0.45,
-            18.6
+            14.2
           ],
           "file": "interior-2.webp",
-          "label": "From rear entrance",
+          "label": "Native solar shrine frame and clear rear connection from the upper gallery",
           "target": [
-            -4.0,
-            -1.0,
-            7.0
+            0.0,
+            1.0,
+            19.6
           ]
         }
       ],
@@ -5017,13 +5017,13 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "d32f73bf4da1979e2a8bf4b8aebdb7da8f0a1eaf0ce636041fd99172e678421d",
+      "source_hash": "a707652dbdb20fb71edf3a3c16463cad36d0a15a288ca44060aa7751f7db4f38",
       "image_hashes": {
-        "top.webp": "8584bee7bad445b0ede96c60cd2197b0aa7d5e16acead3c1edcbe6f9ae525e40",
-        "interior-1.webp": "63b494de2c5aa152dc6c6912d2c4ef0f0b34c05b8cf168797e3e5412a441baf6",
-        "interior-2.webp": "3c63c7fd4eb6d1248942a45fca367c8356a1b7d3902b598417f5d36448b17672"
+        "top.webp": "ce4d0d8169881bc4e84c68c4fda09d891df13b85f83759e3a83e56db50613512",
+        "interior-1.webp": "d201f62fd32dfdb427e4066b39405b7347ba36d1e0997e794bae2fce13977468",
+        "interior-2.webp": "dfc6bb0454cd22fdd7ddaf4016d28acc33cc692fa06203392d843c1fff862028"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-11-30",
       "name": "Sunken Sun",
       "kind": "Room",
       "category": "relic",
