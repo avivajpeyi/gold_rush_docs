@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare Gold Rush room art under actual full and low torch lighting.">
+  <meta name="color-scheme" content="dark">
+  <title>Gold Rush · Room art</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    main{max-width:1440px}.atlas-nav{flex-wrap:wrap}header{margin-bottom:28px}
+    .review-controls{display:flex;align-items:center;gap:18px;margin:28px 0 44px}
+    .review-controls label{font-size:14px}.review-room{margin:48px 0 64px;scroll-margin-top:24px}
+    .review-room h2{font-size:28px;letter-spacing:-.025em;margin-bottom:10px}
+    .review-room>p{max-width:780px;color:#c2c7c9;line-height:1.6}
+    .comparison{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    figure{margin:0}figcaption{font-size:13px;color:var(--muted);margin-bottom:10px}
+    .comparison .shot img{aspect-ratio:16/9;filter:none}
+    @media(max-width:700px){.comparison{grid-template-columns:1fr}.review-controls{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<main>
+  <nav class="atlas-nav" aria-label="Atlas"><a href="../index.html">Rooms</a><a href="../layouts.html">Dungeon layouts</a><a href="../puzzle-prototypes/">Puzzle prototypes</a><a href="index.html" aria-current="page">Room art</a></nav>
+  <header>
+    <div class="eyebrow">Gold Rush / Art direction</div>
+    <h1>Room art<span class="accent">.</span></h1>
+    <p class="intro">Architectural changes seen through the player's camera, with the dungeon's own torch lighting.</p>
+    <p class="note">Matched fixed viewpoints in the generated dungeon. These stills show appearance; route and active-hazard checks are separate. Select an image for full size.</p>
+  </header>
+  <div class="review-controls">
+    <label for="torch-level">Torch light</label>
+    <select id="torch-level"><option value="full">Full torch</option><option value="low">Low torch</option></select>
+    <p id="torch-status" class="note" role="status" aria-live="polite">Showing full torch comparisons.</p>
+  </div>
+  <section class="review-room" id="processional_hall"><h2><a href="../index.html#processional_hall">Processional Hall</a></h2><p>A continuous painted frieze and compact returns frame the existing inscription bay.</p><div class="comparison" data-fuel="full"><figure><figcaption>Before</figcaption><a class="shot" href="images/processional_hall-before-full.webp"><img src="images/processional_hall-before-full.webp" width="1280" height="720" alt="Processional Hall · before · full torch" loading="lazy"></a></figure><figure><figcaption>After</figcaption><a class="shot" href="images/processional_hall-after-full.webp"><img src="images/processional_hall-after-full.webp" width="1280" height="720" alt="Processional Hall · after · full torch" loading="lazy"></a></figure></div><div class="comparison" data-fuel="low"><figure><figcaption>Before</figcaption><a class="shot" href="images/processional_hall-before-low.webp"><img src="images/processional_hall-before-low.webp" width="1280" height="720" alt="Processional Hall · before · low torch" loading="lazy"></a></figure><figure><figcaption>After</figcaption><a class="shot" href="images/processional_hall-after-low.webp"><img src="images/processional_hall-after-low.webp" width="1280" height="720" alt="Processional Hall · after · low torch" loading="lazy"></a></figure></div></section>
+<section class="review-room" id="sunken_sun"><h2><a href="../index.html#sunken_sun">Sunken Sun</a></h2><p>Painted columns and a native crown give the original sun disc an architectural setting.</p><div class="comparison" data-fuel="full"><figure><figcaption>Before</figcaption><a class="shot" href="images/sunken_sun-before-full.webp"><img src="images/sunken_sun-before-full.webp" width="1280" height="720" alt="Sunken Sun · before · full torch" loading="lazy"></a></figure><figure><figcaption>After</figcaption><a class="shot" href="images/sunken_sun-after-full.webp"><img src="images/sunken_sun-after-full.webp" width="1280" height="720" alt="Sunken Sun · after · full torch" loading="lazy"></a></figure></div><div class="comparison" data-fuel="low"><figure><figcaption>Before</figcaption><a class="shot" href="images/sunken_sun-before-low.webp"><img src="images/sunken_sun-before-low.webp" width="1280" height="720" alt="Sunken Sun · before · low torch" loading="lazy"></a></figure><figure><figcaption>After</figcaption><a class="shot" href="images/sunken_sun-after-low.webp"><img src="images/sunken_sun-after-low.webp" width="1280" height="720" alt="Sunken Sun · after · low torch" loading="lazy"></a></figure></div></section>
+<section class="review-room" id="long_gallery"><h2><a href="../index.html#long_gallery">Long Gallery</a></h2><p>The painted fascia follows the shelf front and returns into the wall above the fuel inscription.</p><div class="comparison" data-fuel="full"><figure><figcaption>Before</figcaption><a class="shot" href="images/long_gallery-before-full.webp"><img src="images/long_gallery-before-full.webp" width="1280" height="720" alt="Long Gallery · before · full torch" loading="lazy"></a></figure><figure><figcaption>After</figcaption><a class="shot" href="images/long_gallery-after-full.webp"><img src="images/long_gallery-after-full.webp" width="1280" height="720" alt="Long Gallery · after · full torch" loading="lazy"></a></figure></div><div class="comparison" data-fuel="low"><figure><figcaption>Before</figcaption><a class="shot" href="images/long_gallery-before-low.webp"><img src="images/long_gallery-before-low.webp" width="1280" height="720" alt="Long Gallery · before · low torch" loading="lazy"></a></figure><figure><figcaption>After</figcaption><a class="shot" href="images/long_gallery-after-low.webp"><img src="images/long_gallery-after-low.webp" width="1280" height="720" alt="Long Gallery · after · low torch" loading="lazy"></a></figure></div></section>
+  <footer><p>Original room lighting, pigment and cel rendering are retained. The main atlas provides the wider layout and reverse views.</p></footer>
+</main>
+<script>
+  const torch = document.querySelector('#torch-level');
+  function showTorch() {
+    document.querySelectorAll('[data-fuel]').forEach(pair => { pair.hidden = pair.dataset.fuel !== torch.value; });
+    document.querySelector('#torch-status').textContent = `Showing ${torch.value === 'low' ? 'low' : 'full'} torch comparisons.`;
+  }
+  torch.addEventListener('change', showTorch);
+  window.addEventListener('pageshow', () => requestAnimationFrame(showTorch));
+  showTorch();
+</script>
+</body>
+</html>

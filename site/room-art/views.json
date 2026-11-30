@@ -1,0 +1,113 @@
+{
+  "scope": "Receipt-verified fixed production player viewpoints, no review lighting; appearance comparisons, not a walked gameplay recording",
+  "views": [
+    {
+      "room": "processional_hall",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/processional_hall-before-full.webp",
+      "sha256": "20f996ddc966724e7b24154e0f6653ce24e98077d29cc09632dc1f3e50ab8e18",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "processional_hall",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/processional_hall-after-full.webp",
+      "sha256": "9739779c17bcd24c84ac9f29c62d8fe10227a4f8e0f3c14024613a23e9a1cdbe",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "processional_hall",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/processional_hall-before-low.webp",
+      "sha256": "1fb714e865ba95927b8b5843b6986515cc69a0ea3f150f8b6e098e11a1d6348c",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "processional_hall",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/processional_hall-after-low.webp",
+      "sha256": "6d3f4cf2fc5a0dbf46bfcfbf29a866e268443c13865c4a23025bbd16ef580a45",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "sunken_sun",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_sun-before-full.webp",
+      "sha256": "c00978aab615d53603fe0ca222061f3e1acb0e457a4452543a54e293482dcf23",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "sunken_sun",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_sun-after-full.webp",
+      "sha256": "6ce8f92b60063d76f764c537e9983ceea01f9431c6784167090535793ee8fab2",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "sunken_sun",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_sun-before-low.webp",
+      "sha256": "56a7b88ad7ee5157d2c568c3060bbca3d25199231c81c31b75e6c1930093ba3a",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "sunken_sun",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_sun-after-low.webp",
+      "sha256": "77d0b5db8ddfa9e64c52df4773400913a93fd9fba00e693219ee71221ee318bb",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "long_gallery",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/long_gallery-before-full.webp",
+      "sha256": "e0e88956ead17bb78354e2fb29946940a8a554efb7fa802835b4ff9432b57573",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "long_gallery",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/long_gallery-after-full.webp",
+      "sha256": "bc3f95ac1135c22c0df1790b979b39f6ea19d308f4d5f98585760a6b6abc0dcb",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "long_gallery",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/long_gallery-before-low.webp",
+      "sha256": "6b928d14c2d5307342bdfc0f7d85cb7e5be3aa4b1f675b1a890e5c49dc8d9688",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "long_gallery",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/long_gallery-after-low.webp",
+      "sha256": "523e51404ba11fb5fb3d00a1f396e3ad4cf1b59f283490a555a3cadafa85a684",
+      "fov": 78.0,
+      "seed": 1
+    }
+  ]
+}
