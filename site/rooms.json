@@ -150,13 +150,13 @@
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "c645708b97b84ce7321ac9e91788bc122980a8a4315bcba5dc5da69159eef9ef",
+      "source_hash": "a13af71ef7fe6f9d33fce5b93f8bd6370d274d6f0e25f1b5356bbc1514679147",
       "image_hashes": {
-        "top.webp": "43a18c064addb902c17c65eacfc054a5014fbea89002d5bfb768b3634a85fac9",
-        "interior-1.webp": "28eeb3062e313cc22550aa0c292057862a52c6ed8e3e505bfb0e1ab22ccd67e8",
-        "interior-2.webp": "6d5be4bec9263007f94d1c2abfe9fc11913e7bf01ca3da61adbc8f86b5215e0a"
+        "top.webp": "5e21ab712e3a17a45b97b29e24372cbc2201ec82e7d99d89d6c98e392e86f1bf",
+        "interior-1.webp": "eb171aa374f25ced9238ef04c0dd19e66ecbe925f2eca7db1b5bba87298459e1",
+        "interior-2.webp": "d607ca7bcbc35eae54f2186b9821755fbbe75405a25be51d3456c113ca6a1ac7"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Anubis Trial",
       "kind": "Room",
       "category": "treasure",
