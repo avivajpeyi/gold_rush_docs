@@ -122,7 +122,7 @@
             10.8
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "Guardian court from the entrance",
           "target": [
             0.0,
             0.2,
@@ -136,7 +136,7 @@
             7.0
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "Linked offering shrines and ceremonial basin",
           "target": [
             -2.0,
             0.0,
@@ -145,16 +145,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 23,
+        "hidden_overhead_nodes": 38,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "a13af71ef7fe6f9d33fce5b93f8bd6370d274d6f0e25f1b5356bbc1514679147",
+      "source_hash": "146d8ea110eb23229f7b72221e04962c4f94b800cefc9067aefaf267266826b7",
       "image_hashes": {
-        "top.webp": "5e21ab712e3a17a45b97b29e24372cbc2201ec82e7d99d89d6c98e392e86f1bf",
-        "interior-1.webp": "eb171aa374f25ced9238ef04c0dd19e66ecbe925f2eca7db1b5bba87298459e1",
-        "interior-2.webp": "d607ca7bcbc35eae54f2186b9821755fbbe75405a25be51d3456c113ca6a1ac7"
+        "top.webp": "b85ba68c4389c2bbe86ddd5c734d630c4183c975e1fe070ef14e32b46bbdd8db",
+        "interior-1.webp": "1c4c6a6ce6de5393601dcb5d4cb81d43e4e4b907a83ff57dcaafe6a9cda9c447",
+        "interior-2.webp": "707f158ac68c0656f4dd498eb1c6de5b7ad0fb62df9e064d6023e8ddc7d40dc0"
       },
       "images_updated_on": "2026-12-01",
       "name": "Anubis Trial",
