@@ -1118,6 +1118,42 @@
       "seed": 42
     },
     {
+      "room": "rolling_suns_quarry",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/rolling_suns_quarry-before-full.webp",
+      "sha256": "e3adbb3a61fd719bb818f753ca899267700013c30cf1204fc915e366325e8f06",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "rolling_suns_quarry",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/rolling_suns_quarry-after-full.webp",
+      "sha256": "89e6ff7f59af72a665b78c9c2e99140717fcde12a74d94569471ac76c93c6e27",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "rolling_suns_quarry",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/rolling_suns_quarry-before-low.webp",
+      "sha256": "7a69b48199c49f924de40113680eae1acf6595842721ecf00b496632d5aa7c7a",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "rolling_suns_quarry",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/rolling_suns_quarry-after-low.webp",
+      "sha256": "6fbd0f501154acb308ad74bf8a32d027f23e2584907ef4debb7e1de2ae8e149c",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2816,7 +2852,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/rolling_suns_quarry-player-full.webp",
-      "sha256": "2ffe3f4e641cedd21fdbb26495503210a02604bd45a7634009ce5757527d2602",
+      "sha256": "024bb7cf91491a7999c31f9c4497b64308200c46888bd421a66af3c43bf45155",
       "fov": 78.0,
       "seed": 2,
       "context": "isolated_room"
@@ -2826,7 +2862,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/rolling_suns_quarry-player-low.webp",
-      "sha256": "dbfdc8c76287a9910c32714f7a7d692f7c3f8814b8c23af5bb6a2b5963a16011",
+      "sha256": "7872b15871ecf380b1eda3020e0b2638751e7a46d1d175707e12a23950ae56c5",
       "fov": 78.0,
       "seed": 2,
       "context": "isolated_room"

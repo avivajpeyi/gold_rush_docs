@@ -4637,13 +4637,13 @@
       },
       "doors": 3,
       "id": "rolling_suns_quarry",
-      "source_hash": "acb097218897985d663c93ebeabfd194904677886d2183efc0ec5957ccfbb196",
+      "source_hash": "bffed2401ca09bcbb0e28759adc3509a38219f3e30278dfc6d8ac054eb2cfcc7",
       "image_hashes": {
-        "top.webp": "a5ddca535259fe1dab4a235eb734ea67c96cd0f09ea31e8a99e8ba420bfa34ec",
-        "interior-1.webp": "cc13d2bdf3d6a9bef76586115f8d36dd6b975d12f79e0fc4daa82f7b72796340",
-        "interior-2.webp": "a7533db476d7704c06f8a153139ac047050d39538820be286bd7af76a640292f"
+        "top.webp": "dba99dfc752af7d5b5235f9122006dae5751b6fbcf2648dd5c4aa62f770e5ffd",
+        "interior-1.webp": "2e6e31179ac8af15d5985afa5cc4168e38063513f98cc11ba203829887435999",
+        "interior-2.webp": "791367364c6358ca1a9ac10c659aef645c1953b8b5b0715741891004a877d484"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Rolling Suns Quarry",
       "kind": "Room",
       "category": "standard",
