@@ -20,8 +20,18 @@
     <p class="eyebrow">Gold Rush / Environment art</p>
     <h1>Base camp<span class="accent">.</span></h1>
     <p class="intro">A moonlit expedition at the foot of an Egyptian temple, with warm campfire light, wind-shaped sand and pyramids beyond the valley.</p>
-<nav class="camp-jump" aria-label="On this page"><a href="#twilight-lighting">Twilight lighting</a><a href="#night-faces">Night lighting &amp; faces</a><a href="#final-composition">Final composition</a><a href="#sandstone-valley">Sandstone valley</a><a href="#ancient-courtyard">Ancient courtyard</a><a href="#temple-architecture">Temple review</a><a href="#sheltered">Previous camp pass</a><a href="#night-history">Previous reviews</a></nav>
+<nav class="camp-jump" aria-label="On this page"><a href="#crew-idles">Crew idles</a><a href="#twilight-lighting">Twilight lighting</a><a href="#night-faces">Night lighting &amp; faces</a><a href="#final-composition">Final composition</a><a href="#sandstone-valley">Sandstone valley</a><a href="#ancient-courtyard">Ancient courtyard</a><a href="#temple-architecture">Temple review</a><a href="#sheltered">Previous camp pass</a><a href="#night-history">Previous reviews</a></nav>
   </header>
+<section class="camp-section" id="crew-idles">
+<h2>Crew idle animations</h2>
+<p>The crew now breathe and occasionally glance around their stations. Nadia remains seated; Malik keeps his lean over the map. Different loop lengths and starting phases keep the five characters from moving together. The camera, lighting, furniture and crew placements are unchanged.</p>
+<figure><video controls loop muted playsinline preload="metadata" poster="images/base-camp/crew-idles/poster.webp" width="1280" height="720" style="width:100%;height:auto;display:block"><source src="images/base-camp/crew-idles/camp-idles.mp4" type="video/mp4"><a href="images/base-camp/crew-idles/camp-idles.mp4">Watch the crew idle preview</a></video><figcaption>20 seconds from the actual production camp camera · UI hidden · rendered at 30 FPS</figcaption></figure>
+<p>The imported Synty character file contains no embedded animation clips, so these restrained loops extend the existing poses on the same rig. Only the upper spine and head move. Feet, seated contact, selection capsules and dialogue anchors stay fixed; the fitted face plates follow their head bones. The existing <strong>Reduced motion</strong> setting restores static poses, and pausing the game freezes playback.</p>
+<details class="camp-details"><summary>Integration and verification</summary>
+<p>Dialogue highlighting does not restart the animation. Departure uses the existing static pose, returning restores the correct idle, and lost crew stop animating. No facial expression, lip-sync or animation-state-machine system was added.</p>
+<p>241 checks passed: 41 new idle lifecycle checks, 52 character-presentation, 46 unified title/camp and 102 Compatibility pointer checks. Samples across each loop verify fixed feet, stable anchors, matching loop endpoints and face attachments. The native movie and pose samples were visually inspected. The Chrome WebGL build was checked through all five crew dialogues, Prepare, saved Continue and descent.</p>
+<p>The web export is 137.2 MiB uncompressed. Existing browser buffer/occlusion warnings remain. The broad resource audit reports the same 13 unrelated Hypostyle authoring assets as the unchanged baseline, with zero new resource issues. Physical mobile performance remains unverified. Hand-object interactions and more elaborate gestures remain future work.</p>
+</details></section>
 <section class="camp-section" id="twilight-lighting">
 <h2>Twilight lighting · warm camp, cool valley</h2>
 <p>The lighting brief shifts the emphasis from simply darkening the tomb to making its architecture a clearer focal point while keeping the expedition inviting. The camera, temple, courtyard, landscape, shelters and crew positions are unchanged.</p>
