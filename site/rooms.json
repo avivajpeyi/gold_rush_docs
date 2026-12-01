@@ -2046,18 +2046,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 19,
+        "hidden_overhead_nodes": 63,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "2cec835a38511c797a505979ea68f2c442666f3e0876efcdf6e7da7e4c9fd249",
+      "source_hash": "4b3b12e9429b966d0169dbcce737d654fd997efc192f3c895521df1543344478",
       "image_hashes": {
-        "top.webp": "0c7e992fe4ec9562926b37c44b1ad6f36425aed41d57d24d1326cb54374f1b81",
-        "interior-1.webp": "5b64c085b4d6206fddae5d09a0065ec1b0dcf634a1eedeb098d81bc1f4b10c3f",
-        "interior-2.webp": "e040738ce24897d16ffc4a9feb1c05007cfb1336b9a8c5d6b990d819172d2215"
+        "top.webp": "e9f18b134ec54f5db93775e7499e16470583fb559d5425072a042f6c7774986f",
+        "interior-1.webp": "75ba310eaa3405198e1952950ad5161027fe62d34c8c8005899c570ea4d853e1",
+        "interior-2.webp": "de283d4833631862295ab79890319ac204abb59e9551ad9f96a644fb48fa6c22"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Fuel Shrine",
       "kind": "Room",
       "category": "standard",

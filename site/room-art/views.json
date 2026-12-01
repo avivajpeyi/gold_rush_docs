@@ -1270,6 +1270,42 @@
       "context": "isolated_room"
     },
     {
+      "room": "fuel_shrine",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/fuel_shrine-before-full.webp",
+      "sha256": "7e58b874b5036f3398bf340d703d80cf1799cf16ceaf3f074127f58b08864290",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "fuel_shrine",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/fuel_shrine-after-full.webp",
+      "sha256": "94c5ae30851f8e459f6bb8cb1db0110742b1e244b82685747c52284c85bd8339",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "fuel_shrine",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/fuel_shrine-before-low.webp",
+      "sha256": "daf1fa920dac655d29807167b0f24edffddfeff9006db5d1b84598fe9efa9ba1",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "fuel_shrine",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/fuel_shrine-after-low.webp",
+      "sha256": "ee7aa18db3e2ac23d0518eec19f3759f6438bd29b4a10bcee5a76398a0283d06",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -1742,7 +1778,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/fuel_shrine-player-full.webp",
-      "sha256": "8324f3e7210b22df42807b432e291d8a81a5c2965b219f3ffaad00b567f76f36",
+      "sha256": "94c5ae30851f8e459f6bb8cb1db0110742b1e244b82685747c52284c85bd8339",
       "fov": 78.0,
       "seed": 20
     },
@@ -1751,7 +1787,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/fuel_shrine-player-low.webp",
-      "sha256": "397b20987dbf7065f630d0293784a648cd202082c55dd10818d33c678f3c80eb",
+      "sha256": "ee7aa18db3e2ac23d0518eec19f3759f6438bd29b4a10bcee5a76398a0283d06",
       "fov": 78.0,
       "seed": 20
     },
