@@ -1157,7 +1157,7 @@
       "room": "treasure_room",
       "state": "before",
       "fuel": 100,
-      "file": "images/treasure_room_overhaul-before-full.webp",
+      "file": "images/treasure_room-before-full.webp",
       "sha256": "ede4e66e9e5e3158bc31f4c62ba893f218d5fbb9a03c35b92b6b22536dc21da6",
       "fov": 78.0,
       "seed": 3659198405
@@ -1166,7 +1166,7 @@
       "room": "treasure_room",
       "state": "after",
       "fuel": 100,
-      "file": "images/treasure_room_overhaul-after-full.webp",
+      "file": "images/treasure_room-after-full.webp",
       "sha256": "684a7682d833c9acc84f9978c7f0c396cec0cb8d03e4169d1a577be6956b62fa",
       "fov": 78.0,
       "seed": 3659198405
@@ -1175,7 +1175,7 @@
       "room": "treasure_room",
       "state": "before",
       "fuel": 8,
-      "file": "images/treasure_room_overhaul-before-low.webp",
+      "file": "images/treasure_room-before-low.webp",
       "sha256": "7e12f96f8231879bcf3bc572af8ce04a68fc6e74311465e0cc047741013730ca",
       "fov": 78.0,
       "seed": 3659198405
@@ -1184,7 +1184,7 @@
       "room": "treasure_room",
       "state": "after",
       "fuel": 8,
-      "file": "images/treasure_room_overhaul-after-low.webp",
+      "file": "images/treasure_room-after-low.webp",
       "sha256": "ae4c0547322b3317a644509fad4dba9e0811260565cb18b1d0a401481465ec67",
       "fov": 78.0,
       "seed": 3659198405
