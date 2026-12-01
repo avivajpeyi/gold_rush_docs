@@ -5473,13 +5473,13 @@
       },
       "doors": 4,
       "id": "sunken_shrine",
-      "source_hash": "bcfb8b50eeed1ff88a0edc7047a4d9aafb788b4d50eb87c7895e0f4e0c13aa85",
+      "source_hash": "40ab94f2147775788d60d1739aa118c5ac241b2a8a65c55b63d3eece4fee0b05",
       "image_hashes": {
-        "top.webp": "e756e73f1c66db19fdf870a4f539ff3726dbb53d5ecbdd821cf970adb22f55fe",
-        "interior-1.webp": "758cdcef33160d1191d0f0e17d64be1a6c92f7d48069178df1f112c1995c1cdc",
-        "interior-2.webp": "c4794cc63422239afab26994c1ae106eaa82b2c84964fc77c67e4752da6505fd"
+        "top.webp": "52228360080a6968875d33ba47bdb2a3c2995c446dedb59c5b2d82ac942685f5",
+        "interior-1.webp": "656984d4a0b32b31beded292ca2abbefb49d1322ee3753305b771e30a86fb734",
+        "interior-2.webp": "5efe248d7b2512c562fbcd492547344e2d55fe482d911b5fe3e7d036136c22f8"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-12-01",
       "name": "Sunken Shrine",
       "kind": "Room",
       "category": "standard",
