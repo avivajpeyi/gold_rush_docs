@@ -378,13 +378,13 @@
       },
       "doors": 3,
       "id": "boulder_descent",
-      "source_hash": "7c24329178bf3a74602fe2bf7665e2eba32e07bb683c30fd79b907698e9982ab",
+      "source_hash": "11e7de38ff462ae286cbbfc3aa164d24fdee903239e4855f5020732ab330dd6b",
       "image_hashes": {
-        "top.webp": "03f1fbfc9294774ab6a3ce02033f28d4ea59ccbdc2bdf3bd35d30177a4fb2ed2",
+        "top.webp": "efc2c76b6c76096563dee136e1e67d513eedc0e88cf05797ed1b797b79f45134",
         "interior-1.webp": "32395312303e9e105b06d141557357a8d7a190e3584502c15f0ad81a76621853",
         "interior-2.webp": "6e4ccaf8f4cb93658c7c09337b25519a7d12402ce8578e0a2e6c76a32aac8ea9"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Boulder Descent",
       "kind": "Room",
       "category": "standard",
@@ -454,7 +454,7 @@
       },
       "doors": 2,
       "id": "broken_bridge_chamber",
-      "source_hash": "6b4b78603d7c97124fc96ab6d4a092dd809c405969dfc17732663d7911d7ec10",
+      "source_hash": "8d343f0c230d44692f6f1cb3407a0d7e48f46f8afaed3e71324aa9072d71388d",
       "image_hashes": {
         "top.webp": "b79b5eb0cdfb2125d3c1dd62d29b44f68d10f337d84235bc39901774e1093897",
         "interior-1.webp": "534445255adb7876021af87951482deec5cc6bb110a5572bd80475e5c1d7e85e",
@@ -3419,13 +3419,13 @@
       },
       "doors": 2,
       "id": "long_gallery_encounters",
-      "source_hash": "bf1e27de3f30eadb1d4b9d61de65a14625821679155e2a7427f154b3ead05aac",
+      "source_hash": "cafeb8dfd5f9f77174558fcc82436e6303c4ad930b5b42f8ad61d82f16db0561",
       "image_hashes": {
-        "top.webp": "4f0ef4c85804a78cd6bce6193d748dfe19d916443f67967cf99c5240e921ffd5",
+        "top.webp": "568cfa93ca07487f0667d55a094e638f24dd7b484252b3784d71dc4e60ac4ff6",
         "interior-1.webp": "b56b491bda019f6ca90742ce3f728d334f7f79aedb56673d7181c93283acb2d0",
         "interior-2.webp": "4211392aca1d818ab1e5b924963758842bfe204cae5b8ba4cc3fcf7716418da9"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-12-01",
       "name": "Long Gallery Encounters",
       "kind": "Room",
       "category": "standard",
@@ -3495,7 +3495,7 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "56c1b490a0caab6040f86ea9e1116a040913cf0cfbf0a58aa172722eb7c08e0b",
+      "source_hash": "8a6f2280688e26f9bf5c717c529c9eec2f66a9657b0f9d990e65fbfcaa32e259",
       "image_hashes": {
         "top.webp": "641932ce33eefd17a09f2ec5c179a524200764833c224b4dc5c6ff55b86e1ecc",
         "interior-1.webp": "f8ec91ef81955a05f65a4c6219a88ce3b7b696a213039d0dfa2bdfc7f5571ac3",
@@ -4561,7 +4561,7 @@
       },
       "doors": 2,
       "id": "RiskRewardShrineChamber",
-      "source_hash": "35ad09507564b70880d62776b55fc1912574284b9501801dc6459f64ec959ba5",
+      "source_hash": "3ba4db97a62d6df6801cc37fa4e7f8e11e1e5fa5301e74308069ccedd8329b09",
       "image_hashes": {
         "top.webp": "ec4809c266f6307b6d4b5dc2a4c47c76408339efb37ffbaedff6cfeb8168331d",
         "interior-1.webp": "fae7ee8b8e13516304173096112fb319235f545be49750abdd6526cf2d98d889",
@@ -5701,13 +5701,13 @@
       },
       "doors": 4,
       "id": "sunwheel_arena",
-      "source_hash": "72f9d0a22de89e6782124a813e3e7b8aeaa183023a3af5219b7d4c0b720170cf",
+      "source_hash": "ceb9e5bfed626d83ae27d8b955421210cf0178625616565d4263e6dd7a43b0a3",
       "image_hashes": {
-        "top.webp": "e427d78e053dccd5d5b9937365a1219a9d65b490634fb3793362b5ec71347a76",
+        "top.webp": "17dd0d8145d9d42c48ea45e34e6e577534c7cb8a8050f1186ddb87f70ddcb194",
         "interior-1.webp": "69e054b4ec9984d8b5561c6171a1db66e368ad2237f902dfe36126584a62c106",
         "interior-2.webp": "d00223de37e6c3f6648861131aa6d9fe8fcf769167a97f16cccc2c6879a2be4e"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Sunwheel Arena",
       "kind": "Room",
       "category": "standard",
