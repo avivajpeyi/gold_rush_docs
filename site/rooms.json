@@ -2578,18 +2578,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 4,
+        "hidden_overhead_nodes": 12,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "cd8b377435f8b2559f34c00d1b97bf5ec129194b0a29801125a9cca634499aa2",
+      "source_hash": "4aa4634f46eb39006e6b1bd42fb8e2476e6520b046447252822f5836379d1a56",
       "image_hashes": {
-        "top.webp": "e01d313f195df955715fc6df2657bfb0df823b83d03fde37fc289a9e3a9f8ee7",
-        "interior-1.webp": "e128faa9739e14a4616067233140a31b976e7635b6a3a0b83a8bcbd77545ddf1",
-        "interior-2.webp": "398a6ccc6297981a2e6b559a015f54c5158d6d4166f48a98ed4182fc69b6204a"
+        "top.webp": "4e329573a7aec3da2719fae6573b449de5bf039687e6bfaa77fb7316d0255e9f",
+        "interior-1.webp": "62642906d0923690189525e4904a4f1a9f3d7b35e72d9d2b8181f52577b2b3b9",
+        "interior-2.webp": "4099ac3d1950fe3a6fd598ec5f64e74acbdde160128c72c245247990c72d08cb"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Hypostyle Hall",
       "kind": "Room",
       "category": "standard",

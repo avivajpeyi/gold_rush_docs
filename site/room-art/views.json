@@ -474,7 +474,7 @@
       "state": "before",
       "fuel": 100,
       "file": "images/hypostyle_hall-before-full.webp",
-      "sha256": "31998f5762795bcfb2ae67977be08414d00d11f99c3904f9f83ea5cf359d5812",
+      "sha256": "39b52a2797824d51114482613e3db990d0cb67007bd43444e7cc739e46c1d058",
       "fov": 78.0,
       "seed": 20
     },
@@ -483,7 +483,7 @@
       "state": "after",
       "fuel": 100,
       "file": "images/hypostyle_hall-after-full.webp",
-      "sha256": "bd8c95a77d44c8661e9645f0f71c4eaef985feda1c050583770d720f00a6b221",
+      "sha256": "52283ad2ba9cbf615326b648b5d5d158ec171b0b8888a10b3e31d843e450075f",
       "fov": 78.0,
       "seed": 20
     },
@@ -492,7 +492,7 @@
       "state": "before",
       "fuel": 8,
       "file": "images/hypostyle_hall-before-low.webp",
-      "sha256": "057f252e5c45b832f20da5619ceb14ce7222adcdca4715eb10a1f50e46f95251",
+      "sha256": "5fd5196b1ac66c6582ba005c7a1e481423abb4f9bd284fdcf88370addf773b74",
       "fov": 78.0,
       "seed": 20
     },
@@ -501,7 +501,7 @@
       "state": "after",
       "fuel": 8,
       "file": "images/hypostyle_hall-after-low.webp",
-      "sha256": "eb246fecfa9d61a21643ea9921e42d46905c794320db26740b48d224210d8bda",
+      "sha256": "580177ae464f9f1b00990a0876889314a46b959e5f91b2f49c7bf7fd7cf0db28",
       "fov": 78.0,
       "seed": 20
     },
@@ -1428,7 +1428,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/hypostyle_hall-player-full.webp",
-      "sha256": "5a37466c15b230e461b6cfc57c924cbd2fdc2bdba973508385dd2ed4830039b8",
+      "sha256": "52283ad2ba9cbf615326b648b5d5d158ec171b0b8888a10b3e31d843e450075f",
       "fov": 78.0,
       "seed": 20
     },
@@ -1437,7 +1437,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/hypostyle_hall-player-low.webp",
-      "sha256": "6f2389741f63b848db1f2925c559eea0d684c50b48e1303da83c47da4aa73263",
+      "sha256": "580177ae464f9f1b00990a0876889314a46b959e5f91b2f49c7bf7fd7cf0db28",
       "fov": 78.0,
       "seed": 20
     },
