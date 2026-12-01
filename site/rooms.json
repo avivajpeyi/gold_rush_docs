@@ -2735,13 +2735,13 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "f933459e9c83700b39dea121f7fb82361f070caeff1567be081ee67971a06c4c",
+      "source_hash": "3d314740382941d15b250ad92496e3820eb1cb670e4770a7786963d8708bb45e",
       "image_hashes": {
-        "top.webp": "1d835cfca8642ea220bd9f1aa302ec6a6256adf57e5856375f38de5a861d9054",
+        "top.webp": "bf996396f94162691bf754192263377777e9c6436c4bc03b3fae45f246f6c121",
         "interior-1.webp": "c267d695ca0640b4b8af582a3133c9707fe8ccf86ab07ed0348a8989ec3fef03",
         "interior-2.webp": "a4e7f2854f22e9752503caee9ed92249dfdb2d942de4ed2b44b9e03f18306394"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Intro Room Spikes",
       "kind": "Entrance",
       "category": "standard",
@@ -6585,25 +6585,25 @@
             -2.6
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "Axial Synty mural bay and ceremonial treasure destination",
           "target": [
             0.0,
-            -0.45,
-            5.4
+            -0.2,
+            2.8
           ]
         },
         {
           "eye": [
-            2.667,
+            0.0,
             -0.45,
-            2.667
+            0.55
           ],
           "file": "interior-2.webp",
-          "label": "Interior",
+          "label": "Open temple entrance, column-supported architrave and clear central approach",
           "target": [
             0.0,
-            -0.7,
-            0.0
+            0.2,
+            -3.7
           ]
         }
       ],
@@ -6613,13 +6613,13 @@
       },
       "doors": 1,
       "id": "treasure_room",
-      "source_hash": "8e778e845104628609fef82093c02ade6eb6aa24f8c4f0b190f113363d41373a",
+      "source_hash": "16b0764b4e3bf099198d6bfeb1ce00576735353374380bd1c73e30a00b87ef05",
       "image_hashes": {
-        "top.webp": "476fbbf47c8c7799e870cbd415958d9418de98dc21f8e3a65d3b80a73a74c837",
-        "interior-1.webp": "e3862ebf1998c62cc2f08f07d3dc38a37610816ad02233739f802073c9a6e954",
-        "interior-2.webp": "a4cf681797ebb56f9d78bf9385aafcd0138ce93f85848a37266bad9909b7e98b"
+        "top.webp": "8f0aff680fe3a2a01d8d60c60a97d089e02536db3150cafc9f2828ea9bc4cdeb",
+        "interior-1.webp": "c27d6cb2ab1dcb4f2d24d923e2532260277d0a2fbd0f3bd801a2e2a25732d1df",
+        "interior-2.webp": "77531c11b3bb096d81fa9f6b3968d9fa839696625df000a4e2aa518fb5775fc1"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Treasure Room",
       "kind": "Room",
       "category": "treasure",
