@@ -1190,6 +1190,46 @@
       "seed": 3659198405
     },
     {
+      "room": "waters_nile",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/waters_nile-before-full.webp",
+      "sha256": "db4328512b0bf655ca8ec1684fd604d788c911ba713347d36223fca32132305a",
+      "fov": 78.0,
+      "seed": 2026,
+      "context": "isolated_room"
+    },
+    {
+      "room": "waters_nile",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/waters_nile-after-full.webp",
+      "sha256": "ce8ce0a2d41c1dcc07b31d56a35a3359c985f232208c1b4451ab49cfc15aa9c6",
+      "fov": 78.0,
+      "seed": 2026,
+      "context": "isolated_room"
+    },
+    {
+      "room": "waters_nile",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/waters_nile-before-low.webp",
+      "sha256": "aba75dbe315607248f971b8d6110d5955e1e96704db858a95f2150eda7063d26",
+      "fov": 78.0,
+      "seed": 2026,
+      "context": "isolated_room"
+    },
+    {
+      "room": "waters_nile",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/waters_nile-after-low.webp",
+      "sha256": "591b46d898ea8c2937de5e0476405510c56a014682cca7fda2045672e6d91241",
+      "fov": 78.0,
+      "seed": 2026,
+      "context": "isolated_room"
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2848,7 +2888,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/waters_nile-player-full.webp",
-      "sha256": "f09ca9db78a21adc0f30d120a8b397e5cb15cbf3b3c0e621e19249f83656b443",
+      "sha256": "d6848bb360fddd71d39a924b0d448b9616404bc9b64ba90988787df1dfb66b66",
       "fov": 78.0,
       "seed": 2026,
       "context": "isolated_room"
@@ -2858,7 +2898,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/waters_nile-player-low.webp",
-      "sha256": "994a3c318d0058b93206ad86a4d61285c5255d95f9b4571be2a3ba06ded3725c",
+      "sha256": "50c9b1a8cc284769041de3b9ad78de4a4b352dba525b1c7969fe213251c8bbec",
       "fov": 78.0,
       "seed": 2026,
       "context": "isolated_room"

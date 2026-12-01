@@ -6427,46 +6427,46 @@
         },
         {
           "eye": [
-            0.0,
-            -0.35,
-            10.5
+            8.0,
+            0.15,
+            9.0
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "Water court from the entry side aisle",
           "target": [
-            0.0,
-            -0.1,
-            -9.0
+            -1.0,
+            -0.15,
+            -3.5
           ]
         },
         {
           "eye": [
-            10.0,
-            -0.35,
-            1.0
+            -7.0,
+            0.15,
+            -6.4
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "Source, basin and continuous return court",
           "target": [
-            0.0,
-            -0.4,
-            -2.0
+            1.0,
+            -0.15,
+            3.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 21,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "waters_nile",
-      "source_hash": "bac906a80344e3cb3f1fcc22bf544340e911d98ee21a33014a71095603e45710",
+      "source_hash": "38fa10fa11dd0ece0b79403dbffde232be7b2857cd80e717940b039d7b85ea88",
       "image_hashes": {
-        "top.webp": "93995a52f67ffb9d5ae5155463a515d33819f3f091f2f8b98b4cddf4ec1aedf8",
-        "interior-1.webp": "f0f5e4eac965e3e261e8b68f2ed20731154e1de13df20eac033c7a8d17af1519",
-        "interior-2.webp": "2b8b53bee6c605308804483b632f92391eef568892fb80c613065775935805c1"
+        "top.webp": "5bd9211a9b5a71938adcb4b3a1374b7f794f18182ea71850e689964649ef7946",
+        "interior-1.webp": "aaa81ce0ddc652a25386e3ffca5de9c54ffb973868da7f637ad5672711a64351",
+        "interior-2.webp": "b889adb2ce34a138ae1806d7903acccd21374e9fb303d639044fc2383668bf0c"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "The Waters of the Nile",
       "kind": "Room",
       "category": "treasure",
