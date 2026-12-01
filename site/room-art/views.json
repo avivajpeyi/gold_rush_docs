@@ -438,7 +438,7 @@
       "state": "before",
       "fuel": 100,
       "file": "images/rhythm_corridor-before-full.webp",
-      "sha256": "3909733db34eeb73ccb4ee46919b0ff577736576d106dba952119623f1859ec4",
+      "sha256": "c6f3bdb672722fa21dc76d0e84518102d243a538a06b430c7a9449101968602d",
       "fov": 78.0,
       "seed": 20
     },
@@ -447,7 +447,7 @@
       "state": "after",
       "fuel": 100,
       "file": "images/rhythm_corridor-after-full.webp",
-      "sha256": "cbd309c9f437e4abb1d1eea7e08f998001395a777fbe81e880e42fc153ee7aef",
+      "sha256": "229c752668023ac4adc18aacd2f3bccdfeaadbc49f4a9d73e1b24be879155b0a",
       "fov": 78.0,
       "seed": 20
     },
@@ -456,7 +456,7 @@
       "state": "before",
       "fuel": 8,
       "file": "images/rhythm_corridor-before-low.webp",
-      "sha256": "5251c465a3ce687c15524a5b189f80877beeabfe7b2747e4a00215111fca89d3",
+      "sha256": "d3833096c5e3538156e1708af402e332d0c3d4e8bb06a7acd7901e43d29222ee",
       "fov": 78.0,
       "seed": 20
     },
@@ -465,7 +465,7 @@
       "state": "after",
       "fuel": 8,
       "file": "images/rhythm_corridor-after-low.webp",
-      "sha256": "e9d954bcf0f3ead1aa261431ff781aaf2f4ad7f91cf226435c9a5ca719c9899f",
+      "sha256": "5f34ef0d3fcec4deb382f7137b26cfaaaa47354ed64913e0017b4d7d244ff285",
       "fov": 78.0,
       "seed": 20
     },
@@ -1410,7 +1410,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/rhythm_corridor-player-full.webp",
-      "sha256": "efc7043b02aae8775a45d5532e08fc2459fb8afb1eb667d25afada5600207696",
+      "sha256": "229c752668023ac4adc18aacd2f3bccdfeaadbc49f4a9d73e1b24be879155b0a",
       "fov": 78.0,
       "seed": 20
     },
@@ -1419,7 +1419,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/rhythm_corridor-player-low.webp",
-      "sha256": "6f4a7bdd37a9e467230dded7ed84341e5458fee0a290a77f23ff78e321086099",
+      "sha256": "5f34ef0d3fcec4deb382f7137b26cfaaaa47354ed64913e0017b4d7d244ff285",
       "fov": 78.0,
       "seed": 20
     },

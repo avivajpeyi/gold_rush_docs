@@ -4403,19 +4403,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 17,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "rhythm_corridor",
-      "source_hash": "0c7c60d4465ab2bb99898b85d9b5ef0bd14d2df0c4dbc92df1ceb3fe9740cbc9",
+      "source_hash": "6472ee493fa26d129f8591178b0317622371b09042cd9c9167ae5ed464c38b32",
       "image_hashes": {
-        "top.webp": "dc4bbbacb37dfaddeb9161413ee0eb959b52624bfc6f05cd8ed357b88de0c4b3",
-        "interior-1.webp": "f271177e62589f827949d60540b233f2d6286f01ee4648a7b1a919b2d30c5b12",
-        "interior-2.webp": "79b1cdd1dfb6cb8c6c7859a4c45c29349f7a8a90aed6e97ad4fa7e1b983b950c"
+        "top.webp": "f6f68b85b65467c0125a11e4385d1c52f333e56dc9499c6a2d22a2247baf0c30",
+        "interior-1.webp": "7125dde50867d194eae17346aab2895629a99b9309bcc70f7bea21137a8e5f3e",
+        "interior-2.webp": "4ee95418e12464cc413791bcac80236415e59bffb109cae56274a70ba9ee9989"
       },
-      "images_updated_on": "2026-11-19",
-      "image_revision": "61495df77b8c0047bb7d0fc75c494eb10a69bb05",
+      "images_updated_on": "2026-12-01",
       "name": "Rhythm Corridor",
       "kind": "Corridor",
       "category": "standard",
