@@ -19,14 +19,44 @@
   <header>
     <p class="eyebrow">Gold Rush / Environment art</p>
     <h1>Base camp<span class="accent">.</span></h1>
-    <p class="intro">A desert expedition settles below a temple, with an approach that passes through the working camp and into the shaded entrance.</p>
-    <nav class="camp-jump" aria-label="On this page">
-      <a href="#final">The base camp</a><a href="#before">Before and after</a><a href="#rendering">Rendering diagnosis</a>
-      <a href="#concepts">Layout studies</a><a href="#landscape">Landscape</a><a href="#temple">Temple</a>
-      <a href="#lighting">Lighting</a><a href="#performance">Desktop and web</a><a href="#references">Synty references</a>
-      <a href="#temple-review">Temple courtyard review</a><a href="#history">Earlier reviews</a>
-    </nav>
+    <p class="intro">A moonlit expedition at the foot of an Egyptian temple, with warm campfire light, wind-shaped sand and pyramids beyond the valley.</p>
+    <nav class="camp-jump" aria-label="On this page"><a href="#night">Night camp</a><a href="#night-comparison">Before and after</a><a href="#night-range">Game-camera renders</a><a href="#night-checks">Desktop and web</a><a href="#valley-review">Previous reviews</a></nav>
   </header>
+  <section class="camp-section" id="night">
+    <h2>Moonlit expedition</h2>
+    <p>The camp now sits under a deep blue sky, with cool moonlight on the temple and warm light around the hearth, supply shelter and work tables. Two distant Synty pyramids mark the far side of the valley. The existing game camera, crew positions and interface remain in place.</p>
+<div class="camp-grid">
+<figure><a class="camp-image" href="images/base-camp/night-pass/center-world.webp"><img src="images/base-camp/night-pass/center-world.webp" width="1280" height="720" fetchpriority="high" alt="Moonlit Egyptian temple and five crew members around a warm fire, supply cart, supper table and sheltered work area."></a><figcaption>Night camp · actual game camera, UI hidden</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/center-ui.webp"><img src="images/base-camp/night-pass/center-ui.webp" width="1280" height="720" loading="lazy" alt="The nighttime camp with all five crew visible and the existing Prepare and Descend buttons."></a><figcaption>Night camp · actual game camera with UI</figcaption></figure>
+</div>
+<p>A loaded wooden cart, ration baskets, a low supper table, spare seating, water vessels and packing tools extend the existing stations. Four authored Synty dune forms and shallow sand folds break up the flat ground. Their placement keeps the crew grounded and preserves a clear route to the stairs.</p><div class="camp-grid">
+<figure><a class="camp-image" href="images/base-camp/night-pass/title.webp"><img src="images/base-camp/night-pass/title.webp" width="1280" height="720" loading="lazy" alt="The Gold Rush title over the same moonlit camp and distant pyramids."></a><figcaption>Shared title scene · title camera preset</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/top-down.webp"><img src="images/base-camp/night-pass/top-down.webp" width="1280" height="720" loading="lazy" alt="Overhead inspection of the living area, cart, narrow court, sheltered work area and sand banks."></a><figcaption>Layout inspection · top-down</figcaption></figure>
+</div>
+</section><section class="camp-section" id="night-comparison"><h2>From twilight to night</h2><p>The camera is unchanged for this comparison. Directional moonlight and reduced ambient fill replace the broad warm illumination. Small practical lights provide warmth where the crew lives and works, including a new packing lamp near the next explorer.</p><div class="camp-grid"><figure><a class="camp-image" href="images/base-camp/valley-pass/final/center-ui.webp"><img src="images/base-camp/valley-pass/final/center-ui.webp" width="1280" height="720" loading="lazy" alt="The previous twilight valley camp with a red horizon and broad warm lighting."></a><figcaption>Previous valley pass · twilight</figcaption></figure><figure><a class="camp-image" href="images/base-camp/night-pass/center-ui.webp"><img src="images/base-camp/night-pass/center-ui.webp" width="1280" height="720" loading="lazy" alt="Current nighttime scene with distant pyramids and added expedition props."></a><figcaption>Current pass · moonlight and local firelight</figcaption></figure>
+</div></section>
+<section class="camp-section" id="night-range"><h2>Game-camera parallax</h2><p>These are the four permitted pointer extremes of the production camp camera. The interface is hidden for inspection; no alternate editor viewpoints are used.</p><details class="camp-details"><summary>View all four parallax limits</summary><div class="camp-grid">
+<figure><a class="camp-image" href="images/base-camp/night-pass/upper-left-world.webp"><img src="images/base-camp/night-pass/upper-left-world.webp" width="1280" height="720" loading="lazy" alt="Night camp at the upper left parallax limit."></a><figcaption>Upper Left · game camera</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/upper-right-world.webp"><img src="images/base-camp/night-pass/upper-right-world.webp" width="1280" height="720" loading="lazy" alt="Night camp at the upper right parallax limit."></a><figcaption>Upper Right · game camera</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/lower-left-world.webp"><img src="images/base-camp/night-pass/lower-left-world.webp" width="1280" height="720" loading="lazy" alt="Night camp at the lower left parallax limit."></a><figcaption>Lower Left · game camera</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/lower-right-world.webp"><img src="images/base-camp/night-pass/lower-right-world.webp" width="1280" height="720" loading="lazy" alt="Night camp at the lower right parallax limit."></a><figcaption>Lower Right · game camera</figcaption></figure>
+</div>
+</details></section>
+<section class="camp-section" id="night-checks"><h2>Desktop and browser checks</h2><p>The native Forward+ captures above and the exported Chrome WebGL2 build were inspected at 1280 × 720. All five greetings, Prepare, saved Continue and descent worked. The existing pointer, character presentation and unified camp suites passed 190 checks, including selection throughout parallax and the compact dialogue layouts.</p><div class="camp-grid">
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-03-camp.webp"><img src="images/base-camp/night-pass/web-03-camp.webp" width="1280" height="720" loading="lazy" alt="The current nighttime camp running in the exported Chrome build."></a><figcaption>Chrome WebGL2 · current export</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-select-farid.webp"><img src="images/base-camp/night-pass/web-select-farid.webp" width="1280" height="720" loading="lazy" alt="Farid highlighted in gold with his greeting anchored above him."></a><figcaption>Chrome WebGL2 · Farid selected</figcaption></figure>
+</div>
+<details class="camp-details"><summary>Crew and expedition flow captures</summary><div class="camp-grid">
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-select-samira.webp"><img src="images/base-camp/night-pass/web-select-samira.webp" width="1280" height="720" loading="lazy" alt="Samira selected in the exported nighttime camp."></a><figcaption>Samira</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-select-nadia.webp"><img src="images/base-camp/night-pass/web-select-nadia.webp" width="1280" height="720" loading="lazy" alt="Nadia selected beside the campfire."></a><figcaption>Nadia</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-select-zahir.webp"><img src="images/base-camp/night-pass/web-select-zahir.webp" width="1280" height="720" loading="lazy" alt="Zahir selected near the new preparation lamp."></a><figcaption>Zahir</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-select-malik.webp"><img src="images/base-camp/night-pass/web-select-malik.webp" width="1280" height="720" loading="lazy" alt="Malik selected beside his research table."></a><figcaption>Malik</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-04-prepare.webp"><img src="images/base-camp/night-pass/web-04-prepare.webp" width="1280" height="720" loading="lazy" alt="The equipment menu open over the nighttime camp."></a><figcaption>Prepare</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-08-continue-camp.webp"><img src="images/base-camp/night-pass/web-08-continue-camp.webp" width="1280" height="720" loading="lazy" alt="The saved game resumes in the nighttime camp."></a><figcaption>Saved Continue</figcaption></figure>
+<figure><a class="camp-image" href="images/base-camp/night-pass/web-11-tomb.webp"><img src="images/base-camp/night-pass/web-11-tomb.webp" width="1280" height="720" loading="lazy" alt="The exported game has entered the dungeon after descent."></a><figcaption>Descent completed</figcaption></figure>
+</div>
+</details><p>A short three-second check on an Apple M5 Max in Chrome 158 measured 60.0 FPS at rest and during parallax, with p95 frame intervals of 16.7–16.8 ms and no intervals above 33.5 ms. This is a local regression check, not a physical mobile benchmark. The web runtime and data total 124.9 MiB before transfer compression.</p><p>Compatibility still gives brighter practical lights and sharper shadows than Forward+. The existing intermittent WebGL buffer warnings during greetings and the dungeon occlusion warning remain; the captured flow completed. Physical mobile performance and detailed character expressions remain unverified or deferred. No shared dungeon material was changed, and no AI artwork or raw proprietary assets were added to this page.</p></section>
+<section class="camp-section" id="valley-review"><h2>Previous valley review</h2><details class="camp-details"><summary>Open the full valley, temple and earlier composition reviews</summary>
   <section class="camp-section" id="final">
     <h2>The base camp</h2>
     <p>The selected camp arrangement staggers the shelter, hearth and shared work area along a narrower route. The court opens onto the temple landing, with cloth shade, pottery and layered rock forms making the expedition feel settled into the valley.</p>
@@ -1187,6 +1217,7 @@
       </section>
     </details>
   </section>
+</details></section>
   <footer><p>Gold Rush captures rendered in Godot with Synty POLYGON Ancient Egypt assets.</p></footer>
 </main>
 </body>
