@@ -150,7 +150,7 @@
       "state": "before",
       "fuel": 100,
       "file": "images/canopic_passage-before-full.webp",
-      "sha256": "37bd830419f6fbddcd8fa38d96e9ae7ed6cba57b86855e656924a67f95d01019",
+      "sha256": "965893094a1b258327daa2c6107f38ca03d3b047cef9c56c341d1bd58f3a64b9",
       "fov": 78.0,
       "seed": 20
     },
@@ -159,7 +159,7 @@
       "state": "after",
       "fuel": 100,
       "file": "images/canopic_passage-after-full.webp",
-      "sha256": "4c488c75c7e97c52ecc806a5d960747f052e9b247d910ddc32c54933bff30ce8",
+      "sha256": "28bb577d31b8c98574dcb796be351ff532aee226e8cef2c676c7b27cd0b1a773",
       "fov": 78.0,
       "seed": 20
     },
@@ -168,7 +168,7 @@
       "state": "before",
       "fuel": 8,
       "file": "images/canopic_passage-before-low.webp",
-      "sha256": "99c4932b236345bd8d3285328a7119f087381bfc91afa6da564bb3706559f522",
+      "sha256": "1607a4d8b08d9db207815fc25ff6724d39221af54d1649f94ce20ba140b03d8b",
       "fov": 78.0,
       "seed": 20
     },
@@ -177,7 +177,7 @@
       "state": "after",
       "fuel": 8,
       "file": "images/canopic_passage-after-low.webp",
-      "sha256": "4257e125611e93f234a2f55c546a2f33d2a80a3a2b8eee830234e9eca627bf76",
+      "sha256": "e936fa51f1993989aa3a6c5b844d3de2792e583e7a4dc1e947a234448affc6e9",
       "fov": 78.0,
       "seed": 20
     },
@@ -1266,7 +1266,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/canopic_passage-player-full.webp",
-      "sha256": "4c488c75c7e97c52ecc806a5d960747f052e9b247d910ddc32c54933bff30ce8",
+      "sha256": "28bb577d31b8c98574dcb796be351ff532aee226e8cef2c676c7b27cd0b1a773",
       "fov": 78.0,
       "seed": 20
     },
@@ -1275,7 +1275,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/canopic_passage-player-low.webp",
-      "sha256": "4257e125611e93f234a2f55c546a2f33d2a80a3a2b8eee830234e9eca627bf76",
+      "sha256": "e936fa51f1993989aa3a6c5b844d3de2792e583e7a4dc1e947a234448affc6e9",
       "fov": 78.0,
       "seed": 20
     },

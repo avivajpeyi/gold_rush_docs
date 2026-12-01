@@ -739,32 +739,32 @@
         },
         {
           "eye": [
-            -2.5,
-            -0.45,
-            1.0
+            -1.6,
+            -0.42,
+            6.5
           ],
           "file": "interior-2.webp",
-          "label": "Recessed canopic vessels and complete native-framed tablet beside the turn",
+          "label": "Open vessel niche and surrounding screen",
           "target": [
-            0.25,
-            -0.3,
-            4.0
+            -0.28,
+            -0.65,
+            4.1
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 10,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "canopic_passage",
-      "source_hash": "2205d3e31ca741afba4f641afdd766c0fd0810dc703a86ec4495060a44bce6c9",
+      "source_hash": "c86f1a527f446787beaeef586f94d667dfa19154c2d6d402a6b61b1a611416f4",
       "image_hashes": {
-        "top.webp": "43737b3a737fbf47439a8ddf542e68f3f4f698f9a1f222d13dbf6cc6ef6084ad",
-        "interior-1.webp": "914773c30d8b6b02d17f51a54838aef4775bd089403e6355784e017ec8d7e51d",
-        "interior-2.webp": "33ce0d80a079e9a238dbf5a73611b71c431f8a5e0c08517c73ffabb37c6e3cad"
+        "top.webp": "444a4c3ddf0ccf4933e9d74df567a6593283de4d9f7a2fd0634cd22baf22758a",
+        "interior-1.webp": "994a07eb497723043a9f0c86f596abbff8daecf40700553b565ef79d27161d6b",
+        "interior-2.webp": "2041a623043785ff6b1eefc31221f7f5c9fb01f35520acf90037e834298cfcfb"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Canopic Passage",
       "kind": "Room",
       "category": "standard",
