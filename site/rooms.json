@@ -4250,18 +4250,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "processional_hall",
-      "source_hash": "8f847c1eb058812e9a456014c0f312f0f0c2abcfded074d8d124045955ff0d7e",
+      "source_hash": "3e67da849b711910f2fa513c2b5911a2fe5eca721d05b85aad0998768f0303a5",
       "image_hashes": {
-        "top.webp": "9a72bb9aa544b3b74eedadeaba8702e49e1dd7ab56cfa730bbec1b65f898b1cc",
-        "interior-1.webp": "dc08607cbab3d1df6d406bc637c267b2b5518bcb58a686866432f43cbad833af",
-        "interior-2.webp": "56d6e1b8b34b3047d8b7cf92033f58897816537e7204266bd5e286b2d7fa59d4"
+        "top.webp": "df2f1890bffba1a1601b67145921d1048678854c83c09e98c9ec56c97003a853",
+        "interior-1.webp": "c5afcf9800d5028b7b2d262bd1bb3b4ec31285182021a8726275560bf434a543",
+        "interior-2.webp": "caf0880f6e2c180281429ba995feb65fa62dee6c1934eb662517d259d5f17383"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-01",
       "name": "Processional Hall",
       "kind": "Room",
       "category": "standard",
