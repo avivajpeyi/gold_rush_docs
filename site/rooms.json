@@ -6911,18 +6911,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 2,
+        "hidden_overhead_nodes": 14,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "11b89f43ca09326ef39bf8c2e62e099c5b13e687949c06c84c31cc39f992e21f",
+      "source_hash": "fd189f79986e6f8d8c2285fd1cfd7493df3c6e03140457d112c573ab1fcb1e8b",
       "image_hashes": {
-        "top.webp": "9bdb27d8d8ba56e1bfa7601e498de93ebc8a993c16e4dc6b4d0d8dda977d455e",
+        "top.webp": "d91fb33adb28c1ad57794bf8c8514d530bf0fca5a10c9380df473bbed49f4470",
         "interior-1.webp": "9f165dd5f23b50ab90019dbbfcec39b4e6e72f721f96341327c58aceb0df66d3",
         "interior-2.webp": "321720874b166591f613a28444dd41d6d052a6aa745d4e28b5044fe2ceebc42c"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-02",
       "name": "Vault Room",
       "kind": "Room",
       "category": "treasure",
