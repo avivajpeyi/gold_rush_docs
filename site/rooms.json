@@ -4831,46 +4831,46 @@
         },
         {
           "eye": [
-            -3.0,
+            -4.0,
             -0.45,
-            -17.7
+            -22.5
           ],
           "file": "interior-1.webp",
-          "label": "Broken direct approach below the summit",
+          "label": "From the front approach across the full stepped temple",
           "target": [
             0.0,
-            -2.5,
-            -10.0
+            3.5,
+            -5.0
           ]
         },
         {
           "eye": [
-            19.0,
+            -17.0,
             2.55,
-            11.3
+            10.0
           ],
           "file": "interior-2.webp",
-          "label": "Three cracked covers across the eastern bridge",
+          "label": "From the western terrace across the summit and broken eastern route",
           "target": [
-            12.3,
-            0.6,
-            10.0
+            0.0,
+            1.0,
+            -5.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "695cbd34668994eb9aca81a72ea7e6852d88ad618c754fd873e95fa076300811",
+      "source_hash": "1e0ee0e68a90832581c932b0db832d879b3318f77b178cf887352fc40b2e4d5b",
       "image_hashes": {
-        "top.webp": "27c22f8e7936f7b9b27b663e039d8411a44a303c9d1f06030e9fe6607e4fd3be",
-        "interior-1.webp": "8eb8e77540cba6b1ac081498300051c55a1d1becc43ea2e12496f879e0322564",
-        "interior-2.webp": "db3b4b78aa645ab4902b1f689f44adf26f05c0b21769078aa1ae36e7770e862e"
+        "top.webp": "d24d9504a3cf7caed5482572f19abb3a7b59563363b89e19a2d170bfd768363f",
+        "interior-1.webp": "5efa91e3d76fc6363e26b2b27a01716998e9166dd093269b332ac2c671304aaf",
+        "interior-2.webp": "29e9e5b95c873699ece7b38d2bf5a426ab82fc7e358b5a10fc52e94348dca2a3"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-02",
       "name": "Skyless Ziggurat",
       "kind": "Room",
       "category": "relic",

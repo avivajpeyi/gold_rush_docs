@@ -1378,6 +1378,78 @@
       "seed": 20
     },
     {
+      "room": "skyless_ziggurat",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/skyless_ziggurat-before-full.webp",
+      "sha256": "da65f98e10f5b4c5999b471091c0780b72e7052d66c1f0bd48385bcb2387c6bf",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/skyless_ziggurat-after-full.webp",
+      "sha256": "8b09cca01888b227098659a399eb364bd8ef6f349cb46757bab3de4a884a1489",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/skyless_ziggurat-before-low.webp",
+      "sha256": "293af9a31742d6ba4cf2ca1efbf2c52aedf7082d43ca449adef7a6c801df1e9b",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/skyless_ziggurat-after-low.webp",
+      "sha256": "5709faee98578783c4187a60daf99835623a6c6742fbe65914f44cf76057698d",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/skyless_ziggurat_altar-before-full.webp",
+      "sha256": "dc1751d5f3aa6996ab17a5730751c0fb09c59e56c67fc5bca1a36576288d0a52",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/skyless_ziggurat_altar-after-full.webp",
+      "sha256": "5d9ea5ece8571e1bfa6f3c3e2be4abf026e8f062189f398a793eb2b3aa895184",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/skyless_ziggurat_altar-before-low.webp",
+      "sha256": "516910d558e3192df975e9837fcb858a68cf81adff99300a24d025aed6abd53f",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "skyless_ziggurat",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/skyless_ziggurat_altar-after-low.webp",
+      "sha256": "9c9d33aaa10cab3688793f7ad46aaf8022d35e3820c0b8c5b07a95c437938c1b",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -1922,7 +1994,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/skyless_ziggurat-player-full.webp",
-      "sha256": "61699240d0b7b3906e45137d286f429d558f6a7c1e61f15140ad6b798b5587f8",
+      "sha256": "8b09cca01888b227098659a399eb364bd8ef6f349cb46757bab3de4a884a1489",
       "fov": 78.0,
       "seed": 2
     },
@@ -1931,7 +2003,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/skyless_ziggurat-player-low.webp",
-      "sha256": "852ee0637a0801878e91d8c4d28304dd2ef23d93b5d6798f8a83bcff8f840418",
+      "sha256": "5709faee98578783c4187a60daf99835623a6c6742fbe65914f44cf76057698d",
       "fov": 78.0,
       "seed": 2
     },
