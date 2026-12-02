@@ -42,7 +42,7 @@
       "state": "before",
       "fuel": 100,
       "file": "images/sunken_sun-before-full.webp",
-      "sha256": "9e43360a232688284462e776d4390cca36d0670dee51d39681d1e47ebf7aa1ba",
+      "sha256": "0aecdce8da0cd0f80943a4ec0e4aa49802d4a5f9ebdd155e8fb81695f0b2ecef",
       "fov": 78.0,
       "seed": 20
     },
@@ -51,7 +51,7 @@
       "state": "after",
       "fuel": 100,
       "file": "images/sunken_sun-after-full.webp",
-      "sha256": "ac1f0b44c557ce4172b4b8da7d94c82e647b2c82e5b24a8c01d06c13f25ada21",
+      "sha256": "b4575220bcb22b357cb9fdaa4e5820c4c0e16d3a2ff3ebc36b0f68aa02e371b1",
       "fov": 78.0,
       "seed": 20
     },
@@ -60,7 +60,7 @@
       "state": "before",
       "fuel": 8,
       "file": "images/sunken_sun-before-low.webp",
-      "sha256": "b8db9cd10c7e14dcb786f370f5749a93799f72d1c23018610a4c3b696267f0ea",
+      "sha256": "e96823b5235f7f4b709250f96f20d31ec05cac148e3ec64d100c015534c26009",
       "fov": 78.0,
       "seed": 20
     },
@@ -69,7 +69,7 @@
       "state": "after",
       "fuel": 8,
       "file": "images/sunken_sun-after-low.webp",
-      "sha256": "df0d996e41a538c31d7d71e31ff87dcba9a3a5af8cc8b75752c3ec973dbe86b0",
+      "sha256": "759c85282f21be53e54c2577634420d639a123bd03c78f285d2be7dcd6f8e723",
       "fov": 78.0,
       "seed": 20
     },
@@ -1364,7 +1364,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/sunken_sun-player-full.webp",
-      "sha256": "1ec7b9e032394b5432aff48c65c7bc110487489902bad360a3aaabec53671e9b",
+      "sha256": "7577c3331cb88ccf91b698d77378bc83a6fc606127d765d0d4466ad9152593cd",
       "fov": 78.0,
       "seed": 20
     },
@@ -1373,7 +1373,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/sunken_sun-player-low.webp",
-      "sha256": "0450478793a6f2b1a3abf51142c5651db682dbca5aa124a1d013641521949435",
+      "sha256": "8c904e1c9d9fda123c6cfed9e62177bd8ea4b37db8ea184eeea27a6cd498cf6e",
       "fov": 78.0,
       "seed": 20
     },

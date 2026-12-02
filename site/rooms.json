@@ -5529,32 +5529,32 @@
         },
         {
           "eye": [
-            -1.0,
+            1.6,
             -0.45,
-            14.2
+            12.5
           ],
           "file": "interior-2.webp",
-          "label": "Native solar shrine frame and clear rear connection from the upper gallery",
+          "label": "Complete solar sanctuary and adjacent rear connection",
           "target": [
-            0.0,
-            1.0,
-            19.6
+            1.6,
+            1.2,
+            19.7
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "ed4c2fafc99713fe5fdd1b1fc137d268cff1414a569d09c3fe415b1a6ad25be9",
+      "source_hash": "781930f2a832c4b6c00fb4dfc7401badb0697efe570f4deb9c0e78ed986b0dc5",
       "image_hashes": {
-        "top.webp": "5f71f0d91fcc7645e13cc7d0606cca4df94d8a0b371ff4b4ef9bb78f8cd581cc",
-        "interior-1.webp": "6c92c7d97434b5d20689979818d152ae76b0f8dfe76cd78c93e2067c9e674823",
-        "interior-2.webp": "dfc6bb0454cd22fdd7ddaf4016d28acc33cc692fa06203392d843c1fff862028"
+        "top.webp": "cc3f939d55d034395d98d036ada445cff493321972fb8dd94b78c5fd0d3af93a",
+        "interior-1.webp": "49286b61464f6611701b40ba5167a2105b7b89b23c749bc5c073f3699df68e20",
+        "interior-2.webp": "7f15b1ba78854f6b59806703651985631e6f94efe7d725b1516a37dd091a9e62"
       },
-      "images_updated_on": "2026-12-01",
+      "images_updated_on": "2026-12-02",
       "name": "Sunken Sun",
       "kind": "Room",
       "category": "relic",
