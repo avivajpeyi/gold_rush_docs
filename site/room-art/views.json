@@ -114,7 +114,7 @@
       "state": "before",
       "fuel": 100,
       "file": "images/obelisk_junction-before-full.webp",
-      "sha256": "8db40c9e1a8daad9640c9dbc4dcd6ad04036a07d535f1d6e4345b6af62c6eb8d",
+      "sha256": "4a4fa0b71ef747baacc721b9b7e5a988c374aab1352022bed558f8f39c6c1ef4",
       "fov": 78.0,
       "seed": 20
     },
@@ -123,7 +123,7 @@
       "state": "after",
       "fuel": 100,
       "file": "images/obelisk_junction-after-full.webp",
-      "sha256": "c6d58cc756da83cd3e2b30c1a7e4fff42fbf664a3bca558731356cb6e0a00ec5",
+      "sha256": "b2d67442941e377c635a6ca08f60a23be9c4927c82a25f8efc2d91d283256450",
       "fov": 78.0,
       "seed": 20
     },
@@ -132,7 +132,7 @@
       "state": "before",
       "fuel": 8,
       "file": "images/obelisk_junction-before-low.webp",
-      "sha256": "e64e36681e82ee565a9a37c2d3c1d6040df15ce98be325bb14ce26e88b2d6dab",
+      "sha256": "bbd6b83f73d8078af93464cbbb2ae8f8a332b124591cd93f09d13309cd322682",
       "fov": 78.0,
       "seed": 20
     },
@@ -141,7 +141,7 @@
       "state": "after",
       "fuel": 8,
       "file": "images/obelisk_junction-after-low.webp",
-      "sha256": "6303b2f2c886a62503579939120340b710d7f072f17edba6f5ed8b6107ddc152",
+      "sha256": "6f59886ecc013e6463ef3f9013f245c85f040245bf9f4d8fa2ba925d63c6ebbc",
       "fov": 78.0,
       "seed": 20
     },
@@ -1364,7 +1364,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/obelisk_junction-player-full.webp",
-      "sha256": "2af8e4dbb3f4dc9d57a3db3ef8b660511a43289ec85c6f8e93a4de9597d92f0f",
+      "sha256": "7e428b10def9aca7ee94fd5c7d24b501da3f7e6e9522842dd2301c25653c7560",
       "fov": 78.0,
       "seed": 20
     },
@@ -1373,7 +1373,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/obelisk_junction-player-low.webp",
-      "sha256": "44a22d6ba601a7cfacad4b83c6e6714c3f891a9ba822d02cfccac033a8709661",
+      "sha256": "745628c2c25f781fc5648881decc975299ef075524559f4b83eaf861f94118b3",
       "fov": 78.0,
       "seed": 20
     },

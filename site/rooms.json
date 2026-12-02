@@ -3566,18 +3566,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 60,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "obelisk_junction",
-      "source_hash": "f486732f1ca566ea4a53c0a037cacb7cefcc7396ce0f45110338b5a9724e5b1b",
+      "source_hash": "b76421c17b341cc981b96469e754f17bade0a502b6860461d81ee0255c64a80d",
       "image_hashes": {
-        "top.webp": "8659b665b2eb736dfda0307f40c3536574d78cb1f4235898a29208d245d22c06",
-        "interior-1.webp": "0c652e317c354662b61ec928c411623f80e0f66a9cc29d0bcd6d472c80c64f32",
-        "interior-2.webp": "688fe7d37f574bd27da5823fd5eabad56a01bc5195983637f5bab343fea79d74"
+        "top.webp": "58ed704806869d9be0f07c9b7de59eabf297e574bcf6e90e717f22293e28df7e",
+        "interior-1.webp": "b0e583b31b2afc571d0ef93ada780a15d103480ba88eb048c8cf8dd7b63add3f",
+        "interior-2.webp": "f1c3b1169d0fd1142e93effc151985f0e793a47ea10342c2c7ea44a0d77d5a54"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-02",
       "name": "Obelisk Junction",
       "kind": "Room",
       "category": "standard",
