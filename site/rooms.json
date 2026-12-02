@@ -2488,32 +2488,32 @@
         },
         {
           "eye": [
-            -24.0,
-            -0.45,
-            22.6
+            -22.0,
+            2.55,
+            20.0
           ],
           "file": "interior-2.webp",
-          "label": "From rear entrance",
+          "label": "From supported upper gallery across the four courts and central approach",
           "target": [
-            -24.0,
-            2.1,
-            15.0
+            0.0,
+            -0.5,
+            0.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "2f346625750239d0919d5d290f79f929c1bf5612222a7cba266d786f25cb976e",
+      "source_hash": "1d58e3d8aa7dceb9756e3fea6ef8bd0b63bbbd2d5949281c79f38f9ec42ab880",
       "image_hashes": {
-        "top.webp": "724b63e48f844a6104a77466cf5a3ed212002a0e83c126df61ba18ceacef00cf",
-        "interior-1.webp": "fc27483094fe35f9148296347ed3189f9537868379524ee0392e791e24da3d92",
-        "interior-2.webp": "2016ef6a4446c08e1a0b3a78cb677ac6ec382a0d2900199e242a8e1cf2cbf3fc"
+        "top.webp": "3dda0f21f28275b19601ad1dc947ccc60692b8cc9c1138795fea4d8045e62ff1",
+        "interior-1.webp": "d424cbbce1b13443d4d5da61a502befd6b6153a29a96d81e88230deddfa473a9",
+        "interior-2.webp": "9a542fe303887530e897d171944537164d9226a16bbec46b7551f8e4aa62bf3a"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-02",
       "name": "Hundred Pillars",
       "kind": "Room",
       "category": "relic",
