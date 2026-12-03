@@ -2026,6 +2026,294 @@
       "seed": 3627003541
     },
     {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room-before-full.webp",
+      "sha256": "6462a7b611a7702e987ee561f97b475970858795c272e193bcab0c91dfdb04da",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room-after-full.webp",
+      "sha256": "a30f9242d559921e2652ae3754f010e9ec9db7a863d21923281c76962d697d06",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room-before-low.webp",
+      "sha256": "662ddeaad6d3a0972b931d98721950cbadbb30ec3590cb85240dfa5007024a67",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room-after-low.webp",
+      "sha256": "d088d8eb899ee86815f95a959d8e2570c5fc17ddd6b06d0ebf282eb1e9ba9704",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_actual_arrival-before-full.webp",
+      "sha256": "76438d93b2cc555d77df0fce67b080bc8f2220f7688a8fa53d1b7c7d647434d0",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_actual_arrival-after-full.webp",
+      "sha256": "b6591c5fa976ca2045252d85d74d2dedf869f0c610c91422a8887e38ef9da85b",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_actual_arrival-before-low.webp",
+      "sha256": "7ec72d8988a2ce5d9cfff0d3fdd492fd94e08d89c629ba6699ed8b35243fcde7",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_actual_arrival-after-low.webp",
+      "sha256": "4c595a16346aabacd45ea5f2d3d1af6473cf5b449020e20a7a33e0603b212be5",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_return_l-before-full.webp",
+      "sha256": "bd32a592e797c1e3d429685351d732fcab3a153e20698b56da77ff5b7fc436bb",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_return_l-after-full.webp",
+      "sha256": "fdd228dee8ed1271578c4ad554ddbdbf8c2a5b781215bfb4227ae86a2aa6df6f",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_return_l-before-low.webp",
+      "sha256": "954678eff65373943e5d8c4b1f0721d8dfc4a1af0190af6e08bc30d6f2b7c08a",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_return_l-after-low.webp",
+      "sha256": "6d971e6ab6c902d673ea913f2b006c1538315be3cad0055b84d4e2981d5b8bd3",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_return_r-before-full.webp",
+      "sha256": "ed774aefc33636e1d922ab6804866e9979e03c0b2ecc98b37ee5822e92fb00cf",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_return_r-after-full.webp",
+      "sha256": "68efb079bc2c61a10fbc3912ed9c8690a2455a998b637ffb32e953138076ba00",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_return_r-before-low.webp",
+      "sha256": "56046211f90379199fdf32cd728efc53194c65275e6a61ac8f5c9217c554f9c5",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_return_r-after-low.webp",
+      "sha256": "a97395cfb34da06c1fcbf1dbc206308c19f67e1acad6997f7b29fd0c1276bf9a",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_stair_foot-before-full.webp",
+      "sha256": "481121f5b5c26c77379dc2e636ab343cb9c55440078c813cc6f2b96d188ceaeb",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_stair_foot-after-full.webp",
+      "sha256": "2f2f0a23fb1e2fec16e504719757e4db3eb4d586d0172ca899dbc5c9c5bea4e6",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_stair_foot-before-low.webp",
+      "sha256": "1db0d4c55716c4948fc29702d7e4a8edb265041b2595af59c295654841982f8a",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_stair_foot-after-low.webp",
+      "sha256": "24400ca91916bdb5ec868b19b69efb6f9eaf979e01a81195cbb8ae332bd8e34e",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_upper_return_reverse-before-full.webp",
+      "sha256": "9bcbdb224d5a29f988c2aae4e06db898a5f42b83f2aaf5440f89cb5fcc25774f",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_upper_return_reverse-after-full.webp",
+      "sha256": "3aa209cd2ca53ececd7b0b4b84c459ded48cc1782fe74939948a7fe1b6a4083a",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_upper_return_reverse-before-low.webp",
+      "sha256": "62ea52be2d4b5a6a934d92a460ae83a155d10d13e1821dde4e89e08264a4862d",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_upper_return_reverse-after-low.webp",
+      "sha256": "4628657de5f7d09d8123ee4a1adf373f01b4cefe338c034ac040258e480d328e",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_upper_return_turn-before-full.webp",
+      "sha256": "51fff94743c004e61fcce1abf7d763bb105ca8ea85e0dc9b7eea99f39380a61f",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_upper_return_turn-after-full.webp",
+      "sha256": "afb710b0e5bf612d52850149be6e5f2865a3f686316984cbb5fcaadcf3086984",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_upper_return_turn-before-low.webp",
+      "sha256": "851f7afcf7ada0b8e9218f2e7935fce20f657eb5d507a056a0815dc7631b7051",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_upper_return_turn-after-low.webp",
+      "sha256": "0b84b4da8221e4480c433aec62e2cf2694527de1c8c9e2515474609a5afad0fd",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/spawn_room_hub_reverse-before-full.webp",
+      "sha256": "23191bf6e0c63c231b3e2eb55565cac5907deb512d80df16e6c6ba61981bf652",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/spawn_room_hub_reverse-after-full.webp",
+      "sha256": "bb3bbf223dd0b388e7b83639ffabc510760cafd8269ea1c340d3c558d1615c97",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/spawn_room_hub_reverse-before-low.webp",
+      "sha256": "53e87924ce0f7c536f25b102c1804a9dd5cca3e2edda1518349521e8ffbe3bc7",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
+      "room": "spawn_room",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/spawn_room_hub_reverse-after-low.webp",
+      "sha256": "2ea002e9ba5bb14738d45b16b841661d8f4445a58b4e325d436dd0dc6871dd60",
+      "fov": 78.0,
+      "seed": 20
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2588,7 +2876,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/spawn_room-player-full.webp",
-      "sha256": "2cc4560f370286d524f12369dbd2f76b425e5120ed037921674d3562977f9b58",
+      "sha256": "a30f9242d559921e2652ae3754f010e9ec9db7a863d21923281c76962d697d06",
       "fov": 78.0,
       "seed": 20
     },
@@ -2597,7 +2885,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/spawn_room-player-low.webp",
-      "sha256": "a419f27759ef2f055c7955fd0ed204b7e503165e591ae3803851dcf830de1fa8",
+      "sha256": "d088d8eb899ee86815f95a959d8e2570c5fc17ddd6b06d0ebf282eb1e9ba9704",
       "fov": 78.0,
       "seed": 20
     },

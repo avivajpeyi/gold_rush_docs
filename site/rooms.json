@@ -4935,18 +4935,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 13,
+        "hidden_overhead_nodes": 27,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "spawn_room",
-      "source_hash": "f3925873c0087f2b15102518f7f4758964d1d75a815a1a9f1e26a6ea9445c381",
+      "source_hash": "05bd023d3df119579f73925e24eb6daab42ef9e4655d934c4bebf23ad322bc76",
       "image_hashes": {
-        "top.webp": "9cc387bc57936297e4a1404e9af954bd3595366dddc597ea507c1bce23f944ef",
-        "interior-1.webp": "215ee2c35dda6dbd71532a8b1cef7d0da68b4e3326fc7b8fa02d6709f98ad018",
-        "interior-2.webp": "6ed5fc914f480893e5461311a6aebde82ff4fb23432f2529fbeb4585c19749ee"
+        "top.webp": "39eab32efb23c4197fa6765fe9f343f999726648bdf50cbb0ee52dc1954e95db",
+        "interior-1.webp": "60842319a8f3c69b4f3f3c56ae5a9d137487b48075cd17344aa54ba97d3edb38",
+        "interior-2.webp": "9c601b7ddf4b049eb18b53a2c453a4d13651b2548c4ca4f21d841ced617a3cfc"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-12-03",
       "name": "Spawn Room",
       "kind": "Entrance",
       "category": "standard",
