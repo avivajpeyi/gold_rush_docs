@@ -1810,6 +1810,222 @@
       "seed": 535704135
     },
     {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_hourglass-before-full.webp",
+      "sha256": "df21cae79cff72f9cf1bf1d3f9f430d04e8cd706e612d217dc09da435fa97445",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_hourglass-after-full.webp",
+      "sha256": "38f17609b5b10c88b258e85e849632ffa8884aac2d380ec193362d6d154beb51",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_hourglass-before-low.webp",
+      "sha256": "dbbaa4fe7bf2aa858b67d8b0d985421a26919ba453c5e0e1bdc9ad3f9f80db7e",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_hourglass-after-low.webp",
+      "sha256": "2d79d562fc1a93c6ec34c224e5383cf1af4d0f044cbea6e516de33c08e673d28",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_descent_b-before-full.webp",
+      "sha256": "8490dc1c09f6bc6f07f5606ddca4f90640373b8cbc4497562bb94eec3945b81b",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_descent_b-after-full.webp",
+      "sha256": "174d70c293053e1257cde8957dda9723df8ad7f86d312c64f5c0bfb0bcd32f25",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_descent_b-before-low.webp",
+      "sha256": "73d6f21dbc87001391e98c39d26f02453f75cf275d083a239685870bdf1d8dcd",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_descent_b-after-low.webp",
+      "sha256": "ba2258763c403e1182e6f015515ea6ff4a9883260d3bbd04d81a9fb5e2d090e7",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_refuge_1-before-full.webp",
+      "sha256": "85c118114d127026d2ca1f6e4dc164ba8ba0cdbfc9774de8bb08cc9be17f438b",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_refuge_1-after-full.webp",
+      "sha256": "b5e8fffb1f6b9529a2d9a7ea3ea2d4fb82ef14fd56776b6fb8af482a24358c1c",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_refuge_1-before-low.webp",
+      "sha256": "76945179dd1faa125214bfb578d323da163b050ddcfb34ec717c463e88739916",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_refuge_1-after-low.webp",
+      "sha256": "6dc03afb8d1e74c18001b44cbd532fa3da9818475bbffd70be0877522e01a42f",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_refuge_2-before-full.webp",
+      "sha256": "349cbd0fa5982811c369e648dab44979c48860f1f9f3b8d04b4295958cca0529",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_refuge_2-after-full.webp",
+      "sha256": "6ffd83d39af49db19a43e024a2a1b33c0151fb48d96c68611f323c268fea2926",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_refuge_2-before-low.webp",
+      "sha256": "f9a75c0a622ff0d69711cf85a36ee4363dbcb87f6d36dce75a4669f6a18b56bb",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_refuge_2-after-low.webp",
+      "sha256": "e69c8397f4d1440e877ceda6da8f9cf57920a771a53e2d683daa58e737270e95",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_refuge_3-before-full.webp",
+      "sha256": "49ee5015a2e25fc47b2bb6812d334a46c8e63fb9d2c6d3b1f4f589dbfc4ab199",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_refuge_3-after-full.webp",
+      "sha256": "c0eb2a723b7a10fb82386e269384e905ef2ce56ed47c374f93f2e7f6218cc2da",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_refuge_3-before-low.webp",
+      "sha256": "187a82e044939ec6613fa4b142603d292a6857172313ebd755d4cff9233bfb0a",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_refuge_3-after-low.webp",
+      "sha256": "03e474af31733899a25dadabd874ab512f32bab8aec2682747c0482dd44b0da9",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_return_f-before-full.webp",
+      "sha256": "4563ef1d882970d5fb2f593dba5fa69f3d72ce012c32792ec7a1f1e9d8efbc59",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/sunken_hourglass_return_f-after-full.webp",
+      "sha256": "3b00f1d5fabeb50730343de897f5ffb8ac6f37688d64cf69805e65e238223ecd",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_return_f-before-low.webp",
+      "sha256": "609ac81ad7f2344b741303c52b9f1fc0eb127f7ab451254105e66cde272c6e77",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
+      "room": "sunken_hourglass",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/sunken_hourglass_return_f-after-low.webp",
+      "sha256": "9797a02ae0bacc824d31715780d61f06bf68b89d69d369ca4257279440b26b9f",
+      "fov": 78.0,
+      "seed": 3627003541
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2860,7 +3076,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/sunken_hourglass-player-full.webp",
-      "sha256": "b2641490ada7adea001c956ad3ece97463a4a8a171313669f5a8e07bd9edcac8",
+      "sha256": "38f17609b5b10c88b258e85e849632ffa8884aac2d380ec193362d6d154beb51",
       "fov": 78.0,
       "seed": 3627003541
     },
@@ -2869,7 +3085,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/sunken_hourglass-player-low.webp",
-      "sha256": "83cb26908580ec4fdba739e6cf808009458f06a6ccf157758047d5e98acf4a0c",
+      "sha256": "2d79d562fc1a93c6ec34c224e5383cf1af4d0f044cbea6e516de33c08e673d28",
       "fov": 78.0,
       "seed": 3627003541
     },

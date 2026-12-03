@@ -5363,44 +5363,44 @@
         },
         {
           "eye": [
-            -8.0,
-            -0.45,
-            11.0
+            -9.0,
+            3.3,
+            10.5
           ],
           "file": "interior-1.webp",
-          "label": "Capped entrance ramp, sunken spike court and stone clock",
+          "label": "Elevated B-side inspection of the four-court sunken temple and obelisk plinths",
           "target": [
-            -4.3,
-            -2.95,
-            7.2
+            0.0,
+            -1.0,
+            -1.5
           ]
         },
         {
           "eye": [
-            -3.2,
-            -1.7,
-            6.65
+            9.0,
+            3.3,
+            -10.5
           ],
           "file": "interior-2.webp",
-          "label": "Stone refuge and its dark perimeter at the first crossing",
+          "label": "Elevated reverse inspection of the refuge sequence, obelisks and connected perimeter",
           "target": [
-            1.4,
-            -2.64,
-            5.65
+            0.0,
+            -1.0,
+            1.5
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 6,
+        "hidden_overhead_nodes": 13,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "sunken_hourglass",
-      "source_hash": "1ea645fbe4c51b1f35b98a29d38e5390b74ad5fae764136c3aab13060d312fe2",
+      "source_hash": "0eca691f8f8312f744a7a10cf809c221d5afdc43701cc4a94364a3c0b49ffb6f",
       "image_hashes": {
-        "top.webp": "5b38ed4b169036a21e6ad154e1dd035db20381df81e342d08a271cadb2adf929",
-        "interior-1.webp": "5075275f00043591fe9a24dd4830db1623e4b5581b6737c6e2140de1b80c99e4",
-        "interior-2.webp": "039eefbda68833d93f940f70d4b6999081246435db0b16cc0dd7dac49bb3a9e5"
+        "top.webp": "567ebde0785f836c6085b13dd85e75efb1448794e9e09bf4ef4e9862f71d31bd",
+        "interior-1.webp": "561ba1d9c9f1a0aafbea18bf85af45bf11cea9798490581163de9b3bc556a913",
+        "interior-2.webp": "db65f08f007cc0997a84e54f249eb0d58e818b357e8117b0bbfa8254926414d8"
       },
       "images_updated_on": "2026-12-03",
       "name": "Sunken Hourglass",
