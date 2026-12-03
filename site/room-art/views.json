@@ -1450,6 +1450,78 @@
       "seed": 2
     },
     {
+      "room": "jackals_jaw",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/jackals_jaw-before-full.webp",
+      "sha256": "07a7f68a0afcf61acb62c0c7d491d60a38da293dd07a3bb6bd91150ea1d662b4",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/jackals_jaw-after-full.webp",
+      "sha256": "67748e2e05bcb0f7e40792e0d8bd5c312e5e5a7269a2a73e7dd464e33e358723",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/jackals_jaw-before-low.webp",
+      "sha256": "4490ff07bd2b155a7bc7d8868f3d2dc8300ae061db1167fc616bde9bf82d48ff",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/jackals_jaw-after-low.webp",
+      "sha256": "5e391ca3cbda696b41a80284cde544b6371f026411a03ea96300f9eee86f06d2",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/jackals_jaw_north_court-before-full.webp",
+      "sha256": "cffff8df703302bff0155cd56db366093f037da35a74c433cdfe1ec87ed86246",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/jackals_jaw_north_court-after-full.webp",
+      "sha256": "0e4d7e2a01905b5bf6c67b41b4d1f7d55053251c7fc33b8ff883c60b1276819e",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/jackals_jaw_north_court-before-low.webp",
+      "sha256": "9e79d5ccee1f4701ecb4854523570c480e3c991a35a9e0d047e3c06d96440161",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackals_jaw",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/jackals_jaw_north_court-after-low.webp",
+      "sha256": "14044fd4c67ebec329998f27621bfae33c2c90134a5387f070f8eba0a2f388d5",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2138,7 +2210,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/jackals_jaw-player-full.webp",
-      "sha256": "21fc615c9a90363be4eb30f9d02ce952f066cd800747356d134a7d962af6d886",
+      "sha256": "67748e2e05bcb0f7e40792e0d8bd5c312e5e5a7269a2a73e7dd464e33e358723",
       "fov": 78.0,
       "seed": 3
     },
@@ -2147,7 +2219,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/jackals_jaw-player-low.webp",
-      "sha256": "7f3f3accfb6e03ca74e67d1b2eed6cea62e9214d3d68c183d573a0e3b33cd9a7",
+      "sha256": "5e391ca3cbda696b41a80284cde544b6371f026411a03ea96300f9eee86f06d2",
       "fov": 78.0,
       "seed": 3
     },
