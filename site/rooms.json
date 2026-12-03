@@ -1590,18 +1590,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "DartGalleryGauntlet",
-      "source_hash": "ca0de595c548342965d5d417d839ddabe77d0f2f018b824822aaaf961a8cba7e",
+      "source_hash": "605ed11eff962c3dbb22381f1a9ff3b2d553bc4f819185f2b7a9517779b3eda4",
       "image_hashes": {
-        "top.webp": "e104b811aeea5ab308cd20d1c770477da522f5d0e77ce76941a3d4d667388eb7",
-        "interior-1.webp": "d94be27bb0a909be32945ebd040619017dfda325475e84e856c19d8f85c1fe2a",
-        "interior-2.webp": "779a1b97fd861fa557db6a3046c902c3ef66db36e1c9e5da3ab60ac67a4b59e4"
+        "top.webp": "74170c0217fda70f5ecef9b1af256910d41a8be9d8769874be79e37bf8e4bcd8",
+        "interior-1.webp": "b04b4bff1634e7ab7676b0783ebad54b0ea48f6ad28306f11b7fb304c465632b",
+        "interior-2.webp": "6f4b1a4427470b8650b9b81768a6ccbdc5706142173c8d3dc9c4dab5cdb0d112"
       },
-      "images_updated_on": "2026-11-27",
+      "images_updated_on": "2026-12-03",
       "name": "Dart Gallery Gauntlet",
       "kind": "Room",
       "category": "standard",

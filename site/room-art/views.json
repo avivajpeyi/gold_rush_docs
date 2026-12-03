@@ -2314,6 +2314,186 @@
       "seed": 20
     },
     {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn3_outbound-before-full.webp",
+      "sha256": "4895076f3de4bd951e4259b975e76099cb80aa2e414ad16ddfdfdd2b9ceb08aa",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn3_outbound-after-full.webp",
+      "sha256": "7386c135ae0c7ef7f8d00b2cb5d113642cf0793297a650c56013dc848caecd72",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn3_outbound-before-low.webp",
+      "sha256": "4f617f288ab93618ec68bbc92f6bbbca87a190e66ccce70fa6e0a7156ea849a7",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn3_outbound-after-low.webp",
+      "sha256": "cba826af458c45847bbd8033bf56fbdab061cf49f43e8296f3dbc5b4efe07924",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_arrival_f-before-full.webp",
+      "sha256": "4f87dbcfea64b2a971a36407101bb7f5f44f5c38e3a27f50389c5f97706f41ef",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_arrival_f-after-full.webp",
+      "sha256": "28d660e54009a2524c99102afd6b5c45f4e2d85518d0266779036598ee997cf1",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_arrival_f-before-low.webp",
+      "sha256": "be719fc11d96cd4540846ea01d4ed38f9c81006b82d278153569e0d705f47e58",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_arrival_f-after-low.webp",
+      "sha256": "b9507044e5fe9d8dc417e6fac8c1b3fb4d5b55e833d74d2077a235410cb904d7",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn0_outbound-before-full.webp",
+      "sha256": "8e8148547e5d6d02b039fdf002797cb65b938f748e99f6c4ffe8e0cefab41681",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn0_outbound-after-full.webp",
+      "sha256": "14bbd4b128806716cbe844731f11a5e8745e088b837239b95b946134f1207097",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn0_outbound-before-low.webp",
+      "sha256": "73b265272b4c19e5e976a8194954e9864e36b8f09822c9424c6ad0b1dafc3816",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn0_outbound-after-low.webp",
+      "sha256": "5307fe97b8263fc005431d2f61e32b2390a42366a2b9714958c7c98eb8f4bcb9",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn0_return-before-full.webp",
+      "sha256": "39dea62049c7892a8e1f6ea075a7cdd6eae668ba8d1843850ec0b53a559c5095",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn0_return-after-full.webp",
+      "sha256": "ce0e57f91152dd889896c64bb39057b265968029bc189fefd89547efd16619c3",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn0_return-before-low.webp",
+      "sha256": "f9d2bea2a48cba28425d59dfd9a07d030713b85909c19b5f64bae5c98c9c4da4",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn0_return-after-low.webp",
+      "sha256": "58adc1ea193eb45abf474ef5c2971d6b1c51691d8c2c7fd52fa65dfaf3d0cdeb",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn3_return-before-full.webp",
+      "sha256": "da1d632ac2211f78d7a3f69f6821cd307d760cd48769945ee8431fef9fe77ddc",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/DartGalleryGauntlet_current_turn3_return-after-full.webp",
+      "sha256": "834150e6d906af74c99032e00854558041d440bd0b0bb9ddf3a5b4b2dc73d867",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn3_return-before-low.webp",
+      "sha256": "26800dde5f0bd98d2818a4f6415723de4b1fd4300694de930d9daafbb2ee33c0",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
+      "room": "DartGalleryGauntlet",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/DartGalleryGauntlet_current_turn3_return-after-low.webp",
+      "sha256": "ce48fe6ae1a6a93d3dabc0a7ce3a2a7bd65c18b488ff6f576fe0287c6565f842",
+      "fov": 78.0,
+      "seed": 2
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2660,7 +2840,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/DartGalleryGauntlet-player-full.webp",
-      "sha256": "d7bca216077b3e4d03e4a1a5c1d0e0ef9c1e61eb4b1c45c0d08d1c66addd132a",
+      "sha256": "7386c135ae0c7ef7f8d00b2cb5d113642cf0793297a650c56013dc848caecd72",
       "fov": 78.0,
       "seed": 2
     },
@@ -2669,7 +2849,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/DartGalleryGauntlet-player-low.webp",
-      "sha256": "213ffca83f31d487da57ac66341fd4e4246d94a1aee9794fff2e3fd6827b905a",
+      "sha256": "cba826af458c45847bbd8033bf56fbdab061cf49f43e8296f3dbc5b4efe07924",
       "fov": 78.0,
       "seed": 2
     },
