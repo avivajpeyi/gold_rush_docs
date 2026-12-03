@@ -1666,6 +1666,150 @@
       "seed": 3
     },
     {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/scarab_switchback-before-full.webp",
+      "sha256": "e5149c85f59ecc9194f3e7f826a75440fe88cf74886cbd2b41761afb10076932",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/scarab_switchback-after-full.webp",
+      "sha256": "7b7add727d34b3ed87410c703a95268ffc964efebf06ca79f3f57ebc1f7f4dd8",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/scarab_switchback-before-low.webp",
+      "sha256": "fd0adc413f1435b42413441540299f66142d83517372ea674d4025d630038cd5",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/scarab_switchback-after-low.webp",
+      "sha256": "a6c9b992ceacb8970eabbfdfda8de3b6929525b569f36d9a43a2fef728f3b96b",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/scarab_switchback_east_refuge-before-full.webp",
+      "sha256": "b870ce2089d429c4ee4daf196382162521a53bdf2a5c4849ad372e413d30ae0f",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/scarab_switchback_east_refuge-after-full.webp",
+      "sha256": "1e43f86e27276aa13a397ca3d7936999c3fa1e88d7f79a65d7c6cfe0d6ec619a",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/scarab_switchback_east_refuge-before-low.webp",
+      "sha256": "2e1a5630e20dcf28617d24620b05abf01a55e7a1b076893228285f631c1c7d97",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/scarab_switchback_east_refuge-after-low.webp",
+      "sha256": "c52e6714110539c95e756591036f094b88e77e4d2dc847cfacc4fc03e5a3f13d",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/scarab_switchback_west_refuge-before-full.webp",
+      "sha256": "2617f9e5b920c25e3fbe45d01f32a77a7ffd5480d51834a34a215865b1f1a7fb",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/scarab_switchback_west_refuge-after-full.webp",
+      "sha256": "65a12987661507d53ea2e07cee174e08a29991ae5d68987fd7d3a79a80b200d0",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/scarab_switchback_west_refuge-before-low.webp",
+      "sha256": "97e671d48905bfae5f541cddb7b3d0a48d84bd008b99126dcf479ebe8b4d5dd1",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/scarab_switchback_west_refuge-after-low.webp",
+      "sha256": "872acf20c3e6e18a448ac4a1acce355be1b324cd2616423b4d41c48511f6237e",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/scarab_switchback_reverse_f-before-full.webp",
+      "sha256": "9f3b26b85c92272b56135ccd4a3aa896f0e1c9c2f14bd574545f91253c3fa471",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/scarab_switchback_reverse_f-after-full.webp",
+      "sha256": "81bcd59ec6ac148dcc36a61df9dbee3a5c76ee9d2c6c77dc43974db9cc66dff7",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/scarab_switchback_reverse_f-before-low.webp",
+      "sha256": "82b78eb615876ae93c84bb39cffb9d06dcfe307bc68e674130a9a09e1ab0af19",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
+      "room": "scarab_switchback",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/scarab_switchback_reverse_f-after-low.webp",
+      "sha256": "5b6078cd7ccf040e68cd33acb11089b4ceea52904b0979636f32cfbbeb6fbe97",
+      "fov": 78.0,
+      "seed": 535704135
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2518,18 +2662,18 @@
       "state": "player",
       "fuel": 100,
       "file": "images/scarab_switchback-player-full.webp",
-      "sha256": "dca7509034a0e170cafbab0c64536fb5f1026f3b581fc0b20658a3d267357395",
+      "sha256": "7b7add727d34b3ed87410c703a95268ffc964efebf06ca79f3f57ebc1f7f4dd8",
       "fov": 78.0,
-      "seed": 2
+      "seed": 535704135
     },
     {
       "room": "scarab_switchback",
       "state": "player",
       "fuel": 8,
       "file": "images/scarab_switchback-player-low.webp",
-      "sha256": "2db51b327b352eaf1ce88d2f38858586009c2c095b00228e3b8375b031d7912a",
+      "sha256": "a6c9b992ceacb8970eabbfdfda8de3b6929525b569f36d9a43a2fef728f3b96b",
       "fov": 78.0,
-      "seed": 2
+      "seed": 535704135
     },
     {
       "room": "switchback_ascent",

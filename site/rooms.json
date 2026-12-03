@@ -2811,7 +2811,7 @@
       },
       "doors": 2,
       "id": "jackal_measure",
-      "source_hash": "67821ef0326220cbfb82e487fee06d3c0db01b7282203beafcbfa98b5e9fc7df",
+      "source_hash": "22fdafcbff1c602191d2bf68fdfedd81aa6c704e4f5c665dd889962fa03a4515",
       "image_hashes": {
         "top.webp": "9ce220fca88a95a8c3b3763bfb4e5bdf379cdc3cbea6a6bef484329bc82a4b40",
         "interior-1.webp": "940a45393b29f97fecc19a10500a5cbfedb64cd1e2664a3fa1c2783ccdfd81db",
@@ -4755,46 +4755,46 @@
         },
         {
           "eye": [
-            6.0,
-            -0.445,
-            4.6
+            -5.5,
+            3.3,
+            10.5
           ],
           "file": "interior-1.webp",
-          "label": "East refuge, carved divider end and the central court",
+          "label": "Elevated inspection above the switchback dividers from the B end",
           "target": [
-            2.35,
-            -1.15,
-            0.1
+            0.0,
+            -0.6,
+            -1.5
           ]
         },
         {
           "eye": [
-            -6.0,
-            -0.445,
-            -3.2
+            5.5,
+            3.3,
+            -10.5
           ],
           "file": "interior-2.webp",
-          "label": "West refuge and its turn-facing carving",
+          "label": "Elevated reverse inspection across all three courts from the F end",
           "target": [
-            -1.95,
-            -1.18,
-            -7.05
+            0.0,
+            -0.6,
+            1.5
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 4,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "scarab_switchback",
-      "source_hash": "80a5b1181ed36faee3500317bca745c14b0771f91f1356f71a9409ae9ee55cdd",
+      "source_hash": "baf4be485bddbac4c8fc8c7af44ffd27e90e9c97f7d1e2397fdc766a55a13fca",
       "image_hashes": {
-        "top.webp": "75ce586ad9bd9f043ad795f4b79ebe6963b73581b8cc0d59f43a9d112e5724b7",
-        "interior-1.webp": "897c4fa5886c02daf0511a6483311e92ab1a07c538701cb42d4e1e64d0d7975f",
-        "interior-2.webp": "761551127ae565bcc6fda235c70f8bc6f0fe55fde0474ed6a840710a5864b885"
+        "top.webp": "b10082f69de6e384941332440a0c165ba02dc458ea020905f1ead72c94559c7b",
+        "interior-1.webp": "9d72337f76f22c0525ea4da186ef34839c9b0e7a888ed1204f601ff51390997f",
+        "interior-2.webp": "596e18c680065c2594d5cb20dd23ecfc70b149c4610c474b5dbc70d8256002dd"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-03",
       "name": "Scarab Switchback",
       "kind": "Room",
       "category": "standard",
@@ -5396,13 +5396,13 @@
       },
       "doors": 2,
       "id": "sunken_hourglass",
-      "source_hash": "f049b918344470aaa466af440853f3f465b8e45aa8215a34c7225c9caa402ac4",
+      "source_hash": "1ea645fbe4c51b1f35b98a29d38e5390b74ad5fae764136c3aab13060d312fe2",
       "image_hashes": {
-        "top.webp": "33f847b1851aa1a1eca9ce0bcef524af60a5795f2b03b91382cc7414722a6474",
+        "top.webp": "5b38ed4b169036a21e6ad154e1dd035db20381df81e342d08a271cadb2adf929",
         "interior-1.webp": "5075275f00043591fe9a24dd4830db1623e4b5581b6737c6e2140de1b80c99e4",
         "interior-2.webp": "039eefbda68833d93f940f70d4b6999081246435db0b16cc0dd7dac49bb3a9e5"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-03",
       "name": "Sunken Hourglass",
       "kind": "Room",
       "category": "standard",
