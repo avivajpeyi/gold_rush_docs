@@ -2779,45 +2779,45 @@
         {
           "eye": [
             0.0,
-            -0.4,
-            11.0
+            -0.45,
+            10.3
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "From the safe B landing through the clock and both courts",
           "target": [
             0.0,
-            -1.5,
-            0.0
+            0.7,
+            -8.0
           ]
         },
         {
           "eye": [
             0.0,
-            0.1,
-            -11.0
+            -0.45,
+            -10.3
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "From the safe F landing along the reverse court axis",
           "target": [
             0.0,
-            -2.0,
-            2.0
+            0.7,
+            8.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 4,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "jackal_measure",
-      "source_hash": "d2a53e90c8e2d63b2f8cd29d7255a931a78b88f60fe4e100aee318dd71e15c4e",
+      "source_hash": "67821ef0326220cbfb82e487fee06d3c0db01b7282203beafcbfa98b5e9fc7df",
       "image_hashes": {
-        "top.webp": "087cd6d3e4b20f4cc68e2f5ad23be487d7dffb696fe32b44cf588ce4e561568a",
-        "interior-1.webp": "d51a39bb01d3287f49a1f61981709606668a3ab500872a75bfa3c3255a584440",
-        "interior-2.webp": "b8c11808f5b2db98ea88ffba1b68c74cf73e6e9b031e922cf23087a9da9b5f46"
+        "top.webp": "9ce220fca88a95a8c3b3763bfb4e5bdf379cdc3cbea6a6bef484329bc82a4b40",
+        "interior-1.webp": "940a45393b29f97fecc19a10500a5cbfedb64cd1e2664a3fa1c2783ccdfd81db",
+        "interior-2.webp": "f29c2a6addecc508829b32318195228e6f5020608b3670d9f47b241bb9b20c3e"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-03",
       "name": "Jackal Measure",
       "kind": "Room",
       "category": "standard",

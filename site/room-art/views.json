@@ -1522,6 +1522,150 @@
       "seed": 3
     },
     {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/jackal_measure-before-full.webp",
+      "sha256": "1573ceb6cb7cb13c7f3dcfa9da545c89a47210075ab0639df6abb42264226d02",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/jackal_measure-after-full.webp",
+      "sha256": "1e69a5bc9006ab602e4d9ecb7d60e6f48651362a03ffa3e5607563ff5bdc034b",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/jackal_measure-before-low.webp",
+      "sha256": "d2624ccda0648662b58d84c004670c6d5840090b46f3715878990425b975a3d6",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/jackal_measure-after-low.webp",
+      "sha256": "81e445d01af8f352206c7da94f1a220a4151187571c0909cc8651c8a8d3bd5f2",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/jackal_measure_safe_middle_clock-before-full.webp",
+      "sha256": "634caf59f07a8c6244a38fa6b4c72db8c51d3927f6c6f8b4c968e2fd8cd41276",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/jackal_measure_safe_middle_clock-after-full.webp",
+      "sha256": "5a14c7248e9f6b56ef00aa0a7b2cc1be5db77f5a7013bcd594cf910da7f7788e",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/jackal_measure_safe_middle_clock-before-low.webp",
+      "sha256": "75156d7216ed3d29e95ffeb719fe6abcea885d5d7739353a59b7fa52fca588e7",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/jackal_measure_safe_middle_clock-after-low.webp",
+      "sha256": "be02f2c043da2ecb628fea7e70160ad53b147319e0aa9902b63a93150d0c2866",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/jackal_measure_destination_f-before-full.webp",
+      "sha256": "1795a9a47a95fac1c7bff43a3cfd4e9444ea9bf9419292162720a53abdf4c539",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/jackal_measure_destination_f-after-full.webp",
+      "sha256": "c1d3b002d2ec6de42ee1029f91d3740d767c6ae3e8d9275e600fc476c9f217f8",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/jackal_measure_destination_f-before-low.webp",
+      "sha256": "22d98683f3f3a6dc3d81408232eb5d79231d1dd1b538b031d8d40f6a40c7d71a",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/jackal_measure_destination_f-after-low.webp",
+      "sha256": "f112af3914bbbb04c2469e4d59d005dd1ea56d1e8dd7b02914ebeeee1cc46b18",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/jackal_measure_reverse_f-before-full.webp",
+      "sha256": "c065963c3fcae36eebabe09917a45028ed197ee9349fe830c60f22a34255c597",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/jackal_measure_reverse_f-after-full.webp",
+      "sha256": "f11aec886f4f9b23080f3de6ee384d6a1c62df6557b29f7db025f158681bfb91",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/jackal_measure_reverse_f-before-low.webp",
+      "sha256": "ad19db3f171e5db76b714811ace1c60b6512ff4eacea1568f62a86b3bf8739b4",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
+      "room": "jackal_measure",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/jackal_measure_reverse_f-after-low.webp",
+      "sha256": "34d7705525bff82e750a66a76d9565a87825e14a44de9668530453cb36893275",
+      "fov": 78.0,
+      "seed": 3
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2120,18 +2264,18 @@
       "state": "player",
       "fuel": 100,
       "file": "images/jackal_measure-player-full.webp",
-      "sha256": "dd703877528be52372fef8bfb390ff2d5c5aaa3078c7132d09212406360e5f0d",
+      "sha256": "1e69a5bc9006ab602e4d9ecb7d60e6f48651362a03ffa3e5607563ff5bdc034b",
       "fov": 78.0,
-      "seed": 42.0
+      "seed": 3
     },
     {
       "room": "jackal_measure",
       "state": "player",
       "fuel": 8,
       "file": "images/jackal_measure-player-low.webp",
-      "sha256": "cbc20104c6623cebb547e6295e374f45329a2e144da15008d6f2a4de141a8118",
+      "sha256": "81e445d01af8f352206c7da94f1a220a4151187571c0909cc8651c8a8d3bd5f2",
       "fov": 78.0,
-      "seed": 42.0
+      "seed": 3
     },
     {
       "room": "pit_ledge_room",
