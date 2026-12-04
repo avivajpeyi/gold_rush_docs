@@ -1057,18 +1057,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 9,
+        "hidden_overhead_nodes": 22,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "chamber_silence",
-      "source_hash": "1e162bd35ab0d383af1ba7e9ba3225bbf108bdb6603f36b6e9701ffd717edc7f",
+      "source_hash": "5b79be40b20d2174f6d831a86c8aa1b185a29b7ee37407d87b8b7473eeeb6000",
       "image_hashes": {
-        "top.webp": "6670f38b90f8a9d3129f3ec6e2991ef7080d2905f03665d9f0e56cc9d080255f",
-        "interior-1.webp": "4ecab561b2fc42a1701127d2ce18e32fb48716cff5a6dd046afe75d2ee9d7123",
-        "interior-2.webp": "a5718884f0fb557e4a0f70c5e69ba2ad26ead8251959a523aab12b8cd9f91ac0"
+        "top.webp": "1cf1c4f4244405b27d3b6486ea56962be889ccb38c5e581e5e0b6aeeeba46f2f",
+        "interior-1.webp": "b0a6df54e57256986f8e2dc0890e099d4bb2434942e1186c63a9fa486ce145ce",
+        "interior-2.webp": "a03dfb1e3d3cc4988033e2f77958ed3aa1477f9fd011bf3607873366197e67f6"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Chamber of Silence",
       "kind": "Room",
       "category": "treasure",
@@ -1514,18 +1514,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 9,
+        "hidden_overhead_nodes": 14,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "dart_court_v2",
-      "source_hash": "ea8609e37daea684694808f8b97f1751072de3c884b189301b0174bb7de2abf7",
+      "source_hash": "17dd26477394106979f59a6b962ef0d1a6a8ce1129820b2de7e5c196ecf7695e",
       "image_hashes": {
-        "top.webp": "1f7e81a27990d3f7c9cb7a2e1c18307cc90c360bc588b286f02792376e7a8a0f",
-        "interior-1.webp": "213727d9f5f781d5918b75ac436fd1d96f548558c67408a5b80361cfe4ba87b8",
-        "interior-2.webp": "0ceef8b7cfa829b92183aaf0fdcafc72004538e2f1a146654795fc6da25c25eb"
+        "top.webp": "f07ce3f013b76fe8bd8632022bdbc7a432404d44b3880501271352b20cace184",
+        "interior-1.webp": "ea716cdde1485f2df71ec155e43e5e9140853e351f8bba58f93f4bd2bc957980",
+        "interior-2.webp": "1260df47dfee0f532d9fe381495acaeebf4ce48e94c754c7614cab29aedbdc42"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Dart Court V2",
       "kind": "Room",
       "category": "standard",
@@ -1818,18 +1818,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 13,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "dual_route_gallery",
-      "source_hash": "6f4790ef17f5f42a3bf6230cc09e5cdaa8a11b3aa5a84207a5ea38b614a559f1",
+      "source_hash": "edb279975c9c2b8181729ef10409fabcdee86d0abf5f6144646f3dc2cdfe9c4c",
       "image_hashes": {
-        "top.webp": "876aa1d77e337506ea6d31b117e79c1ee750dee83f9c3851d757df7e9fac0cea",
-        "interior-1.webp": "840cf49cb4200c420267018fc131872cbf50458f37ed291b8a922d73b645e1ab",
-        "interior-2.webp": "e0a2ff7a780a72d52d575e67c8691fe90c4fb3d71f4af4163a1294a1038293df"
+        "top.webp": "7df2c2c971b385a2defcdd169fb13ed45417964617d414c08ae3f91a183d1e41",
+        "interior-1.webp": "31dc43a3ecb262add61265b461c113b87e10696f9c79097bf462c3c62f100610",
+        "interior-2.webp": "b889b6ccf4c115f99bdfb2a89aa5ec37631784ee649dd499b730c5207aa90708"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Dual Route Gallery",
       "kind": "Room",
       "category": "standard",
@@ -1894,18 +1894,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 16,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "eye_ra",
-      "source_hash": "1b50ebef927869a3a7414dce68ffb87f7c5d05ea5118a72ed0d6c2cb5136d60a",
+      "source_hash": "dfd707b701d04da8869454d731aebceec4a0dda17f69663f8aa54aea865e6e98",
       "image_hashes": {
-        "top.webp": "bd8ba60172d1076c5013a3d190c7b90b2a48e533432375e0cdcd87448968a4df",
-        "interior-1.webp": "2060189cd6b78baa591ded51a1576da00fd0a3c1e61549548fe99b4e786131c3",
-        "interior-2.webp": "811e5f6afa566e3e527591991e6969b7b1642c701c474028e0c0fc2f7b487c30"
+        "top.webp": "5b9f76a74bdf399330ac8dbfd489fbd1d9e25491f1d269abf3ee2e0632a747f9",
+        "interior-1.webp": "11e29f170a57beb0d317422e1d64fc4217ac524aee121c4fad1cf9e30f13c1e7",
+        "interior-2.webp": "951cbc9ea97f00bb99d4ec21262efecf19c147cf95d5bb83294ff94521797c30"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Eye of Ra",
       "kind": "Room",
       "category": "treasure",
@@ -2198,18 +2198,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 6,
+        "hidden_overhead_nodes": 14,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "guardians_bell",
-      "source_hash": "de0ae855a9df0029f2947818742e1507eba4319d12c3cb7ebc5c0069d7a69b1b",
+      "source_hash": "e80650d46dee701308950aff0f96a5309241adb22416642fc5f606d20e12c9e4",
       "image_hashes": {
-        "top.webp": "77f32c547f400ba331ccb241903247986f1dc45e73eec7957564ffbf001e43a8",
-        "interior-1.webp": "4a824c4677fa5576c61f4105d30fbfdfcc6224006ba7187e70d762fa704b22c9",
-        "interior-2.webp": "587aea55ccb3813f5fad6755b3fdb137942e26f70187374733c843698575d073"
+        "top.webp": "24c2dafaa8b7e92a91135a0667770792479e5178d4e3b7a15307c818d65b6706",
+        "interior-1.webp": "53251d6e001e4348f12027c805583c77e673422ebb2d58f6eab933a1312ff9ab",
+        "interior-2.webp": "330dbd78e3a68fd053774c0b107035057d643a10105ead90dfd61357f7ae65c3"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Guardian's Bell",
       "kind": "Room",
       "category": "treasure",
@@ -2279,13 +2279,13 @@
       },
       "doors": 1,
       "id": "hall_echoes",
-      "source_hash": "9ae1c0d7717e17b260959f303462d0c182892970f4c7a013e9f08c432b18e606",
+      "source_hash": "0756fbbedc52fa0814f659d6c19db59cd7ffe5835c370b994811e14fc957332c",
       "image_hashes": {
-        "top.webp": "d37ebbb92ea460230701a6c6d0ebd267aced57839805480acb32cc555279d63d",
-        "interior-1.webp": "624cc4fcf18e8628abac5d393014c3dc264a52d92bfa94b9be4c951311d44ae2",
-        "interior-2.webp": "349ebbea08564602a53850fc4df02dd49f1a2cf2bc8e49547d642790396d8c3c"
+        "top.webp": "f4b68fdfe4cc0e83dae500e4399bafa0b270fc423a43a1a01bbcb073c8ff9bcd",
+        "interior-1.webp": "5bd86c0fcd34459244fdbe4475e39e2e51071439269626c8b5210982121894ca",
+        "interior-2.webp": "b7a7b63822b9a3012a822a3b6c362092870972a7de1d085f36f163ec677fcd75"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Hall of Echoes",
       "kind": "Room",
       "category": "treasure",
@@ -4707,18 +4707,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "pillar_hall_ring",
-      "source_hash": "cf209d188117c60a9088630956985580d62f1a2aacddd32b32c319a82dd8ba5c",
+      "source_hash": "dd37c4f350536828903bd8a565070b74be5952a254b9f6b24ca8ed5e60988008",
       "image_hashes": {
-        "top.webp": "d139fc9f316b42f085890f1b6a8e16a53f7cbd5c56c10c830f787810b426f952",
-        "interior-1.webp": "07ec7e4cf23cca8bcc23b1eccfb7d9d82c9afaaf5f3f41b2af4d0ab9ac7f9223",
-        "interior-2.webp": "524f34c2b660af8072be68d7a363b7aaef176bc04de8650179bfbe178646cb7b"
+        "top.webp": "efd1a166d95bb597791c6654160ae1b4d7f107c1994c7c1f5bdea915797d9f7e",
+        "interior-1.webp": "4c7b538f6f9353bd59b077d78c6d8c7fbf37ef31adb614361c9eb1d341e9b12c",
+        "interior-2.webp": "fc2abf9752d139d6a533aecff601279277782e8e3dbd485e15b3f605c6e3db49"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Scarab Chasm",
       "kind": "Room",
       "category": "standard",
@@ -5472,13 +5472,13 @@
       },
       "doors": 4,
       "id": "sunken_shrine",
-      "source_hash": "bcfb8b50eeed1ff88a0edc7047a4d9aafb788b4d50eb87c7895e0f4e0c13aa85",
+      "source_hash": "40ab94f2147775788d60d1739aa118c5ac241b2a8a65c55b63d3eece4fee0b05",
       "image_hashes": {
-        "top.webp": "e756e73f1c66db19fdf870a4f539ff3726dbb53d5ecbdd821cf970adb22f55fe",
-        "interior-1.webp": "758cdcef33160d1191d0f0e17d64be1a6c92f7d48069178df1f112c1995c1cdc",
-        "interior-2.webp": "c4794cc63422239afab26994c1ae106eaa82b2c84964fc77c67e4752da6505fd"
+        "top.webp": "fcf38937c68dc7df353baa8156f603a627dbcf83560ef382129964077117d8f0",
+        "interior-1.webp": "656984d4a0b32b31beded292ca2abbefb49d1322ee3753305b771e30a86fb734",
+        "interior-2.webp": "5efe248d7b2512c562fbcd492547344e2d55fe482d911b5fe3e7d036136c22f8"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-12-04",
       "name": "Sunken Shrine",
       "kind": "Room",
       "category": "standard",
