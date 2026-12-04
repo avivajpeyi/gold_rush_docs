@@ -2818,6 +2818,150 @@
       "seed": 4
     },
     {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_entry-before-full.webp",
+      "sha256": "f6c096d9b2f62810ad8ad1141bf8277b480f09f7cab690224cb515e16f4b7722",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_entry-after-full.webp",
+      "sha256": "0063bb5a720a6d8c750b8e8715af3fff258a27287ac50dd5d8ff493d89bf3e1b",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_entry-before-low.webp",
+      "sha256": "26df84d8c7fb0aacf80b52efded7e8d315828b99242d1ac9f9a79b275de8949f",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_entry-after-low.webp",
+      "sha256": "1ea15344141752a7b05b1c21182f5e6d3c3b172cb06e161d873be1a3abdd745e",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_left_refuge-before-full.webp",
+      "sha256": "bbb49832487b82daec7112f31a2fd0ff83e12028147c839380692810b33f3263",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_left_refuge-after-full.webp",
+      "sha256": "dab7736c70079a666659bd51171c1e53f1cae6fd1d08524ad62bbc389f35a12f",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_left_refuge-before-low.webp",
+      "sha256": "6d4e83a178b2a6e10d59aecc2210d69955cb356ece6c1d88b5fcc1326dc25742",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_left_refuge-after-low.webp",
+      "sha256": "6ef9b297f143b8ce36b7055d3b4e73205159e9b770ce093c75e6c475ee6425ed",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_middle_F-before-full.webp",
+      "sha256": "373f08dc138949cda6c499321276c58b43ec8700bcb00e03d26e85fafa8f1c32",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_middle_F-after-full.webp",
+      "sha256": "5f6c3e8dacd50f7c42c7325f52a4b3783a69879018584e8ff9f9dfa9f30fd2dd",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_middle_F-before-low.webp",
+      "sha256": "c3594e9720a86c352b4b0e0b35d0f0fdeac90f8ca24f0214cc85d80130162001",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_middle_F-after-low.webp",
+      "sha256": "f4b0755305e8a557b9344d86ff6b80114d30a9bfeb3ee94be00b57b92bdfb432",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_return-before-full.webp",
+      "sha256": "6c24853296c7548120b9d61c76add372d6a6bfc3344afb72ebc9c124533b0b3c",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/collapse_passage_current_return-after-full.webp",
+      "sha256": "0eeec5ca9659a42ccfd986d73fd6f6982019b40ba60134238f50511a967653cf",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_return-before-low.webp",
+      "sha256": "c10d142945e91508433b9fb0845cc3b27f33d38b5ff1130d750caf23ef6a5d0b",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
+      "room": "collapse_passage",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/collapse_passage_current_return-after-low.webp",
+      "sha256": "cec34560f15ab784e170fe7a79b58fb4c310d054fda020bba637e79630e77dbd",
+      "fov": 78.0,
+      "seed": 43
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -3146,7 +3290,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/collapse_passage-player-full.webp",
-      "sha256": "c2d19e71cf79309a9f1e8a181fadceaab554ee1132db27fde04aca434417ed6e",
+      "sha256": "0063bb5a720a6d8c750b8e8715af3fff258a27287ac50dd5d8ff493d89bf3e1b",
       "fov": 78.0,
       "seed": 43
     },
@@ -3155,7 +3299,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/collapse_passage-player-low.webp",
-      "sha256": "d8abe1d4e297b6808fdd7eb18e20ff28e7b8a4690410360910be11b75579455d",
+      "sha256": "1ea15344141752a7b05b1c21182f5e6d3c3b172cb06e161d873be1a3abdd745e",
       "fov": 78.0,
       "seed": 43
     },

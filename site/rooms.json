@@ -1209,18 +1209,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 8,
+        "hidden_overhead_nodes": 12,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "403e5847f00ed3ec234290627ceb09d0fd1a824042e6143d39357e0ea9c95fff",
+      "source_hash": "a6246aea42516da993b2a04c08accf5e4174ce7d379c286a1339a15a7577ad6f",
       "image_hashes": {
-        "top.webp": "ca1fc1f622ca50956b6f926c78e68aae648b517b10197b7b3cae94625b431720",
-        "interior-1.webp": "c9be0897bb5da181b67795a27a5b27b0dad0772cdc50bc472eb0a82063a27eb8",
-        "interior-2.webp": "2123212c28867cb31c76cb69924483ed117b2d236376281a1f0cec0f3940b08a"
+        "top.webp": "62f923ff96928960f2bf22ddab29119b8314ff8d5216c2bb5b81997588279277",
+        "interior-1.webp": "86811ee08e1b82123bf2ca21fa2d6281223026e6eb1e6119f7c130f11d6ab24e",
+        "interior-2.webp": "57c83421e4e1a303f789d9f7bad2893b0f5e193791869a96823728b63c22fb9b"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Collapse Passage",
       "kind": "Room",
       "category": "standard",
