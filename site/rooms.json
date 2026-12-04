@@ -1823,11 +1823,11 @@
       },
       "doors": 2,
       "id": "dual_route_gallery",
-      "source_hash": "edb279975c9c2b8181729ef10409fabcdee86d0abf5f6144646f3dc2cdfe9c4c",
+      "source_hash": "ab57e86e4d8cec5e37a0e65099d9cca0b1775022b6dc53573d76386b44b15d58",
       "image_hashes": {
-        "top.webp": "7df2c2c971b385a2defcdd169fb13ed45417964617d414c08ae3f91a183d1e41",
-        "interior-1.webp": "31dc43a3ecb262add61265b461c113b87e10696f9c79097bf462c3c62f100610",
-        "interior-2.webp": "b889b6ccf4c115f99bdfb2a89aa5ec37631784ee649dd499b730c5207aa90708"
+        "top.webp": "876d7b9142a368952362bf2f102bedc0edcc477a71816e2ba9fa2817c67a314b",
+        "interior-1.webp": "89272c31083554928cd54434eaf1028f6c33c632515f8f1fd486f6471b0c3e32",
+        "interior-2.webp": "9ecfaa7f4c051a3f76fd4e5b8317a8d4437c9d28167e1ed2228577aff0db6c61"
       },
       "images_updated_on": "2026-12-04",
       "name": "Dual Route Gallery",

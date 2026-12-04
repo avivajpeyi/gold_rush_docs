@@ -3106,6 +3106,42 @@
       "seed": 42
     },
     {
+      "room": "dual_route_gallery",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/dual_route_gallery_current_fixtures-before-full.webp",
+      "sha256": "bd2f20f187b5442e08b4859b94bbeda7cd78550f96c8b09668c8e0d1969ea9a2",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/dual_route_gallery_current_fixtures-after-full.webp",
+      "sha256": "6c71ba20b38b3b8fae7c3489bb2eac22191d92991683957bb1d5761e4b978b62",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/dual_route_gallery_current_fixtures-before-low.webp",
+      "sha256": "cf3f6453388261d2c77e2b12c8f0ea41b0b45ab4b5c37f6c5ca5c0bdbeb65182",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
+      "room": "dual_route_gallery",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/dual_route_gallery_current_fixtures-after-low.webp",
+      "sha256": "7a7c599f7b1e891a10f6efe41f6826663055a2d71fbf5fe3c0a1f38c6957a7b5",
+      "fov": 78.0,
+      "seed": 42
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -3254,18 +3290,18 @@
       "state": "player",
       "fuel": 100,
       "file": "images/dual_route_gallery-player-full.webp",
-      "sha256": "375ce0a54d5dbdd937243141d02a5410002a485a2c1df17c49f3eca336008462",
+      "sha256": "6c71ba20b38b3b8fae7c3489bb2eac22191d92991683957bb1d5761e4b978b62",
       "fov": 78.0,
-      "seed": 20
+      "seed": 42
     },
     {
       "room": "dual_route_gallery",
       "state": "player",
       "fuel": 8,
       "file": "images/dual_route_gallery-player-low.webp",
-      "sha256": "dc63b76ac20610cd07e008a9d6581d99672d854fe293bc56a2e87da121e77607",
+      "sha256": "7a7c599f7b1e891a10f6efe41f6826663055a2d71fbf5fe3c0a1f38c6957a7b5",
       "fov": 78.0,
-      "seed": 20
+      "seed": 42
     },
     {
       "room": "l_shaped_passage",
