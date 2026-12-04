@@ -2674,6 +2674,150 @@
       "seed": 1
     },
     {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_entry-before-full.webp",
+      "sha256": "ecfb89224bfb9ae7f510a1bf5d6681f168ef2b968770bae8cd91d856bca2f5b9",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_entry-after-full.webp",
+      "sha256": "3229bdabb7c8d2227c776306e5d8449d1d8437fda6e52b1364fe16efd84e5011",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_entry-before-low.webp",
+      "sha256": "9571bb1ac37d0a1ce8c1e36dff41172bbea63a7c4d424b4ec27f93246dd38a6e",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_entry-after-low.webp",
+      "sha256": "7363358a423015e921709135174a82bb0d3a24d29ea17bcaaf17f10abe8b5452",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_center_link-before-full.webp",
+      "sha256": "694981d1af3ac30f54ee1381a7e37609d092a2e5d8312c72b36c136159abd2c1",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_center_link-after-full.webp",
+      "sha256": "c8029263758fd995cf5bc33009745c474c56b2fb2f0fab119139503119199a3a",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_center_link-before-low.webp",
+      "sha256": "e45f861994a8449d7b3521bbefa39fa1deeb29861d74287d83a1781413e9c025",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_center_link-after-low.webp",
+      "sha256": "7bca4c7c69190ecfd63b5508e01e22151f4eb0aad2a535646139c1c9a2888432",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_second_west-before-full.webp",
+      "sha256": "afbbae9c317fed1c07d21f9303a1da5ecbbe2f578ff53fce27deae229b6950c8",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_second_west-after-full.webp",
+      "sha256": "f871800cd64c95c4eb033448f05edef2b3168021906fc398f7889f158f8abc4d",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_second_west-before-low.webp",
+      "sha256": "d96f476d0eaf9cd379cb181559c9f15a96c40201876aa804199bba1370a7325d",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_second_west-after-low.webp",
+      "sha256": "0b2b3df789994c839dc5dce6f1e7750bcb3d18a42c8b686e0001b006a44ecd11",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_return-before-full.webp",
+      "sha256": "50cafbcea23b012ac894a40ccb88f2eb2444840bf74a6a3b049e8dac03ca8c16",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_islands_current_return-after-full.webp",
+      "sha256": "e1ee08a6cc1eb032920fddfca4d8bbf96757ccb335d79951ceef77e6020fcc39",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_return-before-low.webp",
+      "sha256": "8bdbbef0cfd5b1fdf027b5435b0bddd488effb7a24d86dcb27137ccee56779cb",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
+      "room": "canopic_passage_islands",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_islands_current_return-after-low.webp",
+      "sha256": "eff09ed51d8f3c66d3ff240b733d848b98b9a4a0d3d3c86321eeeef923662e63",
+      "fov": 78.0,
+      "seed": 4
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2786,7 +2930,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/canopic_passage_islands-player-full.webp",
-      "sha256": "9998d20f275cc7f2675cc1cd2ff48a6302afdf6f145661befef9f4fe8c90a507",
+      "sha256": "3229bdabb7c8d2227c776306e5d8449d1d8437fda6e52b1364fe16efd84e5011",
       "fov": 78.0,
       "seed": 4
     },
@@ -2795,7 +2939,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/canopic_passage_islands-player-low.webp",
-      "sha256": "a854c96c0c3a03cb185a9e50cdbfc0979028ba1d29d0ba72dd433937d183e331",
+      "sha256": "7363358a423015e921709135174a82bb0d3a24d29ea17bcaaf17f10abe8b5452",
       "fov": 78.0,
       "seed": 4
     },

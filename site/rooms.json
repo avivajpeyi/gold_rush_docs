@@ -905,18 +905,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 7,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "canopic_passage_islands",
-      "source_hash": "7a4feaf2b807991d392c8901dc19e46f5f9f7e76e719067c31cdb9b368078d7c",
+      "source_hash": "ff8e6bd87c8cf2ff57eb7c223d267993646687642cee8cd2179febb5a123fae5",
       "image_hashes": {
-        "top.webp": "eb2e72ea476f94a1cc8927bea2282f6dff25fe1bfa2b7a9a86ff9b9b8bd3ba0f",
-        "interior-1.webp": "1ea7da9448a328d9ecfa338fa69409bc6a6a4f290e7cf7a2bc947fed63828e0d",
-        "interior-2.webp": "ac720e416b35325f09baeb1cb2184b34ac8bc933cd13ee88396ed56e8cfac48f"
+        "top.webp": "ef1fb1b901b9659e16cd6164769f6e01165baa57f9a187f14f72fe6b83632fd6",
+        "interior-1.webp": "d18f8ce59e936e244334bf2f0f8d5ab8184c74eaa50b14885798830702edcd78",
+        "interior-2.webp": "85619dd1cedc13fa7abc70d06c9b738f5c93b39d4b5c6083d0944d16d0165fc6"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Canopic Passage Islands",
       "kind": "Room",
       "category": "standard",
