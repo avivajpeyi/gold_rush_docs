@@ -2494,6 +2494,186 @@
       "seed": 2
     },
     {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_middle_turn-before-full.webp",
+      "sha256": "bf1380abb2cc34521b8a591235b5ec91b9d771a3bcbf560b160bcf6956452eb5",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_middle_turn-after-full.webp",
+      "sha256": "3ce7cafe9e39f65b3fd456a47aa991d27795e0d7abcdaee33dda3ab78364fcca",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_middle_turn-before-low.webp",
+      "sha256": "7d8559456ca725a91830b05c219b4e7812a26a62473398b290e3affdd3fcd7ff",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_middle_turn-after-low.webp",
+      "sha256": "f12fba8ca000e1dbec496a9386463a204038b4e821ef406038d9343633df10a0",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_first_tablet-before-full.webp",
+      "sha256": "2509b6a95a86e8772c3332ec3b00a067b97cd422717baa0aeefd6d0da4d329b8",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_first_tablet-after-full.webp",
+      "sha256": "b803a8fb5c1f1624244030b626b7228bd7fd915dd23204dc5338825751791ff8",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_first_tablet-before-low.webp",
+      "sha256": "46cc3c7519deec973438f196220dd1ce7bbf130b4ba3b22c7993c6e081daec52",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_first_tablet-after-low.webp",
+      "sha256": "444a4e22ca5ea768479d9affbe1f29cfd1a421b6cf311764baa1b30610f33df1",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_middle_jar-before-full.webp",
+      "sha256": "8eb272fbeeab6fb96235b6995e48dfc5d03bc9b957bfa0a6120eb53ea26ea399",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_middle_jar-after-full.webp",
+      "sha256": "8f81f2677d8c2850b0df43c9f9911d7e6adbff9b13276ad8e3b9bc1fb8895d3d",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_middle_jar-before-low.webp",
+      "sha256": "d5d94b5fbd3130e35dd1f1fd390096c5c3ecb861fc15382eb510c69ace69998b",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_middle_jar-after-low.webp",
+      "sha256": "9ae161014b328c0ebe518709eed9c01e289c3555a9532fd7da74361db1b2482a",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_portal_f-before-full.webp",
+      "sha256": "3a802a35a046f62f87e54852fe65722c63bb2ebe13be56153c48f4d5438c3eae",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_portal_f-after-full.webp",
+      "sha256": "669222d29b4643d2bd2f42ee6468d09916e23fa73cf25c6d18d8b778cdfe9ff7",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_portal_f-before-low.webp",
+      "sha256": "92b6c453aa399e3d9d1ebef48bb25bd229f082140f555ce217eb5eeaa17abc02",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_portal_f-after-low.webp",
+      "sha256": "1382239fbb2e7c3ec4353547c36eeec8c51972beb5af13f43f3a5b1613b5585c",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_portal_b-before-full.webp",
+      "sha256": "a2527022c1bbc1a4fb3d1cf0743e9ce5563daa4f93da7ca82d2b677ed1ea6b76",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 100,
+      "file": "images/canopic_passage_chicane_current_portal_b-after-full.webp",
+      "sha256": "bb14359b164e281d750fa5c629e1a1de093e63ded3583fb767d89162e1b9e70b",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "before",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_portal_b-before-low.webp",
+      "sha256": "d141bf590dab192abb5573be7146bf2b2f62f1c2bf51e370f6796979ecda7ae6",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
+      "room": "canopic_passage_chicane",
+      "state": "after",
+      "fuel": 8,
+      "file": "images/canopic_passage_chicane_current_portal_b-after-low.webp",
+      "sha256": "ac68194bb49c1e9cc75eacf154a47e8c813f59ba48dcd02e22115fa305c68efb",
+      "fov": 78.0,
+      "seed": 1
+    },
+    {
       "room": "processional_hall",
       "state": "player",
       "fuel": 100,
@@ -2588,7 +2768,7 @@
       "state": "player",
       "fuel": 100,
       "file": "images/canopic_passage_chicane-player-full.webp",
-      "sha256": "555a94378df959003ef0cd59caf8075ca7d99a87c21fb625c87db2b477c53ee4",
+      "sha256": "3ce7cafe9e39f65b3fd456a47aa991d27795e0d7abcdaee33dda3ab78364fcca",
       "fov": 78.0,
       "seed": 1
     },
@@ -2597,7 +2777,7 @@
       "state": "player",
       "fuel": 8,
       "file": "images/canopic_passage_chicane-player-low.webp",
-      "sha256": "4546c552b5cb7923982c4dc636d8ddf158822dcf11d3e7ecd312f70f7e0f7ce7",
+      "sha256": "f12fba8ca000e1dbec496a9386463a204038b4e821ef406038d9343633df10a0",
       "fov": 78.0,
       "seed": 1
     },

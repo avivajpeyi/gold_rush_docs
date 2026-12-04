@@ -829,18 +829,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 7,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "canopic_passage_chicane",
-      "source_hash": "e2d24fbe7f98d4fcc3bf5e8454dacef50ddf6aebed6d582200940db520f1acb9",
+      "source_hash": "ac68ee485a733fde44ec372ca2833f496a2842ad48671d71584af54a1aadccf8",
       "image_hashes": {
-        "top.webp": "a7483f7faff55a9e60dd9af7d025a95f4a2ce1bab0625107066b5bbba482ec93",
-        "interior-1.webp": "6804a32dd06fbc050e01e8e2accc33a99119b85e8ae084d00ce240e6e1203951",
-        "interior-2.webp": "6c6daa7f39d325a80dfa2d5b2739a28922848db949dfbea83abcfe00cf1e5a29"
+        "top.webp": "87d39077ef8180cf947dd0d46748985589270bf0b2e88e65ef29a909d2d0316b",
+        "interior-1.webp": "99f10a3c01abe0c84830e49a02785275bd9df41479b3a63951b7202ebf962375",
+        "interior-2.webp": "e988e79fd0e57b9557dd9b629d0a14bcd6533b040621ccf055c50025a2de1579"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-04",
       "name": "Canopic Passage Chicane",
       "kind": "Room",
       "category": "standard",
