@@ -2854,30 +2854,30 @@
         },
         {
           "eye": [
-            0.0,
+            0.02,
             -0.45,
-            -17.5
+            -19.24
           ],
           "file": "interior-1.webp",
-          "label": "From the front approach across the complete split court",
+          "label": "Black jackals frame the distant relic across the split floor",
           "target": [
-            -3.0,
-            2.2,
-            10.5
+            0.0,
+            1.87,
+            -8.0
           ]
         },
         {
           "eye": [
-            -12.3,
-            2.55,
+            -8.7,
+            2.56,
             11.6
           ],
           "file": "interior-2.webp",
-          "label": "From the raised west gallery across the relic shrine and east return",
+          "label": "Recumbent guardians and the winged sun on the upper landing",
           "target": [
-            -5.0,
-            3.4,
-            18.5
+            -6.1,
+            2.83,
+            16.53
           ]
         }
       ],
@@ -2887,11 +2887,11 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "80b4dbdfddd05884dd76f23d946ccf18d5db89c9cde7673d1c55a3115c2acd49",
+      "source_hash": "adc4f9e3dde3e60aaf0404b88b911d4fd7d4c2074373c67bf1e4eaed4328a9aa",
       "image_hashes": {
-        "top.webp": "036fd267ed60c44987e03f9d8442954d49c71e91d7d396af53440eb69bab3447",
-        "interior-1.webp": "4e05f26ca1f4b673056fcaad1b1ac1ba9adfef7ef10cf982d117fc1715f4d047",
-        "interior-2.webp": "5d709ddda5e4c53e69c0465f5577fc36d74eab74b59d87e5705b375739111b34"
+        "top.webp": "eb99d7fa854a23cc8a71ea0a4e26e8c4837ef3756307921e1e03c5c9f21a8178",
+        "interior-1.webp": "9f33b0e98a5259844a753af30da224e70e681c1463f6adc262634333ce4046aa",
+        "interior-2.webp": "a194c60ec9b569d59f58ae04f4b38a41de273d9ba167ce54661b04114e8ffcf4"
       },
       "images_updated_on": "2026-12-18",
       "name": "Jackals Jaw",
@@ -5211,30 +5211,30 @@
         },
         {
           "eye": [
-            -4.0,
-            -0.25,
-            -17.0
+            0.22,
+            -0.45,
+            -13.7
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "The intact portico and the broken crossing beyond",
           "target": [
-            0.0,
-            -2.0,
-            3.0
+            -1.83,
+            0.61,
+            -2.24
           ]
         },
         {
           "eye": [
-            -4.5,
-            -2.25,
-            5.0
+            -0.21,
+            -0.4,
+            -2.43
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "The royal barge on its stone cradle below the causeway",
           "target": [
-            0.0,
-            -1.0,
-            11.0
+            -6.34,
+            -1.16,
+            -0.31
           ]
         }
       ],
@@ -5244,11 +5244,11 @@
       },
       "doors": 4,
       "id": "sundered_processional_court",
-      "source_hash": "ff803e1d05f96c2a926317880087593e1464ae0974e444112f7e7c840c348680",
+      "source_hash": "bf1e7db8f18fae81ba9265e26f9b72af36c3d90aa350b808325e9c148c3194b7",
       "image_hashes": {
-        "top.webp": "44e0fa4c2ee6d48e38843d3f618cd9329aebc0432d1f1b2a51d698c57e67d58e",
-        "interior-1.webp": "6381b4103a34fc695079f4132d085c88618ecf870f52f6d10cccbcacce62f714",
-        "interior-2.webp": "09524b9b5206a2ac8be197784aaff3da974759777c232db2cd6d86610d959b87"
+        "top.webp": "63cc9956863fb481f0c022061149e453ca5c068565ab1b273abc0383f30a0d91",
+        "interior-1.webp": "add221ef004fd25624708c92d0a4f9fb702a60029716f5370ef9a4e7baa02eb0",
+        "interior-2.webp": "461dc4c01c7050fba2edf58da6a64d8c7021781f16ff4b8f6ca6ef798b566627"
       },
       "images_updated_on": "2026-12-18",
       "name": "Sundered Processional Court",
@@ -5972,29 +5972,29 @@
         {
           "eye": [
             0.0,
-            -2.25,
-            -9.84
+            -2.41,
+            -10.774
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "A painted audience gate frames the ascent from the low entrance",
           "target": [
-            7.0,
-            -1.0,
-            2.0
+            -0.7,
+            -0.56,
+            0.55
           ]
         },
         {
           "eye": [
-            0.0,
-            1.75,
-            9.84
+            -1.53,
+            -0.43,
+            1.365
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "The raised litter beneath the high doorway",
           "target": [
-            7.0,
-            -1.0,
-            2.0
+            0.1,
+            -0.846,
+            7.34
           ]
         }
       ],
@@ -6004,11 +6004,11 @@
       },
       "doors": 2,
       "id": "terraced_court",
-      "source_hash": "5d954885295a2e1a43567d0494acbec6dfd89d57a17a1d8959fea40f29a00db3",
+      "source_hash": "68ee19c106c7d30fe45c88ae0c3c8c10ee68ef92c202a9acc8101c6cdac6c04d",
       "image_hashes": {
-        "top.webp": "c522d585fca7006cba2dea7b95641d810c9bc8a56541b3434c93bf1ee6a07525",
-        "interior-1.webp": "309710c73a395ce64b783893448692d54f680704681f166607d3c199a289fcaa",
-        "interior-2.webp": "a2855ccbef4e86120357e76703394d2ace4252b6a5180d60f6b974b0c12c9755"
+        "top.webp": "769fab342f324fa0eaf4397baf2e133954c289b7bf7354859fcb2192a4ccf269",
+        "interior-1.webp": "d16777bbf10460960cbd6a5a397ef88ca45b480ad8e80257a04c30c01d18ef1d",
+        "interior-2.webp": "cabdff144fc92e7924d51348d0eb54096bf09aee43684f176eadc878883b94cb"
       },
       "images_updated_on": "2026-12-18",
       "name": "Terraced Court",
