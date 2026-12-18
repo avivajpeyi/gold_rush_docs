@@ -58,6 +58,9 @@ async function loadPlayerViews() {
     // The original room-art comparisons are historical. Show the latest
     // matched player captures for the royal interiors in the atlas grid.
     const interiors = new Map([
+      ["rising_procession", "front"],
+      ["pit_planks_room", "shelf"],
+      ["keyed_route_threshold", "front"],
       ["jackals_jaw", "front"],
       ["sundered_processional_court", "boat"],
       ["terraced_court", "litter"],

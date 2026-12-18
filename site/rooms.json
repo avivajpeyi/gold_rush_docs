@@ -3235,29 +3235,29 @@
         {
           "eye": [
             4.0,
-            -0.45,
-            6.0
+            -0.42,
+            7.04
           ],
           "file": "interior-1.webp",
-          "label": "Scarab permission toward the missing Mask",
+          "label": "The scarab entrance beside the clerks’ partition",
           "target": [
-            4.0,
-            0.0,
-            -7.0
+            2.612,
+            0.31,
+            -4.236
           ]
         },
         {
           "eye": [
-            4.0,
-            -0.45,
-            4.0
+            -3.86,
+            -0.42,
+            0.62
           ],
           "file": "interior-2.webp",
-          "label": "Mask permission toward the missing Scarab",
+          "label": "The scales and open register at the feet of the judge",
           "target": [
-            -6.0,
-            0.0,
-            4.0
+            -3.76,
+            0.17,
+            -6.59
           ]
         }
       ],
@@ -3267,13 +3267,13 @@
       },
       "doors": 3,
       "id": "keyed_route_threshold",
-      "source_hash": "3949a94b9f3008edd18c1f7873f683abe07957d71b7f2de7d4d7703d60bcaefa",
+      "source_hash": "65e7b4b9fc36f814e90869946d47ab2fcab4e3131bbce79bb3943ea6d3f0d2e8",
       "image_hashes": {
-        "top.webp": "23bf834c0c7a35e9410a6f05a92b881900a4b54486f0a545eb2c14c30c3c73be",
-        "interior-1.webp": "40aa08604d4d90f763f6cea8751693d251199768c640571d01596128bac3b575",
-        "interior-2.webp": "8fb4c589a375ab916cb19469e084a11a1653b55ec304a5a45105c42a6a618b65"
+        "top.webp": "d3c224ad3254f5c9cc94ac7728aba2a914476c92ce0eacea85119019150592f1",
+        "interior-1.webp": "c8ca440273ed2a6b621daa7c1144284078b720980a32878dfa8a2c9802f9e3c7",
+        "interior-2.webp": "e49081b28a8811da84905ba257ae19be851753edd003dd0e5ebd554b397c0a9a"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-12-18",
       "name": "Keyed Route Threshold",
       "kind": "Room",
       "category": "standard",
@@ -4146,30 +4146,30 @@
         },
         {
           "eye": [
-            0.0,
-            -0.45,
-            -6.6
+            0.04,
+            -0.422,
+            -7.11
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "The first plank, the east turn and the far store",
           "target": [
-            0.0,
-            -0.45,
-            9.4
+            0.582,
+            -0.976,
+            4.95
           ]
         },
         {
           "eye": [
-            0.0,
-            -0.45,
-            6.6
+            2.49,
+            -0.434,
+            -0.51
           ],
           "file": "interior-2.webp",
-          "label": "From B doorway",
+          "label": "Four canopic jars across the shaft from the long plank",
           "target": [
-            0.0,
-            -0.45,
-            -9.4
+            -3.17,
+            -0.23,
+            0.42
           ]
         }
       ],
@@ -4179,13 +4179,13 @@
       },
       "doors": 2,
       "id": "pit_planks_room",
-      "source_hash": "bbd65dc530e19a050b6e29a1b1835ab834c57708899ec83aa414785067cd7359",
+      "source_hash": "0fd6b017867e0b675736f2949497f46ad77f84c0e6120aada42ca0666bf5d24a",
       "image_hashes": {
-        "top.webp": "76cc9e5699ae7ef0b0f8bba737d25ba56d7b0f0c6e0c35ebbbde8e18ad539ad9",
-        "interior-1.webp": "9bafb7f1585d3e6e9e17e5ac969c14aa1ea24d7ec0a6e86cfdde207d53c05ee4",
-        "interior-2.webp": "2c3c9ee4b429cb9205c46dd75b84d303b0506484b1056da98a11b2ea640d26dd"
+        "top.webp": "7985357610f21257b5d5a1d09736fee004b376f74e74841de7383f0897a85f56",
+        "interior-1.webp": "6454538d1a995b8e386e46737d9f35ae94cff4a7c8a20ff25d8be2c6b4b3d7d1",
+        "interior-2.webp": "270aa28f9cfdbe940e5285b58e150665ab5c140330655a50027d5f2ae822edf2"
       },
-      "images_updated_on": "2026-11-29",
+      "images_updated_on": "2026-12-18",
       "name": "Pit Planks Room",
       "kind": "Room",
       "category": "standard",
@@ -4527,30 +4527,30 @@
         },
         {
           "eye": [
-            -6.0,
-            1.55,
-            8.8
+            0.03,
+            -2.421,
+            -11.13
           ],
           "file": "interior-1.webp",
-          "label": "Raised procession ramp above the western pit",
+          "label": "The lotus avenue and cloth canopies from the lower landing",
           "target": [
-            -4.5,
-            -2.0,
-            -1.0
+            0.04,
+            -0.401,
+            3.51
           ]
         },
         {
           "eye": [
-            7.0,
-            -2.45,
-            -9.5
+            0.04,
+            1.57,
+            10.99
           ],
           "file": "interior-2.webp",
-          "label": "Lower landing beside the eastern pit",
+          "label": "View back to the winged sun above the lower doorway",
           "target": [
-            4.0,
-            -2.0,
-            0.0
+            0.03,
+            -1.617,
+            -6.12
           ]
         }
       ],
@@ -4560,11 +4560,11 @@
       },
       "doors": 2,
       "id": "rising_procession",
-      "source_hash": "5b3d2f4c6ae7b8db459709b499b560fb718ca68e0def65ffdab2b545d452ac44",
+      "source_hash": "008a90bb01d385badc344d7d92ae69edef2d5cea14291732a00eda5167976e14",
       "image_hashes": {
-        "top.webp": "58f6ec844389bec246d211d10a5f2c87f07d017e89845d96126c4738a03277b1",
-        "interior-1.webp": "e8169affab8094fd9d8bcbd4f18c98f572d2b7006f788463c8c93aa9351a29ea",
-        "interior-2.webp": "67a93b52ef18f76bbbf36632d247b2ebecfc80fe563f060a401be8337592f964"
+        "top.webp": "cf06a61fc12fdc2f71c6d94b7eb97fab5987cfc9751d019d83835534046fabdb",
+        "interior-1.webp": "91e22f97e64ae934ae0491dcb9cc6e0f76796b1926ff8fea234b0b953216321f",
+        "interior-2.webp": "4127a23554d3b4432dfc5456399eccc6d1f45bedf4ea5f8c30c8115f80516ba0"
       },
       "images_updated_on": "2026-12-18",
       "name": "Rising Procession",

@@ -53,8 +53,9 @@ button:hover{border-color:var(--gold)}
 </head>
 <body>
 <main>
-<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>16 rooms &nbsp;·&nbsp; 91 player viewpoints</span></div>
+<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>19 rooms &nbsp;·&nbsp; 115 player viewpoints</span></div>
 <nav aria-label="Collection" id="collections">
+<a href="#rising_procession">Ritual crossings <small>3</small></a>
 <a href="#jackals_jaw">Processional galleries <small>3</small></a>
 <a href="#twin_court_crypt">Sanctuary courts <small>7</small></a>
 <a href="#burial_hall_complex">Royal burials <small>6</small></a>
@@ -82,6 +83,15 @@ button:hover{border-color:var(--gold)}
 </main>
 <script>
 const catalogue = {
+ rising_procession: ["Rising Procession", 11, "A painted avenue climbs between two shafts. Look up from the foot of the ramp to see the cloth suspended between the lotus capitals.",
+ "The first pair of bearers crowded the summit. Moving them apart opens the landing around the chest. Look back down the ramp to see the winged sun over the lower door.",
+ {front:"Foot of the ramp",ascent:"First canopy",focus:"Upper procession",bank:"East shaft",west:"West guardian",landing:"High landing",reverse:"From the summit",return:"Return to the sun"}],
+ pit_planks_room: ["Pit Planks Room", 11, "Four canopic jars stand across the shaft. The crossing turns east, leaving the vessels out of reach.",
+ "The painted shelf rises from the pit floor. The four lids face the crossing, and the broken sphinx marks the way back. The planks and their turning platforms remain bare.",
+ {front:"First plank",crossing:"Turn to the east",shelf:"Four sons of Horus",focus:"Far landing",stores:"Burial stores",reverse:"From the return",turn:"Second turn",sphinx:"Broken sphinx"}],
+ keyed_route_threshold: ["Keyed Route Threshold", 11, "The keeper of the accounts sits behind a painted screen. Two painted doorways mark the paths past the weighing table.",
+ "The winged scarab identifies the north passage. Look to the west for the second entrance, then step behind the partition to see the scales and open ledger.",
+ {front:"Gate approach",focus:"Scarab passage",mask:"Mask passage",fork:"Across the fork",screen:"Painted partition",chapel:"The judge",exit:"From the west",reverse:"Return to the court"}],
  jackals_jaw: ["Jackal’s Jaw", 3, "Two black jackals guard the split floor. Look through the gap between them for the ankh beneath the winged sun.",
  "The first figures lost their outlines against the dark. Lower, reclining jackals now catch the firelight on their gold collars. The west stair leads to the prize and the painted east seal marks the way back.",
  {front:"Split entrance",watch:"West jackal",wing:"West stair",landing:"Upper approach",focus:"Relic chapel",seal:"East seal",west:"Across the pit",reverse:"Return over the jaws"}],
@@ -122,8 +132,10 @@ const el = id => document.getElementById(id);
 const view = el("view"), light = el("light"), stage = el("stage");
 let room;
 const courts = new Set(["twin_court_crypt", "sunwheel_arena", "dogleg_climb", "sunken_shrine", "pillar_hall", "pillar_hall_ring", "pillar_hall_baffles"]);
+const crossings = new Set(["rising_procession","pit_planks_room","keyed_route_threshold"]);
 const procession = new Set(["jackals_jaw","sundered_processional_court","terraced_court"]);
 function collection(id) {
+ if (crossings.has(id)) return "crossings";
  if (procession.has(id)) return "procession";
  return courts.has(id) ? "courts" : "burials";
 }
@@ -154,16 +166,16 @@ function show() {
 }
 function choose() {
  const key = location.hash.slice(1);
- room = Object.hasOwn(catalogue,key) ? key : "jackals_jaw";
+ room = Object.hasOwn(catalogue,key) ? key : "rising_procession";
  const group = collection(room);
  const previous = stage.value;
  const choices = [["Original room","before"],[group==="burials" ? "Earlier study" : "First study","study"]];
  if (group !== "burials") choices.push(["Second study","second"]);
- if (group === "procession") choices.push(["Third study","third"]);
+ if (group === "procession" || group === "crossings") choices.push(["Third study","third"]);
  stage.replaceChildren(...choices.map(([label,id]) => new Option(label,id)));
  stage.value = choices.some(([,id]) => id===previous) ? previous : "study";
  el("rooms").classList.toggle("courts", group === "courts");
- el("rooms").classList.toggle("procession", group === "procession");
+ el("rooms").classList.toggle("procession", group === "procession" || group === "crossings");
  document.querySelectorAll("#collections a").forEach(a => {
   if (collection(a.hash.slice(1)) === group) a.setAttribute("aria-current","true");
   else a.removeAttribute("aria-current");
