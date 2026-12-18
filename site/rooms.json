@@ -2735,9 +2735,9 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "34b9a669b6ba1ef495653d05e1ca9da0a699908e0585fad4d592027963d26038",
+      "source_hash": "ecee0148905e30d3bdaf85a8843820d5cb6dd858b353e2b5c0a3e48f84ca1191",
       "image_hashes": {
-        "top.webp": "ba5ba407fda51cd2810777f00b3a1ac73478cecf282108836d1e13c79ac7806a",
+        "top.webp": "29395898f90d43c4243cadd09ca938d81faec891f306d68f5abf757784ed8bd5",
         "interior-1.webp": "9e10a2b243b38b17ced8178b4c8dd6eaca6404c98ed7097a45ffe4af74ec82af",
         "interior-2.webp": "b92505aecf516d8d84a3fcc5df9b9753d7e508d5ccb24bded9d3feb84c80ca8d"
       },
