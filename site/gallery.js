@@ -55,6 +55,21 @@ async function loadPlayerViews() {
       pair[lighting] = `room-art/${view.file}${revision}`;
       pairs.set(view.room, states);
     }
+    // The original room-art comparisons are historical. Show the latest
+    // matched player captures for the royal interiors in the atlas grid.
+    const interiors = new Map([
+      ["burial_hall_complex", "front"],
+      ["canopic_passage_chicane", "reverse"],
+      ["sunken_sun", "focus"],
+      ["inner_route_landing", "focus"],
+      ["canopic_passage_islands", "reverse"],
+      ["canopic_passage", "focus"],
+    ]);
+    for (const [id, view] of interiors) {
+      if (!roomRows.has(id)) continue;
+      const base = `royal-interiors/images/${id}/after-${view}`;
+      pairs.set(id, {after: {}, player: {full: `${base}-full.webp`, low: `${base}-low.webp`}});
+    }
     const completePair = pair => pair.full && pair.low && !pair.duplicate;
     for (const [id, states] of pairs) {
       const after = completePair(states.after) ? states.after : null;
@@ -85,10 +100,10 @@ async function loadPlayerViews() {
       const description = document.createElement("p");
       description.textContent = `${row.dataset.kind} · ${images.context === "isolated_room" ? "Isolated room study" : "Player view"}`;
       body.append(heading, description);
-      if (after) {
+      if (after || interiors.has(id)) {
         const comparison = document.createElement("a");
         comparison.className = "player-compare";
-        comparison.href = `room-art/#${id}`;
+        comparison.href = interiors.has(id) ? `royal-interiors/#${id}` : `room-art/#${id}`;
         comparison.textContent = "Compare art ↗";
         body.appendChild(comparison);
       }
