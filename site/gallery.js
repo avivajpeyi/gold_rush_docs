@@ -58,6 +58,13 @@ async function loadPlayerViews() {
     // The original room-art comparisons are historical. Show the latest
     // matched player captures for the royal interiors in the atlas grid.
     const interiors = new Map([
+      ["sunwheel_arena", "focus"],
+      ["dogleg_climb", "focus"],
+      ["pillar_hall", "front"],
+      ["pillar_hall_ring", "focus"],
+      ["pillar_hall_baffles", "reverse"],
+      ["sunken_shrine", "front"],
+      ["twin_court_crypt", "focus"],
       ["burial_hall_complex", "front"],
       ["canopic_passage_chicane", "reverse"],
       ["sunken_sun", "focus"],

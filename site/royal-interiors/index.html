@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Royal interiors · Gold Rush room atlas</title>
-<meta name="description" content="Compare six Gold Rush tomb interiors at full and low fuel, under inspection lighting and from above.">
+<meta name="description" content="Compare thirteen Gold Rush tomb interiors at full and low fuel, under inspection lighting and from above.">
 <link rel="stylesheet" href="../style.css">
 <style>
 body{background:#101519;color:#f2e6cf}
@@ -42,11 +42,22 @@ button:hover{border-color:var(--gold)}
 .foot{font-size:13px;line-height:1.65;color:#a6b8bd;max-width:920px}
 @media(max-width:1000px){.rail{grid-template-columns:repeat(3,1fr);gap:6px 12px}.sequence{margin-left:0}.rail b{display:none}}
 @media(max-width:720px){.pair{grid-template-columns:1fr;gap:8px}.rail a{font-size:13px}.controls{gap:12px}.topline{font-size:12px}header p{font-size:14px}button{padding:7px 9px;font-size:13px}.frame figcaption{padding:5px 0}.frame small{font-size:12px}.controls label{flex:1;min-width:140px}}
+#collections{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+#collections a{font-weight:600;font-size:14px;text-decoration:none;padding:10px 12px;border:1px solid #384449;border-radius:7px;color:#b9c4c6}
+#collections a[aria-current]{color:var(--gold);background:#27231e;border-color:#907149}
+#collections small{font-weight:400;opacity:.8;margin-left:4px}
+.rail a[hidden]{display:none}
+@media(min-width:1001px){.rail.courts{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(max-width:720px){#collections a{font-size:13px;padding:9px 8px}.rail{grid-template-columns:repeat(2,1fr)}.rail a{padding:8px 2px}}
 </style>
 </head>
 <body>
 <main>
-<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>Six rooms &nbsp;·&nbsp; 29 player viewpoints</span></div>
+<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>13 rooms &nbsp;·&nbsp; 67 player viewpoints</span></div>
+<nav aria-label="Collection" id="collections">
+<a href="#twin_court_crypt">Sanctuary courts <small>7</small></a>
+<a href="#burial_hall_complex">Royal burials <small>6</small></a>
+</nav>
 <nav aria-label="Room" class="rail" id="rooms"></nav>
 <header>
 <div class="eyebrow" id="seed"></div>
@@ -70,6 +81,14 @@ button:hover{border-color:var(--gold)}
 </main>
 <script>
 const catalogue = {
+ twin_court_crypt: ["Twin Court Crypt", 6, "The two tombs tell different stories. The western ruler lies sealed beside the insignia of office. In the east the royal couple stand together above the incense vessels.", "Painted cornices wrap the freestanding burial chambers. A lit crossing connects the two, with an opened coffin and its displaced lid tucked behind a pier in the west.", {"focus": "Western burial", "front": "West entrance", "reverse": "East entrance", "east": "Royal portrait", "portal": "Connecting gate", "open": "Opened grave"}],
+ sunwheel_arena: ["Sunwheel Arena", 6, "Four seated judges preside over a solar pavilion. The original sun relief catches the light between painted columns.", "The pavilion is open on all sides. The judges sit on the outside of the corner pylons so the long ramps, centre lanes and low cover stay clear.", {"focus": "Solar pavilion", "front": "North entrance", "reverse": "South entrance", "west": "Western judge", "side": "Side of the dais", "overlook": "View over the court"}],
+ dogleg_climb: ["Dogleg Climb", 6, "A monumental offering bearer rises from the chasm beside the jump slab. The long way up passes a broken guardian and the remnants of a ritual offering.", "The first study left a dark upper landing. A second row of stone supports and a hanging standard now pick out the high walking route. The gap and both jumps remain exposed.", {"focus": "West ascent", "front": "Lower entrance", "reverse": "Upper entrance", "lower": "Lower bend", "turn": "Final climb", "jump": "Return jump"}],
+ sunken_shrine: ["Sunken Shrine", 6, "The four pits have become the foundations of a lotus court. Between its columns the seated ruler appears far below the rim.", "The early columns crowded the drop. Narrower shafts now rise deeper in the pits. Low lamps bring out the stone seat while the corners stay dark.", {"front": "North entrance", "reverse": "South entrance", "focus": "Descent", "rim": "West rim", "cross": "Lower crossing", "return": "Climb out"}],
+ pillar_hall: ["Pillar Hall", 6, "A covered audience dais gives the small seated pharaoh a place of honour. The clear aisle beside it lets the player see the offering before walking up.", "The first columns blocked access to the side of the dais. Moving them outward opened both approaches. Lamps sit clear of the hanging royal standards.", {"front": "North entrance", "reverse": "South entrance", "focus": "Audience dais", "east": "East aisle", "west": "West aisle"}],
+ pillar_hall_ring: ["Pillar Hall · Ring", 5, "Two guardians stand above the void, watching the small island where the burial vessels were left.", "The guardians rise on separate shafts. The lit edges mark the offering without filling the gap or changing the jump. The outer walks still carry the dart traps.", {"focus": "Offering island", "front": "North entrance", "reverse": "South entrance", "rim": "West rim"}],
+ pillar_hall_baffles: ["Pillar Hall · Baffles", 4, "Two seal stations mark opposite ends of a guarded passage into the royal court. Incense waits at one, a figure with an offering bowl at the other.", "The first study lost the ceiling teeth in darkness. A pair of fire bowls now picks out the painted jambs beside the live traps. The narrow central lane is bare.", {"reverse": "South station", "front": "North station", "focus": "East trap", "turn": "Central passage", "guard": "West guardian"}],
+
  burial_hall_complex: ["Burial Hall Complex",22,"The outer columns frame the royal burial from across the hall. A lower recess on the west side holds a second coffin.",
  "A blue stone screen separates the gilded case from the bars behind it. The east approach reveals a standard first, then the two jackal guards as the player rounds the pier.",
  {front:"Processional entry",focus:"Royal burial",west:"Western recess",reverse:"East approach",threshold:"Return to the door",overlook:"Upper gallery"}],
@@ -92,10 +111,11 @@ const catalogue = {
 const el = id => document.getElementById(id);
 const view = el("view"), light = el("light"), stage = el("stage");
 let room;
+const courts = new Set(["twin_court_crypt", "sunwheel_arena", "dogleg_climb", "sunken_shrine", "pillar_hall", "pillar_hall_ring", "pillar_hall_baffles"]);
 for (const [id,[name,seed]] of Object.entries(catalogue)) {
  const link = document.createElement("a");
  link.href = "#" + id;
- link.innerHTML = "<b>" + (seed===22 ? "TWO FLOORS" : "SAVED LAYOUT") + "</b>" + name;
+ link.innerHTML = "<b>" + (courts.has(id) || seed===22 ? "TWO FLOORS" : "SAVED LAYOUT") + "</b>" + name;
  el("rooms").append(link);
 }
 function show() {
@@ -116,14 +136,27 @@ function show() {
 }
 function choose() {
  const key = location.hash.slice(1);
- room = Object.hasOwn(catalogue,key) ? key : "burial_hall_complex";
+ room = Object.hasOwn(catalogue,key) ? key : "twin_court_crypt";
+ const inCourts = courts.has(room);
+ stage.options[1].textContent = inCourts ? "First study" : "Earlier study";
+ if (inCourts && stage.options.length === 2) stage.add(new Option("Second study","second"));
+ if (!inCourts && stage.options.length > 2) {
+  if (stage.value === "second") stage.value = "study";
+  stage.remove(2);
+ }
+ el("rooms").classList.toggle("courts", inCourts);
+ document.querySelectorAll("#collections a").forEach(a => {
+  if (courts.has(a.hash.slice(1)) === inCourts) a.setAttribute("aria-current","true");
+  else a.removeAttribute("aria-current");
+ });
  const [name,seed,intent,detail,shots] = catalogue[room];
  document.querySelectorAll("#rooms a").forEach(a => {
+  a.hidden = courts.has(a.hash.slice(1)) !== inCourts;
   if (a.hash==="#"+room) a.setAttribute("aria-current","page");
   else a.removeAttribute("aria-current");
  });
  document.title = name+" · Royal interiors · Gold Rush";
- el("seed").textContent = "Royal interiors  /  Seed "+seed+"  /  "+(seed===22?"Two-floor tomb":"Saved layout");
+ el("seed").textContent = "Royal interiors  /  Seed "+seed+"  /  "+(inCourts || seed===22?"Two-floor tomb":"Saved layout");
  el("title").textContent = name;
  el("intent").textContent = intent;
  el("detail").textContent = detail;
