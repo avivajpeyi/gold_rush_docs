@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 92,
-  "image_count": 276,
+  "room_count": 93,
+  "image_count": 279,
   "capture": {
     "size": [
       960,
@@ -1379,6 +1379,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/counterweight_well.tscn",
       "map": "res://levels/trenchbroom/maps/counterweight_well.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -10.0,
+          -0.4,
+          -12.0
+        ],
+        "size": [
+          20.0,
+          6.6,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            39.5,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            2.9,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            3.18,
+            9.57
+          ],
+          "file": "interior-1.webp",
+          "label": "Two Gates",
+          "target": [
+            0.0,
+            1.85,
+            4.0
+          ]
+        },
+        {
+          "eye": [
+            -2.17,
+            1.62,
+            1.22
+          ],
+          "file": "interior-2.webp",
+          "label": "Jackal Court",
+          "target": [
+            -7.7,
+            1.6,
+            -0.63
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 18,
+        "removed_roof_triangles": 0
+      },
+      "doors": 0,
+      "id": "opening_courts",
+      "source_hash": "5486c98f1f0c77445fc145bdeb9c1634b2e96356f75c6ef5cf3071b268add4f9",
+      "image_hashes": {
+        "top.webp": "104640046f3c93f71351f91b39bc066197d6f3d6da35de5ba0b824ce640374e7",
+        "interior-1.webp": "274537ee40175ad27c0f06a82129359830a561a0f14abd6885e10815e92ba734",
+        "interior-2.webp": "0e3ba732482b2bd665a4add1a8ffafc62d2d57c11ae19253fa6c73254024fccf"
+      },
+      "images_updated_on": "2026-12-18",
+      "name": "Courts of Anubis",
+      "kind": "Entrance",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/intro/opening_courts.tscn",
+      "map": "res://levels/trenchbroom/maps/migrated/opening_courts.map"
     },
     {
       "bounds": {
