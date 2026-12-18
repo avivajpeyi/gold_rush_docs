@@ -47,14 +47,15 @@ button:hover{border-color:var(--gold)}
 #collections a[aria-current]{color:var(--gold);background:#27231e;border-color:#907149}
 #collections small{font-weight:400;opacity:.8;margin-left:4px}
 .rail a[hidden]{display:none}
-@media(min-width:1001px){.rail.courts{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(min-width:1001px){.rail.procession{grid-template-columns:repeat(3,minmax(0,1fr))}.rail.courts{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(max-width:720px){#collections a{font-size:13px;padding:9px 8px}.rail{grid-template-columns:repeat(2,1fr)}.rail a{padding:8px 2px}}
 </style>
 </head>
 <body>
 <main>
-<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>13 rooms &nbsp;·&nbsp; 67 player viewpoints</span></div>
+<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>16 rooms &nbsp;·&nbsp; 91 player viewpoints</span></div>
 <nav aria-label="Collection" id="collections">
+<a href="#jackals_jaw">Processional galleries <small>3</small></a>
 <a href="#twin_court_crypt">Sanctuary courts <small>7</small></a>
 <a href="#burial_hall_complex">Royal burials <small>6</small></a>
 </nav>
@@ -81,6 +82,15 @@ button:hover{border-color:var(--gold)}
 </main>
 <script>
 const catalogue = {
+ jackals_jaw: ["Jackal’s Jaw", 3, "Two black jackals guard the split floor. Look through the gap between them for the ankh beneath the winged sun.",
+ "The first figures lost their outlines against the dark. Lower, reclining jackals now catch the firelight on their gold collars. The west stair leads to the prize and the painted east seal marks the way back.",
+ {front:"Split entrance",watch:"West jackal",wing:"West stair",landing:"Upper approach",focus:"Relic chapel",seal:"East seal",west:"Across the pit",reverse:"Return over the jaws"}],
+ sundered_processional_court: ["Sundered Processional Court", 3, "The causeway runs between a royal funerary boat and the broken remains of a column. The boat rests on a stone cradle in the lower court.",
+ "The painted portico survives at one end. On the opposite bank a broken shaft and a fragment of the old crown mark how much has fallen. The side walks and both lower passages remain open.",
+ {boat:"Funerary barge",front:"North arrival",focus:"Causeway",lower:"Lower west passage",east:"Broken east bank",bypass:"West bypass",threshold:"South landing",reverse:"South arrival"}],
+ terraced_court: ["Terraced Court", 3, "The empty royal litter stands below the upper door. A seated pharaoh receives the procession from the alcove beside the first turn.",
+ "The arrival frames the litter through a painted gate. As you climb, the carrying poles and throne come into view. On the way down, the standard above the low door gives you a landmark beyond the roof of the litter.",
+ {litter:"Royal litter",front:"Low entrance",climb:"First climb",throne:"Seated pharaoh",focus:"Middle terrace",transfer:"Upper ramp",gold:"High doorway",reverse:"Looking down"}],
  twin_court_crypt: ["Twin Court Crypt", 6, "The two tombs tell different stories. The western ruler lies sealed beside the insignia of office. In the east the royal couple stand together above the incense vessels.", "Painted cornices wrap the freestanding burial chambers. A lit crossing connects the two, with an opened coffin and its displaced lid tucked behind a pier in the west.", {"focus": "Western burial", "front": "West entrance", "reverse": "East entrance", "east": "Royal portrait", "portal": "Connecting gate", "open": "Opened grave"}],
  sunwheel_arena: ["Sunwheel Arena", 6, "Four seated judges preside over a solar pavilion. The original sun relief catches the light between painted columns.", "The pavilion is open on all sides. The judges sit on the outside of the corner pylons so the long ramps, centre lanes and low cover stay clear.", {"focus": "Solar pavilion", "front": "North entrance", "reverse": "South entrance", "west": "Western judge", "side": "Side of the dais", "overlook": "View over the court"}],
  dogleg_climb: ["Dogleg Climb", 6, "A monumental offering bearer rises from the chasm beside the jump slab. The long way up passes a broken guardian and the remnants of a ritual offering.", "The first study left a dark upper landing. A second row of stone supports and a hanging standard now pick out the high walking route. The gap and both jumps remain exposed.", {"focus": "West ascent", "front": "Lower entrance", "reverse": "Upper entrance", "lower": "Lower bend", "turn": "Final climb", "jump": "Return jump"}],
@@ -112,10 +122,18 @@ const el = id => document.getElementById(id);
 const view = el("view"), light = el("light"), stage = el("stage");
 let room;
 const courts = new Set(["twin_court_crypt", "sunwheel_arena", "dogleg_climb", "sunken_shrine", "pillar_hall", "pillar_hall_ring", "pillar_hall_baffles"]);
+const procession = new Set(["jackals_jaw","sundered_processional_court","terraced_court"]);
+function collection(id) {
+ if (procession.has(id)) return "procession";
+ return courts.has(id) ? "courts" : "burials";
+}
+function twoFloors(id,seed) {
+ return collection(id) !== "burials" || seed === 22;
+}
 for (const [id,[name,seed]] of Object.entries(catalogue)) {
  const link = document.createElement("a");
  link.href = "#" + id;
- link.innerHTML = "<b>" + (courts.has(id) || seed===22 ? "TWO FLOORS" : "SAVED LAYOUT") + "</b>" + name;
+ link.innerHTML = "<b>" + (twoFloors(id,seed) ? "TWO FLOORS" : "SAVED LAYOUT") + "</b>" + name;
  el("rooms").append(link);
 }
 function show() {
@@ -136,27 +154,28 @@ function show() {
 }
 function choose() {
  const key = location.hash.slice(1);
- room = Object.hasOwn(catalogue,key) ? key : "twin_court_crypt";
- const inCourts = courts.has(room);
- stage.options[1].textContent = inCourts ? "First study" : "Earlier study";
- if (inCourts && stage.options.length === 2) stage.add(new Option("Second study","second"));
- if (!inCourts && stage.options.length > 2) {
-  if (stage.value === "second") stage.value = "study";
-  stage.remove(2);
- }
- el("rooms").classList.toggle("courts", inCourts);
+ room = Object.hasOwn(catalogue,key) ? key : "jackals_jaw";
+ const group = collection(room);
+ const previous = stage.value;
+ const choices = [["Original room","before"],[group==="burials" ? "Earlier study" : "First study","study"]];
+ if (group !== "burials") choices.push(["Second study","second"]);
+ if (group === "procession") choices.push(["Third study","third"]);
+ stage.replaceChildren(...choices.map(([label,id]) => new Option(label,id)));
+ stage.value = choices.some(([,id]) => id===previous) ? previous : "study";
+ el("rooms").classList.toggle("courts", group === "courts");
+ el("rooms").classList.toggle("procession", group === "procession");
  document.querySelectorAll("#collections a").forEach(a => {
-  if (courts.has(a.hash.slice(1)) === inCourts) a.setAttribute("aria-current","true");
+  if (collection(a.hash.slice(1)) === group) a.setAttribute("aria-current","true");
   else a.removeAttribute("aria-current");
  });
  const [name,seed,intent,detail,shots] = catalogue[room];
  document.querySelectorAll("#rooms a").forEach(a => {
-  a.hidden = courts.has(a.hash.slice(1)) !== inCourts;
+  a.hidden = collection(a.hash.slice(1)) !== group;
   if (a.hash==="#"+room) a.setAttribute("aria-current","page");
   else a.removeAttribute("aria-current");
  });
  document.title = name+" · Royal interiors · Gold Rush";
- el("seed").textContent = "Royal interiors  /  Seed "+seed+"  /  "+(inCourts || seed===22?"Two-floor tomb":"Saved layout");
+ el("seed").textContent = "Royal interiors  /  Seed "+seed+"  /  "+(twoFloors(room,seed)?"Two-floor tomb":"Saved layout");
  el("title").textContent = name;
  el("intent").textContent = intent;
  el("detail").textContent = detail;
