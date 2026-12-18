@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal interiors · Gold Rush room atlas</title>
+<meta name="description" content="Compare six Gold Rush tomb interiors at full and low fuel, under inspection lighting and from above.">
+<link rel="stylesheet" href="../style.css">
+<style>
+body{background:#101519;color:#f2e6cf}
+main{max-width:1720px;padding-top:26px}
+header{max-width:none;margin:18px 0 24px}
+h1{font:400 clamp(38px,4vw,58px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:8px 0}
+.topline,.legend,.controls,.frame figcaption,.controls section,.rail,.sequence{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.topline,.legend,.frame figcaption{justify-content:space-between}
+.topline,.legend,.frame small{color:#a3b3b9;font-size:13px}
+.topline a,.legend a{text-decoration:none}
+.topline{padding-bottom:15px;border-bottom:1px solid #384449;margin-bottom:20px}
+header p{max-width:900px;line-height:1.55;color:#c0cbc9;margin:.45em 0}
+.rail{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.rail a{color:#b9c4c6;display:block;text-decoration:none;line-height:1.3;font-size:14px;padding:10px 4px;border-bottom:2px solid #394449}
+.rail a[aria-current]{color:var(--gold);border-color:var(--gold)}
+.rail a:hover{color:#fff}
+.rail b{font-size:11px;font-weight:500;letter-spacing:.08em;display:block;color:#90a7a7;margin-bottom:6px}
+.controls{margin:20px 0 13px;gap:16px 24px}
+.controls section{gap:4px}
+.controls select{padding:9px;min-height:38px;font-size:14px}
+button{background:#182126;min-height:38px;border-color:#354249;font-size:14px;color:#d1dcd9}
+button[aria-pressed=true]{background:#233e40;color:#b9efe2;border-color:#4a8783}
+button:hover{border-color:var(--gold)}
+.sequence{margin-left:auto}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.frame{margin:0;min-width:0}
+.frame a,.frame img{display:block;width:100%}
+.frame a{overflow:hidden;border-radius:4px;background:#090d0e;line-height:0}
+.frame img{aspect-ratio:16/9;object-fit:contain}
+.overhead img{aspect-ratio:4/3}
+.frame figcaption{padding:10px 0;font-size:14px;color:#c0d0d0}
+.frame strong{color:var(--gold)}
+.legend{border-top:1px solid #334043;padding-top:14px}
+#detail{font-size:16px;line-height:1.6;max-width:850px;margin:10px 0 23px;color:#e2d9c6}
+.foot{font-size:13px;line-height:1.65;color:#a6b8bd;max-width:920px}
+@media(max-width:1000px){.rail{grid-template-columns:repeat(3,1fr);gap:6px 12px}.sequence{margin-left:0}.rail b{display:none}}
+@media(max-width:720px){.pair{grid-template-columns:1fr;gap:8px}.rail a{font-size:13px}.controls{gap:12px}.topline{font-size:12px}header p{font-size:14px}button{padding:7px 9px;font-size:13px}.frame figcaption{padding:5px 0}.frame small{font-size:12px}.controls label{flex:1;min-width:140px}}
+</style>
+</head>
+<body>
+<main>
+<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>Six rooms &nbsp;·&nbsp; 29 player viewpoints</span></div>
+<nav aria-label="Room" class="rail" id="rooms"></nav>
+<header>
+<div class="eyebrow" id="seed"></div>
+<h1 id="title">Royal interiors</h1>
+<p id="intent"></p>
+</header>
+<div class="controls">
+<label><span>Viewpoint</span><select id="view"></select></label>
+<label><span>Compare with</span><select id="stage"><option value="before">Original room</option><option value="study">Earlier study</option></select></label>
+<label><span>Light</span><select id="light"><option value="full">Full torch · 100</option><option value="low">Low torch · 8</option><option value="work">Neutral inspection</option></select></label>
+<div class="sequence"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">Next view →</button></div>
+</div>
+<div class="pair" aria-live="polite">
+<figure class="frame"><figcaption><span id="left">Original room</span><small class="kind"></small></figcaption><a target="_blank" rel="noopener"><img alt=""></a></figure>
+<figure class="frame"><figcaption><strong>Final room</strong><small class="kind"></small></figcaption><a target="_blank" rel="noopener"><img alt=""></a></figure>
+</div>
+<p id="detail"></p>
+<div class="legend"><span>Open either image at full resolution.</span><a id="atlas" href="../">View in atlas ↗</a></div>
+<p class="foot">The player stands on the same floor at the same camera angle in each comparison. Full and low torch views use game lighting. Neutral inspection adds warm-white ambient light. Roofless views use the atlas camera with the room at rest. The HUD is hidden and moving hazards are paused for the stills.</p>
+<noscript>Enable JavaScript to switch between the matched views.</noscript>
+</main>
+<script>
+const catalogue = {
+ burial_hall_complex: ["Burial Hall Complex",22,"The outer columns frame the royal burial from across the hall. A lower recess on the west side holds a second coffin.",
+ "A blue stone screen separates the gilded case from the bars behind it. The east approach reveals a standard first, then the two jackal guards as the player rounds the pier.",
+ {front:"Processional entry",focus:"Royal burial",west:"Western recess",reverse:"East approach",threshold:"Return to the door",overlook:"Upper gallery"}],
+ canopic_passage_chicane: ["Canopic Passage · Chicane",22,"Four vessels face the arriving procession. The next turn conceals a wrapped body on the embalming table.",
+ "The first study left the jars against an inscription. A dark backing and a painted cornice now separate the four heads. On the reverse route the silhouette changes to a keeper and incense burner.",
+ {reverse:"Organ shrine",preparation:"Embalming table",focus:"Resin chest",turn:"Inner turn",front:"Reverse approach"}],
+ sunken_sun: ["Sunken Sun",22,"Two royal chairs flank the ankh. Feather fans, caskets and small mounds of tribute stand above the lower courts.",
+ "Lamps on the two jackal plinths mark the end of the bridge. The painted canopy spans the rear stair and leaves the middle open for the relic and the return journey.",
+ {focus:"Relic island",front:"Entry gallery",bridge:"Causeway",tribute:"Tribute display",court:"Lower court",reverse:"Rear stair"}],
+ inner_route_landing: ["Inner Route Landing",22,"A place to weigh the heart before entering the burial chambers. The two witnesses look inwards towards the scales.",
+ "The first table stood against a long blank wall. A shallow painted bay brings the figures and the scales together, with the mural raised above the balance beam.",
+ {focus:"Weighing of the heart",front:"West approach",gate:"Connecting door",reverse:"East approach"}],
+ canopic_passage: ["Canopic Passage",7,"A crocodile guardian keeps watch over the original recessed jar niche. A larger offering portal marks the return.",
+ "The chest sits forward of the jambs and the pan hangs below the lintel. The winding path stays in darkness beyond the two displays.",
+ {reverse:"Entry screen",niche:"Vessel niche",front:"Reverse approach",focus:"Offering portal"}],
+ canopic_passage_islands: ["Canopic Passage · Islands",8,"An offering chest and a seated guardian distinguish the two ends of the passage.",
+ "An early design repeated the same four vessels at both ends. The new silhouettes give a traveller different landmarks on the way in and the way out.",
+ {reverse:"Entry chest",focus:"First inner face",second:"Second inner face",front:"Reverse approach"}]
+};
+const el = id => document.getElementById(id);
+const view = el("view"), light = el("light"), stage = el("stage");
+let room;
+for (const [id,[name,seed]] of Object.entries(catalogue)) {
+ const link = document.createElement("a");
+ link.href = "#" + id;
+ link.innerHTML = "<b>" + (seed===22 ? "TWO FLOORS" : "SAVED LAYOUT") + "</b>" + name;
+ el("rooms").append(link);
+}
+function show() {
+ const top = view.value === "top";
+ light.disabled = top;
+ document.querySelector(".pair").classList.toggle("overhead",top);
+ el("left").textContent = stage.selectedOptions[0].textContent;
+ document.querySelectorAll(".frame").forEach((frame,i) => {
+   const step = i ? "after" : stage.value;
+   const path = top && i ? "../images/"+room+"/top.webp" :
+     "images/"+room+"/"+step+"-"+view.value+(top?"":"-"+light.value)+".webp";
+   const link = frame.querySelector("a"), img = frame.querySelector("img");
+   frame.querySelector(".kind").textContent = top ? "Roofless" : view.selectedOptions[0].textContent;
+   img.alt = [catalogue[room][0], view.selectedOptions[0].textContent, step, top?"":light.selectedOptions[0].textContent].join(" · ");
+   link.href = path;
+   img.src = path;
+ });
+}
+function choose() {
+ const key = location.hash.slice(1);
+ room = Object.hasOwn(catalogue,key) ? key : "burial_hall_complex";
+ const [name,seed,intent,detail,shots] = catalogue[room];
+ document.querySelectorAll("#rooms a").forEach(a => {
+  if (a.hash==="#"+room) a.setAttribute("aria-current","page");
+  else a.removeAttribute("aria-current");
+ });
+ document.title = name+" · Royal interiors · Gold Rush";
+ el("seed").textContent = "Royal interiors  /  Seed "+seed+"  /  "+(seed===22?"Two-floor tomb":"Saved layout");
+ el("title").textContent = name;
+ el("intent").textContent = intent;
+ el("detail").textContent = detail;
+ el("atlas").href = "../#"+room;
+ view.replaceChildren();
+ for (const [id,title] of Object.entries({...shots,top:"Roofless plan"})) view.add(new Option(title,id));
+ show();
+}
+for (const control of [view,stage,light]) control.addEventListener("change",show);
+function step(n) {view.selectedIndex=(view.selectedIndex+n+view.length)%view.length;show()}
+el("prev").onclick=()=>step(-1);
+el("next").onclick=()=>step(1);
+window.addEventListener("hashchange",choose);
+choose();
+</script>
+</body>
+</html>
