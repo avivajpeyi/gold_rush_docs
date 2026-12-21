@@ -28,11 +28,53 @@ footer { display:flex; justify-content:space-between; margin:10px 0 14px }
 section { display:grid; grid-template-columns:1fr 1fr; gap:18px }
 section a { display:flex; flex-direction:column; gap:6px }
 section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
+#paintings { margin:0 0 38px }
+#paintings figure { margin:0 }
+#paintings img { aspect-ratio:auto; height:auto }
+#paintings figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
+#paintings figcaption a { display:inline }
+#paintings strong { display:block; font:22px/1.35 Georgia,serif; color:#f2e8d6 }
 @media(max-width:620px) { section { grid-template-columns:1fr } button { flex:auto; padding:7px } }
 </style>
 <main>
 <a href="../">← Gold Rush room atlas</a>
 <h1>Painted stone</h1>
+<h2 id="tomb">Six tomb paintings</h2>
+<p>Switch from the stone detail to a wider player view, or step closer with a torch. Select a painting for the full-size image.</p>
+<nav aria-label="Lighting">
+<button data-light="stone" aria-pressed="true">Wall detail</button>
+<button data-light="work" aria-pressed="false">Wide view · inspection light</button>
+<button data-light="full" aria-pressed="false">Full torch</button>
+<button data-light="low" aria-pressed="false">Low torch</button>
+</nav>
+<section id="paintings">
+<figure>
+<a href="wings-of-isis-stone.webp" data-scene="wings-of-isis"><img src="wings-of-isis-stone.webp" width="1280" height="880" alt="Isis and Hathor in the southern aisle"></a>
+<figcaption><strong>The wings of Isis</strong><a href="../index.html#grand_hypostyle_hall">Grand Hypostyle Hall</a> · 9.75 m wide</figcaption>
+</figure>
+<figure>
+<a href="audience-with-ra-stone.webp" data-scene="audience-with-ra"><img src="audience-with-ra-stone.webp" width="1280" height="880" alt="Audience with Ra on the south terrace"></a>
+<figcaption><strong>Audience with Ra</strong><a href="../index.html#obelisk_terrace">Obelisk Terrace</a> · 8.35 m wide</figcaption>
+</figure>
+<figure>
+<a href="funeral-procession-stone.webp" data-scene="funeral-procession"><img src="funeral-procession-stone.webp" width="1280" height="880" alt="The funeral procession across the east crypt"></a>
+<figcaption><strong>The funeral procession</strong><a href="../index.html#twin_court_crypt">Twin Court Crypt</a> · 10.35 m wide</figcaption>
+</figure>
+<figure>
+<a href="marsh-hunt-stone.webp" data-scene="marsh-hunt"><img src="marsh-hunt-stone.webp" width="1280" height="880" alt="The marsh hunt above the eastern rim"></a>
+<figcaption><strong>The marsh hunt</strong><a href="../index.html#sunken_shrine">Sunken Shrine</a> · 7.35 m wide</figcaption>
+</figure>
+<figure>
+<a href="king-and-horus-stone.webp" data-scene="king-and-horus"><img src="king-and-horus-stone.webp" width="1280" height="880" alt="The king and Horus in the south gallery"></a>
+<figcaption><strong>The king and Horus</strong><a href="../index.html#burial_hall_complex">Burial Hall Complex</a> · 9.3 m wide</figcaption>
+</figure>
+<figure>
+<a href="towing-the-sun-stone.webp" data-scene="towing-the-sun"><img src="towing-the-sun-stone.webp" width="1280" height="880" alt="The solar barque beside the north gate"></a>
+<figcaption><strong>Towing the sun</strong><a href="../index.html#sunwheel_arena">Sunwheel Arena</a> · 10.5 m wide</figcaption>
+</figure>
+</section>
+<p>The player views come from one two-floor tomb (revision 9, seed 2). The four-anchor campaign also places <em>The king and Horus</em> beside the <a href="eye-ra-stone.webp">Eye of Ra treasury</a>.</p>
+<h2>Earlier wall treatments</h2>
 <p>Drag the divider to compare the same view. Open either image below for a closer look.</p>
 <nav aria-label="Mural">
 <button data-room="jackal" aria-pressed="true">Jackal’s Jaw</button>
@@ -65,6 +107,13 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 </section>
 </main>
 <script>
+const lighting = document.querySelectorAll('[data-light]')
+for (const button of lighting) button.onclick = () => {
+  for (const other of lighting) other.setAttribute('aria-pressed', other === button)
+  for (const link of document.querySelectorAll('[data-scene]')) {
+    link.href = link.querySelector('img').src = link.dataset.scene + '-' + button.dataset.light + '.webp'
+  }
+}
 const view = document.querySelector('#view')
 view.querySelector('input').oninput = event => view.style.setProperty('--split', event.target.value + '%')
 const buttons = document.querySelectorAll('[data-room]')
