@@ -16,6 +16,7 @@ nav { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px }
 button { font:inherit; font-size:14px; border:1px solid #605441; background:#27251f; color:inherit; border-radius:4px; padding:8px 12px; cursor:pointer }
 button:hover { border-color:#e5b76a }
 button[aria-pressed=true] { background:#e5b76a; color:#171613 }
+summary { color:#e5b76a; cursor:pointer; margin:0 0 12px }
 img { display:block; width:100% }
 #view { --split:38%; position:relative; aspect-ratio:1024/704; overflow:hidden; background:#292621 }
 #view>* { position:absolute; inset:0 }
@@ -39,11 +40,13 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 <main>
 <a href="../">← Gold Rush room atlas</a>
 <h1>Painted stone</h1>
+<a href="#originals">Jump to the original murals and comparison slider ↓</a>
 <h2 id="tomb">Six tomb paintings</h2>
-<p>Compare each wall before and after the new inscriptions and weathering. The wider views show how the painted bands continue around the room. Open any image at full size.</p>
+<p>Compare light and strong weathering from the same spot. Look for flakes of bare stone across the figures and lettering, especially near the floor. Open any view at full size.</p>
 <nav aria-label="Wall treatment and lighting">
-<button data-light="before" aria-pressed="false">Before</button>
-<button data-light="stone" aria-pressed="true">After</button>
+<button data-light="before" aria-pressed="false">Before inscriptions</button>
+<button data-light="light" aria-pressed="false">Light wear</button>
+<button data-light="stone" aria-pressed="true">Strong wear · in game</button>
 <button data-light="work" aria-pressed="false">Wide view · inspection light</button>
 <button data-light="full" aria-pressed="false">Full torch</button>
 <button data-light="low" aria-pressed="false">Low torch</button>
@@ -74,11 +77,20 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 <figcaption><strong>Towing the sun</strong><a href="../index.html#sunwheel_arena">Sunwheel Arena</a> · 10.5 m wide</figcaption>
 </figure>
 </section>
-<p>The player views come from one two-floor tomb (revision 9, seed 2). The four-anchor campaign also places <em>The king and Horus</em> beside the Eye of Ra treasury (<a href="eye-ra-before.webp">before</a> · <a href="eye-ra-stone.webp">after</a>).</p>
-<h2>Earlier wall treatments</h2>
-<p>Drag the divider to compare the same view. Open either image below for a closer look.</p>
-<nav aria-label="Mural">
-<button data-room="jackal" aria-pressed="true">Jackal’s Jaw</button>
+<p>The player views come from one two-floor tomb (revision 9, seed 2). The four-anchor campaign also places <em>The king and Horus</em> beside the Eye of Ra treasury (<a href="eye-ra-before.webp">before inscriptions</a> · <a href="eye-ra-light.webp">light wear</a> · <a href="eye-ra-stone.webp">strong wear</a>).</p>
+<h2 id="originals">Original murals</h2>
+<p>Drag the divider to see the new wear on the original paintings. Watch how the lines break up over the bricks in Jackal’s Jaw.</p>
+<nav aria-label="Compare weathering">
+<button data-room="jackal-wear" data-wear="jackal" aria-pressed="true">Jackal’s Jaw</button>
+<button data-room="offering-wall-wear" data-wear="offering-wall">West offering</button>
+<button data-room="chamber-wear" data-wear="chamber">Anubis Burial Chamber</button>
+<button data-room="courts-wear" data-wear="courts">Courts of Anubis</button>
+</nav>
+<details id="archive">
+<summary>Earlier wall treatments</summary>
+<p>Compare earlier changes to the masonry and the size of the paintings.</p>
+<nav aria-label="Wall history">
+<button data-room="jackal">Jackal’s Jaw</button>
 <button data-room="offering-wall">West offering</button>
 <button data-room="chamber">Anubis Burial Chamber</button>
 <button data-room="courts">Courts of Anubis</button>
@@ -88,16 +100,17 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 <button data-room="shrine">Fuel Shrine</button>
 <button data-room="glyphs">Hieroglyphs</button>
 </nav>
+</details>
 <div id="view">
-<img id="before" src="jackal-before.webp" alt="Previous mural">
-<img id="after" src="jackal-after.webp" alt="Current mural">
+<img id="before" src="jackal-after.webp" alt="Previous mural">
+<img id="after" src="jackal-worn.webp" alt="Current mural">
 <i aria-hidden="true"></i>
 <input type="range" min="0" max="100" value="38" aria-label="Percentage of the previous view visible on the left">
 </div>
-<footer><a href="jackal-before.webp">Before</a><a href="jackal-after.webp">After</a></footer>
+<footer><a href="jackal-after.webp">Previous</a><a href="jackal-worn.webp">Strong wear</a></footer>
 <p id="note" aria-live="polite"></p>
-<h2>By torchlight</h2>
-<p>The comparisons above use the same camera and bright lighting on both sides. These views show the paintings from the player’s perspective with a full torch.</p>
+<h2>Earlier torchlight views</h2>
+<p>These player views show the original murals under a full torch before the stronger weathering.</p>
 <section>
 <a href="anubis.webp"><img loading="lazy" src="anubis.webp" alt="The painted burial scene on continuous brickwork">Jackal’s Jaw · Anubis</a>
 <a href="shrine-offering.webp"><img loading="lazy" src="shrine-offering.webp" alt="An offering of flowers west of the shrine">Jackal’s Jaw · West offering</a>
@@ -127,11 +140,15 @@ const notes = {
 }
 function showRoom() {
   const selected = Array.from(buttons).find(button => button.dataset.room === location.hash.slice(1)) || buttons[0]
+  document.querySelector('#archive').open = !selected.hasAttribute('data-wear')
   document.querySelector('#note').textContent = notes[selected.dataset.room] || ''
   for (const button of buttons) button.setAttribute('aria-pressed', button === selected)
   document.querySelectorAll('footer a').forEach((link, index) => {
     const image = view.querySelectorAll('img')[index]
-    link.href = image.src = selected.dataset.room + '-' + image.id + '.webp'
+    const { room, wear } = selected.dataset
+    const stage = wear ? ['after', 'worn'][index] : image.id
+    link.textContent = (wear ? ['Previous', 'Strong wear'] : ['Before', 'After'])[index]
+    link.href = image.src = (wear || room) + '-' + stage + '.webp'
     image.alt = selected.textContent + ' · ' + link.textContent
   })
 }
