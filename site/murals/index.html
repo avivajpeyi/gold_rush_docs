@@ -24,7 +24,7 @@ img { display:block; width:100% }
 i::after { content:"↔"; position:absolute; top:50%; transform:translate(-50%,-50%); background:#211b15; border:2px solid white; border-radius:50%; font:24px/40px system-ui; width:40px; text-align:center }
 #view input { width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize }
 #view:focus-within { outline:3px solid #e5b76a; outline-offset:3px }
-footer { display:flex; justify-content:space-between; margin:10px 0 28px }
+footer { display:flex; justify-content:space-between; margin:10px 0 14px }
 section { display:grid; grid-template-columns:1fr 1fr; gap:18px }
 section a { display:flex; flex-direction:column; gap:6px }
 section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
@@ -33,25 +33,31 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 <main>
 <a href="../">← Gold Rush room atlas</a>
 <h1>Painted stone</h1>
-<p>Choose a room and drag the divider. Follow a mortar joint through the figures to see how the paint sits on the wall.</p>
+<p>Drag the divider to compare the same view. Open either image below for a closer look.</p>
 <nav aria-label="Mural">
-<button data-room="courts" aria-pressed="true">Courts of Anubis</button>
+<button data-room="jackal" aria-pressed="true">Jackal’s Jaw</button>
+<button data-room="offering-wall">West offering</button>
+<button data-room="chamber">Anubis Burial Chamber</button>
+<button data-room="courts">Courts of Anubis</button>
 <button data-room="boat">Hundred Pillars</button>
 <button data-room="gallery">Long Gallery Encounters</button>
 <button data-room="hall">Hypostyle Hall</button>
-<button data-room="jackal">Jackal’s Jaw</button>
 <button data-room="shrine">Fuel Shrine</button>
+<button data-room="glyphs">Hieroglyphs</button>
 </nav>
 <div id="view">
-<img id="before" src="courts-before.webp" alt="Previous mural">
-<img id="after" src="courts-after.webp" alt="Current mural">
+<img id="before" src="jackal-before.webp" alt="Previous mural">
+<img id="after" src="jackal-after.webp" alt="Current mural">
 <i aria-hidden="true"></i>
 <input type="range" min="0" max="100" value="38" aria-label="Percentage of the previous view visible on the left">
 </div>
-<footer><a href="courts-before.webp">Before</a><a href="courts-after.webp">Painted stone</a></footer>
+<footer><a href="jackal-before.webp">Before</a><a href="jackal-after.webp">After</a></footer>
+<p id="note" aria-live="polite"></p>
 <h2>By torchlight</h2>
 <p>The comparisons above use the same camera and bright lighting on both sides. These views show the paintings from the player’s perspective with a full torch.</p>
 <section>
+<a href="anubis.webp"><img loading="lazy" src="anubis.webp" alt="The painted burial scene on continuous brickwork">Jackal’s Jaw · Anubis</a>
+<a href="shrine-offering.webp"><img loading="lazy" src="shrine-offering.webp" alt="An offering of flowers west of the shrine">Jackal’s Jaw · West offering</a>
 <a href="crypt.webp"><img loading="lazy" src="crypt.webp" alt="Anubis leaning over the bier above the sarcophagus">Twin Court Crypt · Burial scene</a>
 <a href="solar_boat.webp"><img loading="lazy" src="solar_boat.webp" alt="A solar disk above the boat">Hundred Pillars · Solar boat</a>
 <a href="offering.webp"><img loading="lazy" src="offering.webp" alt="Two figures exchanging flowers">Hundred Pillars · Offering</a>
@@ -62,8 +68,16 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 const view = document.querySelector('#view')
 view.querySelector('input').oninput = event => view.style.setProperty('--split', event.target.value + '%')
 const buttons = document.querySelectorAll('[data-room]')
+const notes = {
+  jackal: 'The raised stone block is gone. Follow the horizontal mortar joints through the bier and out to the corner.',
+  'offering-wall': 'The two paintings in Jackal’s Jaw now span 5.05 metres each. The offering scene leaves room for a sconce on each side.',
+  chamber: 'The burial scene grew from 3.38 to 4.25 metres wide. The column and the inscription below frame the painting.',
+  courts: 'The procession now spans four metres. The figures are taller, with room above their spears.',
+  glyphs: 'This sample wall spans 9.36 metres and shows one of the coloured variants. It fits 17 columns across and 16 signs high. Most inscriptions still use dark pigment.'
+}
 function showRoom() {
   const selected = Array.from(buttons).find(button => button.dataset.room === location.hash.slice(1)) || buttons[0]
+  document.querySelector('#note').textContent = notes[selected.dataset.room] || ''
   for (const button of buttons) button.setAttribute('aria-pressed', button === selected)
   document.querySelectorAll('footer a').forEach((link, index) => {
     const image = view.querySelectorAll('img')[index]
