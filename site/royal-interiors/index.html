@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Royal interiors · Gold Rush room atlas</title>
-<meta name="description" content="Compare thirteen Gold Rush tomb interiors at full and low fuel, under inspection lighting and from above.">
+<meta name="description" content="Compare 22 Gold Rush tomb interiors at full and low fuel, under inspection lighting and from above.">
 <link rel="stylesheet" href="../style.css">
 <style>
+.controls label[hidden]{display:none}
 body{background:#101519;color:#f2e6cf}
 main{max-width:1720px;padding-top:26px}
 header{max-width:none;margin:18px 0 24px}
@@ -53,8 +54,9 @@ button:hover{border-color:var(--gold)}
 </head>
 <body>
 <main>
-<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>19 rooms &nbsp;·&nbsp; 115 player viewpoints</span></div>
+<div class="topline"><a href="../">← Gold Rush &nbsp; / &nbsp; Room atlas</a><span>22 rooms &nbsp;·&nbsp; 127 player viewpoints</span></div>
 <nav aria-label="Collection" id="collections">
+<a href="#switchback_ascent">Monumental rooms <small>3</small></a>
 <a href="#rising_procession">Ritual crossings <small>3</small></a>
 <a href="#jackals_jaw">Processional galleries <small>3</small></a>
 <a href="#twin_court_crypt">Sanctuary courts <small>7</small></a>
@@ -83,6 +85,15 @@ button:hover{border-color:var(--gold)}
 </main>
 <script>
 const catalogue = {
+ switchback_ascent: ["Switchback Ascent", 2, "A 33-foot Anubis watches the turn between two flights. The ceiling now rises 14 metres above the lower court.",
+ "Follow the painted columns up the ramp. The four-metre climb brings the jackal’s face into view from the upper landing. A smaller figure still guards the exit.",
+ {front:"At the feet of Anubis",turn:"First turn",back:"Behind the statue",reverse:"Upper landing"}],
+ skyless_ziggurat: ["Skyless Ziggurat", 12, "Twin 33-foot guardians stand in the shaft below a stepped temple. Behind them, the sanctuary rises over the three playable tiers.",
+ "The western terrace looks across the stair to the summit. The ankh sits at the front of the shrine, above the painted wall. The eastern bridge still falls away on the climb.",
+ {front:"The buried temple",terrace:"Western terrace",summit:"Looking out from the shrine",reverse:"Rear approach"}],
+ hundred_pillars: ["Hundred Pillars", 1, "Two kneeling giants hold fire above the narrow bridge. Each figure rises 33 feet from its pedestal. Beyond them, lotus columns rise from the depths of the courts.",
+ "The central crossing gives the shortest view of the ankh. The raised gallery reveals the procession of columns and the longer route around the pits.",
+ {front:"Hall of offerings",bridge:"Between the giants",gallery:"Upper gallery",reverse:"Across the altar"}],
  rising_procession: ["Rising Procession", 11, "A painted avenue climbs between two shafts. Look up from the foot of the ramp to see the cloth suspended between the lotus capitals.",
  "The first pair of bearers crowded the summit. Moving them apart opens the landing around the chest. Look back down the ramp to see the winged sun over the lower door.",
  {front:"Foot of the ramp",ascent:"First canopy",focus:"Upper procession",bank:"East shaft",west:"West guardian",landing:"High landing",reverse:"From the summit",return:"Return to the sun"}],
@@ -134,7 +145,9 @@ let room;
 const courts = new Set(["twin_court_crypt", "sunwheel_arena", "dogleg_climb", "sunken_shrine", "pillar_hall", "pillar_hall_ring", "pillar_hall_baffles"]);
 const crossings = new Set(["rising_procession","pit_planks_room","keyed_route_threshold"]);
 const procession = new Set(["jackals_jaw","sundered_processional_court","terraced_court"]);
+const monuments = new Set(["switchback_ascent", "skyless_ziggurat", "hundred_pillars"]);
 function collection(id) {
+ if (monuments.has(id)) return "monuments";
  if (crossings.has(id)) return "crossings";
  if (procession.has(id)) return "procession";
  return courts.has(id) ? "courts" : "burials";
@@ -166,16 +179,18 @@ function show() {
 }
 function choose() {
  const key = location.hash.slice(1);
- room = Object.hasOwn(catalogue,key) ? key : "rising_procession";
+ room = Object.hasOwn(catalogue,key) ? key : "switchback_ascent";
  const group = collection(room);
  const previous = stage.value;
  const choices = [["Original room","before"],[group==="burials" ? "Earlier study" : "First study","study"]];
  if (group !== "burials") choices.push(["Second study","second"]);
  if (group === "procession" || group === "crossings") choices.push(["Third study","third"]);
+ if (group === "monuments") choices.splice(1);
+ stage.parentElement.hidden = group === "monuments";
  stage.replaceChildren(...choices.map(([label,id]) => new Option(label,id)));
- stage.value = choices.some(([,id]) => id===previous) ? previous : "study";
+ stage.value = choices.some(([,id]) => id===previous) ? previous : "before";
  el("rooms").classList.toggle("courts", group === "courts");
- el("rooms").classList.toggle("procession", group === "procession" || group === "crossings");
+ el("rooms").classList.toggle("procession", group === "procession" || group === "crossings" || group === "monuments");
  document.querySelectorAll("#collections a").forEach(a => {
   if (collection(a.hash.slice(1)) === group) a.setAttribute("aria-current","true");
   else a.removeAttribute("aria-current");

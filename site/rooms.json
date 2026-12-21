@@ -2529,7 +2529,7 @@
         ],
         "size": [
           56.0,
-          14.0,
+          23.25,
           48.0
         ]
       },
@@ -2537,59 +2537,59 @@
         {
           "eye": [
             0.0,
-            44.0,
+            57.875,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
             0.0,
-            0.0,
+            4.625,
             0.0
           ]
         },
         {
           "eye": [
             0.0,
-            -0.45,
+            -0.42,
             -22.6
           ],
           "file": "interior-1.webp",
-          "label": "From F doorway",
+          "label": "The seated kings and the narrow bridge",
           "target": [
             0.0,
-            -0.45,
-            33.4
+            4.7,
+            0.0
           ]
         },
         {
           "eye": [
-            -22.0,
-            2.55,
+            -21.0,
+            2.58,
             20.0
           ],
           "file": "interior-2.webp",
-          "label": "From supported upper gallery across the four courts and central approach",
+          "label": "The colonnades from the raised gallery",
           "target": [
             0.0,
-            -0.5,
+            3.0,
             0.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 8,
+        "hidden_overhead_nodes": 21,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "54e1cbfe0475c2379a909972229075ea62607955df65c1c57736dbd7cb5e9399",
+      "source_hash": "807156f17956bb79ace29948d2b30c82c011c7fcc1f6b4c7e9ebe667cb17b7b1",
       "image_hashes": {
-        "top.webp": "c7d4b7e899e3fee9faa828e74dda94eb5690f765cfa8401e1ae8b0914ab1cd13",
-        "interior-1.webp": "d424cbbce1b13443d4d5da61a502befd6b6153a29a96d81e88230deddfa473a9",
-        "interior-2.webp": "9a542fe303887530e897d171944537164d9226a16bbec46b7551f8e4aa62bf3a"
+        "top.webp": "4a2b1dd17919fd78b5ff86bf4cacb2fb8ebf03f7995bce22818185146cdd4ec8",
+        "interior-1.webp": "7c6360173718c602ab4de2fc501dd125b6771e66f7b6fa9473ec08d725d76e55",
+        "interior-2.webp": "e46f435c1661a9e2fd6b6631f694f65ad3091ef5a6605c36e8c7a733a26abd2d"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Hundred Pillars",
       "kind": "Room",
       "category": "relic",
@@ -4886,7 +4886,7 @@
         ],
         "size": [
           48.0,
-          14.0,
+          25.25,
           48.0
         ]
       },
@@ -4894,59 +4894,59 @@
         {
           "eye": [
             0.0,
-            44.0,
+            60.875,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
             0.0,
-            0.0,
+            5.625,
             0.0
           ]
         },
         {
           "eye": [
             -4.0,
-            -0.45,
+            -0.42,
             -22.5
           ],
           "file": "interior-1.webp",
-          "label": "From the front approach across the full stepped temple",
+          "label": "The twin guardians beneath the stepped sanctuary",
           "target": [
             0.0,
-            3.5,
-            -5.0
+            6.0,
+            -3.0
           ]
         },
         {
           "eye": [
             -17.0,
-            2.55,
+            2.58,
             10.0
           ],
           "file": "interior-2.webp",
-          "label": "From the western terrace across the summit and broken eastern route",
+          "label": "The summit from the western terrace",
           "target": [
             0.0,
-            1.0,
-            -5.0
+            6.0,
+            -4.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 6,
+        "hidden_overhead_nodes": 12,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "83d4c6bbee93740c1f67bc210d9a30b6d123d977d3d9ffb4c0d62ed2279e9abe",
+      "source_hash": "a4d8193fd40a68e441836d8547818f63a492dd9c19889ba1764935c84b2182c7",
       "image_hashes": {
-        "top.webp": "74189ff433b6a54ea10a298bc6ea4de6d8aa9bab01fbda52b53c106678a578e7",
-        "interior-1.webp": "5efa91e3d76fc6363e26b2b27a01716998e9166dd093269b332ac2c671304aaf",
-        "interior-2.webp": "29e9e5b95c873699ece7b38d2bf5a426ab82fc7e358b5a10fc52e94348dca2a3"
+        "top.webp": "82daf1581fec088020cb2ab13c2c15fbb73c45dfd58513bb64f1ac3be9faacae",
+        "interior-1.webp": "5e1b5d4b3dfa5f5af6f0879a3ccb7d6002660a02f9ffdafcb2ef57b8bafbff7b",
+        "interior-2.webp": "d7d58e176768409b8a433df82d0fa50acceb350ae518cb0cd872aa85889a0703"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Skyless Ziggurat",
       "kind": "Room",
       "category": "relic",
@@ -5950,7 +5950,7 @@
         ],
         "size": [
           24.0,
-          7.8,
+          14.6,
           24.0
         ]
       },
@@ -5958,59 +5958,59 @@
         {
           "eye": [
             0.0,
-            37.4,
+            47.6,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
             0.0,
-            -0.4,
+            3.0,
             0.0
           ]
         },
         {
           "eye": [
             0.0,
-            -2.25,
-            -9.84
+            -2.42,
+            -11.1
           ],
           "file": "interior-1.webp",
-          "label": "View 0",
+          "label": "Anubis from the foot of the ascent",
           "target": [
-            -8.0,
-            -1.0,
-            8.0
+            0.0,
+            1.7,
+            0.0
           ]
         },
         {
           "eye": [
-            9.84,
-            1.75,
-            -6.56
+            6.6,
+            1.58,
+            -9.5
           ],
           "file": "interior-2.webp",
-          "label": "View 1",
+          "label": "The upper landing beside the colossus",
           "target": [
-            -8.0,
-            -1.0,
-            8.0
+            0.0,
+            1.1,
+            0.0
           ]
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "switchback_ascent",
-      "source_hash": "3567566100b1a9b9b5d048de2a75ffc2a8f2b6d1a365e890d0cb445574187247",
+      "source_hash": "6ac594fa05bc78c05781527b98432734ce537641ce6b173388f9f3ba768ea624",
       "image_hashes": {
-        "top.webp": "0ba4e33d460d649c7fb431530b60e3306d9aaa387fdf895a848216bb66e46e52",
-        "interior-1.webp": "e97aea339c558462f6e8b422bbf46eb61da354384cd29308df745cb5b0b7c90e",
-        "interior-2.webp": "770bfdcfde264d4b78886e4252b815b21e45d504e0d2464a4b1a889173120f1c"
+        "top.webp": "ed25c2e9c5fd9a3d7ac7360add33da6290e7dafdcbc281b4252b6fbc625eae24",
+        "interior-1.webp": "23d70315fd2ac0fe8b3b74ef31a8699d1886d386bbe8beb897e7c69f11662f2a",
+        "interior-2.webp": "fb401fd149d30d940c091dd740eb1182a9fed91fcb3b490be67b1ceeece39f97"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Switchback Ascent",
       "kind": "Room",
       "category": "standard",
