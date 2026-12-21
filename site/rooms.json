@@ -530,11 +530,11 @@
       },
       "doors": 2,
       "id": "broken_cartouche",
-      "source_hash": "89b12ebc554ebc6850a790e3c8118e083fccae4acae527e63c145f3b478d0ee1",
+      "source_hash": "668e7eec49d17de9b9be307b9faef148a865863fa14d08febcc7a37fbae4f9c6",
       "image_hashes": {
-        "top.webp": "efead342b2d930816aa45ecab57788e96832879a5c2323aaa98cc8f34fe9f093",
-        "interior-1.webp": "62c2a71ee529c36efb177c4ca60c00d0c1d13d3f51781568d76d833cfd09ac13",
-        "interior-2.webp": "8d1019f9d9f1adf947c3e4f4ffdecca9118b9737ac890fde70b2ab3429cd6643"
+        "top.webp": "0edb98f83d3d76dc78428bb15bfa481d9dda7e30ece57a8c74869f5b37720776",
+        "interior-1.webp": "8845aadbf45258d32d30807898372bd7655b2b24958c0b2acd10a9bcd4253ed3",
+        "interior-2.webp": "313711293f9365090d2a131f05e1d2b43018aec0c11c730532ad8a7dc2dbfd4f"
       },
       "images_updated_on": "2026-12-21",
       "name": "Broken Cartouche",
@@ -834,11 +834,11 @@
       },
       "doors": 2,
       "id": "canopic_bend",
-      "source_hash": "242a24e60dca624520fbe1981f5605f6d0c497acfa06c9d07a5b9446c4978fe1",
+      "source_hash": "0af4278623dcb8b89d45c5d9b35acd5ad629767bfcd2e47740155210d937da94",
       "image_hashes": {
-        "top.webp": "113303232d235093e7ccc587af4ff80e5eb059b094ee48802bda386f068fae4a",
-        "interior-1.webp": "d74f3582dc9c4bb3c3d2ee866bb0f13479e7f4f9821b23b2dc7477a8476791cd",
-        "interior-2.webp": "bfe3ca8bc440121bb44844d847b8e9dc72c6c76839c2e7cdbeca13bd14c79d59"
+        "top.webp": "2abfc6e4ea3f725ac974607333cc84a710cd4271422db2fc5b74c2a78ee43052",
+        "interior-1.webp": "bd49e7cf2c60b155a8cd4878e5af060b7bb473016c6002740a989c05d87ee0a3",
+        "interior-2.webp": "467f90acd2f1cffcc3559f7372040cfaee3bc31372f76f308eb5dc9db05e66f6"
       },
       "images_updated_on": "2026-12-21",
       "name": "Canopic Bend",
@@ -1594,11 +1594,11 @@
       },
       "doors": 3,
       "id": "two_winds",
-      "source_hash": "251c1452478d0a625494bdb8e9aacedaf561be19588f68ed6d3b11bf10279125",
+      "source_hash": "bef4606d9b577879dccef2fe0b2c7c7cbbfc4d6b31db152d8c9e25fc4c159247",
       "image_hashes": {
-        "top.webp": "2be07b6def5f4b3e3ae2928f812548292ac710907b552a4baccf7e6cd5d942b3",
-        "interior-1.webp": "16299a9d3e88809ee7a8f77e87ab81af5cc714581f155303621859808783ae66",
-        "interior-2.webp": "a06629399af5c03ca8cbb3eb60eddc2a078e8b960a81e89e07b26647b3519ded"
+        "top.webp": "6cb8f8b72514bc29bf6ec7f3c76529891bd4420f7076051e9b3dbd918c8784c9",
+        "interior-1.webp": "0f0661472cd5d32fbc81753204d7b755d774f47f3344c8603b8a1a866e6fdc8f",
+        "interior-2.webp": "6b7ef3b9e9e94b0e450252fbc588658166286fd42108a35d93f554ebd8cd78ca"
       },
       "images_updated_on": "2026-12-21",
       "name": "Court of the Two Winds",
@@ -3190,11 +3190,11 @@
       },
       "doors": 3,
       "id": "jackal_watch",
-      "source_hash": "ea106b785833053509dfe9016cb5791421d4fdcf1ef8a141101e4fcc271f0fde",
+      "source_hash": "ad051131c5f460acb2f839c7ad3149c2e1bd7a25215c6e065c3cccd08a489506",
       "image_hashes": {
-        "top.webp": "e6b3d868379ff65b8bdf14420ce61c26722ce70eb377181ddee964bb470eb4ac",
-        "interior-1.webp": "7945572759e967f5025391f110d1ccced5ac9b82feafd911d18723a737af38fe",
-        "interior-2.webp": "9af6df735957da577a2af0fa269eb893b7233ace7a593bf1ac135e1785df425b"
+        "top.webp": "6c97ed34cca1ea0a84fe56f88c1fb798dbe4043948534157b50cd4d66f2ced24",
+        "interior-1.webp": "091beeb7c4301d07f6af7107964243416c2095e1652b69150dae641367ee5f13",
+        "interior-2.webp": "28957a6464ae7285eca2d8cd1751032c7cf24aeddb9ebc6b73bc13e305f737ec"
       },
       "images_updated_on": "2026-12-21",
       "name": "Jackal Watch",
@@ -3646,11 +3646,11 @@
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "9487f9d1d885b1b52c210d9e6c1afd1a84d47f45429fad6e9471442f695a3fb3",
+      "source_hash": "079baaf62bef64a481b28a791a335a5218f1a4b6fe8c9378c5fcc08cacf0277b",
       "image_hashes": {
-        "top.webp": "0974e753437c74727385d0acaabbaf83e5184d3fa6cc0823b31cc5d7fe242f18",
-        "interior-1.webp": "01a04509303a1775c5b4d661aa4185933407b629d5c1ef5eabd15154bdac97e8",
-        "interior-2.webp": "c3d967c05cac39db7a1d0e82fa423a664cd4e64abab3e842a4c7e9d8e39003cb"
+        "top.webp": "4e8a75bb803761827447f832efb54909e1082ddae780c74e2f44b07d0b9163de",
+        "interior-1.webp": "ba068aa0b2ac705ca2a4fe99537f1e268dc5fc0101c2a56ccbe00c9c3c4a41fb",
+        "interior-2.webp": "f95d5bca91bfb7c6da1999e2c63fad9f05a92fe29999ad495f30bd0535a28b24"
       },
       "images_updated_on": "2026-12-21",
       "name": "L Shaped Passage",
@@ -3722,11 +3722,11 @@
       },
       "doors": 2,
       "id": "long_gallery",
-      "source_hash": "299c77135d5de35ea6de0e57de78ed6e5d2c1e9a60ac1d67b394a93d48882157",
+      "source_hash": "c4dfc5540ef02b06fe16aadc5bed18f161ce7040dbfa95cfd1c200469e0909f8",
       "image_hashes": {
-        "top.webp": "48abf5cb552c9e49a0697c57a8e9994826775549d245438ed60fc7f85154b206",
-        "interior-1.webp": "010d648afb5a590edf8c0255041a39ad7e8b7167af8df000bc6024873008485c",
-        "interior-2.webp": "fdbbb941954da7c2777023fd807b1305aee8cbdddf7040e027cee763c5030019"
+        "top.webp": "8cb6f74de3eea00f3407159685653ab23722c2a1d2e9720018a19651c1c7c93c",
+        "interior-1.webp": "525b1c4481d985edfdc22dd6408ebbcaa176514167b3ed621b065a892a3629c8",
+        "interior-2.webp": "c8a2e07eb993c56dce071244eba7527c76633fe8c2da810884e149faf9f6a25b"
       },
       "images_updated_on": "2026-12-21",
       "name": "Long Gallery",
@@ -5546,11 +5546,11 @@
       },
       "doors": 1,
       "id": "sun_shadow",
-      "source_hash": "bf34501fb46732b5601c21390534cb80a3ace9d3115771bd79280354592a5cc9",
+      "source_hash": "667748a002419786c90250864e081ca905c17245afe26a942ef14c22131f8571",
       "image_hashes": {
-        "top.webp": "3701f4f9fa296195ebc0e5c7c14dac091a78dcde936619e91d761297dd11e41f",
-        "interior-1.webp": "7fbd42c0bcbfe8b0a3eb5a1261db4931d16ebbbffd93710ed9b8354520e64dba",
-        "interior-2.webp": "cb1d02636f8309d7b911cd505f9026b1933480bfb08fa698e00c2c2b0615666d"
+        "top.webp": "8cc86bd2bf54bed1a3edb77018bb377f1b887364842d5592c970e06459420da6",
+        "interior-1.webp": "eb550bbe962826268bf57b32a71a2225eef8797821a275b06e9a374a50eaea05",
+        "interior-2.webp": "c4a630c630376eefbf001a6a3ef7dd83572962224457760e559879addf7b191b"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sun Shadow",
@@ -6762,11 +6762,11 @@
       },
       "doors": 3,
       "id": "scribe_court",
-      "source_hash": "41c889f6e34d978178db49294975444e10d8dd00dbef4259fdd7545fd9ee5290",
+      "source_hash": "a76fed2677d3582496a303098c13d9bfffe65776e41e3ff7c6ce45bb51896a5a",
       "image_hashes": {
-        "top.webp": "6a26fa1f3c2116306eab5921290a0258005a8b98ad9051d63350c3cd000d4280",
-        "interior-1.webp": "267a9c3d4d9bdaff7d3df76249b80a8944459be3558cc722cc2d77389d9b8349",
-        "interior-2.webp": "96bbdd7aaa57e48bc5bbf8588b829ab7dc33724ae3d70ea21dbfd097f69504a4"
+        "top.webp": "87a1c11c7f7a672fafec80db6012973b6932df22c553673a891f3f0df56ec648",
+        "interior-1.webp": "b02e771c635b95b62f5f9c4068ba501ac30ac87e48cb8716d644b2a160e4b550",
+        "interior-2.webp": "97e91ebe21de61f93f33997959d1e4b45af16f5d98b28994e4cc6339fbe1163f"
       },
       "images_updated_on": "2026-12-21",
       "name": "The Scribes’ Court",
@@ -6838,11 +6838,11 @@
       },
       "doors": 2,
       "id": "silent_king",
-      "source_hash": "16a4390711a0c645e660e321844bb785bc2bfc66fa2fa44f8a6085a80c3579b5",
+      "source_hash": "f07a596bbe714746ca7a90242e7675e7648d286416f4202b39368404367b0cbb",
       "image_hashes": {
-        "top.webp": "f18db44a26484559dc6617a843f128926781c56387b8041949cab223a587d3fe",
-        "interior-1.webp": "3168758f5a69deb812c9de885de8ac40ab119b4e4f1b34000271941e0cf87fe5",
-        "interior-2.webp": "11dab4f33b9cbc9786cdeecb3219084a5ebbaf1b3a67906abb936d0b1cbd443c"
+        "top.webp": "7bef9ed74d032660ab19a1985e5d7c67d941ff377798642b4aa61eca25d14845",
+        "interior-1.webp": "70c4c1ac20d8ede737300aea3d61459f177742184e52350323266630c25bf3b6",
+        "interior-2.webp": "8f21b7e423902383f54cf909b395cbc50f2e96faf0c84533602f9b07ed62f13d"
       },
       "images_updated_on": "2026-12-21",
       "name": "The Silent King",
@@ -6914,11 +6914,11 @@
       },
       "doors": 2,
       "id": "star_well",
-      "source_hash": "104e84e10ccab551f5b283f9da88cd470aacf6238b32fc31001d2c5829f8c1ba",
+      "source_hash": "9abb16e34801bfd941bb8ad53cdeff07248cd7315a14378b0a5b4d7d1ee23ca9",
       "image_hashes": {
-        "top.webp": "d6c5be78fe93c718b35d8c1fc72ebd7876a40dfbaf81a14728055cdb428a0f30",
-        "interior-1.webp": "cfd411695393102c337f3fa9cac9cfd7a1e0a0022ecfd96ae566287d15607715",
-        "interior-2.webp": "a43e77d9ca7dd072ef20ffab96998c69205a2578428749496bfeb04384321ec8"
+        "top.webp": "f3bed30efb89d2e275ea37c3d3eb9ed1e49684ad3f7edb16a4bb40f936ed55b1",
+        "interior-1.webp": "96a1d5a703f943002f539e551845f0fbc9de0d97efef71d1544500f9b59f5485",
+        "interior-2.webp": "2d6158ace3eee5c1c7f2ea60c57878ccebe0a6fecb04acc1f9fb66cab4573066"
       },
       "images_updated_on": "2026-12-21",
       "name": "The Star Well",
@@ -6990,11 +6990,11 @@
       },
       "doors": 3,
       "id": "sun_needle",
-      "source_hash": "c28613e5de10d35fe7b62e2938fbacf00c3d09353d5aa6083ec21734c4049ef0",
+      "source_hash": "f8f6fc5443687f3bd2827f9afc113f57b6f60b204aac07a47e9ae5068c24dac1",
       "image_hashes": {
-        "top.webp": "cc2001ff954636d59c01ea8ec9736377f75e86fe5d40835a2a472a1e6cbe9f0c",
-        "interior-1.webp": "a1ccfd3adb1f29c6dc166bd3d65c060d75bb739fafe24c83e20c618a79e492a9",
-        "interior-2.webp": "a199323d7906364d88b51bb208494395d6dc67d23c7fc87a5357f0ed1bcd9869"
+        "top.webp": "6d9f1afcf9c300def74496ec102cde36a0868b9f62de6c3e6053fb6aa3a4490f",
+        "interior-1.webp": "2b14913ba2cf11d6d48a2a46412287d483ec3e080cb8c60f81bf1b3d13326e14",
+        "interior-2.webp": "3bd251bda15bdb837dc2556d8bc0e0667a9db921bea21d28fc284cbcdf239918"
       },
       "images_updated_on": "2026-12-21",
       "name": "The Sun Needle",
