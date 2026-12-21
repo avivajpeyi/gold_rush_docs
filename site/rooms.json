@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 104,
-  "image_count": 312,
+  "room_count": 102,
+  "image_count": 306,
   "capture": {
     "size": [
       960,
@@ -2670,82 +2670,6 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/hall_of_pendulums.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/hall_of_pendulums.map"
-    },
-    {
-      "bounds": {
-        "origin": [
-          -4.0,
-          -2.35,
-          -12.0
-        ],
-        "size": [
-          8.0,
-          6.1,
-          24.0
-        ]
-      },
-      "captures": [
-        {
-          "eye": [
-            0.0,
-            36.8,
-            0.0
-          ],
-          "file": "top.webp",
-          "label": "Top down · roof removed",
-          "target": [
-            0.0,
-            0.7,
-            0.0
-          ]
-        },
-        {
-          "eye": [
-            0.0,
-            -0.45,
-            -10.6
-          ],
-          "file": "interior-1.webp",
-          "label": "From F doorway",
-          "target": [
-            0.0,
-            -0.45,
-            13.4
-          ]
-        },
-        {
-          "eye": [
-            0.0,
-            -0.45,
-            10.6
-          ],
-          "file": "interior-2.webp",
-          "label": "From B doorway",
-          "target": [
-            0.0,
-            -0.45,
-            -13.4
-          ]
-        }
-      ],
-      "cutaway": {
-        "hidden_overhead_nodes": 6,
-        "removed_roof_triangles": 0
-      },
-      "doors": 2,
-      "id": "hall_of_fallen_kings",
-      "source_hash": "3a8aa5ce8bd48bb0bf52658d98760cefef4c1458c7fefb5f0dff25bf6178257d",
-      "image_hashes": {
-        "top.webp": "ef0f0501cdc0b3f085bd972daa9b94704307001a5bcb968bfa6dcb4123ed1bac",
-        "interior-1.webp": "58aecf71617de683459fad05345e777ada49f39ffa64e69e503b7500227c27e3",
-        "interior-2.webp": "64db3a017bd1ddd7617380a2d42d5dede29f50c900d85685771acb97657bd0a9"
-      },
-      "images_updated_on": "2026-12-21",
-      "name": "Hall of the Fallen Kings",
-      "kind": "Room",
-      "category": "standard",
-      "scene": "res://scenes/dungeon/procedural/rooms/galleries/hall_of_fallen_kings.tscn",
-      "map": "res://levels/trenchbroom/maps/galleries/hall_of_fallen_kings.map"
     },
     {
       "bounds": {
@@ -6550,82 +6474,6 @@
     {
       "bounds": {
         "origin": [
-          -4.0,
-          -2.52,
-          -12.0
-        ],
-        "size": [
-          8.0,
-          5.77,
-          24.0
-        ]
-      },
-      "captures": [
-        {
-          "eye": [
-            0.0,
-            36.135,
-            0.0
-          ],
-          "file": "top.webp",
-          "label": "Top down · roof removed",
-          "target": [
-            0.0,
-            0.365,
-            0.0
-          ]
-        },
-        {
-          "eye": [
-            0.0,
-            -0.45,
-            -10.6
-          ],
-          "file": "interior-1.webp",
-          "label": "From F doorway",
-          "target": [
-            0.0,
-            -0.45,
-            13.4
-          ]
-        },
-        {
-          "eye": [
-            0.0,
-            -0.45,
-            10.6
-          ],
-          "file": "interior-2.webp",
-          "label": "From B doorway",
-          "target": [
-            0.0,
-            -0.45,
-            -13.4
-          ]
-        }
-      ],
-      "cutaway": {
-        "hidden_overhead_nodes": 6,
-        "removed_roof_triangles": 0
-      },
-      "doors": 2,
-      "id": "flooded_causeway",
-      "source_hash": "6273478e4ebc3bedf085eef6236fc7efb493e65ad4b7d2b75bf7d3d15bcb400c",
-      "image_hashes": {
-        "top.webp": "9d0699bdba6b928822b1c4c302e5282afcb945fd08559fffe910c7b173c1db2c",
-        "interior-1.webp": "36caabaf1a6e9a5469df54980f3bad4316ae94caa7bcccb85b986893f60a6efd",
-        "interior-2.webp": "242b65de2dc7a1e59eb35ce7c7cc5103710f7a2dfe8230fee72f8b880ed990b8"
-      },
-      "images_updated_on": "2026-12-21",
-      "name": "The Flooded Causeway",
-      "kind": "Room",
-      "category": "standard",
-      "scene": "res://scenes/dungeon/procedural/rooms/galleries/flooded_causeway.tscn",
-      "map": "res://levels/trenchbroom/maps/galleries/flooded_causeway.map"
-    },
-    {
-      "bounds": {
-        "origin": [
           -8.0,
           -6.2,
           -12.0
@@ -6838,11 +6686,11 @@
       },
       "doors": 2,
       "id": "processional_gallery",
-      "source_hash": "fee99df798e89f8ab9f2396dea71a2fbee3acb772e72d5438bc543a9f2cbe079",
+      "source_hash": "d8948a5cb0344ebe68a4a04700df9499ae896e8239473707426dd5ee0ffd399d",
       "image_hashes": {
         "top.webp": "6239122f07354fa0528be37a27e1a0a7706b9dfee103763a4ef58cf3ff285ba9",
-        "interior-1.webp": "ca94ea8f5f56fa8af343aa88e8f94a1d30e4490bba15a4885a242fdd89a91c05",
-        "interior-2.webp": "135256e63726d731c9239ae1cd30ef130b47bbd22f8e4d237024b78c51d80ece"
+        "interior-1.webp": "7bad0c4716328b776724c40186b77daf417e7581b52c62c1fe8bd81b48993228",
+        "interior-2.webp": "165dae525c2165d82a7b94f23e3bc7fdd0528136bcea691997e34b5b7427d704"
       },
       "images_updated_on": "2026-12-21",
       "name": "The Processional Gallery",
