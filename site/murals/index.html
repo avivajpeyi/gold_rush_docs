@@ -30,9 +30,9 @@ section { display:grid; grid-template-columns:1fr 1fr; gap:18px }
 section a { display:flex; flex-direction:column; gap:6px }
 section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 #paintings { margin:0 0 38px }
-#paintings figure { margin:0 }
-#paintings img { aspect-ratio:auto; height:auto }
-#paintings figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
+#paintings figure, .cuts figure { margin:0 }
+#paintings img, .cuts img { aspect-ratio:auto; height:auto }
+#paintings figcaption, .cuts figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
 #paintings figcaption a { display:inline }
 #paintings strong { display:block; font:22px/1.35 Georgia,serif; color:#f2e8d6 }
 @media(max-width:620px) { section { grid-template-columns:1fr } button { flex:auto; padding:7px } }
@@ -40,7 +40,7 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 <main>
 <a href="../">← Gold Rush room atlas</a>
 <h1>Painted stone</h1>
-<a href="#originals">Jump to the original murals and comparison slider ↓</a>
+<a href="#originals">Original murals</a> &nbsp;·&nbsp; <a href="#fractures">Wall cracks</a>
 <h2 id="tomb">Six tomb paintings</h2>
 <p>Compare light and strong weathering from the same spot. Look for flakes of bare stone across the figures and lettering, especially near the floor. Open any view at full size.</p>
 <nav aria-label="Wall treatment and lighting">
@@ -78,6 +78,34 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 </figure>
 </section>
 <p>The player views come from one two-floor tomb (revision 9, seed 2). The four-anchor campaign also places <em>The king and Horus</em> beside the Eye of Ra treasury (<a href="eye-ra-before.webp">before inscriptions</a> · <a href="eye-ra-light.webp">light wear</a> · <a href="eye-ra-stone.webp">strong wear</a>).</p>
+<h2 id="fractures">Wall cracks</h2>
+<p>Follow the fractures through the pigment and into the joints. Each split tapers to a hairline. The branches and chips vary with the dungeon seed. These close-ups use seed 42 under inspection light.</p>
+<section class="cuts" aria-labelledby="fractures">
+<figure>
+<a href="fracture-sunken-shrine.webp"><img src="fracture-sunken-shrine.webp" loading="lazy" width="1280" height="880" alt="A branching split crosses the painted border and follows a horizontal joint."></a>
+<figcaption><a href="../index.html#sunken_shrine">Sunken Shrine</a></figcaption>
+</figure>
+<figure>
+<a href="fracture-broken-bridge-chamber.webp"><img src="fracture-broken-bridge-chamber.webp" loading="lazy" width="1280" height="880" alt="A fine fracture steps sideways along the mortar before cutting into the next block."></a>
+<figcaption><a href="../index.html#broken_bridge_chamber">Broken Bridge Chamber</a></figcaption>
+</figure>
+<figure>
+<a href="fracture-anubis-burial-chamber.webp"><img src="fracture-anubis-burial-chamber.webp" loading="lazy" width="1280" height="880" alt="A fork runs through the painted barque at the back of the aisle."></a>
+<figcaption><a href="../index.html#anubis_burial_chamber">Anubis Burial Chamber</a></figcaption>
+</figure>
+<figure>
+<a href="fracture-processional-gallery.webp"><img src="fracture-processional-gallery.webp" loading="lazy" width="1280" height="880" alt="Two hairline branches reach across a single block of dressed stone."></a>
+<figcaption><a href="../index.html#processional_gallery">Processional Gallery</a></figcaption>
+</figure>
+<figure>
+<a href="fracture-grand-hypostyle-hall.webp"><img src="fracture-grand-hypostyle-hall.webp" loading="lazy" width="1280" height="880" alt="A narrow fracture cuts through a column of painted hieroglyphs."></a>
+<figcaption><a href="../index.html#grand_hypostyle_hall">Grand Hypostyle Hall</a></figcaption>
+</figure>
+<figure>
+<a href="fracture-trap-gallery.webp"><img src="fracture-trap-gallery.webp" loading="lazy" width="1280" height="880" alt="Small branches fan out above and below a chipped edge."></a>
+<figcaption><a href="../index.html#trap_gallery">Trap Gallery</a></figcaption>
+</figure>
+</section>
 <h2 id="originals">Original murals</h2>
 <p>Drag the divider to see the new wear on the original paintings. Watch how the lines break up over the bricks in Jackal’s Jaw.</p>
 <nav aria-label="Compare weathering">
