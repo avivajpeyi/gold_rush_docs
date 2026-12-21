@@ -682,11 +682,11 @@
       },
       "doors": 2,
       "id": "burial_hall_complex",
-      "source_hash": "3f829eae1c3568aaafa86905bbc4c126922be1970201633f4c6256cae3c1c7b3",
+      "source_hash": "eac1d8ef5da1b6c959e4a2003fc1191d2e313afed6414ff1f0c770c3ae1d09f3",
       "image_hashes": {
         "top.webp": "321b4c9ebe7b0467122be4b185ab5189167856ee83d5583659a057efdfd65eb9",
-        "interior-1.webp": "4c934df1b82863bc1febe7a6e8a0c0396c9a2442b30d06336b7774a6b641acb9",
-        "interior-2.webp": "7b3ece614c3861aa51003abc8f13014a06da5110fd1eff61172be1b35f5f27b3"
+        "interior-1.webp": "1c0beec0924aea075c2840c886faf5000b7ea57f1dc5fde3e833534dbe8adc1c",
+        "interior-2.webp": "29455531ee8aa304793fdaed9a30cdb0eb657e7bc12718d2032de1ed6f1573bf"
       },
       "images_updated_on": "2026-12-21",
       "name": "Burial Hall Complex",
@@ -2202,11 +2202,11 @@
       },
       "doors": 1,
       "id": "eye_ra",
-      "source_hash": "9603ed2524c4f6e5123b3ca65244a500ef5621ea0f8c812a7ec35b6c3b46d545",
+      "source_hash": "44502e7ca610a3ef124c8f5f290319126d3d4c8f4fd639ce2b97e1812d5b861c",
       "image_hashes": {
         "top.webp": "51202b4830e8f0833a87f648b24511eec547537e2d3c4adc7c80f296d796a27a",
-        "interior-1.webp": "8ebbb8345ee985b7230110128f82b22fac7286f02d001f424b4c8b1eb82ca90d",
-        "interior-2.webp": "d5cf7859ab577fb225d12259654df73a89c9ec472db601b22abdfedeb49be880"
+        "interior-1.webp": "ff737939525f19617d75d4219cc1f135191f5ca8782a5fd17b9fe533a05b1945",
+        "interior-2.webp": "beecff55458505e124a4e884334ab79ce22d25718e097c3a23f9880a5ca7870d"
       },
       "images_updated_on": "2026-12-21",
       "name": "Eye of Ra",
@@ -2430,11 +2430,11 @@
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "3c186c65e58471128535ac72a16a44afd62572af816a758f77395adeb3218393",
+      "source_hash": "ee0a38de44e589cb413e5f0577167d285e037f11437159c3b506656a73d34e91",
       "image_hashes": {
         "top.webp": "efd52ef2d80c2f41afc9e746c0f2022f50e99afaf82f8c6160737df8ee9234fc",
-        "interior-1.webp": "f50cb1d8aa37ed0f0021b294159b13b57136c06324c70db0d18fb6e7664a71b2",
-        "interior-2.webp": "91167e06e5a4e1f64bf50063c12f8a52ff4c99b73d387dd8f504aff64d23551b"
+        "interior-1.webp": "cb5a20d507f3d7227c00eea3df496c7ad88e60a88b7b3c34adcee712cdf79159",
+        "interior-2.webp": "c01004c449a648b493333585e523f85adef8bee1321c13268de4f700778f5f63"
       },
       "images_updated_on": "2026-12-21",
       "name": "Grand Hypostyle Hall",
@@ -4026,11 +4026,11 @@
       },
       "doors": 4,
       "id": "obelisk_terrace",
-      "source_hash": "52d62ca7feeed6c43ffa51352a65531b7c2778c8aa368921c909a080bab4eee4",
+      "source_hash": "f7324ce430244f3d56988c0061cfda112ee492ceb044397bfe293694e4df46d2",
       "image_hashes": {
         "top.webp": "c54349c9636e921a2b94c5321d669ed1bdf959e6c622529eb3342f6bfd5d90e9",
-        "interior-1.webp": "70aca35a86bbe991cdc3e1fd7e0415eb63b0a08e1d524f0c694107cf347965c7",
-        "interior-2.webp": "006e4bb6a1dc27902efda6f16a98b374a7522d507231084667bbfd030337f2fa"
+        "interior-1.webp": "00d557b39430ff9a49a34812c6661305c7cd7bd5652234920ae8d302b394f615",
+        "interior-2.webp": "a6c686dd724a5b603c728a35bded2490e2c4aa6622fa7ff9e6e9127758baa95f"
       },
       "images_updated_on": "2026-12-21",
       "name": "Obelisk Terrace",
@@ -5850,11 +5850,11 @@
       },
       "doors": 4,
       "id": "sunken_shrine",
-      "source_hash": "170765301053cf84ddee03954c73cc3e016f7c6a371a389b3f4e5b2119bcf55f",
+      "source_hash": "bda929672832a7cc2f00356d08060255ea63c86ed75c469cbef0f31c71b9fb23",
       "image_hashes": {
         "top.webp": "ac9c744bbde04390a864549db8bd768a3c0bc6cd18e0c17e9479f79fdbc73312",
-        "interior-1.webp": "8b65d7f722d8a691c68b6270d45135333f20f8339496fb359a3063a068f5792d",
-        "interior-2.webp": "c925809eb9a77709af2932917ef7f126024de0159750a166bbac2be2d17f27ac"
+        "interior-1.webp": "4489986880ce55574bba1d0c16657b7dcfd97ebbdd9d00e28a5057dfc1ae231d",
+        "interior-2.webp": "b5f6a8635794a2aceda9c5aa3d496dfc4942a952757af8f5432c8e37f3d50c1d"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sunken Shrine",
@@ -6078,11 +6078,11 @@
       },
       "doors": 4,
       "id": "sunwheel_arena",
-      "source_hash": "5b5bc70806aca94425693af5e7c586bc5a700d5e32464d173d4a510a89cc12db",
+      "source_hash": "6ffbdfdd888c2aa7a91bbb8801b8094abfcce7670123fca1cd7cadb6f704d23c",
       "image_hashes": {
-        "top.webp": "63f2f8d0346fd7abbb88b4626c0a9ffa784d41edbfecf4b32178283ed7741ef1",
-        "interior-1.webp": "1e94da2e336ce77816d2601789672987d985a89c4091efd63e030d87331e0d43",
-        "interior-2.webp": "597bef51827db969c3cb116e9c78ccdeabd220f2519dbc6321fba8f3650241d6"
+        "top.webp": "e1f0272630f0b795882490144bd4c3785e2dd19d28b3590c30acf773e65b3f21",
+        "interior-1.webp": "e9ad5ad895a1bcf85d8436080d098c043e84da47e4bb5ec49e35f1dcd08c4fbb",
+        "interior-2.webp": "3c53532c1aa99481e2fd208934843f4d53d833c184e79e3d4c05d400c9f1eaa1"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sunwheel Arena",
@@ -7522,11 +7522,11 @@
       },
       "doors": 4,
       "id": "twin_court_crypt",
-      "source_hash": "ccede9768c7d57da7becfa162e2fe7c8dbe3c277b4efb23455906a77ed0b6c1d",
+      "source_hash": "c31ecfd1eb098a3f437f64f71d38f2b165453caab52ea511779a77d52ad4a1da",
       "image_hashes": {
-        "top.webp": "3eee244cff138347072aa19895500ca2a1be597d34d57ba9cd555ecb387ac1c7",
-        "interior-1.webp": "9624bf56990afcdef6ff360d35c49c193fba16961e9638f13247e40918c1840c",
-        "interior-2.webp": "d029257a74f5e39bea618a015b84239a2fce649a2026c829c3b940cb809ad861"
+        "top.webp": "8f693ce1fc55895e23be7146888af5f237b6ffa1692f65f4f3792d4412c21a92",
+        "interior-1.webp": "cefa592609d2faa1e7e71c46777c5d2d83ba189c91e2584501c3e602d5a2e893",
+        "interior-2.webp": "a987fc5941dd2de5cc6bc27c56c39c589d6f156c33235fb166ab04bdc131a885"
       },
       "images_updated_on": "2026-12-21",
       "name": "Twin Court Crypt",
