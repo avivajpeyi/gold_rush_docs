@@ -530,7 +530,7 @@
       },
       "doors": 2,
       "id": "broken_cartouche",
-      "source_hash": "0b452de1bcdff9e56e27821c072c18e8f2414426d57b6e0a109c543d126a31c8",
+      "source_hash": "89b12ebc554ebc6850a790e3c8118e083fccae4acae527e63c145f3b478d0ee1",
       "image_hashes": {
         "top.webp": "efead342b2d930816aa45ecab57788e96832879a5c2323aaa98cc8f34fe9f093",
         "interior-1.webp": "62c2a71ee529c36efb177c4ca60c00d0c1d13d3f51781568d76d833cfd09ac13",
@@ -834,7 +834,7 @@
       },
       "doors": 2,
       "id": "canopic_bend",
-      "source_hash": "0cf7368a4c75352b725529d9d63237f021a0233b27690900fc8a1fb6d0633c74",
+      "source_hash": "242a24e60dca624520fbe1981f5605f6d0c497acfa06c9d07a5b9446c4978fe1",
       "image_hashes": {
         "top.webp": "113303232d235093e7ccc587af4ff80e5eb059b094ee48802bda386f068fae4a",
         "interior-1.webp": "d74f3582dc9c4bb3c3d2ee866bb0f13479e7f4f9821b23b2dc7477a8476791cd",
@@ -1594,7 +1594,7 @@
       },
       "doors": 3,
       "id": "two_winds",
-      "source_hash": "82df8444fa1e63b8db51c0ebc97dd2fc0e804121d5c7a7ed1f079ff16b48c3cf",
+      "source_hash": "251c1452478d0a625494bdb8e9aacedaf561be19588f68ed6d3b11bf10279125",
       "image_hashes": {
         "top.webp": "2be07b6def5f4b3e3ae2928f812548292ac710907b552a4baccf7e6cd5d942b3",
         "interior-1.webp": "16299a9d3e88809ee7a8f77e87ab81af5cc714581f155303621859808783ae66",
@@ -3190,7 +3190,7 @@
       },
       "doors": 3,
       "id": "jackal_watch",
-      "source_hash": "6d45aff220b0df141e7d4a607d1185182c109b70bc6f9518f6fe48fe2f1bf48a",
+      "source_hash": "ea106b785833053509dfe9016cb5791421d4fdcf1ef8a141101e4fcc271f0fde",
       "image_hashes": {
         "top.webp": "e6b3d868379ff65b8bdf14420ce61c26722ce70eb377181ddee964bb470eb4ac",
         "interior-1.webp": "7945572759e967f5025391f110d1ccced5ac9b82feafd911d18723a737af38fe",
@@ -6762,7 +6762,7 @@
       },
       "doors": 3,
       "id": "scribe_court",
-      "source_hash": "dd835788ede4e42029cff51b33fafb344a830994308578842c0816a60f0fcc20",
+      "source_hash": "41c889f6e34d978178db49294975444e10d8dd00dbef4259fdd7545fd9ee5290",
       "image_hashes": {
         "top.webp": "6a26fa1f3c2116306eab5921290a0258005a8b98ad9051d63350c3cd000d4280",
         "interior-1.webp": "267a9c3d4d9bdaff7d3df76249b80a8944459be3558cc722cc2d77389d9b8349",
@@ -6838,7 +6838,7 @@
       },
       "doors": 2,
       "id": "silent_king",
-      "source_hash": "b9aafd6b18073aaa7f3a2f49e997679deffe53c65fe782c78406edd0ecebc2ef",
+      "source_hash": "16a4390711a0c645e660e321844bb785bc2bfc66fa2fa44f8a6085a80c3579b5",
       "image_hashes": {
         "top.webp": "f18db44a26484559dc6617a843f128926781c56387b8041949cab223a587d3fe",
         "interior-1.webp": "3168758f5a69deb812c9de885de8ac40ab119b4e4f1b34000271941e0cf87fe5",
@@ -6914,7 +6914,7 @@
       },
       "doors": 2,
       "id": "star_well",
-      "source_hash": "fd1bb83312e5fb9d851223f3a9ec4db7fbb8c66a24935e3206f669da9eddee2a",
+      "source_hash": "104e84e10ccab551f5b283f9da88cd470aacf6238b32fc31001d2c5829f8c1ba",
       "image_hashes": {
         "top.webp": "d6c5be78fe93c718b35d8c1fc72ebd7876a40dfbaf81a14728055cdb428a0f30",
         "interior-1.webp": "cfd411695393102c337f3fa9cac9cfd7a1e0a0022ecfd96ae566287d15607715",
@@ -6990,7 +6990,7 @@
       },
       "doors": 3,
       "id": "sun_needle",
-      "source_hash": "800df165864e18ac920dccd8f3ff5efa4a15c45188c386b929f2ce60f47a9ed4",
+      "source_hash": "c28613e5de10d35fe7b62e2938fbacf00c3d09353d5aa6083ec21734c4049ef0",
       "image_hashes": {
         "top.webp": "cc2001ff954636d59c01ea8ec9736377f75e86fe5d40835a2a472a1e6cbe9f0c",
         "interior-1.webp": "a1ccfd3adb1f29c6dc166bd3d65c060d75bb739fafe24c83e20c618a79e492a9",
