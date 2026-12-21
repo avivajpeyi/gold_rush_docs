@@ -2963,13 +2963,13 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "adc4f9e3dde3e60aaf0404b88b911d4fd7d4c2074373c67bf1e4eaed4328a9aa",
+      "source_hash": "5ab06c8a4d57acd3d38d73c4fae2f53cb145fe4e2d016ee2ef874fd7da1c7c64",
       "image_hashes": {
         "top.webp": "eb99d7fa854a23cc8a71ea0a4e26e8c4837ef3756307921e1e03c5c9f21a8178",
-        "interior-1.webp": "9f33b0e98a5259844a753af30da224e70e681c1463f6adc262634333ce4046aa",
-        "interior-2.webp": "a194c60ec9b569d59f58ae04f4b38a41de273d9ba167ce54661b04114e8ffcf4"
+        "interior-1.webp": "b99c1304a0e392bd12c1e245632cc5a7ecc4384ddcf45fe9a515d6a0f4a554d2",
+        "interior-2.webp": "6b71d50cdd675bfa8249c9474679f636943a903547cdb17470f492ae35e7e449"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Jackals Jaw",
       "kind": "Room",
       "category": "relic",
@@ -3039,13 +3039,13 @@
       },
       "doors": 4,
       "id": "jackals_jaw_sprawling",
-      "source_hash": "1117892fea031104eb3d4fa03cf2ef462f2ab587c7de67171aadf672d73feba0",
+      "source_hash": "179038c10e5468198caad74c0529f034972e4be4a4251abce05e5eb21bb793d8",
       "image_hashes": {
-        "top.webp": "95c8d4101b1e88f3077a97cc1b9b14b720c61538b53e4673de43a60a2609082d",
-        "interior-1.webp": "4c4dfa0a0d1b062d05ff6ed625d3d828033a03f5170e2ce1d8bbc415672f48d2",
-        "interior-2.webp": "7f6b320617ab98c80049e015297927c2737d467f6fbb4fdd342ede8ced09ae12"
+        "top.webp": "c3e141448ac67f5ade7ac2c685b894ed34f8ed7df38a71bfa15593a6a61f8e2a",
+        "interior-1.webp": "159314f62be8556dd1915504f5d1805c8a848d72cfe3914836792dc6a2f2028f",
+        "interior-2.webp": "a943f36684614ef58c076329b8dcada16143ad6da3ecdafb938d17932884eb86"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Jackals Jaw · Experimental",
       "kind": "Room",
       "category": "relic",

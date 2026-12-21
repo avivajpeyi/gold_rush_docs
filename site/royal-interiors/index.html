@@ -79,7 +79,7 @@ button:hover{border-color:var(--gold)}
 <figure class="frame"><figcaption><strong>Final room</strong><small class="kind"></small></figcaption><a target="_blank" rel="noopener"><img alt=""></a></figure>
 </div>
 <p id="detail"></p>
-<div class="legend"><span>Open either image at full resolution.</span><a id="atlas" href="../">View in atlas ↗</a></div>
+<div class="legend"><span>Open either image at full resolution.</span><a id="seal-detail" hidden target="_blank" rel="noopener">See the carving up close ↗</a><a id="atlas" href="../">View in atlas ↗</a></div>
 <p class="foot">The player stands on the same floor at the same camera angle in each comparison. Full and low torch views use game lighting. Neutral inspection adds warm-white ambient light. Roofless views use the atlas camera with the room at rest. The HUD is hidden and moving hazards are paused for the stills.</p>
 <noscript>Enable JavaScript to switch between the matched views.</noscript>
 </main>
@@ -104,7 +104,7 @@ const catalogue = {
  "The winged scarab identifies the north passage. Look to the west for the second entrance, then step behind the partition to see the scales and open ledger.",
  {front:"Gate approach",focus:"Scarab passage",mask:"Mask passage",fork:"Across the fork",screen:"Painted partition",chapel:"The judge",exit:"From the west",reverse:"Return to the court"}],
  jackals_jaw: ["Jackal’s Jaw", 3, "Two black jackals guard the split floor. Look through the gap between them for the ankh beneath the winged sun.",
- "The first figures lost their outlines against the dark. Lower, reclining jackals now catch the firelight on their gold collars. The west stair leads to the prize and the painted east seal marks the way back.",
+ "The first figures lost their outlines against the dark. Lower, reclining jackals now catch the firelight on their gold collars. The west stair leads to the prize. On the east gate, a reclining Anubis is carved beneath a winged sun. Take the relic to open the way back.",
  {front:"Split entrance",watch:"West jackal",wing:"West stair",landing:"Upper approach",focus:"Relic chapel",seal:"East seal",west:"Across the pit",reverse:"Return over the jaws"}],
  sundered_processional_court: ["Sundered Processional Court", 3, "The causeway runs between a royal funerary boat and the broken remains of a column. The boat rests on a stone cradle in the lower court.",
  "The painted portico survives at one end. On the opposite bank a broken shaft and a fragment of the old crown mark how much has fallen. The side walks and both lower passages remain open.",
@@ -164,6 +164,9 @@ for (const [id,[name,seed]] of Object.entries(catalogue)) {
 function show() {
  const top = view.value === "top";
  light.disabled = top;
+ const sealDetail = el("seal-detail");
+ sealDetail.hidden = room !== "jackals_jaw" || view.value !== "seal";
+ if (!sealDetail.hidden) sealDetail.href = "images/jackals_jaw/after-detail-"+light.value+".webp";
  document.querySelector(".pair").classList.toggle("overhead",top);
  el("left").textContent = stage.selectedOptions[0].textContent;
  document.querySelectorAll(".frame").forEach((frame,i) => {
