@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painted stone · Gold Rush</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#f2e8d6; background:#171613; font:16px/1.5 system-ui,sans-serif }
+main { width:min(1024px,94%); margin:24px auto 64px }
+a { color:#e5b76a; text-underline-offset:4px }
+h1,h2 { font-family:Georgia,serif; font-weight:normal; margin:16px 0 0 }
+h1 { font-size:clamp(36px,6vw,58px); line-height:1.2 }
+h2 { font-size:32px }
+p { color:#c7bfb1; margin:6px 0 18px }
+nav { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px }
+button { font:inherit; font-size:14px; border:1px solid #605441; background:#27251f; color:inherit; border-radius:4px; padding:8px 12px; cursor:pointer }
+button:hover { border-color:#e5b76a }
+button[aria-pressed=true] { background:#e5b76a; color:#171613 }
+img { display:block; width:100% }
+#view { --split:38%; position:relative; aspect-ratio:1024/704; overflow:hidden; background:#292621 }
+#view>* { position:absolute; inset:0 }
+#after { clip-path:inset(0 0 0 var(--split)) }
+#view i { left:var(--split); width:2px; background:white; box-shadow:0 0 4px #261b0b }
+i::after { content:"↔"; position:absolute; top:50%; transform:translate(-50%,-50%); background:#211b15; border:2px solid white; border-radius:50%; font:24px/40px system-ui; width:40px; text-align:center }
+#view input { width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize }
+#view:focus-within { outline:3px solid #e5b76a; outline-offset:3px }
+footer { display:flex; justify-content:space-between; margin:10px 0 28px }
+section { display:grid; grid-template-columns:1fr 1fr; gap:18px }
+section a { display:flex; flex-direction:column; gap:6px }
+section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
+@media(max-width:620px) { section { grid-template-columns:1fr } button { flex:auto; padding:7px } }
+</style>
+<main>
+<a href="../">← Gold Rush room atlas</a>
+<h1>Painted stone</h1>
+<p>Choose a room and drag the divider. Follow a mortar joint through the figures to see how the paint sits on the wall.</p>
+<nav aria-label="Mural">
+<button data-room="courts" aria-pressed="true">Courts of Anubis</button>
+<button data-room="boat">Hundred Pillars</button>
+<button data-room="gallery">Long Gallery Encounters</button>
+<button data-room="hall">Hypostyle Hall</button>
+<button data-room="jackal">Jackal’s Jaw</button>
+<button data-room="shrine">Fuel Shrine</button>
+</nav>
+<div id="view">
+<img id="before" src="courts-before.webp" alt="Previous mural">
+<img id="after" src="courts-after.webp" alt="Current mural">
+<i aria-hidden="true"></i>
+<input type="range" min="0" max="100" value="38" aria-label="Percentage of the previous view visible on the left">
+</div>
+<footer><a href="courts-before.webp">Before</a><a href="courts-after.webp">Painted stone</a></footer>
+<h2>By torchlight</h2>
+<p>The comparisons above use the same camera and bright lighting on both sides. These views show the paintings from the player’s perspective with a full torch.</p>
+<section>
+<a href="crypt.webp"><img loading="lazy" src="crypt.webp" alt="Anubis leaning over the bier above the sarcophagus">Twin Court Crypt · Burial scene</a>
+<a href="solar_boat.webp"><img loading="lazy" src="solar_boat.webp" alt="A solar disk above the boat">Hundred Pillars · Solar boat</a>
+<a href="offering.webp"><img loading="lazy" src="offering.webp" alt="Two figures exchanging flowers">Hundred Pillars · Offering</a>
+<a href="procession.webp"><img loading="lazy" src="procession.webp" alt="Three soldiers with shields">Hundred Pillars · Procession</a>
+</section>
+</main>
+<script>
+const view = document.querySelector('#view')
+view.querySelector('input').oninput = event => view.style.setProperty('--split', event.target.value + '%')
+const buttons = document.querySelectorAll('[data-room]')
+function showRoom() {
+  const selected = Array.from(buttons).find(button => button.dataset.room === location.hash.slice(1)) || buttons[0]
+  for (const button of buttons) button.setAttribute('aria-pressed', button === selected)
+  document.querySelectorAll('footer a').forEach((link, index) => {
+    const image = view.querySelectorAll('img')[index]
+    link.href = image.src = selected.dataset.room + '-' + image.id + '.webp'
+    image.alt = selected.textContent + ' · ' + link.textContent
+  })
+}
+for (const button of buttons) button.onclick = () => { location.hash = button.dataset.room }
+window.addEventListener('hashchange', showRoom)
+showRoom()
+</script>
+</html>

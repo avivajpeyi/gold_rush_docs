@@ -74,13 +74,13 @@
       },
       "doors": 0,
       "id": "anubis_burial_chamber",
-      "source_hash": "aad62fb73c5518d772980317eba38c1a48d03abe9c59caba9886171b7261c4aa",
+      "source_hash": "2fc55b11e72c3a0e810687fd890394e830bee6ab05fba87686e1d650da7d38d5",
       "image_hashes": {
         "top.webp": "f86f6452ecd45f03966a733e35b0f2a0ac90b240bdbff48fa14dfb51c8aa6834",
-        "interior-1.webp": "7d7a1430df490de1416b0b45373ca7e1b2a6833403ed3b6111dd648cbf19cc03",
-        "interior-2.webp": "40149e1624f2a0b77e05c22848de0857b00d3f0f7d7f8bff7add7b10a6c78894"
+        "interior-1.webp": "77b4c03e98d9c85bc789a45e6b7e5b439ea3a0b3bb31081624265262213ebe3e",
+        "interior-2.webp": "11d04f1c41beeb9314a6a9cf3904929e73d90cbaaa34cd123f86cb708dd478cb"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "Anubis Burial Chamber (Playable Study)",
       "kind": "Room",
       "category": "standard",
@@ -150,13 +150,13 @@
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "0f3136d1316ff34dd99c93e6644ccc6400403ce0605614ffe3500e77ab036a8e",
+      "source_hash": "1b92aac79278b02e7ab3e77d1f2c34fa834ea9627b7aae860ad55ca6d03085d3",
       "image_hashes": {
-        "top.webp": "4966e3b311bbfe80d2ee87973bf6a1d7036cc369fbb434e63740712809d5661f",
-        "interior-1.webp": "1c4c6a6ce6de5393601dcb5d4cb81d43e4e4b907a83ff57dcaafe6a9cda9c447",
-        "interior-2.webp": "707f158ac68c0656f4dd498eb1c6de5b7ad0fb62df9e064d6023e8ddc7d40dc0"
+        "top.webp": "b85ba68c4389c2bbe86ddd5c734d630c4183c975e1fe070ef14e32b46bbdd8db",
+        "interior-1.webp": "8d305f935122fa1495428fb6c6af407bebe1368ec5b0ba47ecac6d977bd3d274",
+        "interior-2.webp": "16ed4d9da884dcbc1259b4358da8581cc6cb8507f2020c041bd7858a86c285e3"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Anubis Trial",
       "kind": "Room",
       "category": "treasure",
@@ -226,13 +226,13 @@
       },
       "doors": 1,
       "id": "awakening_gods",
-      "source_hash": "70d6fbd38f8f0f915dbc82b3dde95c1b80e748b70e15a265833830e178e59e27",
+      "source_hash": "0f6748f4cd2fdf4148d5982191ec956c56cbc28c877f006f939cad5c42c002d6",
       "image_hashes": {
-        "top.webp": "19e7fcc63e6fe3ad14e35370d16caa74a0079366ebf86f470614cbf2337180ad",
-        "interior-1.webp": "c0ea810f3b01af789a3b7cf01715483f35d645f064ab95a5d56270967158b67b",
-        "interior-2.webp": "f6b2087050f5c01614cbdee04f1937b705a43e6c92aa557c38cb8e30ff17b315"
+        "top.webp": "1a1033a274fde0202800384008d0d48d5de5985a52a5673a7dcf5e786455a118",
+        "interior-1.webp": "0c2458c3edbfaf2339789fe7646db77fbb2aaa885b7be7625f11e63826380158",
+        "interior-2.webp": "af99dc948a95b0f4190868a67368e3e4cba5fbaf0121961fea760031cc708898"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "Awakening of the Gods",
       "kind": "Room",
       "category": "treasure",
@@ -454,11 +454,11 @@
       },
       "doors": 2,
       "id": "broken_bridge_chamber",
-      "source_hash": "376b8b6533058c9898d33f12bfe65d3c7031eb8c6f2ffe03b57ea0fc591f68c5",
+      "source_hash": "303ed2b7a23231284459c599f488607b74cd152a186875621e137407b01c3a39",
       "image_hashes": {
-        "top.webp": "49632144b113e8cbc1c5229a7be677f1e5a3ba6d8fabb8b35e8afeb28c1c5966",
-        "interior-1.webp": "85d87e4f2f54dc7412dc5e224c80b512c46dcdc9a0c864111af31c57d9e03e62",
-        "interior-2.webp": "6e907af12ef0351d2fa4ac330c3d1aead4cf3e636d91479b4dcf686545be02d5"
+        "top.webp": "dcc904e0c4107af24fad3367e16907e73ece5a66250514e2b3723c3a00244b5c",
+        "interior-1.webp": "2c16cf63c5c022b51d1d614ca578988dfb2fde1c448605377a4e0abfe0bf0afd",
+        "interior-2.webp": "fb7e2686ec7acd45c5178a5b2493108309fa9f2482cbbb547ff6fcfc44210f5d"
       },
       "images_updated_on": "2026-12-21",
       "name": "Broken Bridge Chamber",
@@ -606,11 +606,11 @@
       },
       "doors": 2,
       "id": "burial_hall_complex",
-      "source_hash": "223bf542ff50d0700bdb380ef857ac79c4e2b7e9f534cc10581ea216c9406402",
+      "source_hash": "c37f0e52aeaeaf232ff22ca007e9108b1dc44b965d36cc6ce3e4e7ffc178bcb1",
       "image_hashes": {
-        "top.webp": "b38b0daaaaf1e42a5ceadfbd672088aef306cf75415299a752caeca46c4f931e",
-        "interior-1.webp": "f3c908742e4a933f741ef10829760d1182a222d9579a014701f0b8d00c26cbe3",
-        "interior-2.webp": "c87246dd0641ddb2bc6763b76a1fbe54bf02afd2e26533d8f56633ec309775a6"
+        "top.webp": "5180bea7430a0de89fb2486a1b846dd78c142f85beb405b0ffc28d5fb9950408",
+        "interior-1.webp": "8a6fe497ff458c0496bd63c5cadc3bd318c819a19fb8a0f45f5584af522f771a",
+        "interior-2.webp": "dabcdcde57c9f62f53cfe59342a6770584094f30732cd65cde70d24bf3b01a4a"
       },
       "images_updated_on": "2026-12-21",
       "name": "Burial Hall Complex",
@@ -682,13 +682,13 @@
       },
       "doors": 2,
       "id": "burial_hall_complex_sprawling",
-      "source_hash": "3ec7e0a17d21863e36bc2815eefd799533b7dd131666063b9c5e817d412d8e3e",
+      "source_hash": "ac27488ccb1a0083a5860d52e9746959e3629b38879b4c06fdb9f039f31d310d",
       "image_hashes": {
         "top.webp": "c182695a93a6987131f262fd1c180cff0a58e72bf85dd2d33826f4146e262f82",
-        "interior-1.webp": "22a763f623b344a5122a2dccbcb2845d435612d9fff100eecdd79a50f23c2f88",
-        "interior-2.webp": "0ff5372771e0aeb2fb216ccba513ef2691a4111daacbb6397286e740062ec337"
+        "interior-1.webp": "33d6a7bf73bfc7c37e70c6cc1bf9855e84d44a79e5084cfa52e79d819f64b651",
+        "interior-2.webp": "3ca9f1b6190c241e850fd776bf7db75e486f9eee92b05e50712f6a080774ecc6"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Burial Hall Complex · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -1062,11 +1062,11 @@
       },
       "doors": 1,
       "id": "chamber_silence",
-      "source_hash": "0ba6cecb614ea7a58a306e5ff850c82e8211211043dc69e7dde25bfadc92e790",
+      "source_hash": "df505846db98187277207d37481e13868708f26963b7b03d8b9d4c08f1495e7d",
       "image_hashes": {
         "top.webp": "c334401d773ca925cc708d198f6c3e1129c8289922bdae8e7c554441a6d7dc8a",
-        "interior-1.webp": "b0a6df54e57256986f8e2dc0890e099d4bb2434942e1186c63a9fa486ce145ce",
-        "interior-2.webp": "a03dfb1e3d3cc4988033e2f77958ed3aa1477f9fd011bf3607873366197e67f6"
+        "interior-1.webp": "30c9c22d1f70972d54769d6e04c19a4a2fc4a6a68a2937348f7d4f823c160838",
+        "interior-2.webp": "652686c8ecc37f29b889b3844cd18aa570d90801b19136275bc78bb6dec51b5a"
       },
       "images_updated_on": "2026-12-21",
       "name": "Chamber of Silence",
@@ -1138,13 +1138,13 @@
       },
       "doors": 1,
       "id": "two_moments",
-      "source_hash": "4e8b4f0ca810b7f0b9d4526e9ea75cc9e8f2336e859aef4756d61b123130634b",
+      "source_hash": "62e7163e777e843590ad7e07247019d49a0c3f2798f4dbcb7e4524aa37951dc0",
       "image_hashes": {
-        "top.webp": "eeb193e12e949d11d1770fbe6002304795dc957aea80c3bcc77de6c5c8736d6c",
-        "interior-1.webp": "a99ca245aed08f9798cdbc60ee5146dcea3abbb6333e6d6bbd192c47bfb29c4f",
-        "interior-2.webp": "1d54634e1c94439e671ecdc55ea55bbab923ba54abcf8b663242fcfef4d60e13"
+        "top.webp": "75ae0be09e8a7af6135c4952a3f70ac62d4598e735c1a303592619ed9200ec6c",
+        "interior-1.webp": "156b68b216b001f6a04568ea2015e23be96da1cd881c3a7e8c10871d080e0976",
+        "interior-2.webp": "a0dadee25bc348af1ff0c8dc383eb99b390f5308a44cc2937d3326daa1a4b314"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "Chamber of Two Moments",
       "kind": "Room",
       "category": "treasure",
@@ -1443,11 +1443,11 @@
       },
       "doors": 0,
       "id": "opening_courts",
-      "source_hash": "069b4a7342c102ba11f94af921eae1bc81831dbdc5158b99bbfc03de7255e75e",
+      "source_hash": "4b7ba8480b866a3e35b90178f4db9a4cf9cac9b75dd254c3c41cccc36bf89bf6",
       "image_hashes": {
-        "top.webp": "3bc32119863a4225d8d0d5607b6a03e6ee85dc882d0296f3e766ddbd21e20b19",
-        "interior-1.webp": "59b9313cf2bb437bac9327122b90f1d7231f3159f0b9b67710b26d01dcb79088",
-        "interior-2.webp": "0e3ba732482b2bd665a4add1a8ffafc62d2d57c11ae19253fa6c73254024fccf"
+        "top.webp": "104640046f3c93f71351f91b39bc066197d6f3d6da35de5ba0b824ce640374e7",
+        "interior-1.webp": "b58cb7938e4bb8fb8f4f7fd9e4b918b1426e68510c1898fba913cd508f13b47f",
+        "interior-2.webp": "731805b04312c242f5b614b4155340ef256f5b732bde903aefd7ca1536c5ca48"
       },
       "images_updated_on": "2026-12-21",
       "name": "Courts of Anubis",
@@ -1975,11 +1975,11 @@
       },
       "doors": 1,
       "id": "eye_ra",
-      "source_hash": "63417c46fdddf8cb16631a062f6ac81581283f1bb9678785de317a0407bfb410",
+      "source_hash": "42987d96cee1d92ad47cec09f558844458f350eb19c4e3826d13f89fc18bbc29",
       "image_hashes": {
-        "top.webp": "58bb36bb1732742a22f33aa9382b0280cd24d0fa26ebb577628e6de42af4b10e",
-        "interior-1.webp": "11e29f170a57beb0d317422e1d64fc4217ac524aee121c4fad1cf9e30f13c1e7",
-        "interior-2.webp": "951cbc9ea97f00bb99d4ec21262efecf19c147cf95d5bb83294ff94521797c30"
+        "top.webp": "ce74d4025e21dadaa0d299b3512c4e9fbe3c9a543a8d7648f7048b1b8f70884b",
+        "interior-1.webp": "6f21e8a07698caefcce9503e4f4e042154612e10a927d938e5907320d366ea9a",
+        "interior-2.webp": "d75f40142dae21be001896ffe7201e0fcb3230d3648ce6823a17ebc867ed1871"
       },
       "images_updated_on": "2026-12-21",
       "name": "Eye of Ra",
@@ -2127,13 +2127,13 @@
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "632d73ba9ec00cad622e62039ee48fac2182d1ec3150600d194cf1f91b6fb8fc",
+      "source_hash": "6fc3da109d6a8867d519b5a368efea0d5a741dd93bc02a350ffe5ff29c8ee89d",
       "image_hashes": {
-        "top.webp": "3e2a7620497184cc0e75507b9f5c92c88b576c600c4b91f14f18ed33e2bfccdd",
-        "interior-1.webp": "3d4b20c089a5e178eb7e49035c3b53c99b7bb823b60a6b2cf1f05f75ef8c85f8",
-        "interior-2.webp": "9d48d389844326f7e1682ecd7bbe60676746cee0ab3fb9637ad96cadc91626ca"
+        "top.webp": "8bb3f9ea43fac29e38ead6bed00db7634912cfa6b7860c86fd80500d0993e04b",
+        "interior-1.webp": "8727cf22698793f7bbcc62a21f95365be52c702f4483e95d59fb743130b50b50",
+        "interior-2.webp": "dc7e98ca4feb22226644ee05c40cfec42a338a97b1e2d990f43ad06c3a5948cc"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Fuel Shrine",
       "kind": "Room",
       "category": "standard",
@@ -2203,11 +2203,11 @@
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "c828354e7cabcf4eb8ef18e3ef0e713be6aa1e3c2f28217139b06053c88f17be",
+      "source_hash": "afbf283b16f07603f7e45ba0cf30fa7c61531a2c815e0c6f17d8a2c8e560d248",
       "image_hashes": {
-        "top.webp": "534a52f3dae1da2ca88baa9651ac7ce594c2f545c771fba886482c0da89763e1",
-        "interior-1.webp": "9a160a6af5fe59d3cf03c1d30c7ca274f471f11518036d9eda0436ad422daebc",
-        "interior-2.webp": "3c2d88271edc2c691e791e264befc45ae6a6f7ac40fde7133b562b90a4234178"
+        "top.webp": "f3047b028079d9a39e24e761f6d462c21dd7bc9c0e9519e97d768d551e7bbb75",
+        "interior-1.webp": "1a43f9402002c4ca1b2563d5ab2199892ab69fabf7ba412099d989c7104b528c",
+        "interior-2.webp": "2ad96f6b9b6e5f6af62984f7e5e8efa0f6ff94fe833da7dbbbc219069d702b6b"
       },
       "images_updated_on": "2026-12-21",
       "name": "Grand Hypostyle Hall",
@@ -2279,11 +2279,11 @@
       },
       "doors": 1,
       "id": "guardians_bell",
-      "source_hash": "11005f6661f95654de3b628a9e6769b4192c2582a108c4b1b447a87f80100f19",
+      "source_hash": "d2fa4da6f0cf24f5095f3644be5ad754a0da7aec814c970d904ecef2ad73b58e",
       "image_hashes": {
-        "top.webp": "7d0306306ea71557e2b1ebbb6f9f05c962d452ff0c2f17fab4427f6fd40e10dd",
-        "interior-1.webp": "f0365ce54449feabf54232ffed6b54351ad1ad19e262dda14dbeb52e2224f9a1",
-        "interior-2.webp": "330dbd78e3a68fd053774c0b107035057d643a10105ead90dfd61357f7ae65c3"
+        "top.webp": "988e3d3629f753815156a66ca7dc3c909ff09bc9743b53f05c22002022fb2c60",
+        "interior-1.webp": "a8f83ae18f61975e2dbcdbeea348f99d65a33bbe677efa0fb8179023b7dd72d5",
+        "interior-2.webp": "c799cc1bed505050902251b8ffabd3d359b96fd38f409bbed489484846631486"
       },
       "images_updated_on": "2026-12-21",
       "name": "Guardian's Bell",
@@ -2355,11 +2355,11 @@
       },
       "doors": 1,
       "id": "hall_echoes",
-      "source_hash": "25f05dc364a3b28a0d3e7fb72ef065fc8827f736757803f452eaed5c9277f2b3",
+      "source_hash": "058a543895fd93660acb9ec16fcdbd0c9a5a79c391803638428ce71728064a8e",
       "image_hashes": {
-        "top.webp": "cd02e89d4f1d62dbb7466fe875bbc2338e9b1b9b90de8e807333ee0441a0b37d",
-        "interior-1.webp": "5bd86c0fcd34459244fdbe4475e39e2e51071439269626c8b5210982121894ca",
-        "interior-2.webp": "b7a7b63822b9a3012a822a3b6c362092870972a7de1d085f36f163ec677fcd75"
+        "top.webp": "172aa38508be84168f5d25c6d0d1007e0c8003b226e77a0008926dc8bbacf51e",
+        "interior-1.webp": "ce39e348d891d47aac43484a3ccf52f05e999672ce2ab3ddf304c1781b511ef2",
+        "interior-2.webp": "d50a19ab9ebf29d18e7f652f9df6e5f0d917bd74f1db79ae71c0034cc886a116"
       },
       "images_updated_on": "2026-12-21",
       "name": "Hall of Echoes",
@@ -2583,11 +2583,11 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "0c3aeeb79bfbb04538626d6f26f95c217baa42bc006efdfe037b4bceb69ead02",
+      "source_hash": "8c23dd9acf1aa7811b6b29245e9505baac54665b3db8ad351b6136513135b373",
       "image_hashes": {
         "top.webp": "3b802f5ce8307cfdf87d366189d33e5d453843336979cfff5feb0ea88f08a514",
-        "interior-1.webp": "e58408b52a6c5d96c43b29298eeba044e90e2ede90177a2a8f1ea198eb162e65",
-        "interior-2.webp": "c7763d9aceb42ae044b00fecae887aeebfaac4ad5e8483723d32e365e93dd549"
+        "interior-1.webp": "fd79fc8f2fa9c6a0f0eccf6a3a0c0e4c0b20cd491a9bc6f9b78bdbd9b3d44073",
+        "interior-2.webp": "f0733d2319bef1eb60af1c6394a5a6a7bc66d01876ac0bf4943083ec045990fa"
       },
       "images_updated_on": "2026-12-21",
       "name": "Hundred Pillars",
@@ -2659,11 +2659,11 @@
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "40c8f02a54afb14bc6c68602730606945c69662ec4cf5aef9bf93ba7863b6b69",
+      "source_hash": "0b35a88b6e25ceed87f33f63f14f63e426afe0602e7afa42171710a69c72a813",
       "image_hashes": {
-        "top.webp": "b0c5bc9ce31ba8c70eeb4918c57462e0f7ad3dc5eab1d51135c598e04e8e05aa",
-        "interior-1.webp": "62642906d0923690189525e4904a4f1a9f3d7b35e72d9d2b8181f52577b2b3b9",
-        "interior-2.webp": "4099ac3d1950fe3a6fd598ec5f64e74acbdde160128c72c245247990c72d08cb"
+        "top.webp": "1f7ac86110f48e0a1546c39e538fc9c2098b5b02d1764ae664f75b38f071c733",
+        "interior-1.webp": "50dbe179237f074be231ff80eec6518f3eff57d2021b738d8304704d20a9ded4",
+        "interior-2.webp": "18a75ba00d0cbde5ad44f06bbac8fd100eb44c8d2c575861bc0d51f9f55c45ee"
       },
       "images_updated_on": "2026-12-21",
       "name": "Hypostyle Hall",
@@ -2735,11 +2735,11 @@
       },
       "doors": 3,
       "id": "inner_route_landing",
-      "source_hash": "7daa4acc28ccc7163608f07495dbe77591fe2df3697d97bad943f7bac7724a00",
+      "source_hash": "0c31bae16bd8bd8e8304fecb2a823d540ad1cd4e8e51af71fa57afae0e12cb4e",
       "image_hashes": {
         "top.webp": "c7fe09116a3306366f06e85103048bbe5ffe5e30a62eab20bda8b9fa1d7df7cb",
-        "interior-1.webp": "208d298d51e2b027ef5a70d6986e2b74b5e51a702508e852e01911c0cc15094e",
-        "interior-2.webp": "93fb39d989c080f12288c6f10465b0ff03c502ab57d85208d89a1e34383e39f8"
+        "interior-1.webp": "1ee47d5f1b587ab4d450f6e635a59342a78c0c070e783cd2574a86f9c078722f",
+        "interior-2.webp": "52ce7a1fb5769d75ce5c9fbad6977c7545523db4326f54fbb30e5fc0ce4ef1a2"
       },
       "images_updated_on": "2026-12-21",
       "name": "Inner Route Landing",
@@ -2811,11 +2811,11 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "2f6cc9b42ca143dcc5419a4db97db17ce95f75bbe34b020f6fbef577b754fabe",
+      "source_hash": "74ea1ad1a19f6f19610da36c6bf20fc2146adb55997bad537ceb5c8134e7acae",
       "image_hashes": {
         "top.webp": "ba5ba407fda51cd2810777f00b3a1ac73478cecf282108836d1e13c79ac7806a",
-        "interior-1.webp": "9e10a2b243b38b17ced8178b4c8dd6eaca6404c98ed7097a45ffe4af74ec82af",
-        "interior-2.webp": "b92505aecf516d8d84a3fcc5df9b9753d7e508d5ccb24bded9d3feb84c80ca8d"
+        "interior-1.webp": "e45fdf454c57d8459dc624913d4849f049235048ca5a26ee9fb8db4909caf3c6",
+        "interior-2.webp": "0d49cfeee98435d1ef8ea20d18a56c1030fa2df0246995f6ad64c0542a871833"
       },
       "images_updated_on": "2026-12-21",
       "name": "Intro Room Spikes",
@@ -2887,13 +2887,13 @@
       },
       "doors": 2,
       "id": "jackal_measure",
-      "source_hash": "ac4276135211ac40f18f06b090358e1c3ca317f6761014b5e4402d84c484c3b4",
+      "source_hash": "93b3a7e131e0e40175a08c7fe9d863e91a118a65533ada19f9eab8423b8566d7",
       "image_hashes": {
         "top.webp": "4af32414cae2223b0eab54613dbab4d06de68ef7fe24c9582cce6897bddc3243",
-        "interior-1.webp": "abdc995f00ca90b9bf86528ea7288305fd1cd974ce49942a8b69eeaa609be760",
-        "interior-2.webp": "925a8cd5aac51d7a7fd18d143dcd062795b739d0f79ce1a00e46b8aeb19f2312"
+        "interior-1.webp": "201ab5c4745d4294f15ff94dcee989a4f65c89b8ba70c436ff6288202fe368fd",
+        "interior-2.webp": "509d54f44ac83f38656ac7643cc40c7a02877cac3cd89da206496c1139fd0482"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Jackal Measure",
       "kind": "Room",
       "category": "standard",
@@ -2963,11 +2963,11 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "e0eab5d062ced82b354235e52810a14bb73b082f8fbf800e549c9c4816d7ae4e",
+      "source_hash": "57a3f191adbccd1fc336eb50ca4c0bd1f060d4209f5141f1f38574c886b76a85",
       "image_hashes": {
-        "top.webp": "9dfaf7d37ce741e8de3e2cf3946d0d41c4cfe0ae1a20708784654fbf8b7777ea",
-        "interior-1.webp": "1fa7f075af74089376827af936f472b5b4a29dc6a312147355a02c884da06a42",
-        "interior-2.webp": "4aa92fac2854e339bf78074b10fc7475d1ad92b4ae9b7fb5b0c78e8053bd4db5"
+        "top.webp": "855749bd31735dfa45e539f1e0b0e8482a78db4dfb8dcf0cd4110516b62720c2",
+        "interior-1.webp": "1bcf360ecaa6b324088ef8364569c71bc80215805cfc4b4ccea08edbf7b38814",
+        "interior-2.webp": "1d22b2248a1be26e65324731155261b71d92a23ab30efcbe7909d8004d1d8c01"
       },
       "images_updated_on": "2026-12-21",
       "name": "Jackals Jaw",
@@ -3191,13 +3191,13 @@
       },
       "doors": 4,
       "id": "junction_room",
-      "source_hash": "8752e0144f0034326489990944aee069ca539379236174f8efe2922fcd081d3f",
+      "source_hash": "9697436b4266a0b71080fe805512b9ba13b6ddb70155e2722b1ac1756b763d5c",
       "image_hashes": {
         "top.webp": "83f188a516e7b86d1ee3991f4beff17baa98c21aecd90387663f7608375a61c8",
-        "interior-1.webp": "c2ecf4588d5739572ac3b84740016b2aceaeda11602cf847e590b6cdc615df1d",
-        "interior-2.webp": "5f0a252a20e9e9c734896fe1bc62e0e78221b945d091353a74f54df471980122"
+        "interior-1.webp": "4058cf8708c8c730974cdf3834c220831879177e0f5e6c7462870006b7b64ecd",
+        "interior-2.webp": "bbba28d42bafba71c022133fac494bdfd4b61eb6fda09df4d187803044b9e0f0"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Junction Room",
       "kind": "Room",
       "category": "standard",
@@ -3495,11 +3495,11 @@
       },
       "doors": 2,
       "id": "long_gallery_encounters",
-      "source_hash": "2c51637f72cd45dc1d774a6c227b22dc022f601c64c27a622c37f1f78813339e",
+      "source_hash": "55cf93cc5a3e73efcc9c0e9f97b55974a28f6f00323470e520bf0628ac970637",
       "image_hashes": {
         "top.webp": "76a4d8edbcd6a678237255ceb89620bfb86bbad1f4d625fbd9aba07c8a99c42e",
-        "interior-1.webp": "5adbcc681dd1ed8b50dff03ea55f07223708df70e429645e31d94b5f88be5815",
-        "interior-2.webp": "e3137e641af2d600617918857b6618879b3a23db4453a73eb56e347389a393ea"
+        "interior-1.webp": "cc465b1593f15f405abd115e1fb9a3a17359e0604cf953b933bcde121d3a7792",
+        "interior-2.webp": "ccfd893c78f23ebf50c34291e440af81f3d8ceeb75786e3643723bdd255201fe"
       },
       "images_updated_on": "2026-12-21",
       "name": "Long Gallery Encounters",
@@ -3875,13 +3875,13 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex",
-      "source_hash": "58f14cff1f22d7f9ec4e6464a2b3186aa62f001a8e9532207504b8a248a0d598",
+      "source_hash": "6fbafd6535a573a576c7651903fca8dab96ff00e772b1e0f4bfef6c486910c3c",
       "image_hashes": {
-        "top.webp": "558bd6fda63c165fcf1e4f8fb066cd4c15e0bd6c67f6bdf045721c757d874ea9",
-        "interior-1.webp": "7acb7cfa52c3d5540101f3fe4615d22a7e9af2b212b6d646041aa3a4f5009ca2",
-        "interior-2.webp": "5b25eda754a8581bd34fc6f464e70e1c303ee1a80cf38a4f82c2a3198c5b5987"
+        "top.webp": "3bca0c3b9985d8f27d1919ae00fab71b3ca444353e8e2ff22251a731396b6adb",
+        "interior-1.webp": "7c00794908620cb77e04a5b57074ae6043c1ce3fe9b0117e1774896c298615e0",
+        "interior-2.webp": "0bcd1cb5ae553ceab730cf41d382b4e006af1d0cc5dbd69501ef4e601c0bc473"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "Offset Terrace Complex",
       "kind": "Room",
       "category": "standard",
@@ -3951,13 +3951,13 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex_sprawling",
-      "source_hash": "f8b57003d690713cdad72a0ea00bd826df645f54e498ce2cd22adcf9ee2681a8",
+      "source_hash": "24277b65d340930990b0192a14a9b1717c8726313f9ffec66fd60c0ccd98ce2d",
       "image_hashes": {
         "top.webp": "5c20b356888a974360dae06ce7d137fa046bb4154c5030203d80220c4f731bc4",
-        "interior-1.webp": "77dd15923bb2b4e526422c000b2928e57a646f55fe222c74b2973f42a8de7225",
-        "interior-2.webp": "49f87b4d982401b27480b912f4cc746c9821b554f8fd7f2258148f4f6f86405e"
+        "interior-1.webp": "378d174c212849a3c9d0d2bcd3aef2f8f3ed626be59dc6763f0c351938131ac5",
+        "interior-2.webp": "266c5a5b7bfa469f7641ebbfbe3767bf319db3efd28b69cb8f6f77db6307f92f"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "Offset Terrace Complex · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -4864,13 +4864,13 @@
       },
       "doors": 2,
       "id": "scarab_switchback",
-      "source_hash": "ed1e0b520e5ed990fa83536aa3e82f4ec9fdb0d1ba9939e219231b6ffe297872",
+      "source_hash": "349b71b8a13052a142e09a290cbbc634cbcc28854fb6632a486bf4a83a705ab4",
       "image_hashes": {
-        "top.webp": "35b13d9b42dd374a49097117968e9f976eb23fc206a0746d86a585b0e99498b6",
-        "interior-1.webp": "585ac11ac861467f9ce21a77bd491719ff86ccb56b3f90ed5298dc50e6224131",
-        "interior-2.webp": "28f4c7db6e0b6099220c706f564fd94987fb3db27e1335c330d664a618e909a3"
+        "top.webp": "ef8a8f9bd6d4fa25cefebe1cac92f2ec383c773c50a1126358204b0c383dabcf",
+        "interior-1.webp": "0344baf9dc367f0650fc1dd4ce1063f07b46065bf0d34bcac31c03a6f90106d7",
+        "interior-2.webp": "67f97c1a722e8d6d64902f392b2c6db190aaa12156756919e0eb3a8724934456"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Scarab Switchback",
       "kind": "Room",
       "category": "standard",
@@ -4940,11 +4940,11 @@
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "4e118013318ae9eb4001ab562542950c81e45c01b6af99f747bad62703e529fc",
+      "source_hash": "b9d4551c55597b690f3fee1b7f20fe88b68dbbfd751facafc8753e7b2b7ef740",
       "image_hashes": {
-        "top.webp": "082da92258bdfbb8f1040a88981ac8fc3cb5f7a392659bfa189b016be870e6a5",
-        "interior-1.webp": "0f007addd0d06fccddfde86453bf795ad6aceb8553815229cd5b81af1e3c057c",
-        "interior-2.webp": "df638cb214a6e857118016c86e17d0608b959900a5cb41e25a04e4d1e6a24c18"
+        "top.webp": "1939c69823a2b38cb7c793b7ac52b509e85e8f7c3b96af80c9b515024149cb70",
+        "interior-1.webp": "3794f21094f5a262cab2677427ba8f8e0e04502da50139cb98665d65b425bd07",
+        "interior-2.webp": "3a737ec5af114a21990127192b44b3944b7687c87205b2cf7610b7d39fe9fdef"
       },
       "images_updated_on": "2026-12-21",
       "name": "Skyless Ziggurat",
@@ -5244,13 +5244,13 @@
       },
       "doors": 1,
       "id": "sun_shadow",
-      "source_hash": "0680d489d1079ac2eca274f1248338f82e183c84f3db3ee2aa6176765e127c31",
+      "source_hash": "5a6e2c4dbe79b612213a0379c244a8d112502c99648384f55922b19914ccaebd",
       "image_hashes": {
         "top.webp": "3701f4f9fa296195ebc0e5c7c14dac091a78dcde936619e91d761297dd11e41f",
-        "interior-1.webp": "2f3216d821b2337be0e72c8d299bd82681d8b176bed59d8929e9e915dde82e44",
-        "interior-2.webp": "cbd72501c45c54529d8673261e31c84819fbb551681f7c4360805265b4fecba7"
+        "interior-1.webp": "7fbd42c0bcbfe8b0a3eb5a1261db4931d16ebbbffd93710ed9b8354520e64dba",
+        "interior-2.webp": "cb1d02636f8309d7b911cd505f9026b1933480bfb08fa698e00c2c2b0615666d"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Sun Shadow",
       "kind": "Room",
       "category": "treasure",
@@ -5396,11 +5396,11 @@
       },
       "doors": 4,
       "id": "sundered_processional_court_sprawling",
-      "source_hash": "40e5d48ca17c3ff94525b730ba36077e1c7319e122c8b80796786a9beaaf092f",
+      "source_hash": "5e5fa514996600f869f8f7e330d208d8217192b1b111fb95ac5fe625fb6698f4",
       "image_hashes": {
-        "top.webp": "0b28cb877d3160bb04514191b5cf28daff9ba2eda4cf044700a5a91c111d146e",
-        "interior-1.webp": "404bb7d0e44654f8d08770edc4c965be1e5d9de4754f06a87f2cedb12a3bb858",
-        "interior-2.webp": "87469aec9063e61a083c392e202f089fad63d9a705ae9e528607e8881ebeeca2"
+        "top.webp": "441c5019ef5dccabcc014534bb4c87ffc08fd0fb13c2bd3ae76bf861a7fa8291",
+        "interior-1.webp": "43d5a4ff6c7be9a37ee4c5332f2434c18cc87d013802c790668531b11f1bf995",
+        "interior-2.webp": "59a68369ad3bf61f70d57743f11daa562f9a3ebfe2d0dab40e81f156010e98b8"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sundered Processional Court · Experimental",
@@ -5472,13 +5472,13 @@
       },
       "doors": 2,
       "id": "sunken_hourglass",
-      "source_hash": "abeca5a6306cc95c1b46903c882383ad9c2b70a83969388401de86cc02effd3d",
+      "source_hash": "4d90576b7b5f7218da375b3abade00fab9d10f694d007c94ecfc9bab610ba80d",
       "image_hashes": {
-        "top.webp": "8507150237ab1ea2c3e140db55f2254839d335f57e26ddcf375fed186401021f",
-        "interior-1.webp": "cbcda859db69ed4eb1557c7077f92abf0afbb5b650590b11fbaa692cc8a430d1",
-        "interior-2.webp": "24be8dec5daa8dee6e8afbaa6f5efe5efd0c12abb8fa46b2c2d0d3d2db406830"
+        "top.webp": "567ebde0785f836c6085b13dd85e75efb1448794e9e09bf4ef4e9862f71d31bd",
+        "interior-1.webp": "334ded5f400b8b1215d21e4992e7b18e47489833874ab1871ee9c1ca72edc152",
+        "interior-2.webp": "2c1eabd9e08733de59e80428e15ff0f9f30d017b877064dec1bf952b9c323b49"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Sunken Hourglass",
       "kind": "Room",
       "category": "standard",
@@ -5624,11 +5624,11 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "81338c42c74042af2a674405c76b0e4e772e3839f1ec9fd494e379f7b444b5aa",
+      "source_hash": "8e9ada5062d9d2e7858df3f43fab3a39c02cab48dcf1c6001ddd48ef176c7e0b",
       "image_hashes": {
         "top.webp": "5de774d34f136e6e8f29b345d9eeff733120c0b85aa63edf104847b11527d62a",
-        "interior-1.webp": "0b0a7eb16b6f44f3025557887868e290efb03e4da23ef4fc2167d6435e50df8f",
-        "interior-2.webp": "2631745c7d88357102f40996a156e7314fe96edbc66bed4a605e084deb62ea57"
+        "interior-1.webp": "086f1c08ad44765c63214abb0316df4ae93a054591239befe971c2dfc729cde5",
+        "interior-2.webp": "b0918b403270788c390ea8be60fee204f9bc9c0dc46b85c83c988ebbadd92b47"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sunken Sun",
@@ -5852,11 +5852,11 @@
       },
       "doors": 4,
       "id": "sunwheel_arena_sprawling",
-      "source_hash": "87194d0e0318711af9d854c9b38182722bdc356b9624898261a1bd0e3e37e44a",
+      "source_hash": "49e6c4cdef1d02411f695e4407674ae452a9d55bb228cebead36d219af00f082",
       "image_hashes": {
-        "top.webp": "dbacc80ea879014c6a19a54a754abee394fddc0eb512e808c9ed65ae82c20f53",
-        "interior-1.webp": "dcb402d35719e162f765776f3c77cc16af7243def4ac0fe0e4692582dfe39058",
-        "interior-2.webp": "0bba953f37b5b28807ada47794972dff0d5ebd13f79da1192669e6e0a2347003"
+        "top.webp": "4bcfa8f3a62db45bd1c27278b4abf74dcdf5740e73d2237d483b0f62e6fc6ce7",
+        "interior-1.webp": "98318da134b38f0204aee19de2acb0529a3f2ef6e040b2dc5c7ef16fe93dd600",
+        "interior-2.webp": "bc9d161254d183849c26da7f7cf3bf7f5c20e0672a59f5ec34e97c73499fd111"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sunwheel Arena · Experimental",
@@ -5928,11 +5928,11 @@
       },
       "doors": 4,
       "id": "sunwheel_guardians_sprawling",
-      "source_hash": "5bd22fab8a80dbc17bd9a21599ce87f111d5a4c370baf4e0eb93faae9c432a4b",
+      "source_hash": "544eff2c71eed0a3644035a952037554de7b49380633b69797a308370bb1d360",
       "image_hashes": {
-        "top.webp": "b066a6f1b4efa4fd994ae6f76a0e909facd196219152d71df54d087f575c35a7",
-        "interior-1.webp": "affce257dfa3f158fbe63965a7ce86f7bad8d9a0c9291773d70cc31e5f525583",
-        "interior-2.webp": "334caad9cacc96ba70dea35e7dd56b01862b8e3566ea53515a907b7070ce15cc"
+        "top.webp": "a71928a162a243876ed45c7452d22829beab13ac63885cd6ddac3fb40a1206f9",
+        "interior-1.webp": "098817e33dff8d732430f68ec45b425c21f64e1ba0f99d8ba9fc51949a3a1dd9",
+        "interior-2.webp": "bf95ae3ba0cccb150e77732a9c039310253d5d70ef49e5d6b97f517487d33498"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sunwheel Guardians · Experimental",
@@ -6156,13 +6156,13 @@
       },
       "doors": 1,
       "id": "breathing_walls",
-      "source_hash": "a0e76ba121dcae94cb2c313bd9ed16285a2ff6bd999c67be63906a90c257ecde",
+      "source_hash": "6ac59ef84ffa263d0eb82682c15dd10158779e1c5ac007f90d558a163b9f2c2b",
       "image_hashes": {
         "top.webp": "a559939646d74c9eba613ac611dc0a6870afbe611fdd372fab11e44aeb5548d1",
-        "interior-1.webp": "6a7a8d93e30a0997384071798e48b14d1f19be752f475a866b8d39a2272b3ace",
-        "interior-2.webp": "b403670b1e36e9b3e174074403b8bb2d6056c843ba82eaded51f661955be3c6f"
+        "interior-1.webp": "cccc8d99935408d0d88f013c67db6138cf9b108738d3454b73405c1c7a60c9a9",
+        "interior-2.webp": "d4e7df249bd8bd012573c0174ac3f368159ff2d9ee0d38c7ca82a6a03fc1853f"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "The Breathing Walls",
       "kind": "Room",
       "category": "treasure",
@@ -6232,13 +6232,13 @@
       },
       "doors": 1,
       "id": "fractured_timeline",
-      "source_hash": "e16c6b1035472c9f3ab2424893378d52d4ec325f48c315d0f1182d911a75988e",
+      "source_hash": "c7539914d604b673330df2b9d7db170d1d7f59d1fc9257dcf8359fe6c8fe3b38",
       "image_hashes": {
-        "top.webp": "683c26e4c3af8e67ca4b0b419f4a6e6a9f428dddc8ebd3fffacad81056c1db46",
-        "interior-1.webp": "6fd60f4ab1022bac07c26ddcb8fb3fe85d76b3694c5e9a1698b2139951d6f3d3",
-        "interior-2.webp": "bf4d1fe83d3d914cbdf296ec0baba1d85ed079576c868d853fa94ab670afbb8b"
+        "top.webp": "845455da5f140edece7d11172c8281751fff43eb1b42322e6945994174255c8e",
+        "interior-1.webp": "076470e38c4d058f3b34070b70aaddd4dd48cae385e191ca0c73f6d0da57b0bf",
+        "interior-2.webp": "c61e4cafd3277e2d2142a210afbaadf052da663f87216e3a4023f9ff78db4f46"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "The Fractured Timeline",
       "kind": "Room",
       "category": "treasure",
@@ -6308,13 +6308,13 @@
       },
       "doors": 1,
       "id": "oracle_chamber",
-      "source_hash": "7a6d66c35420617038a724cb0e178b808c0375b4c917bf31bd37aa28fd9abdeb",
+      "source_hash": "858f352f37f6b7302c901690e2cb00fe96deda296129e481714523fed69b8d70",
       "image_hashes": {
-        "top.webp": "23c56ae554fa135c86ed253e7c5d6ed4094660cb8f9141288951125e86ab7098",
-        "interior-1.webp": "9068795d7818900c3fb24299a8a292d28126e5ae9fc59b22d2c49a930aaf1380",
-        "interior-2.webp": "8a788e524a5bce61f7da023940523798efdf406cb12f26e7022af88db4415889"
+        "top.webp": "fcc83d01918fdc81df81128f9d79ac1944588fae3d5f49f0084fd61653104e38",
+        "interior-1.webp": "52711ee5e8558bba15c0cda0e554a6550f56adebf70180c20dfae031ea842163",
+        "interior-2.webp": "1c43a1e73cd607c843d7f972618c16742ab627ae53424a725157fba3e8a26646"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "The Oracle's Chamber",
       "kind": "Room",
       "category": "treasure",
@@ -6384,13 +6384,13 @@
       },
       "doors": 1,
       "id": "sands_of_time",
-      "source_hash": "5173d4d3bc0d396aada61820a9ac24b86c87edf52ed122dd37218946d9e7e899",
+      "source_hash": "5ce60681f05f91b273958259c4295b2a7ba09b7e6ff5a8488fcebfec1efb0e55",
       "image_hashes": {
-        "top.webp": "e99afc328c7ad2e84d327d00869ef84c7494c3608bb01a45fde2b69aca62161e",
-        "interior-1.webp": "7e83e071d3cae8bfde16bd6754f7180a566567bbf6dc08cc9277f05ac12ed012",
-        "interior-2.webp": "3a0f9f47635ec457b867f51db889a0901390ab351eb140af520b38095979e3a6"
+        "top.webp": "6c77dc4acfeea38bbb8ca741b01234e7125107b52fc8f6780e15bba1b5790ee7",
+        "interior-1.webp": "67398ea08b879bd5d0b19a8a379618761f10ee320dfccdf152be8617ccfeaf1c",
+        "interior-2.webp": "93284ef9d3b7e3970ddc4e43bc46cf69e736503a71ff7236a0d0730e1e51a668"
       },
-      "images_updated_on": "2026-11-30",
+      "images_updated_on": "2026-12-21",
       "name": "The Sands of Time",
       "kind": "Room",
       "category": "treasure",
@@ -6460,13 +6460,13 @@
       },
       "doors": 1,
       "id": "turning_causeway",
-      "source_hash": "983be8f26c2d77c8a6901cba8f630aa69a09069505020b9412253415b1652fd2",
+      "source_hash": "a17f903c09ec9baab3c10ffa74f0bccacd55f52797d0ce8b7d71a0799f7b5ce9",
       "image_hashes": {
-        "top.webp": "8653747fdee6abefbcb705a091011d8bb78b566088db555ec2e7d91d9acb9062",
-        "interior-1.webp": "f1389cef3484cac5e44b31ee6bd2261625d3ec98523172bd9fc9ac3d435594e6",
-        "interior-2.webp": "71eabaf62014a08acb545710b3b3f34afb56e30c587d2fcfbac9483e4f1df48c"
+        "top.webp": "54ec75b18ec80167681e5883a6af84c79da7a2fce83fcd13b86fa12e9b286116",
+        "interior-1.webp": "52c1f3ee4bb6575c54dccd6be7414fdec8bd077f1f0940eb13692e8a7a824d3f",
+        "interior-2.webp": "551a62f3dd31dd12f8b4c953a8c50c7d23c67ab0e425c7c916536c32d97a7559"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "The Turning Causeway",
       "kind": "Room",
       "category": "treasure",
@@ -6536,13 +6536,13 @@
       },
       "doors": 1,
       "id": "waters_nile",
-      "source_hash": "13e09e8b485538b42754fadc39a5b4e2825c9eccd7d1640d12c7e59f8978438f",
+      "source_hash": "f5f1239a9cd45e7cc8bc29b3475c02733b90f476690a8750914e474ff00c0bff",
       "image_hashes": {
-        "top.webp": "ad3afd04d04025681899abe5453feda5cf83691a1435a921671b33572a708316",
-        "interior-1.webp": "88f503deb064048418432715d8976fecefe31643fe04934624cfcab8766392ab",
-        "interior-2.webp": "0eb71f43013b7a77f04f4cffa253d428cc6c8d17c1e535a12938f89c9f91b8c4"
+        "top.webp": "b4f50ca8767bab70e091d3c618bbbf6bfdcb2f03e158bae848c016a9b152d061",
+        "interior-1.webp": "41ac575862fc117be5d90e142725dad8d3f9b6c627f4be5d172e4c48f7375b46",
+        "interior-2.webp": "805cf0e5048f5ebf2c4c3b109f11982b4dd4ee5b50ad65289c1f9dc6c3276b86"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "The Waters of the Nile",
       "kind": "Room",
       "category": "treasure",
@@ -6612,13 +6612,13 @@
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "2ab409a01b4212ee04d89d5058b199e66990b49433a6c75c9f4c5e3139c60117",
+      "source_hash": "4bfdcb922eb304954857f0fbdc4504805004c66d44f8e7386dec5b2e94806db4",
       "image_hashes": {
-        "top.webp": "d160f961f78879dd8e17a8dbef7d306f444fa0cdd2504fd42ce38947593c392b",
-        "interior-1.webp": "48f950066e62c48ccbac0485fd4d40550d0ad350cdb7bbf44f13adef8ca5ae5b",
-        "interior-2.webp": "a371e7f82126f319f7d5dbf0f3162a3fa000dc09d7cce3ffa891a31ad6b32418"
+        "top.webp": "2e33b62c035404e83bba6832f6680096eaa810f274ab6d8bf45ac99a7f0140ef",
+        "interior-1.webp": "b0fef31109d784b01f8a4d9b7f8cba541117c57ea26f4f589f3fe52fdf3ea5f4",
+        "interior-2.webp": "03e44c0a3c9ba7614b0b78419e990a8ced10676b3d55d55f7bc230d42da9930f"
       },
-      "images_updated_on": "2026-11-28",
+      "images_updated_on": "2026-12-21",
       "name": "Trap Gallery",
       "kind": "Room",
       "category": "standard",
@@ -6688,13 +6688,13 @@
       },
       "doors": 1,
       "id": "treasure_room",
-      "source_hash": "aa098c3d1a0d75e28dfc3c68fccb321dc47b2dfbbe6c3c1ef2684f7a84f16a11",
+      "source_hash": "b9567bfd36c1b029ae575671a5820ada6ebaa31a9b3468e9660789e0b3259d92",
       "image_hashes": {
-        "top.webp": "2ded6ae3bad7aae7bbd07cc092a11d31cb28cd1a94e86a854318fb99254c704e",
-        "interior-1.webp": "c27d6cb2ab1dcb4f2d24d923e2532260277d0a2fbd0f3bd801a2e2a25732d1df",
-        "interior-2.webp": "77531c11b3bb096d81fa9f6b3968d9fa839696625df000a4e2aa518fb5775fc1"
+        "top.webp": "279345ea41d492d6806445208bb89ec3aa7ec2829d33734d252d2981f7574937",
+        "interior-1.webp": "64280f71d54179e456af07442e271100676d955b554219fb78af7ed9767b82a1",
+        "interior-2.webp": "89b78e30d2261c648c944ec7f4db741d07d0389aff75a6e1d3dbcae57d1eff82"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Treasure Room",
       "kind": "Room",
       "category": "treasure",
@@ -6916,11 +6916,11 @@
       },
       "doors": 4,
       "id": "twin_court_crypt",
-      "source_hash": "b24386c9c74707ae495b2dbcf9f204ee8767a71701dda18a306512aadec42a16",
+      "source_hash": "ec8402add27c403aad22ea9b2a8808f7b68d3edd7f11f833820d58f440a02c21",
       "image_hashes": {
-        "top.webp": "bc48ff5122ca0e83721bd0ccd96dddabb829182ab7faa909e36d60f62245cb77",
-        "interior-1.webp": "ecf13f598696c2a223429dd2726ebe5b824f31f4838a8dea3890134518078583",
-        "interior-2.webp": "6b5eb1c8cb0f942a904dbef77d236c1c116dc62af55604b25f06d698959c054e"
+        "top.webp": "bd4b6f79c137f532f9684f0ac31a9ee842c7f125b55f9c33501bcd504fce368d",
+        "interior-1.webp": "b2a1d3d9db91c50b15764387adb4ae1af6ce5e0d5c3eb0a3265ad6e13447b71f",
+        "interior-2.webp": "ff68b49a9ed6b32c528fd767e73c4fc2cbe8b42527e6258fc89c87934d9b998b"
       },
       "images_updated_on": "2026-12-21",
       "name": "Twin Court Crypt",
@@ -6992,13 +6992,13 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "618825849b2a0e6b17823ec1983b7e26421e61866607fa40097c94ab3ff3d1e6",
+      "source_hash": "a01c2ed940fbd92c8deffed7f76768d303d29c07377a68d1172aa32998888291",
       "image_hashes": {
         "top.webp": "d91fb33adb28c1ad57794bf8c8514d530bf0fca5a10c9380df473bbed49f4470",
-        "interior-1.webp": "9f165dd5f23b50ab90019dbbfcec39b4e6e72f721f96341327c58aceb0df66d3",
-        "interior-2.webp": "321720874b166591f613a28444dd41d6d052a6aa745d4e28b5044fe2ceebc42c"
+        "interior-1.webp": "0e4268be3ad09706713f1f85b9888ddce6ce60da29f3319cc8e96a50c2fa4f31",
+        "interior-2.webp": "e28756083958a4c16bd220efed0d148c09138c01e34a7fadeb78bb4f5e466984"
       },
-      "images_updated_on": "2026-12-02",
+      "images_updated_on": "2026-12-21",
       "name": "Vault Room",
       "kind": "Room",
       "category": "treasure",
