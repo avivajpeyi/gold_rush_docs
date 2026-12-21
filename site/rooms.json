@@ -1670,11 +1670,11 @@
       },
       "doors": 0,
       "id": "opening_courts",
-      "source_hash": "6fd7676acef7393ebf7990f812afb873372d7d2ef7a8f2b98a32bf192cb87e90",
+      "source_hash": "1fe822fb80b7a68285e5bf81b08e1f4984b2a1b3f1d404f4bd384124c283b5ce",
       "image_hashes": {
-        "top.webp": "2e8cd6787232be6abc38195a7df7d90c4899483c736b48b3633d9b55b11195b1",
-        "interior-1.webp": "3706c3ce41e2bb7a9033005bdd34b4a4ebea5ffddaa3fde9010d080790f74707",
-        "interior-2.webp": "5d48397b36f12dcab4b42990881154fe87e353b59f20a8d31d8efecb9aaaf79b"
+        "top.webp": "657fd10041a216ed738963b30dfdfdaddaf11b7aa626f60336b9bb8b8bf9142b",
+        "interior-1.webp": "2bf112143a79fddb4ece625d8c05af4a1b07e63d577fd21597450efb51f9d68d",
+        "interior-2.webp": "de729d8194dc954f4ab3db7d03f8a42b4eb2a9e9d7210feab33fd545f899499b"
       },
       "images_updated_on": "2026-12-21",
       "name": "Courts of Anubis",
@@ -3038,11 +3038,11 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "6ac5a236fd40b8d42861164b010d605545146bcb01295e55a995b9ff8113d76a",
+      "source_hash": "ecf7d5bc1d1511f334223be45347e1e784ef59fb808ac9d5b4c4694e42462e55",
       "image_hashes": {
-        "top.webp": "0400c0a723db1a4f47db3c023f58b4e35c222c4d41f21a05637b4b4092ee53fd",
-        "interior-1.webp": "e45fdf454c57d8459dc624913d4849f049235048ca5a26ee9fb8db4909caf3c6",
-        "interior-2.webp": "0d49cfeee98435d1ef8ea20d18a56c1030fa2df0246995f6ad64c0542a871833"
+        "top.webp": "e0d66697e32e5374c03de3d73845ea20af45eb082cb86001971951717bdd3fa7",
+        "interior-1.webp": "9d1edc0d6d2ed74b3b8d138188c4422ff11cfcad3e115fb84179cf49445c0d01",
+        "interior-2.webp": "268f93d0e42788d4395dadf80ef9ed11fb30debb190517cfdbb7597c78db7c79"
       },
       "images_updated_on": "2026-12-21",
       "name": "Intro Room Spikes",
@@ -5546,11 +5546,11 @@
       },
       "doors": 1,
       "id": "sun_shadow",
-      "source_hash": "667748a002419786c90250864e081ca905c17245afe26a942ef14c22131f8571",
+      "source_hash": "0ee9cf13699262d1bb5e858f547eb86f39667993ab038f2d46e3a8f1ca42c0d5",
       "image_hashes": {
-        "top.webp": "8cc86bd2bf54bed1a3edb77018bb377f1b887364842d5592c970e06459420da6",
-        "interior-1.webp": "eb550bbe962826268bf57b32a71a2225eef8797821a275b06e9a374a50eaea05",
-        "interior-2.webp": "c4a630c630376eefbf001a6a3ef7dd83572962224457760e559879addf7b191b"
+        "top.webp": "83908d8e1bda184de5baac9682f17df0873a4af6e2fd311e95f5455360b2ef51",
+        "interior-1.webp": "b95467b1df4dec449ad673e137e2f75f732a894a34a49f69ff986f0e8e5fb544",
+        "interior-2.webp": "721aaf2dd68737cfa567d35f00b6ccf106baaebf9c1ecd87fd2c0c822da8e4b6"
       },
       "images_updated_on": "2026-12-21",
       "name": "Sun Shadow",
