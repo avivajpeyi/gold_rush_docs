@@ -6916,13 +6916,13 @@
       },
       "doors": 4,
       "id": "twin_court_crypt",
-      "source_hash": "c1fb8f928726a5c86cc25290fc1d2c34b570a5735a65677da8e20e9e4eda0944",
+      "source_hash": "2486687057af21ff99e61ed1787ecffb0c0269e4a334b6294b275150ef9183bb",
       "image_hashes": {
-        "top.webp": "bdbdf52b6055390bc7001f8213b377df68a99c65761c8f0a67b231799fbe56e6",
-        "interior-1.webp": "705ff46f959b6786e4e0027ba8e7e0b7bdbbfe7010bc2794d9afb3baed441671",
-        "interior-2.webp": "ba1dc114068cfc36e78d17dce9265a9ce80a69280ce7a7c4c1cf1ebe1b641c41"
+        "top.webp": "2e3c78d54bc63316a9798bee5c8b660002cc4439ba562d3eea78b4b7665d69de",
+        "interior-1.webp": "d67dc78294c12186a770b853d468a2808ee40c6d90c163579d47980438a40020",
+        "interior-2.webp": "9c29a6d017f1f68b53b48a5d78696d016a7550f0f66b6b90b51825a1b3924234"
       },
-      "images_updated_on": "2026-12-18",
+      "images_updated_on": "2026-12-21",
       "name": "Twin Court Crypt",
       "kind": "Room",
       "category": "standard",
