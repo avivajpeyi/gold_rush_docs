@@ -17,7 +17,10 @@ button { font:inherit; font-size:14px; border:1px solid #605441; background:#272
 button:hover { border-color:#e5b76a }
 button[aria-pressed=true] { background:#e5b76a; color:#171613 }
 summary { color:#e5b76a; cursor:pointer; margin:0 0 12px }
-img { display:block; width:100% }
+img, video { display:block; width:100%; height:auto }
+video { background:#0e0d0c }
+#refuge { margin:0 auto 28px; max-width:840px }
+#refuge figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
 #view { --split:38%; position:relative; aspect-ratio:1024/704; overflow:hidden; background:#292621 }
 #view>* { position:absolute; inset:0 }
 #after { clip-path:inset(0 0 0 var(--split)) }
@@ -79,8 +82,25 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 </section>
 <p>The player views come from one two-floor tomb (revision 9, seed 2). The four-anchor campaign also places <em>The king and Horus</em> beside the Eye of Ra treasury (<a href="eye-ra-before.webp">before inscriptions</a> · <a href="eye-ra-light.webp">light wear</a> · <a href="eye-ra-stone.webp">strong wear</a>).</p>
 <h2 id="fractures">Wall cracks</h2>
-<p>Follow the fractures through the pigment and into the joints. Each split tapers to a hairline. The branches and chips vary with the dungeon seed. These close-ups use seed 42 under inspection light.</p>
-<section class="cuts" aria-labelledby="fractures">
+<p>Watch the middle of the painted column in Brazier Crossing. As the torch flares, the lead scarabs slip into the split above the hieroglyphs. When the light fades, they crawl back out.</p>
+<figure id="refuge">
+<video controls playsinline muted preload="metadata" width="1280" height="720" poster="scarab-refuge.webp" aria-label="Scarab scouts shelter in a cracked column as torchlight rises and falls">
+<source src="scarab-refuge.mp4" type="video/mp4">
+<a href="scarab-refuge.mp4">Watch the clip</a>
+</video>
+<figcaption>Brazier Crossing · ⅔ speed · <a href="scarab-refuge.mp4">Open the gameplay clip</a></figcaption>
+</figure>
+<h2 id="splits">From hairlines to open seams</h2>
+<p>About one in seven wall cracks runs several courses higher. Look for chipped edges where a split meets a mortar joint. These close-ups use seed 42 under inspection light.</p>
+<section class="cuts" aria-labelledby="splits">
+<figure>
+<a href="sunken-shrine-split.webp"><img src="sunken-shrine-split.webp" loading="lazy" width="1280" height="880" alt="A deep seam cuts across the painted signs and branches up through the border."></a>
+<figcaption><a href="../index.html#sunken_shrine">Sunken Shrine</a> · Broken pigment</figcaption>
+</figure>
+<figure>
+<a href="trap-gallery-split.webp"><img src="trap-gallery-split.webp" loading="lazy" width="1280" height="880" alt="A tall split opens into a dark pocket between pale blocks of stone."></a>
+<figcaption><a href="../index.html#trap_gallery">Trap Gallery</a> · Chipped joint</figcaption>
+</figure>
 <figure>
 <a href="fracture-sunken-shrine.webp"><img src="fracture-sunken-shrine.webp" loading="lazy" width="1280" height="880" alt="A branching split crosses the painted border and follows a horizontal joint."></a>
 <figcaption><a href="../index.html#sunken_shrine">Sunken Shrine</a></figcaption>
