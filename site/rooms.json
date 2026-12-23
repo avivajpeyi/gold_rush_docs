@@ -2962,11 +2962,11 @@
       },
       "doors": 3,
       "id": "house_of_linen",
-      "source_hash": "16e8283645a637a067cd8fd9d47dede856690fd664f5e6d53f7d5bb5c8b0590e",
+      "source_hash": "a890d5ec7a41a544b3246f648c02f8e9fa517de07a756bf278ddca944b35b059",
       "image_hashes": {
-        "top.webp": "ca240dbcecdb39ca28d9eb3ba831611bd153ad763e15f66ace9d95e04114494e",
-        "interior-1.webp": "ee8b9a133e30376e01c7b46c6aadd22ca675524fe29091e1030b925607be5fed",
-        "interior-2.webp": "af432eb3bb38d2161b4b89c3894e921eb29472bfc377b308e74267495e39da23"
+        "top.webp": "177f0b7c5584cc7d8c3f97c2521fc6e2843c2d33855e68861c3faa6a1fcd644e",
+        "interior-1.webp": "6bc836d931270c222ea735f98ff9991d45158c751b95b26e3a5d6c8b28c68613",
+        "interior-2.webp": "c1b1ab8e7296259e67bbf76e2f99f12e39098f56092ec9b69fd7fcc464e11f52"
       },
       "images_updated_on": "2026-12-23",
       "name": "House Of Linen",
