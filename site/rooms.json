@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 105,
-  "image_count": 315,
+  "room_count": 106,
+  "image_count": 318,
   "capture": {
     "size": [
       960,
@@ -5254,6 +5254,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/rolling_suns_quarry.tscn",
       "map": "res://levels/trenchbroom/maps/rolling_suns_quarry.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -16.0,
+          -5.4,
+          -12.0
+        ],
+        "size": [
+          32.0,
+          13.2,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            44.4,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.2,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -5.58,
+            -3.4,
+            1.38
+          ],
+          "file": "interior-1.webp",
+          "label": "The two workshop kilns and the coin plinth",
+          "target": [
+            -2.91,
+            -4.04,
+            -1.4
+          ]
+        },
+        {
+          "eye": [
+            11.5,
+            -0.4,
+            1.85
+          ],
+          "file": "interior-2.webp",
+          "label": "Casting bench and fuel cart on the upper road",
+          "target": [
+            6.3,
+            -0.35,
+            -1.36
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 4,
+        "removed_roof_triangles": 0
+      },
+      "doors": 3,
+      "id": "royal_mint",
+      "source_hash": "d8769f1b18a9afe2966707ca28520cac60de0bc0adb0f68bacb255ed42f2b11f",
+      "image_hashes": {
+        "top.webp": "37a589cecefd21d1dd6f55b2ceccc01f013baad642cb4e97ea92e7a6b5582bad",
+        "interior-1.webp": "927a432acd5c782bda376d772de45b7aa24b5f7f2434a0d32de09b1fdaf30563",
+        "interior-2.webp": "11bf110d2fc904011ce17c8f4de5370244d50eb4aaf8832d91c4a73bb16b6ded"
+      },
+      "images_updated_on": "2026-12-23",
+      "name": "Royal Mint",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/royal_mint.tscn",
+      "map": "res://levels/trenchbroom/maps/royal_mint.map"
     },
     {
       "bounds": {
