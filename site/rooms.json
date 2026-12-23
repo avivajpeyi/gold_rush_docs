@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 103,
-  "image_count": 309,
+  "room_count": 104,
+  "image_count": 312,
   "capture": {
     "size": [
       960,
@@ -2822,6 +2822,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pillar_hall_baffles.tscn",
       "map": "res://levels/trenchbroom/maps/pillar_hall_baffles.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -5.4,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          13.2,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            44.4,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.2,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            1.1,
+            -3.4,
+            7.55
+          ],
+          "file": "interior-1.webp",
+          "label": "A shadow behind the linen",
+          "target": [
+            0.53,
+            -3.4,
+            2.2
+          ]
+        },
+        {
+          "eye": [
+            -7.7,
+            -0.4,
+            7.18
+          ],
+          "file": "interior-2.webp",
+          "label": "The glimpse from the upper landing",
+          "target": [
+            0.7,
+            -2.8,
+            3.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 11,
+        "removed_roof_triangles": 0
+      },
+      "doors": 3,
+      "id": "house_of_linen",
+      "source_hash": "a890d5ec7a41a544b3246f648c02f8e9fa517de07a756bf278ddca944b35b059",
+      "image_hashes": {
+        "top.webp": "46b8fe2cdc188c22ca19a2882e93883c81322e7fd7008e3439f1e0bc1e132da9",
+        "interior-1.webp": "44bbda032981fcb10d4bd99d8b6fa2719c0bfdc2c40b4411b6337d4df29b9edb",
+        "interior-2.webp": "cce0c5acafe516368fe238fefc304fc46d8bf98a661177ecd8152f1117af0e6c"
+      },
+      "images_updated_on": "2026-12-23",
+      "name": "House Of Linen",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/house_of_linen.tscn",
+      "map": "res://levels/trenchbroom/maps/house_of_linen.map"
     },
     {
       "bounds": {
