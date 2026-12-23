@@ -1518,7 +1518,7 @@
       },
       "doors": 1,
       "id": "counterweight_well",
-      "source_hash": "1e35ee47325a49b1c804be99c7e873b627080a5cb5582620a38a5951c6e06385",
+      "source_hash": "2b72fc81880a455f3fd8359c8c9a5b28ddf95f59c9e3c5a6389f614541df9382",
       "image_hashes": {
         "top.webp": "fe7b90f90840a177fe41bbc233f54b967372eb5a432a8cd08217802eceddfaa5",
         "interior-1.webp": "3b9a082ded9566fb7c69f93569893c988d4be497f543166499bda40b2408c596",
@@ -2734,7 +2734,7 @@
       },
       "doors": 2,
       "id": "hall_of_pendulums",
-      "source_hash": "b87be961a371b587fa3ac9ed37cd6407dd886e55ed926c6f4911ab1e53a53593",
+      "source_hash": "0fd3304097b05356c21c3686631a372b687f6b898a18b8004745ba68625cebdf",
       "image_hashes": {
         "top.webp": "f98e8f6e28e62cf4892705fddbad9c36635eeb4e2a8abbc3d235614d39a57050",
         "interior-1.webp": "702402c8f3aee33472701ba4c87881bed172da62fd5968234470a96494576ca0",
@@ -3342,7 +3342,7 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "104937a53361fe0315366b2d38582db580476a0c82a057805c288fdce6d3e48b",
+      "source_hash": "6bd9b5cb5f4d8765869cd96a15d6f7673ee63b9fdc8b0ae9432e8475a9f8a81d",
       "image_hashes": {
         "top.webp": "9aa20f4c97d14d4664921c7bfbbf6ff72fecef5ec408fbbad2ea17c286c96f17",
         "interior-1.webp": "fcd6bea5882a062a2027526839b3b844d3c87a75893856cdf7efe914d29cc7f0",
@@ -3418,7 +3418,7 @@
       },
       "doors": 4,
       "id": "jackals_jaw_sprawling",
-      "source_hash": "7484e0278b0396227bfc3118a01f6f3c1dae8c6c069205539185ac4a240d1fd0",
+      "source_hash": "de1b9a1df487ae17d1e454455506cdadbdc0a0a21819bbaf82f0d2b2285379ce",
       "image_hashes": {
         "top.webp": "aa55a156a581e25e4b5e7e9241c7e63a2f7f0604450bc3b73f7d7c0ac7da8ceb",
         "interior-1.webp": "877e7db50a17fd2d2b3258e3a79a1d46edc0dff112702831109dc0cfc54603c3",
@@ -4406,7 +4406,7 @@
       },
       "doors": 2,
       "id": "pendulum_court",
-      "source_hash": "b128120a7c3ea439151f30d19ce3b460d1f6be2ccdb49014d56093a0ffd1a6d5",
+      "source_hash": "654892f76009342e22e1915546c9d60a1e21b47bc8762090619645e9b56f0e39",
       "image_hashes": {
         "top.webp": "225378526c1700f095f8ce2c5eaf514ae6a99aa072c18963d8e1d4c744813e55",
         "interior-1.webp": "aa10c2af40d9032db4f4a3b513b5d6e4f7b0a9b8026eb19743ef984be037f5a9",
@@ -7826,7 +7826,7 @@
       },
       "doors": 3,
       "id": "SpikeWheelChamber",
-      "source_hash": "9b870389f6f4bd8c1e61229acfe9796943106e2e8b18569c4a0c983d8c7347eb",
+      "source_hash": "fce5a6de665da2d5128a4c87219fb404d637ff5a75dbd8869f9950b0c250d509",
       "image_hashes": {
         "top.webp": "f72ad4fce3ab3bfe84fe74cb64ae8612eac8b5438c2a2e2a4d709108283b085a",
         "interior-1.webp": "c422ff981ce1693281c22f7121117c60110779e9bd128fc344d0915d8a2bd6fb",
