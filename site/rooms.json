@@ -5698,13 +5698,13 @@
       },
       "doors": 3,
       "id": "spawn_room",
-      "source_hash": "00a16a2137b0084663d3f06f96b01e87604e8620119ebc80fc59d601b6488e6d",
+      "source_hash": "d05309e7ef4ea88a401a6669a392fd0bf3f88dd8b81b9e1feed8e1fa17dec8e0",
       "image_hashes": {
-        "top.webp": "02b75e937150ffa6e3b2b0d5339456f50f2fd7e0d52b65c4adc224ed587691b2",
-        "interior-1.webp": "527b08773a025df9350f25fa9f337ad5c3faa06c7c4b2a496a123eaee07895d5",
-        "interior-2.webp": "50a8ddd7575cdf36a5a15c3c347882ed51c59737acd7877846156bc5870754eb"
+        "top.webp": "e605aa553b2348cf2b8fbc4022b1aea4e130c5cc2f456e5b6014dca4c890d769",
+        "interior-1.webp": "925079d1d3e5def0424627535b01162e7fd1280f8e8322f95fb4dc4b27d93755",
+        "interior-2.webp": "df9539dc7a6c3a91343822276aa47ba63c90dbe1c26acc421052a56378141c5b"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Spawn Room",
       "kind": "Entrance",
       "category": "standard",
