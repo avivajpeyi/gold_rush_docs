@@ -32,18 +32,43 @@ footer { display:flex; justify-content:space-between; margin:10px 0 14px }
 section { display:grid; grid-template-columns:1fr 1fr; gap:18px }
 section a { display:flex; flex-direction:column; gap:6px }
 section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
-#paintings { margin:0 0 38px }
-#paintings figure, .cuts figure { margin:0 }
-#paintings img, .cuts img { aspect-ratio:auto; height:auto }
-#paintings figcaption, .cuts figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
-#paintings figcaption a { display:inline }
-#paintings strong { display:block; font:22px/1.35 Georgia,serif; color:#f2e8d6 }
+:is(#paintings, #new-walls) { margin:0 0 38px }
+:is(#paintings, #new-walls) figure, .cuts figure { margin:0 }
+:is(#paintings, #new-walls) img, .cuts img { aspect-ratio:auto; height:auto }
+:is(#paintings, #new-walls) figcaption, .cuts figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
+:is(#paintings, #new-walls) figcaption a { display:inline }
+:is(#paintings, #new-walls) strong { display:block; font:22px/1.35 Georgia,serif; color:#f2e8d6 }
+#new-walls .wide { grid-column:1 / -1 }
 @media(max-width:620px) { section { grid-template-columns:1fr } button { flex:auto; padding:7px } }
 </style>
 <main>
 <a href="../">← Gold Rush room atlas</a>
 <h1>Painted stone</h1>
-<a href="#originals">Original murals</a> &nbsp;·&nbsp; <a href="#fractures">Wall cracks</a>
+<a href="#tomb">Earlier paintings</a> &nbsp;·&nbsp; <a href="#originals">Original murals</a> &nbsp;·&nbsp; <a href="#fractures">Wall cracks</a>
+<h2 id="new">Four new murals</h2>
+<p>Bastet sits between two shrine pillars. In the Hall of Pendulums, a serpent stretches across the west wall. Switch between inspection light and torchlight to see how the pigment wears away across the stone. Open a painting for the full view.</p>
+<nav aria-label="New mural lighting">
+<button data-lamp="stone" aria-pressed="true">Inspection light</button>
+<button data-lamp="torch" aria-pressed="false">Torchlight</button>
+</nav>
+<section id="new-walls">
+<figure>
+<a href="lotus-of-bastet-stone.webp" data-painting="lotus-of-bastet"><img src="lotus-of-bastet-stone.webp" width="1600" height="1040" alt="A kneeling woman offers a blue lotus to the black cat between the shrine pillars."></a>
+<figcaption><strong>The lotus of Bastet</strong><a href="../index.html#court_of_cats">Court of Cats</a> · 3.6 m wide</figcaption>
+</figure>
+<figure>
+<a href="weighing-of-the-heart-stone.webp" data-painting="weighing-of-the-heart"><img src="weighing-of-the-heart-stone.webp" width="1600" height="1040" alt="Anubis balances the heart against a feather as Ammit waits beneath the scales."></a>
+<figcaption><strong>The weighing of the heart</strong><a href="../index.html#treasury_of_weights">Treasury of Weights</a> · 7.05 m wide</figcaption>
+</figure>
+<figure class="wide">
+<a href="royal-banquet-stone.webp" data-painting="royal-banquet"><img src="royal-banquet-stone.webp" width="1800" height="960" alt="The king and queen receive offerings above a second row of musicians, dancers and guests."></a>
+<figcaption><strong>The royal banquet</strong><a href="../index.html#hundred_pillars">Hundred Pillars</a> · 13.6 m wide</figcaption>
+</figure>
+<figure class="wide">
+<a href="serpent-of-darkness-stone.webp" data-painting="serpent-of-darkness"><img src="serpent-of-darkness-stone.webp" width="2100" height="890" alt="Mehen shelters the solar boat while a spearman and a cat fight the great serpent."></a>
+<figcaption><strong>The serpent of darkness</strong><a href="../index.html#hall_of_pendulums">Hall of Pendulums</a> · 14.4 m wide</figcaption>
+</figure>
+</section>
 <h2 id="tomb">Six tomb paintings</h2>
 <p>Compare light and strong weathering from the same spot. Look for flakes of bare stone across the figures and lettering, especially near the floor. Open any view at full size.</p>
 <nav aria-label="Wall treatment and lighting">
@@ -169,6 +194,13 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 </section>
 </main>
 <script>
+const lamps = document.querySelectorAll('[data-lamp]')
+for (const button of lamps) button.onclick = () => {
+  for (const other of lamps) other.setAttribute('aria-pressed', other === button)
+  for (const link of document.querySelectorAll('[data-painting]')) {
+    link.href = link.querySelector('img').src = link.dataset.painting + '-' + button.dataset.lamp + '.webp'
+  }
+}
 const lighting = document.querySelectorAll('[data-light]')
 for (const button of lighting) button.onclick = () => {
   for (const other of lighting) other.setAttribute('aria-pressed', other === button)

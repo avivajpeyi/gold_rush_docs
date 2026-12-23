@@ -1594,11 +1594,11 @@
       },
       "doors": 4,
       "id": "court_of_cats",
-      "source_hash": "3c8dfa455e49ac8a5dadbe95584f16828599f5f59fc09cc4a445fee8a994bd75",
+      "source_hash": "23489576c4c58337287ad7259e7c55e2f69f608b7524970a51894b156cf50e24",
       "image_hashes": {
         "top.webp": "4f7083ee95ea77cdececfbf559bc5f3607b847be620366faef22972e526c6b00",
         "interior-1.webp": "aa5f1fdae8b4206a7f4f38dd792c53f1d05d642f95ef3ed3b6bf28cf2d1518e8",
-        "interior-2.webp": "b4c1de941c539d6c94354dace5dca4f46457e53f2e27185a2384c8de54227211"
+        "interior-2.webp": "992ce12b89b88a6dc18858a0b010431d02d0c5efd6b7853bb6735e12d988df90"
       },
       "images_updated_on": "2026-12-23",
       "name": "Court Of Cats",
@@ -2734,13 +2734,13 @@
       },
       "doors": 2,
       "id": "hall_of_pendulums",
-      "source_hash": "0fd3304097b05356c21c3686631a372b687f6b898a18b8004745ba68625cebdf",
+      "source_hash": "5eed0db20909a2b0a4862b3f61e47f077c2d7189ae2e9842822752603c7c43ae",
       "image_hashes": {
         "top.webp": "f98e8f6e28e62cf4892705fddbad9c36635eeb4e2a8abbc3d235614d39a57050",
-        "interior-1.webp": "702402c8f3aee33472701ba4c87881bed172da62fd5968234470a96494576ca0",
-        "interior-2.webp": "ba46f1bfb3a77cd44a5f9fd0d4c93aebfe9910c56f671c1dedf6d86317d7a28b"
+        "interior-1.webp": "bc1ca5259a24105b7453c40dff8161acb4041a58cd7d41ffd1b0950dbf8f04c8",
+        "interior-2.webp": "3ea8492a45ffe6a976be9f5b86ca6f542fb9a08710f7c60a4813f3ecc248839a"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Hall Of Pendulums",
       "kind": "Room",
       "category": "standard",
@@ -2886,13 +2886,13 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "db2fb95f290cefb2ceba12ee3010192124cc8f585ae235891c353c33e7b642fc",
+      "source_hash": "b0a4f8d75c7f61b5d1f862ac2c1e26b3c0a7971730715b96f173320476b0dbfb",
       "image_hashes": {
         "top.webp": "6fe6154e50eff9ba8379ee4ae3948e1c9338b122ea07477b6f9f58f44317cbe8",
-        "interior-1.webp": "701f5863b18985f438e70fc272c996c2a0ea35e93fb71bea674e09c86d0a9928",
-        "interior-2.webp": "468038c79edd033c60a06da684e313b59503601b60c0894126c85d037bf318a3"
+        "interior-1.webp": "849c70340d89507901fdc2595952719d497c4ed0e55754612274d4e44d319adf",
+        "interior-2.webp": "194c5c6aad4513a59ca5688857811c35b8a790e97a89148c0ccabc2e7abaca55"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Hundred Pillars",
       "kind": "Room",
       "category": "relic",
@@ -7522,13 +7522,13 @@
       },
       "doors": 2,
       "id": "treasury_of_weights",
-      "source_hash": "dc758fc0f0eec358058b358800fa37f9ea80c83139b60a313f897bdf2c08bb7b",
+      "source_hash": "8e3a038b1afbc2e6b6770a8fbb66e0c84141ef86072f94b6624c6ea898aec411",
       "image_hashes": {
-        "top.webp": "0927d3078bce84c95edc48c7efcb41eef1fccffd178de738a7fdac71704906ec",
-        "interior-1.webp": "0377f430f94ef883d094a13b9d05c011ec6c3e914da9383f0e506aa9937fb3e0",
-        "interior-2.webp": "4c05d2203f70bd2753b17331c5f4a0c1d2e63af8b1aecb7d6f79946bd2b1f09e"
+        "top.webp": "726c6cf6c274f025babae38fbb77c6b3434ee00c9ac5e9aa92658921e079f114",
+        "interior-1.webp": "6be1c63efe952805d2e5937b65eb1da7e74857fa3324cd0a1c404203f2f3b5ca",
+        "interior-2.webp": "7cfbd620b25063d37074c01cf7407664e7d1810b92387f832004188aba22136a"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Treasury Of Weights",
       "kind": "Room",
       "category": "treasure",
