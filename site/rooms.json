@@ -1746,7 +1746,7 @@
       },
       "doors": 0,
       "id": "opening_courts",
-      "source_hash": "d7586a7ff970c29499167e0a7160dff5bb80f7cf985ece423136fb351c04d341",
+      "source_hash": "ff3d9ec3d826d1e17e4cd5a69f14fefea52052f9a36f8ed3e6f6ddcb6f675a61",
       "image_hashes": {
         "top.webp": "657fd10041a216ed738963b30dfdfdaddaf11b7aa626f60336b9bb8b8bf9142b",
         "interior-1.webp": "13bd196aadfb81166ac22b6d38a7ca0a03aad26a674d33cae75cfd66566b85ba",
@@ -2984,7 +2984,7 @@
         ],
         "size": [
           16.0,
-          5.12,
+          7.28,
           8.0
         ]
       },
@@ -2992,14 +2992,14 @@
         {
           "eye": [
             0.0,
-            35.36,
+            38.6,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
             0.0,
-            0.24,
+            1.32,
             0.0
           ]
         },
@@ -3033,16 +3033,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 2,
+        "hidden_overhead_nodes": 3,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "house_of_the_west",
-      "source_hash": "c5ef4dfd2ac425da6f0e2db3b7aeb01e7c22177053f403a59bd63f1172842999",
+      "source_hash": "6c205c72d4b46a0e224896740f89e97b2d5520ec21c2d155a42c2f18ca43c13c",
       "image_hashes": {
-        "top.webp": "f424cac9df37d5212afd27704f5a658ede4707a0a069d1a00f547497ff63c681",
-        "interior-1.webp": "73aae7ac8f3b16cd2fea7228a5fe2a3e851bd704e024454da36c8de37845bdfd",
-        "interior-2.webp": "666a1d49945cbf62481ab246996c1e1a4a79e14bdf7b7e2b2a512c82e04feda2"
+        "top.webp": "494e6dc4b72ef00c73068bdcd66f03c09108ac73d96b8edb6351aa60a7714e4b",
+        "interior-1.webp": "3e6af34ea9d422e5d67da46ef5d13f28416c188cf44562544940b0950689533b",
+        "interior-2.webp": "0bc11dce513e4085210bda6b7f47e18508c94f92db4401bc78bb6b74b2070cf7"
       },
       "images_updated_on": "2026-12-23",
       "name": "House of the West",
@@ -3342,7 +3342,7 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "f29d2c4310024774103c0848d11a04a3eb16c642a9e027bbf0096166f4bba0bf",
+      "source_hash": "7cc4b017ab88f05c825a92d3442dae584cadea8b3621b97389b04708e2eef6fc",
       "image_hashes": {
         "top.webp": "e0c4d081a66157e870165a0386427dbe4cc232463a4150ec5838f5dd0a0a3869",
         "interior-1.webp": "c2fdc11b50c058567f5fc3a14baa7fec65a5eb9c6e613cbc2bce8222ab9c8a43",
