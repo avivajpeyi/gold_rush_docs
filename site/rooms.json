@@ -2354,11 +2354,11 @@
       },
       "doors": 3,
       "id": "fallen_queen",
-      "source_hash": "7f902a76a466c9dd78eb699ecd1242dcb0eaee146fb05a1f1b9071d6a13f2c1f",
+      "source_hash": "d0edec735b551d1a1aeea173e1d333b00153e9688d9812e4f8c9654cf9fa53c6",
       "image_hashes": {
-        "top.webp": "1c49591ef8ea1fcf9f6fff5c8907aca2407104c23cb5682ae801aa655b0e3365",
-        "interior-1.webp": "2d0b0d50af8ecfb64ec978c99f5f3c9bd61144feea632f75261105dd17084a2f",
-        "interior-2.webp": "4f29485ef555273f1f8583c1101feb54dbfd29f79b0f6853544174ec088e7bf7"
+        "top.webp": "ece71588ea77d4330814e05b49fea68fe93c8447c3334fde71f8810e65362841",
+        "interior-1.webp": "e14539acb377a8d74d32df4923698dec1fd9ab8104cca1c57947ecbb9b593614",
+        "interior-2.webp": "ad46900686ba9d1745e8c762c9cb3eff159084c742c561596076abc862fb1130"
       },
       "images_updated_on": "2026-12-23",
       "name": "Fallen Queen",
