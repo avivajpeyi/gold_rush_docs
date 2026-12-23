@@ -1518,7 +1518,7 @@
       },
       "doors": 1,
       "id": "counterweight_well",
-      "source_hash": "1e35ee47325a49b1c804be99c7e873b627080a5cb5582620a38a5951c6e06385",
+      "source_hash": "2b72fc81880a455f3fd8359c8c9a5b28ddf95f59c9e3c5a6389f614541df9382",
       "image_hashes": {
         "top.webp": "fe7b90f90840a177fe41bbc233f54b967372eb5a432a8cd08217802eceddfaa5",
         "interior-1.webp": "3b9a082ded9566fb7c69f93569893c988d4be497f543166499bda40b2408c596",
@@ -2810,11 +2810,11 @@
       },
       "doors": 2,
       "id": "hall_of_pendulums",
-      "source_hash": "710e2a8e7d19772cadb8c040594b2bfa942e0461dfabed2cca2d8124bacc4362",
+      "source_hash": "5eed0db20909a2b0a4862b3f61e47f077c2d7189ae2e9842822752603c7c43ae",
       "image_hashes": {
         "top.webp": "f98e8f6e28e62cf4892705fddbad9c36635eeb4e2a8abbc3d235614d39a57050",
-        "interior-1.webp": "053061e980cbf37c13cba21f7165fa31f3f302c5b4288bcfb230cb38851eabf1",
-        "interior-2.webp": "fd99a8d97ebcc9a5cdd9de627f4db5d7b3b10ae4d2877263aecb7f2f691beac5"
+        "interior-1.webp": "bc1ca5259a24105b7453c40dff8161acb4041a58cd7d41ffd1b0950dbf8f04c8",
+        "interior-2.webp": "3ea8492a45ffe6a976be9f5b86ca6f542fb9a08710f7c60a4813f3ecc248839a"
       },
       "images_updated_on": "2026-12-23",
       "name": "Hall Of Pendulums",
@@ -3570,11 +3570,11 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "b8020aa359e9b30b9c8e96ae55094b06abbae96f33268410924eb3d69e008407",
+      "source_hash": "bec8ed301dea6508ab4c674a92629f10f3b62d4d66252f1d37b3e886a266e66c",
       "image_hashes": {
-        "top.webp": "e1632a3cb862297cea474e20f13682aa150496669df097a0825f81d35447b3ae",
-        "interior-1.webp": "fcd6bea5882a062a2027526839b3b844d3c87a75893856cdf7efe914d29cc7f0",
-        "interior-2.webp": "6a5e72595c13bbf918c916ccbba4e5b0fbd37e79407b4fa7f782e74c553b2a5c"
+        "top.webp": "8ae6dc7c7e9b0f261556c3c32dc95615156d07bbb5e466a2413a3d0c4254098d",
+        "interior-1.webp": "5792a59287288d1a133be21acd11be405b22b0d585c9747f447756580769ca89",
+        "interior-2.webp": "9aa4666d4eaf379edacdf75dd10468971408a256a6876607fbae7f2ba25830f6"
       },
       "images_updated_on": "2026-12-23",
       "name": "Jackals Jaw",
@@ -3646,13 +3646,13 @@
       },
       "doors": 4,
       "id": "jackals_jaw_sprawling",
-      "source_hash": "7484e0278b0396227bfc3118a01f6f3c1dae8c6c069205539185ac4a240d1fd0",
+      "source_hash": "de1b9a1df487ae17d1e454455506cdadbdc0a0a21819bbaf82f0d2b2285379ce",
       "image_hashes": {
-        "top.webp": "410678588af23eeea376232c0c39993c1f814db4c29d4453ccb4598f1eabeca5",
+        "top.webp": "aa55a156a581e25e4b5e7e9241c7e63a2f7f0604450bc3b73f7d7c0ac7da8ceb",
         "interior-1.webp": "877e7db50a17fd2d2b3258e3a79a1d46edc0dff112702831109dc0cfc54603c3",
         "interior-2.webp": "7f6b320617ab98c80049e015297927c2737d467f6fbb4fdd342ede8ced09ae12"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-22",
       "name": "Jackals Jaw · Experimental",
       "kind": "Room",
       "category": "relic",
@@ -4178,11 +4178,11 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "08f3b317e854fdcca63b9921db8e33dc7663e3e23b6c82df14428c455b91f46a",
+      "source_hash": "019e3c6cb5c71b722e5d7d6ce3010d286d4cfc610158e9b9bcf1271054f6c224",
       "image_hashes": {
-        "top.webp": "5a28040a01f430fb7a112ab3e53d15ab1e0b122e9265fb7c00366b4d58eb547a",
-        "interior-1.webp": "9ac9cf7885d9670f36a4b00213ecf5702e3d4000b1cce9d72a76db4c66780951",
-        "interior-2.webp": "eb18880eab2d8727f444d613a408fc3963c2b95bd24173643364b6d925b97df5"
+        "top.webp": "630436d09725e8916351394899547cebbe9c0e7342a902d46306054e7ecdfb23",
+        "interior-1.webp": "01fed6fe9dd164c1d3df0f3e75e6f920fedd80c96d483dd78ecf299ee0e15d16",
+        "interior-2.webp": "ff8246e77981ed29edbc11e771bcd5c452eaf1ad361d7e60922577536c301cd2"
       },
       "images_updated_on": "2026-12-23",
       "name": "Long Trap Gallery",
@@ -4634,13 +4634,13 @@
       },
       "doors": 2,
       "id": "pendulum_court",
-      "source_hash": "b128120a7c3ea439151f30d19ce3b460d1f6be2ccdb49014d56093a0ffd1a6d5",
+      "source_hash": "654892f76009342e22e1915546c9d60a1e21b47bc8762090619645e9b56f0e39",
       "image_hashes": {
-        "top.webp": "6e3126cc5c80523c1041097ca65ea8a5ac2f4161d04b502a4c7a8999c6877492",
+        "top.webp": "225378526c1700f095f8ce2c5eaf514ae6a99aa072c18963d8e1d4c744813e55",
         "interior-1.webp": "aa10c2af40d9032db4f4a3b513b5d6e4f7b0a9b8026eb19743ef984be037f5a9",
         "interior-2.webp": "72b0e24e65177695d4ec07bc7c0f751c8ff7449984a78407d05e868c4f80c745"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-22",
       "name": "Pendulum Court",
       "kind": "Room",
       "category": "standard",
@@ -7674,11 +7674,11 @@
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "a3e9822bc7d577daae67c71966173e2104dccb45f607d4b71e9d943aedf0b49e",
+      "source_hash": "fe6715b2557681aafe237ec0bb7ac15aaa9bc6a59f63edcdd823fe8143c2bf75",
       "image_hashes": {
         "top.webp": "e41cf54d684533cfb59bab288fa19cbe41130d41d0afb1429c0cc3dade149a8e",
-        "interior-1.webp": "a5fbefb8e1328e3dbd6f084153daac9444b3e6a9728daf57fcefdb4522acf727",
-        "interior-2.webp": "7bac75a03623548cc584d03744649ab1043c5050424cbacf420326eed2084998"
+        "interior-1.webp": "b0a0f52efa2f839432da00fddd617b0cf76297382ecb20ab16f8f6b2167a0102",
+        "interior-2.webp": "41ffd22dce78481525130fd3686103e9b979f43f305ac55738184be995d212be"
       },
       "images_updated_on": "2026-12-23",
       "name": "Trap Gallery",
@@ -7826,11 +7826,11 @@
       },
       "doors": 2,
       "id": "treasury_of_weights",
-      "source_hash": "c81d85534ebbba9cb861ca1b60886ab8c366a8f0525bf8001871eb6dab3024d6",
+      "source_hash": "f2815313cc3abeed9fa996bf1a921555fc11e3e1b8990f815b9c3994ead5549b",
       "image_hashes": {
-        "top.webp": "8801ab1e4a4fdfe8c9a51430d98ae09fab87a6defe6a678cbc3c87f905d4b2f6",
-        "interior-1.webp": "5366d3484074230593d8335152226b2e3a2df3b6ee9b51dd79c9b8369075cdef",
-        "interior-2.webp": "20a9f093d6d6fae94af04fb0a376308b5965daddea24aaaa2c151f4ba65f02b0"
+        "top.webp": "2fd73e794c418dc26fdf19f6500289e87c86f3a0c30b1efb1c53f8b3fd8a6107",
+        "interior-1.webp": "6be1c63efe952805d2e5937b65eb1da7e74857fa3324cd0a1c404203f2f3b5ca",
+        "interior-2.webp": "7cfbd620b25063d37074c01cf7407664e7d1810b92387f832004188aba22136a"
       },
       "images_updated_on": "2026-12-23",
       "name": "Treasury Of Weights",
@@ -8130,7 +8130,7 @@
       },
       "doors": 3,
       "id": "SpikeWheelChamber",
-      "source_hash": "9b870389f6f4bd8c1e61229acfe9796943106e2e8b18569c4a0c983d8c7347eb",
+      "source_hash": "fce5a6de665da2d5128a4c87219fb404d637ff5a75dbd8869f9950b0c250d509",
       "image_hashes": {
         "top.webp": "f72ad4fce3ab3bfe84fe74cb64ae8612eac8b5438c2a2e2a4d709108283b085a",
         "interior-1.webp": "c422ff981ce1693281c22f7121117c60110779e9bd128fc344d0915d8a2bd6fb",
