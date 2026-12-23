@@ -15,7 +15,7 @@ SM_Bld_Base_Floor_01,Buildings,2.5,0.0,2.5,2,res://scenes/environment/synty/libr
 SM_Bld_Base_Floor_Combined_01,Buildings,2.5,0.101,2.5,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Combined_01.tscn,,Court Of Cats
 SM_Bld_Base_Floor_Half_01,Buildings,2.5,0.101,1.25,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Half_01.tscn,,
 SM_Bld_Base_Floor_Quarter_01,Buildings,1.25,0.101,1.25,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Quarter_01.tscn,,
-SM_Bld_Base_Pillar_01,Buildings,0.428,3.007,0.428,46,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Pillar_01.tscn,,"Court Of Cats, Treasury Of Weights"
+SM_Bld_Base_Pillar_01,Buildings,0.428,3.007,0.428,46,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Pillar_01.tscn,,"Court Of Cats, Long Trap Gallery, Trap Gallery, Treasury Of Weights"
 SM_Bld_Base_Pillar_02,Buildings,0.428,3.007,0.428,68,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Pillar_02.tscn,,"Eye of Ra, Guardian's Bell"
 SM_Bld_Base_Pillar_03,Buildings,0.428,3.007,0.214,46,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Pillar_03.tscn,,
 SM_Bld_Base_Pillar_04,Buildings,0.214,3.007,0.214,44,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Pillar_04.tscn,,
@@ -54,7 +54,7 @@ SM_Bld_Base_Wall_Corner_Round_01,Buildings,0.112,3.006,0.112,20,res://scenes/env
 SM_Bld_Base_Wall_Corner_Round_Half_01,Buildings,0.112,1.503,0.112,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Corner_Round_Half_01.tscn,,
 SM_Bld_Base_Wall_Door_01,Buildings,2.5,3.006,0.288,108,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Door_01.tscn,,
 SM_Bld_Base_Wall_Door_Double_01,Buildings,2.5,3.006,0.288,108,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Door_Double_01.tscn,,
-SM_Bld_Base_Wall_Door_Double_Large_01,Buildings,2.5,3.006,0.288,112,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Door_Double_Large_01.tscn,,Sunken Shrine
+SM_Bld_Base_Wall_Door_Double_Large_01,Buildings,2.5,3.006,0.288,112,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Door_Double_Large_01.tscn,,"Long Trap Gallery, Sunken Shrine, Trap Gallery, Treasury Of Weights"
 SM_Bld_Base_Wall_Door_Large_01,Buildings,2.5,3.006,0.288,108,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Door_Large_01.tscn,,
 SM_Bld_Base_Wall_Half_01,Buildings,2.5,1.506,0.225,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Half_01.tscn,,"Anubis Trial, Court Of Cats, Fallen Queen, House Of Linen, Treasury Of Weights"
 SM_Bld_Base_Wall_Half_02,Buildings,1.25,3.006,0.225,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Half_02.tscn,,
@@ -126,7 +126,7 @@ SM_Bld_Tent_01,Buildings,3.987,2.969,3.239,1804,res://scenes/environment/synty/l
 SM_Bld_Tent_02,Buildings,6.209,3.342,3.882,1146,res://scenes/environment/synty/library/Buildings/SM_Bld_Tent_02.tscn,,
 SM_Bld_Tent_03,Buildings,2.83,3.132,3.198,704,res://scenes/environment/synty/library/Buildings/SM_Bld_Tent_03.tscn,,
 SM_Bld_Trim_01,Buildings,2.5,0.317,0.212,12,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_01.tscn,,"Burial Hall Complex, Chamber of Silence, Dogleg Climb, Guardian's Bell, Pit Planks Room, Sundered Processional Court, Terraced Court"
-SM_Bld_Trim_02,Buildings,2.5,0.402,0.239,62,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_02.tscn,,"Anubis Burial Chamber (Playable Study), Anubis Trial, Burial Hall Complex, Canopic Passage, Chamber of Silence, Court Of Cats, Dual Route Gallery, Eye of Ra, Fallen Queen, Hall of Echoes, Hall of Two Jaws, House Of Linen, Intro Room Spikes, Keyed Route Threshold, Pit Planks Room, Rising Procession, Scarab Chasm, Sundered Processional Court, Sunken Shrine, Switchback Ascent"
+SM_Bld_Trim_02,Buildings,2.5,0.402,0.239,62,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_02.tscn,,"Anubis Burial Chamber (Playable Study), Anubis Trial, Burial Hall Complex, Canopic Passage, Chamber of Silence, Court Of Cats, Dual Route Gallery, Eye of Ra, Fallen Queen, Hall of Echoes, Hall of Two Jaws, House Of Linen, Intro Room Spikes, Keyed Route Threshold, Long Trap Gallery, Pit Planks Room, Rising Procession, Scarab Chasm, Sundered Processional Court, Sunken Shrine, Switchback Ascent, Trap Gallery, Treasury Of Weights"
 SM_Bld_Trim_03,Buildings,2.5,0.32,0.112,286,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_03.tscn,,"Court Of Cats, Eye of Ra, Fallen Queen, Guardian's Bell, House Of Linen, Offering Court, Scarab Chasm"
 SM_Bld_Trim_04,Buildings,2.5,0.793,0.138,276,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_04.tscn,,"Burial Hall Complex, Court Of Cats, Dual Route Gallery, Fallen Queen, Guardian's Bell, Hall of Two Jaws, House Of Linen, Hundred Pillars, Jackals Jaw, Keyed Route Threshold, Pit Planks Room, Rising Procession, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, Sunken Sun, Sunwheel Arena, Switchback Ascent, Terraced Court"
 SM_Bld_Trim_05,Buildings,2.184,0.276,0.444,84,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_05.tscn,,
