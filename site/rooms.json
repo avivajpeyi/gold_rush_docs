@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 104,
-  "image_count": 312,
+  "room_count": 105,
+  "image_count": 315,
   "capture": {
     "size": [
       960,
@@ -2290,6 +2290,82 @@
       "category": "treasure",
       "scene": "res://scenes/dungeon/procedural/rooms/eye_ra.tscn",
       "map": "res://levels/trenchbroom/maps/eye_ra.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -16.0,
+          -6.63,
+          -12.0
+        ],
+        "size": [
+          32.0,
+          15.23,
+          24.001
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            46.215,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            0.985,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -5.9,
+            -0.4,
+            6.62
+          ],
+          "file": "interior-1.webp",
+          "label": "The fallen obelisk and the crown",
+          "target": [
+            8.2,
+            1.3,
+            -5.0
+          ]
+        },
+        {
+          "eye": [
+            1.4,
+            -0.4,
+            -5.54
+          ],
+          "file": "interior-2.webp",
+          "label": "The passage under the carved shaft",
+          "target": [
+            2.48,
+            -0.4,
+            1.0
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 4,
+        "removed_roof_triangles": 0
+      },
+      "doors": 3,
+      "id": "fallen_queen",
+      "source_hash": "7f902a76a466c9dd78eb699ecd1242dcb0eaee146fb05a1f1b9071d6a13f2c1f",
+      "image_hashes": {
+        "top.webp": "1c49591ef8ea1fcf9f6fff5c8907aca2407104c23cb5682ae801aa655b0e3365",
+        "interior-1.webp": "2d0b0d50af8ecfb64ec978c99f5f3c9bd61144feea632f75261105dd17084a2f",
+        "interior-2.webp": "4f29485ef555273f1f8583c1101feb54dbfd29f79b0f6853544174ec088e7bf7"
+      },
+      "images_updated_on": "2026-12-23",
+      "name": "Fallen Queen",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/fallen_queen.tscn",
+      "map": "res://levels/trenchbroom/maps/fallen_queen.map"
     },
     {
       "bounds": {
