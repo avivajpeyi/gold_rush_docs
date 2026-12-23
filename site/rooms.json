@@ -3038,11 +3038,11 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "b0a4f8d75c7f61b5d1f862ac2c1e26b3c0a7971730715b96f173320476b0dbfb",
+      "source_hash": "03d77636f74e5a1484a8c6107f14b79ae6dbb6e1766d0375f6cd261a26cde96f",
       "image_hashes": {
-        "top.webp": "6fe6154e50eff9ba8379ee4ae3948e1c9338b122ea07477b6f9f58f44317cbe8",
-        "interior-1.webp": "849c70340d89507901fdc2595952719d497c4ed0e55754612274d4e44d319adf",
-        "interior-2.webp": "194c5c6aad4513a59ca5688857811c35b8a790e97a89148c0ccabc2e7abaca55"
+        "top.webp": "2a9a36f186d105e4417b6adeed3eb0c13ee7802c934dca6e7a1755c7532c58a0",
+        "interior-1.webp": "0f9d02c5cab821e718d88c772ada04cee0ac6aa9f43d1391373e3ada095a2f38",
+        "interior-2.webp": "199de37f995e10081bc8734c933402ee955fd7229fbe9259ecae5f1a3b1483ba"
       },
       "images_updated_on": "2026-12-23",
       "name": "Hundred Pillars",
@@ -3494,11 +3494,11 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "bec8ed301dea6508ab4c674a92629f10f3b62d4d66252f1d37b3e886a266e66c",
+      "source_hash": "dd1d69748d79032c00c5d5266e5c3444620f52e17e5a0531421a6de63e05759a",
       "image_hashes": {
-        "top.webp": "8ae6dc7c7e9b0f261556c3c32dc95615156d07bbb5e466a2413a3d0c4254098d",
-        "interior-1.webp": "5792a59287288d1a133be21acd11be405b22b0d585c9747f447756580769ca89",
-        "interior-2.webp": "9aa4666d4eaf379edacdf75dd10468971408a256a6876607fbae7f2ba25830f6"
+        "top.webp": "ba2b3ef17528cd7febe5cbfc0ff22b0232dc4e9a4bf2c3770f8834d646c16ab3",
+        "interior-1.webp": "438e678fe0d2eaae982ef4383215a827a76accb41ce988a6d5b0136a9041f4ac",
+        "interior-2.webp": "5c24a1b686f09a9083fb08dba7d7bb30ef7a00cd604b8d17073ccafdb23b26ab"
       },
       "images_updated_on": "2026-12-23",
       "name": "Jackals Jaw",
@@ -5546,13 +5546,13 @@
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "5d339abbac919349e83ab23c13e73a8f99bcdf80e69f68b125670a7d6aed52c1",
+      "source_hash": "739501a1fdea877434eb99696c7306493e5419b24b53a2accedd9909db0a0140",
       "image_hashes": {
-        "top.webp": "66a06a9b9d92935eae27fdb2579d7e77e90ee9c90e590858cd752af0fe60d81d",
-        "interior-1.webp": "b7873cbd4cf880680bddfe881809d07175defc9450738887d1958c1abeda18c5",
-        "interior-2.webp": "0e92ddcd81f0c2633f1186bb5c82ab45152ed7dc4506aca24dfa2677a2d0fa7a"
+        "top.webp": "7fad9415717f8e5688aa6506a271849f331d0fc68a47f6629320b04c202df3fa",
+        "interior-1.webp": "e4965dde54a5c57f388bf4ef03f301e76c61d0788bbfb6e115aa29a92d39b2ae",
+        "interior-2.webp": "37f5c146406f680529d27860a249a17f4ce500f97ce3fbe8a4aaad1c7a1e1d02"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Skyless Ziggurat",
       "kind": "Room",
       "category": "relic",
@@ -6230,11 +6230,11 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "ea1b08b8a768e36609a16e9f95d0120039bd9629c9bac7cc8cf78f9ad93cc044",
+      "source_hash": "8b6242c5790b4b465ebafcc76aafada12700fdca1754d831a2c544fecb8d204b",
       "image_hashes": {
-        "top.webp": "f4c35a3b7e882651b367673b44347f6ac7ecc5dd193de64bf8a3db9e4ce5ba3e",
-        "interior-1.webp": "0b94d2eb227aa9cc67af43a44742c50bfe1045f08cc34a32642b01c520638dfa",
-        "interior-2.webp": "e0ba180e84c61f87b1712748f79242bc2ff77702891eacb1cad0cdc8f98cbac9"
+        "top.webp": "08a5f6a69b18695b3c8cadac4339f61f05f987357c2dc9b773d6481e0de08116",
+        "interior-1.webp": "550cf9ad785b43c1ca5ed8f4e357c543542e81b261c6941efb2cba028a685aaf",
+        "interior-2.webp": "e5ce34618058c8d6f99170dfe002d55f5d436ea9f9e9023f00815465b0d197b7"
       },
       "images_updated_on": "2026-12-23",
       "name": "Sunken Sun",
