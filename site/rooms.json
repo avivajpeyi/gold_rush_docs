@@ -1746,13 +1746,13 @@
       },
       "doors": 0,
       "id": "opening_courts",
-      "source_hash": "ebb45781c5eb17b6cea0d453f5f9199aa2a9bf4a927b0d3151860d27fa793622",
+      "source_hash": "d2acde9e29fd17facfb99521fa0f7541029a3b7592826dbb103be6afda9b1867",
       "image_hashes": {
         "top.webp": "30c8c67146d67a59eef0d86a42737660aed79bcbf341b8b26e23bd4f7368a560",
-        "interior-1.webp": "bc5c795637f68e4fbd6b8234f58516d7b5f2cb8212a083ca3f45689dfc0d05db",
-        "interior-2.webp": "392f8cde7a1a9806a1173c565d25186be66e6a7cb11c6bbd296ad9fa784ccd4d"
+        "interior-1.webp": "6d32fb6a3a470ac7e2c80afecfb136ce73f6d89e37797b5803875b821065d9dc",
+        "interior-2.webp": "90f0180dc50b9befd738f8d60166d22e704c23c0abb153464858ee48f2331996"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Courts of Anubis",
       "kind": "Entrance",
       "category": "standard",
@@ -3266,13 +3266,13 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "f3a771718c4d2ad0e1da7e4eb45a8d71b290a2dad79e6cd8adbae34dd8cfef0b",
+      "source_hash": "c65fbeea68883d7c0bdf0569f3791c134be5a317288a03800f7c7e3bca6d0ebe",
       "image_hashes": {
-        "top.webp": "af950beb1fb453477c5462ce5e536ae9c1cc68be7714f56eb42f5327d468c94f",
-        "interior-1.webp": "1eb013aa5ff9222b9fce7d32c2f8917c59c2da11d484323af2b039c8b006d003",
-        "interior-2.webp": "0e59532f5bd4c1f121caf5b4d605c53ef5523356406bad2c7504138f17c91e55"
+        "top.webp": "98a5d399c1895f8c27af1e7a7c2ceffe45d4ac75c302c068819f61c6d7411d57",
+        "interior-1.webp": "a372126361e10c276c44412fd1fbda54f87759a5e5f8505dff6bcc1972663f5c",
+        "interior-2.webp": "2149ec35bd907b37f530c33f2167b5682076af83e366e82bc5e42b6b924a0a21"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Intro Room Spikes",
       "kind": "Entrance",
       "category": "standard",
