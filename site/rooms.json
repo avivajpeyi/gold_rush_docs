@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 107,
-  "image_count": 321,
+  "room_count": 110,
+  "image_count": 330,
   "capture": {
     "size": [
       960,
@@ -4879,6 +4879,82 @@
       "bounds": {
         "origin": [
           -8.0,
+          -2.4,
+          -12.0
+        ],
+        "size": [
+          16.0,
+          8.42,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            40.23,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.81,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -2.54,
+            -0.4,
+            -6.68
+          ],
+          "file": "interior-1.webp",
+          "label": "The blue crown above the broken column",
+          "target": [
+            -0.52,
+            -0.07,
+            4.0
+          ]
+        },
+        {
+          "eye": [
+            5.5,
+            1.12,
+            6.35
+          ],
+          "file": "interior-2.webp",
+          "label": "The return stair and the queen’s dais",
+          "target": [
+            -2.15,
+            -0.15,
+            8.2
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 9,
+        "removed_roof_triangles": 0
+      },
+      "doors": 2,
+      "id": "queens_gallery",
+      "source_hash": "2c49a28dbda6e37d790ec3840ea759895bb4f2c2046fac79314ed44897be85e4",
+      "image_hashes": {
+        "top.webp": "377404716cd31cde309e620f9d6652dd10024951db85167f40e385a0b8e7b0d5",
+        "interior-1.webp": "9cfa79ce9557ac11a1ad42c0b73374b6b3245dd854984acc56e907012b4d9deb",
+        "interior-2.webp": "b2b795ce11da97286f6d1e851eb9d95cbdeacca44d57e56f578f5dee198c4fcd"
+      },
+      "images_updated_on": "2026-12-23",
+      "name": "Queen’s Gallery",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/queens_gallery.tscn",
+      "map": "res://levels/trenchbroom/maps/queens_gallery.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
           -2.3,
           -8.0
         ],
@@ -5634,6 +5710,158 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/spawn_room.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/spawn_room.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -2.4,
+          -8.0
+        ],
+        "size": [
+          16.0,
+          7.32,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.58,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.26,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            4.0,
+            -0.4,
+            -7.4
+          ],
+          "file": "interior-1.webp",
+          "label": "The sphinx faces the northeast branch",
+          "target": [
+            0.0,
+            0.1,
+            2.26
+          ]
+        },
+        {
+          "eye": [
+            -7.3,
+            -0.4,
+            -4.0
+          ],
+          "file": "interior-2.webp",
+          "label": "East past the offering shelf",
+          "target": [
+            5.0,
+            -0.4,
+            -3.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 8,
+        "removed_roof_triangles": 0
+      },
+      "doors": 3,
+      "id": "sphinx_turn_ne",
+      "source_hash": "949708d536bff71fa5e94cc97716999ccde3d2c2e6c1aa4034c5e59a200a3ca8",
+      "image_hashes": {
+        "top.webp": "5f5de328387113c39bbb6bee9d990258e121ae0ea8569125f0561898dcfb6fb7",
+        "interior-1.webp": "6003fd7c651c0afa5ebb0799bbae18ce68ebc207895bd4d474d6fe7f2ce5e2bf",
+        "interior-2.webp": "5555228f64cde3236f568a71754069cbe688f74d85d3b053cee7b9e2a0c1dbbd"
+      },
+      "images_updated_on": "2026-12-23",
+      "name": "Sphinx Turn · NE",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/sphinx_turn_ne.tscn",
+      "map": "res://levels/trenchbroom/maps/sphinx_turn_ne.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -2.4,
+          -8.0
+        ],
+        "size": [
+          16.0,
+          7.32,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.58,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.26,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -4.0,
+            -0.4,
+            -7.4
+          ],
+          "file": "interior-1.webp",
+          "label": "The sphinx faces the northwest branch",
+          "target": [
+            0.0,
+            0.1,
+            2.26
+          ]
+        },
+        {
+          "eye": [
+            7.3,
+            -0.4,
+            -4.0
+          ],
+          "file": "interior-2.webp",
+          "label": "West across the inlaid crossing",
+          "target": [
+            -5.0,
+            -0.4,
+            -3.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 8,
+        "removed_roof_triangles": 0
+      },
+      "doors": 3,
+      "id": "sphinx_turn_nw",
+      "source_hash": "77933ca40024b20ebccdec2e91a29153bcd40aac4f8b4cf89e0dec258a924056",
+      "image_hashes": {
+        "top.webp": "f7ff22244458029bf8be3f01fe2f0cc146a1c2dd9409e62a8a23961c661b4b7b",
+        "interior-1.webp": "65bc3c7478d59421e45357706b681042b908558181ce376c73b06fe33cff4f2d",
+        "interior-2.webp": "beb0d0f23fecdbe609626ecd758fd3e51a66205bdf44fe890ac80534f6c3327a"
+      },
+      "images_updated_on": "2026-12-23",
+      "name": "Sphinx Turn · NW",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/sphinx_turn_nw.tscn",
+      "map": "res://levels/trenchbroom/maps/sphinx_turn_nw.map"
     },
     {
       "bounds": {
