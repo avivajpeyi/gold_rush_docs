@@ -5318,10 +5318,10 @@
       },
       "doors": 3,
       "id": "royal_mint",
-      "source_hash": "d8769f1b18a9afe2966707ca28520cac60de0bc0adb0f68bacb255ed42f2b11f",
+      "source_hash": "4b9a068b1663c4587561facd5da04d3fec06066837808f51a113f2f74e55369a",
       "image_hashes": {
-        "top.webp": "37a589cecefd21d1dd6f55b2ceccc01f013baad642cb4e97ea92e7a6b5582bad",
-        "interior-1.webp": "927a432acd5c782bda376d772de45b7aa24b5f7f2434a0d32de09b1fdaf30563",
+        "top.webp": "21ce4cd8db8654dcf09c6fdd1d0a33ae69b99aa697c9839f43678f0485f8bf5b",
+        "interior-1.webp": "ebbc6fe11dd3a7269206ee9ed4bc2a8f4e3c9c571f049b8077acd10aca8f9df1",
         "interior-2.webp": "11bf110d2fc904011ce17c8f4de5370244d50eb4aaf8832d91c4a73bb16b6ded"
       },
       "images_updated_on": "2026-12-23",
