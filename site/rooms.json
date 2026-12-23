@@ -2653,15 +2653,15 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 8,
+        "hidden_overhead_nodes": 5,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "guardian_landing",
-      "source_hash": "5b84fffeb39d5e9639f46526a2e1b57a1e8fdb21328574d58308048771fa3037",
+      "source_hash": "b35fa9cee50bf8eca65b9c74280ebe5b58e7352573cb6156a7f132d03c6477d1",
       "image_hashes": {
-        "top.webp": "c0191200243ff593b75a3c5217984f1643b497882142a518eb3fcbf7b2d66294",
-        "interior-1.webp": "493da66609e97e187c971ac9bc953c75e9823be3f37d1520f97a1327bb45f8b3",
+        "top.webp": "14d441598dce49e965bb6045b627d01eaadaac88121219049e735b415dbde139",
+        "interior-1.webp": "1d8e29b795c2e6f61de73bc7874386bf7af51bc9373eeee16a42b66c60791883",
         "interior-2.webp": "c17f9247ebc75ff1778ffe2db000d406fb3c118014a21603b84f8bf28f4156e1"
       },
       "images_updated_on": "2026-12-23",
