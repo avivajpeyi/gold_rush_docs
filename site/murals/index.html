@@ -32,24 +32,45 @@ footer { display:flex; justify-content:space-between; margin:10px 0 14px }
 section { display:grid; grid-template-columns:1fr 1fr; gap:18px }
 section a { display:flex; flex-direction:column; gap:6px }
 section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
-:is(#paintings, #new-walls) { margin:0 0 38px }
-:is(#paintings, #new-walls) figure, .cuts figure { margin:0 }
-:is(#paintings, #new-walls) img, .cuts img { aspect-ratio:auto; height:auto }
-:is(#paintings, #new-walls) figcaption, .cuts figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
-:is(#paintings, #new-walls) figcaption a { display:inline }
-:is(#paintings, #new-walls) strong { display:block; font:22px/1.35 Georgia,serif; color:#f2e8d6 }
-#new-walls .wide { grid-column:1 / -1 }
+:is(#paintings, #new-walls, #eternity-walls) { margin:0 0 38px }
+:is(#paintings, #new-walls, #eternity-walls) figure, .cuts figure { margin:0 }
+:is(#paintings, #new-walls, #eternity-walls) img, .cuts img { aspect-ratio:auto; height:auto }
+:is(#paintings, #new-walls, #eternity-walls) figcaption, .cuts figcaption { margin-top:7px; font-size:14px; color:#c7bfb1 }
+:is(#paintings, #new-walls, #eternity-walls) figcaption a { display:inline }
+:is(#paintings, #new-walls, #eternity-walls) strong { display:block; font:22px/1.35 Georgia,serif; color:#f2e8d6 }
+:is(#new-walls, #eternity-walls) .wide { grid-column:1 / -1 }
 @media(max-width:620px) { section { grid-template-columns:1fr } button { flex:auto; padding:7px } }
 </style>
 <main>
 <a href="../">← Gold Rush room atlas</a>
 <h1>Painted stone</h1>
-<a href="#tomb">Earlier paintings</a> &nbsp;·&nbsp; <a href="#originals">Original murals</a> &nbsp;·&nbsp; <a href="#fractures">Wall cracks</a>
-<h2 id="new">Four new murals</h2>
+<a href="#new">Bastet and the banquet</a> &nbsp;·&nbsp; <a href="#tomb">Earlier paintings</a> &nbsp;·&nbsp; <a href="#originals">Original murals</a> &nbsp;·&nbsp; <a href="#fractures">Wall cracks</a>
+<h2 id="eternity">Harvest, ritual and tribute</h2>
+<p>Follow the blue canal between the two harvest scenes, look for the adze at the mummy’s lips, then trace the procession to the throne. Open any image at full size.</p>
+<nav aria-label="Harvest, ritual and tribute views">
+<button data-lamp="room" aria-controls="eternity-walls" aria-pressed="true">In the room</button>
+<button data-lamp="stone" aria-controls="eternity-walls" aria-pressed="false">Painted stone</button>
+<button data-lamp="torch" aria-controls="eternity-walls" aria-pressed="false">Torchlight</button>
+</nav>
+<section id="eternity-walls">
+<figure>
+<a href="fields-of-eternity-room.webp" data-painting="fields-of-eternity"><img src="fields-of-eternity-room.webp" alt="Date palms and wheat above a canal, with a ploughman and two oxen below."></a>
+<figcaption><strong>The Fields of Eternity</strong><a href="../index.html#waters_nile">The Waters of the Nile</a> · 9.2 m wide<br>Look back at the entrance from the basin. The harvest fills the wall to the left of the doorway.</figcaption>
+</figure>
+<figure>
+<a href="opening-of-the-mouth-room.webp" data-painting="opening-of-the-mouth"><img src="opening-of-the-mouth-room.webp" alt="A priest raises a ritual adze to the gold mask as an attendant steadies the mummy."></a>
+<figcaption><strong>The Opening of the Mouth</strong><a href="../index.html#jackals_jaw">Jackal’s Jaw</a> · 11.7 m wide<br>From the east aisle, face the north wall. The two sconces sit at the priests’ feet.</figcaption>
+</figure>
+<figure class="wide">
+<a href="treasures-of-the-kingdom-room.webp" data-painting="treasures-of-the-kingdom"><img src="treasures-of-the-kingdom-room.webp" alt="Four bearers bring ivory, a blue vessel, a broad collar and a golden cup to the seated pharaoh."></a>
+<figcaption><strong>The Treasures of the Kingdom</strong><a href="../index.html#sundered_processional_court">Sundered Processional Court</a> · 16.2 m wide<br>Walk along the east wall from the northeast corner. The bearers lead you south past the columns toward the king.</figcaption>
+</figure>
+</section>
+<h2 id="new">Bastet, the scales, the banquet and the serpent</h2>
 <p>Bastet sits between two shrine pillars. In the Hall of Pendulums, a serpent stretches across the west wall. Switch between inspection light and torchlight to see how the pigment wears away across the stone. Open a painting for the full view.</p>
-<nav aria-label="New mural lighting">
-<button data-lamp="stone" aria-pressed="true">Inspection light</button>
-<button data-lamp="torch" aria-pressed="false">Torchlight</button>
+<nav aria-label="Bastet, scales, banquet and serpent lighting">
+<button data-lamp="stone" aria-controls="new-walls" aria-pressed="true">Inspection light</button>
+<button data-lamp="torch" aria-controls="new-walls" aria-pressed="false">Torchlight</button>
 </nav>
 <section id="new-walls">
 <figure>
@@ -196,8 +217,11 @@ section img { aspect-ratio:16/10; object-fit:contain; background:#0e0d0c }
 <script>
 const lamps = document.querySelectorAll('[data-lamp]')
 for (const button of lamps) button.onclick = () => {
-  for (const other of lamps) other.setAttribute('aria-pressed', other === button)
-  for (const link of document.querySelectorAll('[data-painting]')) {
+  const walls = document.getElementById(button.getAttribute('aria-controls'))
+  for (const other of button.parentElement.querySelectorAll('[data-lamp]')) {
+    other.setAttribute('aria-pressed', other === button)
+  }
+  for (const link of walls.querySelectorAll('[data-painting]')) {
     link.href = link.querySelector('img').src = link.dataset.painting + '-' + button.dataset.lamp + '.webp'
   }
 }

@@ -3342,13 +3342,13 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "6bd9b5cb5f4d8765869cd96a15d6f7673ee63b9fdc8b0ae9432e8475a9f8a81d",
+      "source_hash": "bec8ed301dea6508ab4c674a92629f10f3b62d4d66252f1d37b3e886a266e66c",
       "image_hashes": {
-        "top.webp": "9aa20f4c97d14d4664921c7bfbbf6ff72fecef5ec408fbbad2ea17c286c96f17",
-        "interior-1.webp": "fcd6bea5882a062a2027526839b3b844d3c87a75893856cdf7efe914d29cc7f0",
-        "interior-2.webp": "a409cdd6ddd2906690e07915945757c3aaa04569686ad36bd8bac65bd4f960fc"
+        "top.webp": "8ae6dc7c7e9b0f261556c3c32dc95615156d07bbb5e466a2413a3d0c4254098d",
+        "interior-1.webp": "5792a59287288d1a133be21acd11be405b22b0d585c9747f447756580769ca89",
+        "interior-2.webp": "9aa4666d4eaf379edacdf75dd10468971408a256a6876607fbae7f2ba25830f6"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Jackals Jaw",
       "kind": "Room",
       "category": "relic",
@@ -5698,13 +5698,13 @@
       },
       "doors": 4,
       "id": "sundered_processional_court",
-      "source_hash": "038ae564bdf55fe72b7726c6d134fec66fe60c690a02801460e6fc17ee1db447",
+      "source_hash": "091d8c2590c30d711ede1fd74ae356e8a16e989c9e0b40b3d641426ee3459534",
       "image_hashes": {
-        "top.webp": "75fe20924ea28d54b68a283711d8b788234fdd6417836f4db428de5c16bafa59",
-        "interior-1.webp": "7b541d55b9e99fc52ede60a117b781cafd34d7346a3bdc1b68c0bc0028aa6fe7",
+        "top.webp": "232375c26b5a27172851c754a5a4d5545d34a46bc6cc09b5381a462df3f32b0a",
+        "interior-1.webp": "444e71ce401fc771f5d9340a93d0c3bd8295820d2adc6edbe4d3f47b31baade7",
         "interior-2.webp": "aa4681d6c842abb170956c30af772c0b92ad9c66395662b702b8adc182246511"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Sundered Processional Court",
       "kind": "Room",
       "category": "standard",
@@ -7294,13 +7294,13 @@
       },
       "doors": 1,
       "id": "waters_nile",
-      "source_hash": "94866e1ee315638209f1b6198d3479583cbeefa9d577b5830215ecf5a65c1773",
+      "source_hash": "3560b745a0514d463c9d9b452eb0077479a0855e2821a5af41da154e69548268",
       "image_hashes": {
-        "top.webp": "5c5b23e43f04403db06474a0de2b6bd71b180310f7d132cb4aec505c75ab2edb",
-        "interior-1.webp": "3685ed812314a6b657d5adf86e7d25e98d48624929a14e06bb176de84bae75b9",
-        "interior-2.webp": "83a9c2ac92afcf87175682bf1f038d3337a5014fd55cfc47b650f82395c6399f"
+        "top.webp": "803612224d2c45cd6e7bb872975af434ac7e161d745f852d536b81f2db86d83f",
+        "interior-1.webp": "1a78a0c901eaec564e235ed45529a17f997e115a1a637bfefc8970be2fcbffcd",
+        "interior-2.webp": "61e595cb77ab9fd4756d2f7eed776c56232c30dcee49b25d35c8ffa95ab784fa"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "The Waters of the Nile",
       "kind": "Room",
       "category": "treasure",
