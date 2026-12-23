@@ -6230,13 +6230,13 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "075ea39986b0ef47c83db87dd0222e3e3d006f98224f502cdcb0ea6d4c0a8618",
+      "source_hash": "ea1b08b8a768e36609a16e9f95d0120039bd9629c9bac7cc8cf78f9ad93cc044",
       "image_hashes": {
-        "top.webp": "d621ca1a30872d5d06aa88cb48aaf91b11db4a1e4a586349956f97465068b8c8",
-        "interior-1.webp": "fde850804dd830c537d17ab9cfaa78ab20856256586d1b8e45695d400bf44874",
-        "interior-2.webp": "4e21668fe08b72b443fd737e71cbc102df8696158078e92e145c8169428848fb"
+        "top.webp": "f4c35a3b7e882651b367673b44347f6ac7ecc5dd193de64bf8a3db9e4ce5ba3e",
+        "interior-1.webp": "0b94d2eb227aa9cc67af43a44742c50bfe1045f08cc34a32642b01c520638dfa",
+        "interior-2.webp": "e0ba180e84c61f87b1712748f79242bc2ff77702891eacb1cad0cdc8f98cbac9"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Sunken Sun",
       "kind": "Room",
       "category": "relic",
