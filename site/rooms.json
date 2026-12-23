@@ -4026,13 +4026,13 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "57e81aa4b06a746232211712eb94a662dff5fcf6dff63092d136be93762dc249",
+      "source_hash": "019e3c6cb5c71b722e5d7d6ce3010d286d4cfc610158e9b9bcf1271054f6c224",
       "image_hashes": {
-        "top.webp": "d162142d033117da967db212d776a9f4e76febcb3c965ee1513c3bccd4158c97",
-        "interior-1.webp": "9b85f17edb9248e4f26f25e3df76472eb09f10b47f0eb13e20b7ec7886ac3ecb",
-        "interior-2.webp": "3d0a6ad4ca9c678cea9666f992ad2cfeefd7731e0216ef3f954ea05085564712"
+        "top.webp": "630436d09725e8916351394899547cebbe9c0e7342a902d46306054e7ecdfb23",
+        "interior-1.webp": "01fed6fe9dd164c1d3df0f3e75e6f920fedd80c96d483dd78ecf299ee0e15d16",
+        "interior-2.webp": "ff8246e77981ed29edbc11e771bcd5c452eaf1ad361d7e60922577536c301cd2"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Long Trap Gallery",
       "kind": "Room",
       "category": "standard",
@@ -7446,13 +7446,13 @@
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "3a1497b3a8229379d25e87fecab974e0bb03aa42823450a5daa85e3c012bfb27",
+      "source_hash": "fe6715b2557681aafe237ec0bb7ac15aaa9bc6a59f63edcdd823fe8143c2bf75",
       "image_hashes": {
-        "top.webp": "137fb4c37b713a8a045f4e9a524108529d53af2d0369afcdc3ef380900ca4779",
-        "interior-1.webp": "4fcc8cb5d0e123cb9abb246f92f2a4190a5a6b67ca8458c294fe0257e408d508",
-        "interior-2.webp": "2f661c3005776bb4e319501da5518c2691409bdd41e8e538f732eeb3c5fe4fae"
+        "top.webp": "e41cf54d684533cfb59bab288fa19cbe41130d41d0afb1429c0cc3dade149a8e",
+        "interior-1.webp": "b0a0f52efa2f839432da00fddd617b0cf76297382ecb20ab16f8f6b2167a0102",
+        "interior-2.webp": "41ffd22dce78481525130fd3686103e9b979f43f305ac55738184be995d212be"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-23",
       "name": "Trap Gallery",
       "kind": "Room",
       "category": "standard",
@@ -7598,9 +7598,9 @@
       },
       "doors": 2,
       "id": "treasury_of_weights",
-      "source_hash": "8e3a038b1afbc2e6b6770a8fbb66e0c84141ef86072f94b6624c6ea898aec411",
+      "source_hash": "f2815313cc3abeed9fa996bf1a921555fc11e3e1b8990f815b9c3994ead5549b",
       "image_hashes": {
-        "top.webp": "726c6cf6c274f025babae38fbb77c6b3434ee00c9ac5e9aa92658921e079f114",
+        "top.webp": "2fd73e794c418dc26fdf19f6500289e87c86f3a0c30b1efb1c53f8b3fd8a6107",
         "interior-1.webp": "6be1c63efe952805d2e5937b65eb1da7e74857fa3324cd0a1c404203f2f3b5ca",
         "interior-2.webp": "7cfbd620b25063d37074c01cf7407664e7d1810b92387f832004188aba22136a"
       },
