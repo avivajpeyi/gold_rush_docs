@@ -4097,16 +4097,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 5,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "60b6cbe8f01579a4f506a529c7ebd7bf57e4a7451077c257b67dddee3e2b1bdd",
+      "source_hash": "8267373fcd2780f546be1243574699383ef6200ae6685b57e9638ad6f0448b1b",
       "image_hashes": {
-        "top.webp": "11c535fe1f35d6d04f2b87cf28946c7a4375907904e0c66898485c8f1224a6bd",
-        "interior-1.webp": "7c82111706ab6d173fc86ba8cc8b8a1afbad7743cd189ee703b289b876ab54b8",
-        "interior-2.webp": "9b27c39678ff3ff4be5bf93a98d3449947d279a8cee915bbfb720cbeb82444fb"
+        "top.webp": "a6069eaceb2f81155c7b386238e4dc293b96ce860cca7926b8397e9f3bac49c8",
+        "interior-1.webp": "aefa7ff103a7be80c701af940766d8419adb0df087b111e254e2abd44de60ef6",
+        "interior-2.webp": "d3470c41cdfae11726654b7a26aff8305599877e79d0f1ae5d1479eb8cca1ab0"
       },
       "images_updated_on": "2026-12-24",
       "name": "L Shaped Passage",
