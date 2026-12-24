@@ -1442,11 +1442,11 @@
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "893f7d04e0d45667b5b14e772612303046c174f700ddc4ee44c248629fed2886",
+      "source_hash": "cdad1f3c98cde88fa35d2d56dd85110b181c1838916b59bb2ba1c8966f662160",
       "image_hashes": {
-        "top.webp": "f15fc263715eba9562c92f8a480f05f459f7b937c4a40515501f8ad42e672e15",
-        "interior-1.webp": "07332428a74ae34662a91e5c0aaaa57f84e226f12a740d762f1fec26c8726bc8",
-        "interior-2.webp": "9df857ebe877412cb757bd5a80133dc05aea37d007790364cda43ade3fd45f22"
+        "top.webp": "1efe73f780bfb7385f9f481afc3310696b3ad4a67f6f44d423da64686d5be946",
+        "interior-1.webp": "f8957e1dc93be6d75d5e0828f45b14ea7847dad03a31b1dbb77e24c44a9dc0b6",
+        "interior-2.webp": "03bf3cac59b45e2de1d43148cc31d8042bef24a952dd9cda1cff9dc6d0eb4038"
       },
       "images_updated_on": "2026-12-24",
       "name": "Collapse Passage",
@@ -4102,11 +4102,11 @@
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "dbe001fb9ef66a4eae1d08183cf57b73fca8cfeb34357ec5d3929f027aaab20b",
+      "source_hash": "60b6cbe8f01579a4f506a529c7ebd7bf57e4a7451077c257b67dddee3e2b1bdd",
       "image_hashes": {
-        "top.webp": "560cbc7800477f927ecc7769832d2301f9547f584969185baf6b5863f206b483",
-        "interior-1.webp": "52177950688468f08b94c4b485078474f5c6d46d8573eb96d72cdf19d7cc7e0a",
-        "interior-2.webp": "e5923726933dc43fe34dbe1281af20aa08a6fbe582eb50ac64e95e7c16174c32"
+        "top.webp": "11c535fe1f35d6d04f2b87cf28946c7a4375907904e0c66898485c8f1224a6bd",
+        "interior-1.webp": "7c82111706ab6d173fc86ba8cc8b8a1afbad7743cd189ee703b289b876ab54b8",
+        "interior-2.webp": "9b27c39678ff3ff4be5bf93a98d3449947d279a8cee915bbfb720cbeb82444fb"
       },
       "images_updated_on": "2026-12-24",
       "name": "L Shaped Passage",
@@ -5622,11 +5622,11 @@
       },
       "doors": 3,
       "id": "royal_mint",
-      "source_hash": "575885066b0dc92ae1d8df52513c089e7f6f6f1b2040be79d7a33ed405e2b7b0",
+      "source_hash": "84f45ec2c98198fe87a2115dcd3cb64eb9a13851ea3584bfb207684055fb6a4b",
       "image_hashes": {
-        "top.webp": "90b3364cf19ba5a84c4ee7a7ee4f1db50971a422f7202f612ba7d8168a261e01",
-        "interior-1.webp": "33ead802973d7bdef170cfdf834d7571277c0717bd9d2b7ac1e637cbe3afd38d",
-        "interior-2.webp": "966d49c7278250b39155041c27777a05ae472474f02c3bd57105d35adf126260"
+        "top.webp": "82fab1fe83b54fdbeefd97e1afcffa164556903c14898df6736e3c14ae0fe92c",
+        "interior-1.webp": "f020c2109029fa700f4e3e11c7b96165fbcdad3ea8ba27a1f3dc1301ae3391fc",
+        "interior-2.webp": "954f9d2163d8c5a62c9147cf58c7f7e094f70deb3119dc7ef05159617ba68d13"
       },
       "images_updated_on": "2026-12-24",
       "name": "Royal Mint",
@@ -6230,11 +6230,11 @@
       },
       "doors": 3,
       "id": "split_room",
-      "source_hash": "fc4bcccce501fce13c1a41314913e5ff46262a0462529436bd6fe35f76fdf406",
+      "source_hash": "560a11914eff5b1c347292c450446956f568dce21a872ecbd1d4d90c58697bd9",
       "image_hashes": {
-        "top.webp": "027585dddc5de2f28fba7133b4219d6a446ecb3f1e5f17e913dcd27887b3baac",
-        "interior-1.webp": "a8167d34c81b2805bbdd9c2502362b9dc78fe9efd3b741c723b28da7a4ce0b2c",
-        "interior-2.webp": "3aafac2b542f059343bb6ddea5246b66bdc50eb7bf276be179e74a6c1b7a1471"
+        "top.webp": "facce837ed2d619ebfb9e454a86be3e7430d261a1390a359aba1b5d7201eceb5",
+        "interior-1.webp": "de1a1b9cecc3bb29225d42638e54f78bb2e8ae6a653c08d82d9d578d3ea74961",
+        "interior-2.webp": "ac18f4ca0b33cda9a8b97412d4c7c34102f066e82fefbeb3d943841929f4754e"
       },
       "images_updated_on": "2026-12-24",
       "name": "Split Room",
@@ -7978,11 +7978,11 @@
       },
       "doors": 1,
       "id": "turning_causeway",
-      "source_hash": "122c87a74bf0fce47ad52357ba6aaf056a3572a98a7497e45f74b3f53e455897",
+      "source_hash": "dcafeca930916d896da5158aadb6c01613c28016bceec9329ff02013fceefa8c",
       "image_hashes": {
-        "top.webp": "74f370d1f94b992ecdd7f6f568f5da0d9d1bd244231204f65276f0639d4bfa28",
-        "interior-1.webp": "32ec2ce9adfac63795651960038e190fa6f9151238c07af009311499df2b0fd9",
-        "interior-2.webp": "10e14b04243d40c6a54d425848e402dea57478a7e313482c29a5ce0caea1d6b2"
+        "top.webp": "d5aac6e9a089b38820711e042e6baf467b3300adea3129585f6abae3fce824a3",
+        "interior-1.webp": "df2f2c98d37de87517e7cc6dd47630a03bfa8734731a387001946ab826abf3f2",
+        "interior-2.webp": "7200898c149c3619a06aad6bb46bb5fb5ec93fd276af913673f173b6c882aff7"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Turning Causeway",
@@ -8510,11 +8510,11 @@
       },
       "doors": 3,
       "id": "unfinished_tomb",
-      "source_hash": "5603042c5aac8393975673b5ec0db9287da786a1c3172dda478a679dc834ff52",
+      "source_hash": "25e0f792258a96b4ed3461a7aea4f6cd8713eb6378275b9b6166dcfc39853e15",
       "image_hashes": {
-        "top.webp": "4603f5aab2a5c903bec627976b5119e4c0ea202f635f493d9e5009b04394f244",
-        "interior-1.webp": "4cf6d61c5884d5dfb71e7a44d3dc8e4bf52379ee33f8ac7edac5e9142989c9b0",
-        "interior-2.webp": "cb1f83e1bd45b8577c7ddb837c54b069c855350a2432af31a8bad372d2d7fa02"
+        "top.webp": "532dd38880e0a994663a3a5a24dfcd379a6a76f7fe6431e5f56fcee3abac1125",
+        "interior-1.webp": "7e00dd4c8fcc2b78ddbdee54151a11df290fc90d0e9b2e23bc9af6b5aec762de",
+        "interior-2.webp": "aff8a75e1e1a36fb67a8a61f22649a73dc0a267a5931585ff0c43a9947694a02"
       },
       "images_updated_on": "2026-12-24",
       "name": "Unfinished Tomb",
