@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 114,
-  "image_count": 342,
+  "room_count": 116,
+  "image_count": 348,
   "capture": {
     "size": [
       960,
@@ -4862,11 +4862,11 @@
       },
       "doors": 2,
       "id": "pit_ledge_room",
-      "source_hash": "7c3c93d65a7faafd55443ece0fc3cd4590ae2302b0f9a9b0d51800adb156ea28",
+      "source_hash": "28e071d6720600bdf79387845fa1e20e36db34d51c2ef18462e183aa8b84dbfc",
       "image_hashes": {
-        "top.webp": "79ca7ab85f12fe3a1a9d72c97771957e3aedb83b8e88fe4e17db827d96c05610",
-        "interior-1.webp": "cb3b901d7e6e709dfcdadc70f5f0922b0c726462c421e5aeeee8e5232225f72b",
-        "interior-2.webp": "55893ba6067018a59d6d5caf3165b298fff5ee8976458861bc8667f89a21cb9d"
+        "top.webp": "41c5b774b9e70446e4a0bfe97d90729fc5f47cae4a9a58a8d12f8cd645937439",
+        "interior-1.webp": "e6a083a5c0982aa688e690b3e8f487b62f221b738106265ba41a87623fa00730",
+        "interior-2.webp": "3e6593d085c8fc8443e94494c189bdcf42cca5992e32cea53edb4aa47e984a16"
       },
       "images_updated_on": "2026-12-24",
       "name": "Pit Ledge Room",
@@ -4874,6 +4874,158 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_room.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_room.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -4.0,
+          -5.74,
+          -8.0
+        ],
+        "size": [
+          8.0,
+          9.18,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.03,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            -1.15,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -6.6
+          ],
+          "file": "interior-1.webp",
+          "label": "From F doorway",
+          "target": [
+            0.0,
+            -0.45,
+            9.4
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            6.6
+          ],
+          "file": "interior-2.webp",
+          "label": "From B doorway",
+          "target": [
+            0.0,
+            -0.45,
+            -9.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 3,
+        "removed_roof_triangles": 0
+      },
+      "doors": 2,
+      "id": "pit_ledge_east",
+      "source_hash": "2bd13141a8c122e7c439347af99d4253504121d037d42e5cedd59e52b4390b2d",
+      "image_hashes": {
+        "top.webp": "1980f15a8c0c91ecf59e0630c0b6fc35a45ce1cd632b4835ca1df2aa4c29d7d0",
+        "interior-1.webp": "3deb1a1bbb9ea857885401f2ade1efb6bcbd0a73b0470e29f2fc6a8f0000c875",
+        "interior-2.webp": "d58f345392edbcb85ee7ac0ce264079a405f59815b7745e5a15ca7d079496b73"
+      },
+      "images_updated_on": "2026-12-24",
+      "name": "Pit Ledge · East Elbow",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_east.tscn",
+      "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_east.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -4.0,
+          -5.74,
+          -8.0
+        ],
+        "size": [
+          8.0,
+          9.18,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.03,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            -1.15,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -6.6
+          ],
+          "file": "interior-1.webp",
+          "label": "From F doorway",
+          "target": [
+            0.0,
+            -0.45,
+            9.4
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            6.6
+          ],
+          "file": "interior-2.webp",
+          "label": "From B doorway",
+          "target": [
+            0.0,
+            -0.45,
+            -9.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 3,
+        "removed_roof_triangles": 0
+      },
+      "doors": 2,
+      "id": "pit_ledge_weave",
+      "source_hash": "f19497a43a1a0f56cdf19613bd4c76a0631db1cc82327dfbd3cb2ba9ea3a7d9b",
+      "image_hashes": {
+        "top.webp": "e13c93f625bea56a44c412dd7562dceea627e721046366cd01599599596b4f58",
+        "interior-1.webp": "8c2ac03bba68b2258f3d63253b240745eee360accf31c8036e68e8dde1c8d663",
+        "interior-2.webp": "e0bedb431a10360adef305c21357a341bbe41d33bfddc80a54202fb4bf0a7069"
+      },
+      "images_updated_on": "2026-12-24",
+      "name": "Pit Ledge · Serpent Crossing",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_weave.tscn",
+      "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_weave.map"
     },
     {
       "bounds": {
