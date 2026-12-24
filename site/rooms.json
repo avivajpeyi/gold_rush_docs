@@ -6301,16 +6301,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 10,
+        "hidden_overhead_nodes": 22,
         "removed_roof_triangles": 0
       },
       "doors": 4,
       "id": "stranded_barge",
-      "source_hash": "7fb09fd716e095e4187d9ff5262e082fe43dc93c889440528089a3f9ca18605a",
+      "source_hash": "1cdf03695f046c348479dcf41eafeec936e97294bb0b871028031da75c649f5d",
       "image_hashes": {
-        "top.webp": "041d9fc275ff277ac68560bbf4d2c9ca1989e32c03bbeb8706ef0fa9c0a2c9a6",
-        "interior-1.webp": "239e9a7e0e11ebf1e4ed5cf5b3baf923322a7d85953100f9b31b0974e6981f68",
-        "interior-2.webp": "095be945e9c675614cb4d68f1022ec4b8db84f3fface19b12dd28679e2da47ef"
+        "top.webp": "d0bf2abe04ffe9ae854603bcec1e6624f4ca24e7a044c9681a35e87936b8c107",
+        "interior-1.webp": "2a885ffead9d348b78596d49fc77c0be4998b0efa401b24bf8a2a8be86928c2d",
+        "interior-2.webp": "d30c5a0dd71b3d468ed60fe7b893fdf4bc4b746fec4cc94c567075ca51b84d84"
       },
       "images_updated_on": "2026-12-24",
       "name": "Stranded Barge",
