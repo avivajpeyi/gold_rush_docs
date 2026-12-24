@@ -5774,11 +5774,11 @@
       },
       "doors": 3,
       "id": "royal_mint",
-      "source_hash": "84f45ec2c98198fe87a2115dcd3cb64eb9a13851ea3584bfb207684055fb6a4b",
+      "source_hash": "b234cb71d6a4d1f678a310f609861ee97b5d6fd1f0b76cb74a7502ae90e3f06e",
       "image_hashes": {
-        "top.webp": "82fab1fe83b54fdbeefd97e1afcffa164556903c14898df6736e3c14ae0fe92c",
-        "interior-1.webp": "f020c2109029fa700f4e3e11c7b96165fbcdad3ea8ba27a1f3dc1301ae3391fc",
-        "interior-2.webp": "954f9d2163d8c5a62c9147cf58c7f7e094f70deb3119dc7ef05159617ba68d13"
+        "top.webp": "74f6e63e79c23788a14f17083de03a62877b1eef45819928cf816b352c84f69f",
+        "interior-1.webp": "bedd54ad5855edb694f25d9eb72677f574e2eeb5efc01dbc718b2a7c4cef378e",
+        "interior-2.webp": "3eb10ee4a9ea0a1d4c5b5f641e4d2880e31c2e99ea4f0c63f44c862925520da6"
       },
       "images_updated_on": "2026-12-24",
       "name": "Royal Mint",
