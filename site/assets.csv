@@ -1251,6 +1251,7 @@ Textures,pilot_ceiling.png,Surfaces,,,,128,128,,res://levels/trenchbroom/texture
 Textures,pilot_floor.png,Surfaces,,,,1024,1024,,res://levels/trenchbroom/textures/materials/pilot_floor.png,,
 Textures,pilot_trim.png,Surfaces,,,,128,128,,res://levels/trenchbroom/textures/materials/pilot_trim.png,,
 Textures,pilot_wall.png,Surfaces,,,,2048,2048,,res://levels/trenchbroom/textures/materials/pilot_wall.png,,
+Textures,scribe_stone.png,Surfaces,,,,2048,2048,,res://levels/trenchbroom/textures/materials/scribe_stone.png,,
 Textures,synty_masonry.png,Surfaces,,,,2048,2048,,res://levels/trenchbroom/textures/materials/synty_masonry.png,,
 Textures,synty_plain_stone.png,Surfaces,,,,2048,2048,,res://levels/trenchbroom/textures/materials/synty_plain_stone.png,,
 Textures,terraced_retaining_stone.png,Surfaces,,,,2048,2048,,res://levels/trenchbroom/textures/materials/terraced_retaining_stone.png,,
