@@ -470,12 +470,12 @@
     {
       "bounds": {
         "origin": [
-          -4.117,
+          -4.0,
           -2.32,
           -4.0
         ],
         "size": [
-          8.117,
+          8.0,
           5.84,
           8.0
         ]
@@ -483,14 +483,14 @@
       "captures": [
         {
           "eye": [
-            -0.058,
+            0.0,
             36.44,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
-            -0.058,
+            0.0,
             0.6,
             0.0
           ]
@@ -506,19 +506,19 @@
           "target": [
             0.0,
             -0.45,
-            -5.517
+            -5.4
           ]
         },
         {
           "eye": [
-            1.294,
+            1.333,
             -0.45,
             -2.667
           ],
           "file": "interior-2.webp",
           "label": "Interior",
           "target": [
-            -0.058,
+            0.0,
             -0.7,
             0.0
           ]
@@ -530,11 +530,11 @@
       },
       "doors": 2,
       "id": "broken_cartouche",
-      "source_hash": "bf0ba31596287b4237b3969117fca7b2f4e49f027866cb3dedb64c2e8bd9f616",
+      "source_hash": "adb1b8be21f16e6197af174e66b0da8db4704a4f65eb5d13c5a76585163ba8cb",
       "image_hashes": {
-        "top.webp": "114de61a14ca34fe72c910a948dad48254b65db10ea5d01c0a8d3eb2440486da",
-        "interior-1.webp": "4ecfb7df1dc2b04d4b2b4744137b25b5bf981d95fcb5809b92cf170446ed1a47",
-        "interior-2.webp": "875ae1e87e0d8ab18c208cd6657473079de47287da22a1109679e5b335ab04a3"
+        "top.webp": "c9e47ee8d0eeeeee9566a3c6a29ac2b1f63d1ea00058eca48190a1955840aa21",
+        "interior-1.webp": "3d148ce93ffc94e1ffa3bf821df1dc7e60f0a5f53c397b70d286f6700557e155",
+        "interior-2.webp": "7078c9ac9e8c035c6ef82872c6bf4c1d9de4e6a59c39b782925bee10ff4e714d"
       },
       "images_updated_on": "2026-12-24",
       "name": "Broken Cartouche",
