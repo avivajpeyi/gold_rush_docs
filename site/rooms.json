@@ -834,11 +834,11 @@
       },
       "doors": 2,
       "id": "buried_twins",
-      "source_hash": "c3f53534e21d355ff57f440d27b5ad0f084eedf4f68815a423920788bd8c5ad2",
+      "source_hash": "3d0869e5d6275e3d8ab4a959ed0313204a116c48a412d087b7e5276c18e5b006",
       "image_hashes": {
-        "top.webp": "dabb910154c31be39a54cfb3d1f2372d87f98bb38663bea9b8c6bfd6c7b58e4d",
-        "interior-1.webp": "3af2bbc27ba136546403260141363224efbd28a6b10ff04c7195fa198582d044",
-        "interior-2.webp": "a1f21f4560f98d6dbd8591e23f68ca5060dcc22e3eb3cc43d7d27f217644d3a4"
+        "top.webp": "66f8e1305aa76ca4f1760951c7a2c0fc7e80799a9de62d333c390fe69ff5bb26",
+        "interior-1.webp": "0f595ca8c5e4fad74496f7d6b9eb2d5e32f1017ed96a2e71bcd45275d6519624",
+        "interior-2.webp": "0a404e61044f994f006c363d1afc9bdaa51e27317b31e6414e448fc714575c54"
       },
       "images_updated_on": "2026-12-24",
       "name": "Buried Twins",
