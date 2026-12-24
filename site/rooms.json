@@ -3646,10 +3646,10 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "3afa5098baa1dac05d9a7746cfd5d0f5d8e9fb9277d5a14c3925e054f1ee3d34",
+      "source_hash": "566ae6368db049f2775e470d851d13100dacf5a8b8d17ae110467592150c8523",
       "image_hashes": {
-        "top.webp": "e389366aa6d3518469c7571f9848ed3169c292690999cb6a5944a514a3037b66",
-        "interior-1.webp": "3258d11a86e56664e86bd82d360371c58200e5d098d3e38cb601f30474b6ddf3",
+        "top.webp": "5ea8e950dd681f136e77d2e32d877336602b6511312be5de49ac80b1762c392a",
+        "interior-1.webp": "9f5a650025072ac372cdc6777540aa81aeb0703ddf55aec16568cd3242a2b16d",
         "interior-2.webp": "89fca871bd39c0175e103f4dba29401644571bd0296288fb246ecc3e3e31c2e1"
       },
       "images_updated_on": "2026-12-24",
