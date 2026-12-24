@@ -3646,11 +3646,11 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "518fcb46b876fcb3c94c20752814ff194fb6a88464f98585de48ef87aed172d1",
+      "source_hash": "50af45418cadfc3e15e598029a8524d414a051716c3b6d68719d2037bb78707e",
       "image_hashes": {
-        "top.webp": "c5f7c94a36fd8e5b340f45b4512d5e58ccae538deb6e8a9a52e1253ac95c56c0",
-        "interior-1.webp": "c969a9c5ee04aff1ae58d084bd1e5cdd2a49dceea1e3ac3481e443af651c1f5c",
-        "interior-2.webp": "b8046d8a917b0d263c28f070089ff1c43a1fdfd30dda51df579d4e31219902f3"
+        "top.webp": "9b1e44fe3c4df3afbde8635edd4f3880d97e7c352a2a719ba54b2a13c06af4ff",
+        "interior-1.webp": "fe5028e9729427de0374492b95fb78e6907248c9f2c4aa2cce28ff9271aefc19",
+        "interior-2.webp": "959a15612bbf2ee6327876f6e2f6767c6fbccca365d809ebdc7456db159853d5"
       },
       "images_updated_on": "2026-12-24",
       "name": "Jackals Jaw",
@@ -4254,7 +4254,7 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "439728852d1402e41eb3040859bb78dfbbfaee4a21fb7502bb22a29deaa366a3",
+      "source_hash": "6d8e67fd4a699c5430413afd78e605e1fa92f1ff14058ad94916481832543b7e",
       "image_hashes": {
         "top.webp": "9d73e77928bda9d0fc9249c68728c7158ba96f16f7da40a6521ea1159e303ebe",
         "interior-1.webp": "eeff9b506bae830ab5578c4e20f2a5a6bb647e91a3a9a235310fccaa19c1c440",
