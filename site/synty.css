@@ -1,0 +1,34 @@
+.atlas-nav a:last-child { margin-left:auto }
+.summary, .actions, #rooms { display:flex; gap:12px; flex-wrap:wrap }
+.summary { justify-content:space-between; margin:22px 0; color:var(--muted); font-size:14px }
+.summary strong, small, #feedback { color:var(--gold) }
+#grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr)); gap:16px }
+#grid a { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:8px;
+  overflow:hidden; text-decoration:none; color:inherit; background:#191e22; padding:0 14px 15px }
+#grid img, #preview { object-fit:contain; background:radial-gradient(ellipse at 50% 55%,#3b4247,#22282e 82%) }
+#grid img { margin:0 -14px 14px; width:calc(100% + 28px); max-width:none; aspect-ratio:1.22; padding:17px }
+#grid a:hover { border-color:var(--gold) }
+#grid a:hover img { filter:brightness(1.12) }
+small { text-transform:uppercase; letter-spacing:.12em; font-size:10px }
+#grid strong { font-size:15px; margin:6px 0 9px; overflow-wrap:anywhere }
+#grid span { color:#b4bec6; font-size:12px; margin-top:auto }
+dialog { width:min(96vw,560px); padding:20px; overflow-wrap:anywhere }
+body:has(dialog[open]) { overflow:hidden }
+#preview { margin-top:14px; width:100%; height:min(36vh,375px); padding:15px; border-radius:6px }
+dialog h2 { font-size:21px }
+dialog p, #rooms, dialog h3 { font-size:14px; line-height:1.5 }
+dialog code { background:#0e1216; font-size:13px; padding:12px; margin:12px 0; user-select:all }
+#rooms { column-gap:18px }
+@media(max-width:520px) {
+  #grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
+  #grid strong { font-size:14px }
+  .atlas-nav { gap:12px }
+  .atlas-nav a:last-child { margin-left:0 }
+}
+@media(max-width:700px) {
+  .toolbar { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .toolbar .search { grid-column:1/-1 }
+  .toolbar select { font-size:14px; padding-inline:7px }
+  .toolbar button { min-height:44px }
+  #grid span { font-size:11px; text-wrap:balance }
+}
