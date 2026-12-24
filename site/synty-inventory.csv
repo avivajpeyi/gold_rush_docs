@@ -705,7 +705,7 @@ SM_Prop_Plinth_08,Props,0.436,0.508,0.436,186,res://scenes/environment/synty/lib
 SM_Prop_Plinth_09,Props,1.735,0.621,4.218,192,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_09.tscn,,
 SM_Prop_Plinth_10,Props,0.805,0.286,0.887,286,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_10.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Court Of Cats, Dogleg Climb, Fallen Queen, House Of Linen, Jackals Jaw, Pit Planks Room, Rising Procession, Royal Mint, Scarab Chasm, Sundered Processional Court, Sunwheel Arena, Terraced Court, Twin Court Crypt, Unfinished Tomb"
 SM_Prop_Plinth_11,Props,1.143,0.28,1.143,510,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_11.tscn,,"Canopic Passage Islands, Chamber of Silence, Hall of Echoes, Hundred Pillars, Inner Route Landing, Jackals Jaw, Royal Mint, Skyless Ziggurat, Sunken Sun"
-SM_Prop_Plinth_12,Props,0.781,0.295,0.754,260,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_12.tscn,,"Canopic Passage, Canopic Passage Islands, Court Of Cats, Fallen Queen, House Of Linen, Royal Mint, Unfinished Tomb"
+SM_Prop_Plinth_12,Props,0.781,0.295,0.754,260,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_12.tscn,,"Canopic Passage, Canopic Passage Islands, Court Of Cats, Fallen Queen, House Of Linen, Royal Mint, Skyless Ziggurat, Unfinished Tomb"
 SM_Prop_Plow_01,Props,0.688,0.586,0.131,452,res://scenes/environment/synty/library/Props/SM_Prop_Plow_01.tscn,,
 SM_Prop_Pole_01,Props,0.173,3.328,0.15,156,res://scenes/environment/synty/library/Props/SM_Prop_Pole_01.tscn,,House Of Linen
 SM_Prop_Pot_01,Props,0.912,1.298,0.912,192,res://scenes/environment/synty/library/Props/SM_Prop_Pot_01.tscn,,

@@ -5774,11 +5774,11 @@
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "414798fdce669cd410abad56758be829fae6ad38f286dd0b4c4c89c651fca673",
+      "source_hash": "49b827309434d1f913939a15fc6b1e6a82c21c43d441e82bc838da54f571fcae",
       "image_hashes": {
-        "top.webp": "9bcfa2ff0c3072c35619fd0052cbb90f4830f85869bef1b627cad9af94c9a353",
-        "interior-1.webp": "7263103dd8ed50d6f0bb6dace84fb42ac4f406ceb48e72868232d274c9aa75a1",
-        "interior-2.webp": "24db043d078fc5cc10c3ace1e3f1f3b51c061b6cd67ecbe51c561097a5c2ac74"
+        "top.webp": "624a51263a6c234b32284b9fc2b3524ef1f558d281fb17cd4b3db78d369ccc67",
+        "interior-1.webp": "280a12b698858833d0c3b578dd9e01df6cac563c31757aa1d4ac4dd561e467f8",
+        "interior-2.webp": "99bf085c7882319f12289bdd74f6f7e5734f572a56b0e11d358e59904c19780f"
       },
       "images_updated_on": "2026-12-24",
       "name": "Skyless Ziggurat",
