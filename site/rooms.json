@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 112,
-  "image_count": 336,
+  "room_count": 114,
+  "image_count": 342,
   "capture": {
     "size": [
       960,
@@ -770,6 +770,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/experimental/burial_hall_complex_sprawling.tscn",
       "map": "res://levels/trenchbroom/maps/experimental/burial_hall_complex_sprawling.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -2.18,
+          -12.0
+        ],
+        "size": [
+          16.0,
+          10.63,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            43.765,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            3.135,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -1.5,
+            -0.42,
+            7.7
+          ],
+          "file": "interior-1.webp",
+          "label": "The jackal between the kings",
+          "target": [
+            -1.52,
+            1.94,
+            -6.2
+          ]
+        },
+        {
+          "eye": [
+            5.48,
+            -0.41,
+            2.15
+          ],
+          "file": "interior-2.webp",
+          "label": "Return stair and raised outlet",
+          "target": [
+            3.32,
+            1.7,
+            -7.6
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 10,
+        "removed_roof_triangles": 0
+      },
+      "doors": 2,
+      "id": "buried_twins",
+      "source_hash": "c3f53534e21d355ff57f440d27b5ad0f084eedf4f68815a423920788bd8c5ad2",
+      "image_hashes": {
+        "top.webp": "dabb910154c31be39a54cfb3d1f2372d87f98bb38663bea9b8c6bfd6c7b58e4d",
+        "interior-1.webp": "3af2bbc27ba136546403260141363224efbd28a6b10ff04c7195fa198582d044",
+        "interior-2.webp": "a1f21f4560f98d6dbd8591e23f68ca5060dcc22e3eb3cc43d7d27f217644d3a4"
+      },
+      "images_updated_on": "2026-12-24",
+      "name": "Buried Twins",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/buried_twins.tscn",
+      "map": "res://levels/trenchbroom/maps/buried_twins.map"
     },
     {
       "bounds": {
@@ -1746,11 +1822,11 @@
       },
       "doors": 0,
       "id": "opening_courts",
-      "source_hash": "1771956dbb3135765c0b522a0c44b2651995a1af8952425fab4bcf24e0844390",
+      "source_hash": "c88cd93a97966ec9438e6a89ab6dbe1a38095b1426e36e8c92fef983ef9239f6",
       "image_hashes": {
         "top.webp": "bede27a46034c21b9368f70b619bf9bfe52b5013393709a7a23023a99925c00d",
-        "interior-1.webp": "45c3b939f054afe34acff0ab1c9b7ae305ea3d40ab54fd9e9f1604be6c640d73",
-        "interior-2.webp": "9b2eb06ff41cde1ac8761cbaad7333212c2fe9422747108bb0fb00890b3282f1"
+        "interior-1.webp": "86fc37d44947eae906c07123badddebb3d74ee66a284b419f319de1e7e5f1890",
+        "interior-2.webp": "b3bd5348fd6c9090621a865dfc995cd7929b0df0d80cdcd45df566188b56c918"
       },
       "images_updated_on": "2026-12-24",
       "name": "Courts of Anubis",
@@ -3114,11 +3190,11 @@
       },
       "doors": 4,
       "id": "house_of_the_west",
-      "source_hash": "5dd9b7cd8fa69e6660f0beed46e5976594a216dc3066b7a521eb2d98326ee362",
+      "source_hash": "96045b5a1a4b0e2612ce23f9626de4d930becb0ff8cd66ec266de2b926411680",
       "image_hashes": {
         "top.webp": "1668c70f99de946e6700cbadccf53075d677d6baf6a60a5ee47aa20c82c4cc1b",
-        "interior-1.webp": "f6e5d00caea285b7f2453c5db878a98f472f39eded113bb5c66248d011fe1f93",
-        "interior-2.webp": "1139e16e864e19d2d2dbc852326751e7cda12587439a89aa78bb3ca5fdf069b5"
+        "interior-1.webp": "5c6cb30e17ac0ad9913dfd20aa695e58b40f4fcc37903b866fb6831d4d628857",
+        "interior-2.webp": "a154688c069ff303fd104b7a58b3ab970a725259acfc24bbac424dbf2f759fa0"
       },
       "images_updated_on": "2026-12-24",
       "name": "House of the West",
@@ -3418,11 +3494,11 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "06736dbb1fa3d824f2151c0768ca63dd809f0229c432644d308f8565ac4da5da",
+      "source_hash": "707fe501cede14703370969c4e616f5b5ff2fe60c8b8aad85efb9d61fd4a200b",
       "image_hashes": {
         "top.webp": "c6dbeb0c46443d834dd83204f32b1fc27bfc82809e571e97b62fe6c792334709",
-        "interior-1.webp": "806f7aec0f95d8142b6eaf067443bc13ea77c885a6ce0c8bd95a81fae154a071",
-        "interior-2.webp": "d59eb51d6539bbd54384793910f474083950202b918090627bb0925807a258db"
+        "interior-1.webp": "ccd7dcb7cdace6297d1e941b244a78a7cc49cb320a7cada73109fc45d3fe8411",
+        "interior-2.webp": "66bdda3ef26c54f20855e502f530936123b82dacace809024f388ed9e2a80827"
       },
       "images_updated_on": "2026-12-24",
       "name": "Intro Room Spikes",
@@ -4254,11 +4330,11 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "439728852d1402e41eb3040859bb78dfbbfaee4a21fb7502bb22a29deaa366a3",
+      "source_hash": "6d8e67fd4a699c5430413afd78e605e1fa92f1ff14058ad94916481832543b7e",
       "image_hashes": {
-        "top.webp": "9d73e77928bda9d0fc9249c68728c7158ba96f16f7da40a6521ea1159e303ebe",
-        "interior-1.webp": "eeff9b506bae830ab5578c4e20f2a5a6bb647e91a3a9a235310fccaa19c1c440",
-        "interior-2.webp": "073d583d0899d1d4e4cc724072a18d1458683ceb47a5943702a7a4e621ecb512"
+        "top.webp": "bbcf7b196d8e4e7226b99003a2715860026d218b1b349e30d05767e57f2754c2",
+        "interior-1.webp": "38ad37ab0df6ff6569e314be28adce9c3e4a0f4e98e635d6e616b1d87310fb98",
+        "interior-2.webp": "759384b37efca697b18480dfc7b15b523a59576da7d18551b3d9026b7a998f45"
       },
       "images_updated_on": "2026-12-24",
       "name": "Long Trap Gallery",
@@ -6166,6 +6242,82 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/split_room.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/split_room.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -2.18,
+          -12.0
+        ],
+        "size": [
+          24.0,
+          10.63,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            43.765,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            3.135,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            7.2,
+            -0.41,
+            8.1
+          ],
+          "file": "interior-1.webp",
+          "label": "Prow and canopy from the east crossing",
+          "target": [
+            0.2,
+            0.73,
+            -2.8
+          ]
+        },
+        {
+          "eye": [
+            -3.2,
+            1.55,
+            -4.55
+          ],
+          "file": "interior-2.webp",
+          "label": "The royal seat from the stern",
+          "target": [
+            0.42,
+            1.05,
+            -2.8
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 10,
+        "removed_roof_triangles": 0
+      },
+      "doors": 4,
+      "id": "stranded_barge",
+      "source_hash": "0f4ceddbdde2b1475627b39306a44f987590c0895a3de3585ca67c44d556c16b",
+      "image_hashes": {
+        "top.webp": "ec73b4bcb799cc7e396881523117a2ad24eb1f15ea2b3c9e9fb6a8713f1d8346",
+        "interior-1.webp": "1cb1da4a5bbfe1488cd3dd93a611de6c90de5e358f6182ee6f14343b96eb5517",
+        "interior-2.webp": "d7d1783dea40e805414f84bdfb9bcc801e6b74160538d4aac042bee9dd5e1058"
+      },
+      "images_updated_on": "2026-12-24",
+      "name": "Stranded Barge",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/stranded_barge.tscn",
+      "map": "res://levels/trenchbroom/maps/stranded_barge.map"
     },
     {
       "bounds": {
