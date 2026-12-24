@@ -8125,16 +8125,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 8,
+        "hidden_overhead_nodes": 9,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "turning_causeway",
-      "source_hash": "dcafeca930916d896da5158aadb6c01613c28016bceec9329ff02013fceefa8c",
+      "source_hash": "0c769681b890f8192fd4cd0b747ee7b11d8fdf34d04232c4a760765500e80d82",
       "image_hashes": {
-        "top.webp": "d5aac6e9a089b38820711e042e6baf467b3300adea3129585f6abae3fce824a3",
-        "interior-1.webp": "df2f2c98d37de87517e7cc6dd47630a03bfa8734731a387001946ab826abf3f2",
-        "interior-2.webp": "7200898c149c3619a06aad6bb46bb5fb5ec93fd276af913673f173b6c882aff7"
+        "top.webp": "e48447ca9914f9db080cee59c3801f1bad8fc7ca28aa81dda2149d8f15d9dd6e",
+        "interior-1.webp": "ce09f22b0e757ce56ec7cd235570ab26183d2141ad681b60ddd18ce7dad64779",
+        "interior-2.webp": "b074a43ca5e8f9c2d84f9a0d4935167fa8dc8e32301bca28d9d9b180761f8d09"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Turning Causeway",
