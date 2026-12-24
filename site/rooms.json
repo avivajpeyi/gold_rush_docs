@@ -8206,11 +8206,11 @@
       },
       "doors": 3,
       "id": "unfinished_tomb",
-      "source_hash": "e6f6c8210f3c91c27f1deff31614c1bd819c8bdc4be436e59b748e64db97a776",
+      "source_hash": "e97fed432c8d3ce2b6ddf6f900c2b2487fc437cdce7fb0f4f430fb28ae48910a",
       "image_hashes": {
-        "top.webp": "579d2135e0cd03f120d76f07e72fd84fc3fa200d6adfa071b5f28c494c2bdf84",
-        "interior-1.webp": "ecaf7ea12e73226e4be8206cf3e7b91bef9bda657a06824f6036bcfc687cb366",
-        "interior-2.webp": "8d7a8cf259771b44f58b055aa07bd1ebfd4b9a0fb9d1b6326af43cf57dd7fcd3"
+        "top.webp": "6d138c3b0711411557801754ead28e15087feaae065665f16e80d5cefb115170",
+        "interior-1.webp": "225cbfa8f21e28c3aac2c378fed8ab69cd5ca5a752e52af9669b058864aebf0d",
+        "interior-2.webp": "39446c0e82bd743452eac7f9d3ad27b45ff67696ae426346e925352611cfcfc9"
       },
       "images_updated_on": "2026-12-23",
       "name": "Unfinished Tomb",
