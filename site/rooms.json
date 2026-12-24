@@ -1361,16 +1361,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 10,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "two_moments",
-      "source_hash": "69fd88082a3258a94e5851c0a0e3613e5af02e3401ec8adafbf65e18bc538bd2",
+      "source_hash": "1caa31ac363f14bce38a6f86a4e14930d30373cc4777e56c64aa887a6ce2600b",
       "image_hashes": {
-        "top.webp": "ef8f74ab52450b9da36bf47e876589bc54f7f543971ce12eb77fcc25dff8b560",
-        "interior-1.webp": "d1b35df7b35991ee5cddea65b30c19685af8d80ccc811fad638dc6abf6fea2ea",
-        "interior-2.webp": "e470aa7a0d12b803e99c426ee4f0f4b2c80423109a5a89321f8172f0fce857dc"
+        "top.webp": "dc1d1442de9b74eb9a6bcad4a290887da9db97179a3f5c8b03c9b0cc3b79b659",
+        "interior-1.webp": "67f3da286f7f1395759ec4f1d5b1c84059ab96511e3a39fc8d1c5db3d55f9fa3",
+        "interior-2.webp": "bf8f8ca944c5f09c06a3f26b8716aef1f315afe9e672dd4c87b63672f86549b2"
       },
       "images_updated_on": "2026-12-24",
       "name": "Chamber of Two Moments",
@@ -7517,16 +7517,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "fractured_timeline",
-      "source_hash": "59d36ac771b60bfbf8a21b86e29dc0435df89b4d7be2daeb039a7ddb51e82d49",
+      "source_hash": "c72a14af1354be7f2d31ef940b44f93e8f260999d0baa40435a26c906087fc57",
       "image_hashes": {
-        "top.webp": "a9e69e799bb085824d44973b18b9001f08eda2407cbd0a265e1784fdca715bca",
-        "interior-1.webp": "c554cbd705de3968eb023698c73e9cb8b9ab3257a4d96ce282fbe338cdc0cafd",
-        "interior-2.webp": "f7f4569e9bd48b6ba20c5cd5d542576aea666448e11da6faba4602891bc6528e"
+        "top.webp": "9c72846d319db435253b0765bf890622d0cd8a4c9e181d9281d140e708af47a4",
+        "interior-1.webp": "909d14ea78b0ebb0c2b20fe6d4b2847a065d9b19571c8f13a6298a68ccff9b69",
+        "interior-2.webp": "237727fe5a0d173ab08a81f702bd145a6ba37556ccf8eb39bf581b688f587aa0"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Fractured Timeline",
@@ -7593,16 +7593,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "oracle_chamber",
-      "source_hash": "573747e3ca8212c3d5be8c20e6c095787703e5467bb02a35390849e04cf4e3ab",
+      "source_hash": "2aa3311646dde9b8974764aafbbcc404e5cafffcf095720b855926f94e4c46b1",
       "image_hashes": {
-        "top.webp": "7df5270b32951061ab159e0e30550e3537a427142764c72edd47da566f962f7f",
-        "interior-1.webp": "1f9b6820a3d37fdd8b41db1ed324ea4b95220048787377c8fc4f77885867768a",
-        "interior-2.webp": "aad64b4825aa5bba93a0c208f1166e873c611a3539e8e78402778beda36c0faf"
+        "top.webp": "c9fe252839a229ff39d1ac04ab243822a46c9fdbfb3421e21d69c78e9dd62041",
+        "interior-1.webp": "3d0f98ac0a3993d74a44a344e8e6f6c0f086b566c8b46767bee707d74b7e1b9e",
+        "interior-2.webp": "25f032b17ded0ee48ca8254f656b160090998d41821450dac198614cd89a94d6"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Oracle's Chamber",
@@ -7745,16 +7745,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "sands_of_time",
-      "source_hash": "a48774c8c0b8b78799d103650799b87608ab29c6938f7333c4b174e581b9e7ab",
+      "source_hash": "25f2df9358634ee9ebf6ffb35dd01c80418e0876938e0226845a0fa24e73a6d7",
       "image_hashes": {
-        "top.webp": "7580a56ebbe8b00f21bbc1a924dc6b6317ca502be2dd449d0e47ea519f0d79cf",
-        "interior-1.webp": "035ec9fd0d8f6816e415527ff1be868ba8f23b29f40d8869c0696b632d9ffd90",
-        "interior-2.webp": "891e87f0773e894eec79b7c58c43349325023f13fd52b963fb722395c8ed1205"
+        "top.webp": "1c449dbf7ad9e35f58884951dd1a6775b1e23c58822ee8619d2fc24ba9b86402",
+        "interior-1.webp": "6231278a2f2fd68a06a52d173ccf43c2c8a49e110129fec9c2bae39ac20dae6e",
+        "interior-2.webp": "c2881c13505e60a751c9aeb67179acde93961ddc37bb38d9cdbdaebf3810a19e"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Sands of Time",
@@ -8505,16 +8505,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "eternal_flame",
-      "source_hash": "48844050854ff4680075a120872c3fba41a5035e79de5a0b4b02ec9d366f8f04",
+      "source_hash": "8d4dba90e30c4002cd4c4aa3325ec304784bab997e4b21a3ac9c0c5839322e98",
       "image_hashes": {
-        "top.webp": "ef96b869617fc5dec138c6c09cb006adbf9f9bf84f1aab00d8d1277bbc8ffb01",
-        "interior-1.webp": "625c420c41261a2e369a5fcbaee590b4db3c62edcc7b689a2b12443953deb2e9",
-        "interior-2.webp": "2b6acf6794f7b96aff993ac851dad125ec17d8e64a8d78c316a80d9659c74dca"
+        "top.webp": "86315676d144897b061b4d2373a74001d84b4b636c61e49a830aa6b0fbc4d894",
+        "interior-1.webp": "81d59068cab729e6a8257701d90138a7c9b01ddf411324024dbe040a78c55ac8",
+        "interior-2.webp": "70e52d3097278116eef717833de3c25236fbe578af03bff9ec73f3782d0bc6cd"
       },
       "images_updated_on": "2026-12-24",
       "name": "Trial of the Eternal Flame",
