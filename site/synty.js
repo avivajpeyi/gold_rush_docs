@@ -139,3 +139,8 @@ dialog.onclose = () => history.replaceState(null, '', location.pathname + locati
 window.onhashchange = showAsset;
 filter();
 showAsset();
+
+const artLink = document.createElement('a');
+artLink.href = 'references.html';
+artLink.textContent = 'Art references';
+document.querySelector('.atlas-nav a[download]').before(artLink);
