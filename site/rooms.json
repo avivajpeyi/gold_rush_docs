@@ -74,13 +74,13 @@
       },
       "doors": 0,
       "id": "anubis_burial_chamber",
-      "source_hash": "1cdbe99a1e9ba68bbf7bc47896d6b380aad45bf6423af7f62a413845f3e17621",
+      "source_hash": "4c75f41b6e1070822fd2be295bf96ba7ab5b8c122c9e9eab365e16fe482b51e9",
       "image_hashes": {
-        "top.webp": "f86f6452ecd45f03966a733e35b0f2a0ac90b240bdbff48fa14dfb51c8aa6834",
-        "interior-1.webp": "43b7358550383038d4b1b8896e31aad0b4dc2727b3355281a0dd938b54bf6773",
-        "interior-2.webp": "858fcb97a8c944dc04e708478abab81eaf9ecc353c208ef99c3ff11974eb2c93"
+        "top.webp": "b35b26ea19acaab31e67aba161a5bdf420ea831d9bdcd5bbad9f47c82519981a",
+        "interior-1.webp": "b0aaefe3dc879f616359cf5b533cd3ae60dbf3746273dea4b0000730962caca5",
+        "interior-2.webp": "9784e9b06c5ee6177588f0da8b7833e265a19a557b009ecc9954f2c78938d2af"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Anubis Burial Chamber (Playable Study)",
       "kind": "Room",
       "category": "standard",
@@ -150,13 +150,13 @@
       },
       "doors": 1,
       "id": "anubis_trial",
-      "source_hash": "ee289bd2c2a484348275496d21f7e10a187a281b0181bdc6f002651f8d7d7b36",
+      "source_hash": "5869d3e62a9b5310184f1c20ef2f28e178f5e27bd88b4a97d7e156b6c8b4e270",
       "image_hashes": {
-        "top.webp": "4966e3b311bbfe80d2ee87973bf6a1d7036cc369fbb434e63740712809d5661f",
-        "interior-1.webp": "e6d5cef3747cb1d3420371a02865016371d394d5e54d0c45d72fb7a24d27a6a7",
-        "interior-2.webp": "13b4e6ea6f5cada9320b2a6a05e42f1e7e15e14d2a5ba2654ca13575c0b4e4bc"
+        "top.webp": "7d95d7496cb16d9760922ccc8607307108333e8074ce70ab52946e2d764debc3",
+        "interior-1.webp": "50b2a66a32143ed73d871cdb13261ec045ec8d40b4f6770e59fee2c7e441ce54",
+        "interior-2.webp": "67f0bd9a5573de2185bb3aeba2b3448f1fe16d50dadb9d06366b95576e7c98d6"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Anubis Trial",
       "kind": "Room",
       "category": "treasure",
@@ -226,13 +226,13 @@
       },
       "doors": 1,
       "id": "awakening_gods",
-      "source_hash": "1791d64d63c55a8d217b403887b97853f908c84b4b38c61f50186e21af11caf0",
+      "source_hash": "8f93cdc553733de4df5d2b86a0ad65ccfdfa0c17783922b9eae5c59f2c4d1ae9",
       "image_hashes": {
-        "top.webp": "1a1033a274fde0202800384008d0d48d5de5985a52a5673a7dcf5e786455a118",
-        "interior-1.webp": "84aca52bc1199ea16333598fc94482b47cf78f6e2e47491dbb7480eb9394d6a5",
-        "interior-2.webp": "172a5c92a2da0a39abb67919a3487c3b35b8e14c35c77ce52cfb48aee64fb501"
+        "top.webp": "121d4a3daa062e596a858dcdb96a87c60ee10f6d4a271ee74254cbd1a91ae667",
+        "interior-1.webp": "9529054f408b0160b29149b30df5479deb4595c6369a66eaa48651dbcfb8eb41",
+        "interior-2.webp": "902cd55e522faf158d1419f2a7499e55a37bd5390c58c833ccb940433894fcf3"
       },
-      "images_updated_on": "2026-12-21",
+      "images_updated_on": "2026-12-24",
       "name": "Awakening of the Gods",
       "kind": "Room",
       "category": "treasure",
@@ -302,13 +302,13 @@
       },
       "doors": 2,
       "id": "BlackPitCausewayChamber",
-      "source_hash": "6f86f5306adb2a01fd07f250612b195729ad0938c7fffde13bb162ee1e43ea88",
+      "source_hash": "7885bb3b972bcaae035e39ed3e6b67ac12811c443095c75e18f87468b9e9263d",
       "image_hashes": {
-        "top.webp": "58dc3e58e82e00db7bb32dc570f49fec4cb0b96056ea44de075f52d345deeaee",
-        "interior-1.webp": "ddca4b2c616e3a422d14f8913cb7199078d2b48ee0a31f3c8f9c78325a7e2643",
-        "interior-2.webp": "9cbfa3ff2d6e5ebb0c5fdf4fbca1a4b1441a5a6867929be7e23b210f3709fcb2"
+        "top.webp": "f5705222772cfb4fd2a86328d9c57e6649b59f4bfa936d02643db50cb6956c9b",
+        "interior-1.webp": "22e9d55cf6c83b33a7bf3a0a184a7bdd69b6d644c02c61633c98c78bcc8a6d9c",
+        "interior-2.webp": "c7b7a1cd30763e0d0254d6e72dea22cdc96edf371e8f5c41d263c9143a43317f"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Black Pit Causeway Chamber",
       "kind": "Room",
       "category": "standard",
@@ -378,13 +378,13 @@
       },
       "doors": 3,
       "id": "boulder_descent",
-      "source_hash": "286c162fc82401c090b6ac78dfa638adf1b620a370649b964d45c08478015ddc",
+      "source_hash": "608f9501757ffd9101a79b229cc05d929bedeb97fadbfa9af08832a955feb399",
       "image_hashes": {
-        "top.webp": "0fb076ab2d7e1d0e5e22e0a34c05a023f26553172cbb064cf6122359d90de3d0",
-        "interior-1.webp": "14924b6b653419e30cf6451dc2e8976a88d29979aec3026ceafa2869e0ebf118",
-        "interior-2.webp": "6b7675194733dbb65716bb251eb175df9ecc778b7fb3c492407c755ae1aacf11"
+        "top.webp": "de30b9cdfba1f65f7c7bf83a9fa3dbf8b2b19aedc605cf73064cdd62e5b06254",
+        "interior-1.webp": "7e6755bda876bc7773d50c2016192148e46918f2839a0189e9efa3ef2abda31d",
+        "interior-2.webp": "e5892fe3952b9e1382a57b90d9df636ac8084fbebd9b863b3cbead87080d5e2f"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Boulder Descent",
       "kind": "Room",
       "category": "standard",
@@ -454,13 +454,13 @@
       },
       "doors": 2,
       "id": "broken_bridge_chamber",
-      "source_hash": "f4249e392857c39f0d40d1b997ce4c10510dacc12952cff2749633c4181f861e",
+      "source_hash": "98fa4018c9033d8b1b766a700ce7ca540f79c05548f9ad50528cb0c911f7a523",
       "image_hashes": {
-        "top.webp": "d10ebcf49b63fa7d22f451d30045570ad5e1202e83865f47fb66706c79349206",
-        "interior-1.webp": "706f00001cacb2c7d43b23c3e04378621a7a2ac3a71f572f2944b75beaf43d81",
-        "interior-2.webp": "89f3a171687f39eb04d89c1a9e23733b466d525ba5a7ff56fbc4fe475e150bbe"
+        "top.webp": "035ce229b74657955b17dbd0f0963526b6a9caaa1e90e47369cdb2bb241e61d5",
+        "interior-1.webp": "ed6416e5ec259b251714962aefe9303f7d0b517b5f047bab82a247509a5e9ee1",
+        "interior-2.webp": "969299c4f04cc2138d18b4a6c1163b37ef75562c41b6a9c86368c3d5989dcab6"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Broken Bridge Chamber",
       "kind": "Room",
       "category": "standard",
@@ -530,13 +530,13 @@
       },
       "doors": 2,
       "id": "broken_cartouche",
-      "source_hash": "ed493536c9b2a085342cac2b5ded46ff0c50f8862dee02e2380a6de0fcaccda8",
+      "source_hash": "e90fdeb99a9c45b1275f4d2ead3ebad6aba08b359cf0e99c22f047d7ea486f7f",
       "image_hashes": {
-        "top.webp": "0edb98f83d3d76dc78428bb15bfa481d9dda7e30ece57a8c74869f5b37720776",
-        "interior-1.webp": "1778f56125f2023c499286a926358c9f8e880072ca501f34e89b6da4a198d532",
-        "interior-2.webp": "75c699cbf3a0360f4491575902cfb84aa06f9ac516fa8e0137214054ad6972bd"
+        "top.webp": "d6cc2da43656280bee388187c3984e80903f82d34f6d0d58ec019fadc8def131",
+        "interior-1.webp": "bda50d041611b1ae3bf3d051a2395c554c06d94ae97ed9bef974816748509d31",
+        "interior-2.webp": "dbe5a9ea722cd17519fbaf33a964dc012ca097c378bd0604bc92a365849989f3"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Broken Cartouche",
       "kind": "Room",
       "category": "standard",
@@ -606,13 +606,13 @@
       },
       "doors": 3,
       "id": "burial_descent",
-      "source_hash": "ba1b62b0c5668dd73d0812176979824f4a8647010938ee819168152ca6635eec",
+      "source_hash": "df5e0fd871be6c795ca614e395017caebfa6d6ba1d2e2dda53a2295e54007deb",
       "image_hashes": {
-        "top.webp": "2aa2c8c77b2e431a598ad89023673bde4902a4adb589d71df50aca6e272d8aa0",
-        "interior-1.webp": "b1803d108bf226c993132626f0225d8b5f61ee9fa5d9a41fbbb20c8e9087c825",
-        "interior-2.webp": "6b4e8631c26b5e60eadd87421fe1954cfeda98203fc5ce4173646e5c6852aa97"
+        "top.webp": "87faede3f27e1d844ff6cd39ada446c2bcac026aa837c5117a0969807876237c",
+        "interior-1.webp": "1ff55422c137c3e5dc6bf13d8485d3e653a922885f96b4bec04290515f16a029",
+        "interior-2.webp": "9bc5ec29293c73f87cb03922815d86ce815caccb34eed5bd136111afb294f39b"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Burial Descent",
       "kind": "Room",
       "category": "relic",
@@ -682,13 +682,13 @@
       },
       "doors": 2,
       "id": "burial_hall_complex",
-      "source_hash": "40144647b69c90f0e8ade1011d566ff45fe6828ec37e33c28236372742225216",
+      "source_hash": "b62c911f975f76dc14eb2cc09530f2155a35d43c521ba355df1ec3b24ded5f57",
       "image_hashes": {
-        "top.webp": "fb8531423da6dc39f1204867f955bf79741fd0fae3bc6af785a675ebb84dd9ae",
-        "interior-1.webp": "de98c4542210b75a6a5758562b63806332d812234d326c640e6df1b9757e84aa",
-        "interior-2.webp": "e16074526c5312c067be95dd0be325b07d45ac10f19042fa729ef6b33c04c576"
+        "top.webp": "d2824ebd6594065c0192a9e0727665c3e9d1301b9fa088130c22167d1a3c4e56",
+        "interior-1.webp": "16293d166a79aeb92fbaaa197a301b345d4978d63483181f521692f2c76b493c",
+        "interior-2.webp": "0f6a5a87ba2385d6f826a43b9613ec71c81932b217b9157e350bf595661df91c"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Burial Hall Complex",
       "kind": "Room",
       "category": "standard",
@@ -758,13 +758,13 @@
       },
       "doors": 2,
       "id": "burial_hall_complex_sprawling",
-      "source_hash": "ae4e5b6ed08a5b2d571d7e7a7ce7459d0ee20a5d70d9cd7a3ce83d70c82d433f",
+      "source_hash": "1ef85f73982a1e5d0a7bfa97fe3bf35d2d38fa089f87ca4ead5697384056e0e0",
       "image_hashes": {
-        "top.webp": "8a39f2b83c3621c3d960aae4f2ff3cbe6ca26d6a8e627985a8c09b33d48c9eae",
-        "interior-1.webp": "e8a6498d10f446fc93d8e352634713a2579b6cef470694964df69f458ebbb6a6",
-        "interior-2.webp": "5277216ae74cafc62d1d9b1c3964e0e8cd2e2337f0a560448aa7948016cb5933"
+        "top.webp": "71947602f38ebffd29c5ef4d4c6de0d8ea01c13c59226c169507495738a5bca0",
+        "interior-1.webp": "497bc79a019b97efe627fee7334dfe6ce88e3776263d884101c4f2923a5454a1",
+        "interior-2.webp": "41efbeb31cb643865b9c23d9ad81252d650a90b36a87a48c990bea0b88741403"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Burial Hall Complex · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -834,13 +834,13 @@
       },
       "doors": 2,
       "id": "canopic_bend",
-      "source_hash": "48153e85b7f42009e6bb36a05dd52ed0d4fa2d24714784b9236a7c86405a20c2",
+      "source_hash": "d4de865f5329d9360c2e6b2bffd15d9302e611a17234592a3b6d371abf214422",
       "image_hashes": {
-        "top.webp": "2abfc6e4ea3f725ac974607333cc84a710cd4271422db2fc5b74c2a78ee43052",
-        "interior-1.webp": "2b268b8bfb76a9b9f20020a9025d40846b06002a86da4acb762b6835e2b45a6d",
-        "interior-2.webp": "467f90acd2f1cffcc3559f7372040cfaee3bc31372f76f308eb5dc9db05e66f6"
+        "top.webp": "202af44e7f911f2c615757954391403be61768b13db51bec967e61572d341e22",
+        "interior-1.webp": "01e6e24c8984f36172fae78a19a1f0ae226c45bb1003835826184f6bcb375eea",
+        "interior-2.webp": "c469d4a4c89c825d0379a1d688c395984512e26ba2f9fc9f0d4d705ef1adf6ee"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Canopic Bend",
       "kind": "Room",
       "category": "standard",
@@ -910,13 +910,13 @@
       },
       "doors": 2,
       "id": "canopic_passage",
-      "source_hash": "6b5a680acb6e544beffd605de066505c57c623e71f7d3dbdf153eb51697ee79c",
+      "source_hash": "407cbb6a79f56b6c937e81127308fd52991e198ae7d9293bb93c467af0cfcddb",
       "image_hashes": {
-        "top.webp": "cad328f51e487c9b8ca855061d036b89df4f0953176b32dd2d1a12b07a0c2fce",
-        "interior-1.webp": "3d65cdbb05fa009f46d7c88d6c3dc208456da4dddf431cbc621b47fc78b16985",
-        "interior-2.webp": "a43c3e23a52e1b4855fb2767cc3d0ec0a46a308d124114d9ee70723323c87fea"
+        "top.webp": "5f55cc7a22d646c1e52694c3d44ffccd83d4b707367369e0cc74e72db8cea64b",
+        "interior-1.webp": "7da9cf6053c52ef8bb57ba7828c2ace965729ab572a6067eef940517885a5f58",
+        "interior-2.webp": "ea53b4353bd742afed10e4148de5bc8517acc159aa8b15a39f260be515f507d4"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Canopic Passage",
       "kind": "Room",
       "category": "standard",
@@ -986,13 +986,13 @@
       },
       "doors": 2,
       "id": "canopic_passage_chicane",
-      "source_hash": "fa1fe9679537bab311a350610141e284a1407f25cd0af888592c43d3fe602d89",
+      "source_hash": "3414b499579a61cb8d96c987f2055b0eb01e56c32c2f46cdfa5798aa6e001a10",
       "image_hashes": {
-        "top.webp": "4c23284c2a4f9478c52e8a55dce8e55a6f8491b79a4d45081a7f317d9a28b36b",
-        "interior-1.webp": "35551b046878ef91209d081fcc6a9275717a7269466ae3de3c3563bbd895e230",
-        "interior-2.webp": "9ef8219e037b1661b5f94ab602821ae841e91fa060cd40e09ee980d680ef6406"
+        "top.webp": "66adfc84ca77a68aeca0be89b2b9b779bbac0b93b7aa94cff27ac7c815428415",
+        "interior-1.webp": "f8916c61fe7717c254ac2c0b0213d7df2f71b56e26867485fd58620dfb9f28b6",
+        "interior-2.webp": "b0f52b759cb3daadc18256d4e11df1a898f536d4191df50bf41d70aa830305dc"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Canopic Passage Chicane",
       "kind": "Room",
       "category": "standard",
@@ -1062,13 +1062,13 @@
       },
       "doors": 2,
       "id": "canopic_passage_islands",
-      "source_hash": "cd6cc773ccce7b5afa6cd627af99c06f6bbf6252a173745af8c6b28cddf7e92d",
+      "source_hash": "7ad2350565db65a2dc1627eab5503dd149beeecefac41d6519c13ab7b727b8a9",
       "image_hashes": {
-        "top.webp": "1b02187083b2e81d8bc93bad42bfd8d879d0f6e92e16b941141789ddeea9692f",
-        "interior-1.webp": "be6a029b52956522c445e59ccf2f217e4efda8d575dd2110068eb16938c607f2",
-        "interior-2.webp": "eee8eb188ef6782da2875792c282be91880b3df088990c2339f2d811b4e26b1d"
+        "top.webp": "27ba1021e8c1026e4eed3b31c002364da2a2b29f832af897845af84d255f359b",
+        "interior-1.webp": "3c5a487eda040d660bc67e22372317470b892279b6e4df4322be1415027ce898",
+        "interior-2.webp": "89792bdfd5a2ad1276e0750e125e203ae49bfd686367836283ee1c00aa97eac2"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Canopic Passage Islands",
       "kind": "Room",
       "category": "standard",
@@ -1138,13 +1138,13 @@
       },
       "doors": 1,
       "id": "chamber_counterweights",
-      "source_hash": "bbe35b36ea6a51f75eb267a9e739d523d9913bea2b4f6fb886c03f15c6e8ca8f",
+      "source_hash": "7ceb03d6ea941323ea5e89737540e84afed69064b6786ac955e0ad24e78f438f",
       "image_hashes": {
-        "top.webp": "60edba57174ac7c42e6b591770e5d614987791151159734ac9192cc53adeb748",
-        "interior-1.webp": "44eea7bac91764472a7513309fe2dee29efdda55f3a69fc1dbc85225248efaef",
-        "interior-2.webp": "8a7f9099bb3796ac07f50fe37b1b65e74b32091bc0f6f02e3a68a1b7acab7d65"
+        "top.webp": "7f23e2a9245c13c542bbd185d13379ef90384c988c1806a71383e6ac54b47867",
+        "interior-1.webp": "f9d473178b983aded5e5995a0945fc81e2ad0d6c90e53f161bb75a0aad321e9d",
+        "interior-2.webp": "65072210f7a96959b63de50ce974113bf2f75781304c833e8915e38e730deda7"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Chamber of Counterweights",
       "kind": "Room",
       "category": "treasure",
@@ -1214,13 +1214,13 @@
       },
       "doors": 1,
       "id": "chamber_silence",
-      "source_hash": "80e583994986135f4063460c5cefbce36c0ed01abfe60b348aad3b7cc1e47d1b",
+      "source_hash": "1ef5b7eff1b2133c803c0ca801c0a67dbae858ccc85df536c2c8ba93c2be4cce",
       "image_hashes": {
-        "top.webp": "699c828b72f4aa425937a6f3a027b26643a53a061af5387989622cdc885b6521",
-        "interior-1.webp": "58c5c73140bbd8160e944ed9ba4565303e7703173c947ab657e28e87c00c53f7",
-        "interior-2.webp": "08cc9271b4800b34f7d23bf05700112313810d8cc550dea3ba902b0423d686dd"
+        "top.webp": "619b106850fb09e190e9f485200a10c1dee2d1bc5c34f59a2087784e685b0c01",
+        "interior-1.webp": "9474ebc0ce18ca38a8c6941fc2c56a7ee0a3dea86ace2976553e8bc051515028",
+        "interior-2.webp": "44dd74630481e169c06fae0755c6653c9cbddd86d1c1bbdaf3ac183311c03d1a"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Chamber of Silence",
       "kind": "Room",
       "category": "treasure",
@@ -1290,13 +1290,13 @@
       },
       "doors": 1,
       "id": "two_moments",
-      "source_hash": "3cecfbc6b357c53a13629c1c081239c8a8e3a20b51072f02b7516701731206b6",
+      "source_hash": "69fd88082a3258a94e5851c0a0e3613e5af02e3401ec8adafbf65e18bc538bd2",
       "image_hashes": {
-        "top.webp": "ff68c274ef827703b43eb968217b6fe4b1696113d7d686ef5f291b51d903c854",
-        "interior-1.webp": "dc2c54578d99037642bac36d890dc0600f467bf68086448fe71b06503591632d",
-        "interior-2.webp": "30783b2f7f9b9478db682f6a2f1c0d690bc5440ab5474347a7885fc952b9b40a"
+        "top.webp": "ef8f74ab52450b9da36bf47e876589bc54f7f543971ce12eb77fcc25dff8b560",
+        "interior-1.webp": "d1b35df7b35991ee5cddea65b30c19685af8d80ccc811fad638dc6abf6fea2ea",
+        "interior-2.webp": "e470aa7a0d12b803e99c426ee4f0f4b2c80423109a5a89321f8172f0fce857dc"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Chamber of Two Moments",
       "kind": "Room",
       "category": "treasure",
@@ -1366,13 +1366,13 @@
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "62511cc525f893d6ad00c6d8afae3c75cb5f356d746dd33df676833a3a811e38",
+      "source_hash": "893f7d04e0d45667b5b14e772612303046c174f700ddc4ee44c248629fed2886",
       "image_hashes": {
-        "top.webp": "d198727e2baf0e93e0ea46d68f96908a298e157574413dc7a87341d675e2b907",
-        "interior-1.webp": "dabffcf6c1f3dcb2b5f8f358ee977660178c666cdae3cc023b4cae5ca25707ff",
-        "interior-2.webp": "03bf3cac59b45e2de1d43148cc31d8042bef24a952dd9cda1cff9dc6d0eb4038"
+        "top.webp": "f15fc263715eba9562c92f8a480f05f459f7b937c4a40515501f8ad42e672e15",
+        "interior-1.webp": "07332428a74ae34662a91e5c0aaaa57f84e226f12a740d762f1fec26c8726bc8",
+        "interior-2.webp": "9df857ebe877412cb757bd5a80133dc05aea37d007790364cda43ade3fd45f22"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Collapse Passage",
       "kind": "Room",
       "category": "standard",
@@ -1442,13 +1442,13 @@
       },
       "doors": 4,
       "id": "corridor",
-      "source_hash": "6feba3733183d90bbda0a00bdf4bd920904d404a203615ff7093dfe080ca84f7",
+      "source_hash": "52600659fb92e9eb328e8ffc8710fe8cb70c6b5b5c7f30dcb2c7abedc6b511c5",
       "image_hashes": {
-        "top.webp": "d6640e220473bd219f66b850ce4a1ad4561713208db3b9cfe4a5381722eae1d4",
-        "interior-1.webp": "c1ae439d0f16b0e5c43157599469319884d59c2b82bde08e30ca3182f008d670",
-        "interior-2.webp": "227f94c70b74652c16591e750665db2555a711189e2aa17f9dabf71fdc733885"
+        "top.webp": "90a32ac39ef930c28bbd609498e712b8b32425f02cfe9f63521592627beed0ec",
+        "interior-1.webp": "ce578be948c5f94a27a79f2edc9ddd4cac3adb4354031b5fcab1249eda84eae2",
+        "interior-2.webp": "fee729c4c88862002c232d4b29336dce04b13be7a8050733c8a07a00aeff5302"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Corridor",
       "kind": "Corridor",
       "category": "standard",
@@ -1518,13 +1518,13 @@
       },
       "doors": 1,
       "id": "counterweight_well",
-      "source_hash": "a81d9663da4998f9b0b17efe178fc8028857a099358e9f566ac1d87b67a649a8",
+      "source_hash": "d6716c1b431873e4599ca05122c665635db4bfe2338872f7ad85d1866b438c5d",
       "image_hashes": {
-        "top.webp": "1a4d28c2fcbe82a18ae27f1064a2a526555700ab68a1e02a2b4627225ba48436",
-        "interior-1.webp": "6493cd95f11c0120856b6de999a0251a31425ef31e6f7e88d8e70d6db43fb7c8",
-        "interior-2.webp": "d961e1b49d4be174a965decea2d82ec357f8332abe3d2df01cf791326a91c126"
+        "top.webp": "0b645e91b4103316ca7991055e3eafd4e5f5609bc8e01d5dfaba26421014e626",
+        "interior-1.webp": "a2d35589863ed5eee8315aea00b281980a0e3997d953491bfbf4355bd340eed5",
+        "interior-2.webp": "a18c74a1be73b3d277ef8f7734aa0fd7743b3101fd4c4cad4697d49e63d5251c"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Counterweight Well",
       "kind": "Room",
       "category": "standard",
@@ -1594,13 +1594,13 @@
       },
       "doors": 4,
       "id": "court_of_cats",
-      "source_hash": "23489576c4c58337287ad7259e7c55e2f69f608b7524970a51894b156cf50e24",
+      "source_hash": "44403a6c0c3fdb63e490c925475f90c90076f9c47d03bdf89c328bb0203917b9",
       "image_hashes": {
-        "top.webp": "4f7083ee95ea77cdececfbf559bc5f3607b847be620366faef22972e526c6b00",
-        "interior-1.webp": "aa5f1fdae8b4206a7f4f38dd792c53f1d05d642f95ef3ed3b6bf28cf2d1518e8",
-        "interior-2.webp": "992ce12b89b88a6dc18858a0b010431d02d0c5efd6b7853bb6735e12d988df90"
+        "top.webp": "2915486f62df391bae050ca500a7f49248333eef82ca68ec56fd6f80d8166b4b",
+        "interior-1.webp": "a31ec346f96353940bc792a97c7b7995a59636bdd78e9b39f810f04e3cec3a34",
+        "interior-2.webp": "aa2bbcfa0458018d38b937f30be42ce88f2e476eecf46f809f143d63e6f8337e"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Court Of Cats",
       "kind": "Room",
       "category": "standard",
@@ -1670,13 +1670,13 @@
       },
       "doors": 3,
       "id": "two_winds",
-      "source_hash": "f4a489d8aef5007cb5cdb4d5254e75b271ece17a5e93fac296c52cb310d9af19",
+      "source_hash": "6f67f35082eb6048d970f59f6a9edc205cd93e6385492ae52ce22352a8070952",
       "image_hashes": {
-        "top.webp": "6cb8f8b72514bc29bf6ec7f3c76529891bd4420f7076051e9b3dbd918c8784c9",
-        "interior-1.webp": "75d8e834b2657150df4bf1236d87763ff3373f5fc5d69e5b74e8854bbe0b311f",
-        "interior-2.webp": "6b7ef3b9e9e94b0e450252fbc588658166286fd42108a35d93f554ebd8cd78ca"
+        "top.webp": "a85417e5353b9e05a9f4754532625d54ca78bac672705a57b07bcd67ec8aa23e",
+        "interior-1.webp": "686776889fcb22e484959b3fc09ee80dd629db512b2f693833c16dc11927f413",
+        "interior-2.webp": "f5fa3f96d94a0cdeea73fd040cd4c1c6e0720a2f6705df885dacc75e9d4aa4eb"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Court of the Two Winds",
       "kind": "Room",
       "category": "standard",
@@ -1746,13 +1746,13 @@
       },
       "doors": 0,
       "id": "opening_courts",
-      "source_hash": "f7dcd1aaf8d7808a4e6de406c4087b253d601e88cc7932a4d8f91dd40dad57e8",
+      "source_hash": "1771956dbb3135765c0b522a0c44b2651995a1af8952425fab4bcf24e0844390",
       "image_hashes": {
-        "top.webp": "657fd10041a216ed738963b30dfdfdaddaf11b7aa626f60336b9bb8b8bf9142b",
-        "interior-1.webp": "ad9d563a797adc0335ba65175184be5b07ec1f5d34aff65bfa7629794ba51b52",
-        "interior-2.webp": "d4d8dc4ffc94c150d0e71cced0e0f9913726f0542636cd608ca2fc5ebb7862fa"
+        "top.webp": "bede27a46034c21b9368f70b619bf9bfe52b5013393709a7a23023a99925c00d",
+        "interior-1.webp": "45c3b939f054afe34acff0ab1c9b7ae305ea3d40ab54fd9e9f1604be6c640d73",
+        "interior-2.webp": "9b2eb06ff41cde1ac8761cbaad7333212c2fe9422747108bb0fb00890b3282f1"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Courts of Anubis",
       "kind": "Entrance",
       "category": "standard",
@@ -1822,13 +1822,13 @@
       },
       "doors": 3,
       "id": "dart_court",
-      "source_hash": "357f74cd2719f2eb0da3c23de04d020e8ec2942236436f4e9ff9099ca903c69f",
+      "source_hash": "148a5da839781c714f54470317e4b75a1ff1d9fe6fcd22dedf71a58fe129b1c4",
       "image_hashes": {
-        "top.webp": "609d373063e7453e34db6ee6e8decaf4dff3d973576d36220cd8a20cd8137963",
-        "interior-1.webp": "7eafae8806e1df8f62e8c1f7038f066bf6973a96256e147e0dfc02742e83e2b2",
-        "interior-2.webp": "3632a8d753d1fd9af0d1dade51306a646bf936266b83903aa74b6e5250489a6d"
+        "top.webp": "7bcd582a4320b36dc1570e463db0de4a8873a5a4f1e98246be4642839978cd8e",
+        "interior-1.webp": "cd4eb027e5074e9d670b64ec92364bbfe9026581379f294ddd7f4615a8e60b2d",
+        "interior-2.webp": "ac01bf59b622c8200aee437a8f88e98a700b2379ef1bcfb3d3d0b85356c36b9e"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Dart Court",
       "kind": "Room",
       "category": "standard",
@@ -1898,13 +1898,13 @@
       },
       "doors": 3,
       "id": "dart_court_v2",
-      "source_hash": "9351379bec023b2e4a818b7e9265d62d7877cfe79a8220c903eef49b472020a0",
+      "source_hash": "750eee90769cb025bab4694e0584d39897cf8e2c75a06620d342a77fafaf442c",
       "image_hashes": {
-        "top.webp": "20e72d138b6744deebfe1fffe8f19320d7eeace9738582baa7c419f825ca4ae3",
-        "interior-1.webp": "7ba6204d0c490c51efb739201b4f2bb898ba4b14e36577d34b17f6347e764526",
-        "interior-2.webp": "80859eac7de6975df7487379926bb705d59d26af7b1f323f461bcdbb6a36762a"
+        "top.webp": "176a54392cef52a35a6caefaecf88f031768941d3791e02561ac02b746fe3707",
+        "interior-1.webp": "85f405a75b1bf8a5fb693e43589ce86e968916a13b31d1b63d5b2d219120b7cc",
+        "interior-2.webp": "c74dd11fec3e979a66839284527e8e90330e250e2f5a5d5895c17eb2ea88b8ee"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Dart Court V2",
       "kind": "Room",
       "category": "standard",
@@ -1974,13 +1974,13 @@
       },
       "doors": 2,
       "id": "DartGalleryGauntlet",
-      "source_hash": "6efe1864803858be561cfa54f845e5347d0690c54bc60da16680440432ba2b45",
+      "source_hash": "db47b68c371dbd55f787b4cbb4e3cb5e4d01595852b6ebc9fc5eea15abc06616",
       "image_hashes": {
-        "top.webp": "3f5ad0befdea9ae05f0de26d08d2ee138f20ce4cdc342e25b40b6d283f9daa1e",
-        "interior-1.webp": "d8fbaeb26cb141a31655fd2f0f5ad2280ce75a8b54d676bbae878765a285ae8f",
-        "interior-2.webp": "190a531c831b4bf0a4575df1d111c92ccf24cc473c2a7d00682e7eaa125304a3"
+        "top.webp": "403209c1cb7999cdaa0254c2a45c79d5188203976fa0e34a23609d4805df3b4a",
+        "interior-1.webp": "75c770691517ac82bd9f4bfed929f2bde9f63c61ef71e99c48760901a27096bf",
+        "interior-2.webp": "c716d8ffc980c83b8ad6a5a28583fa6ba6933b5f11f391d8b80dfa82cc36fa64"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Dart Gallery Gauntlet",
       "kind": "Room",
       "category": "standard",
@@ -2050,13 +2050,13 @@
       },
       "doors": 2,
       "id": "diagonal_tribune",
-      "source_hash": "0b36b4daaf571a46850c99c0efacba5eda991e707dbda7fc1bc441773e84081e",
+      "source_hash": "f5fc954895f8e583c1b756bc768ae8774c0e4e9344524e8820c48ff928edc1cf",
       "image_hashes": {
-        "top.webp": "9237733e2fbba73ab5c05d931ae7ca8a333197343450683aa8aa121f32a0f035",
-        "interior-1.webp": "7caa7a69be4c615c45b50436bf39568e16455c27a65e08d5f6195cf10b728da1",
-        "interior-2.webp": "bf52d9979c34d721f30612d3f83e66b3771941248d7ca6e054cd307d159d8534"
+        "top.webp": "22b2745a2cffadca350a829ec072be9cdc3a83b7f47f6b78cb8fd43962296c18",
+        "interior-1.webp": "7c475b90c3348922502f8dee33129b36807d23b9d25010c0a6d0e0d57a2396df",
+        "interior-2.webp": "400ebd1ac6f1b88d520088a3611bd3b63e23345f7eb41f93f1208e16440e97f9"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Diagonal Tribune",
       "kind": "Room",
       "category": "standard",
@@ -2126,13 +2126,13 @@
       },
       "doors": 2,
       "id": "dogleg_climb",
-      "source_hash": "8cba9817c7c2e34e94b4753c463a9d7a0261a6dcf3bdbabe84bcf58a75c21574",
+      "source_hash": "6650e47521a9c9550c99a49b4b924286f1b3096656fb51ec8393a4e22096755d",
       "image_hashes": {
-        "top.webp": "ab259357bd8d35481eb9201f139d5be3d0d37e143333a49664808b6d6715cf0e",
-        "interior-1.webp": "d2771301100dbb03eb10399218652e556ef6474b05dcc610ff47cbfa51a4ae84",
-        "interior-2.webp": "5972ef7f513ba55ed1260c5b60b4158ccf8720b16d4313f1454898c35dd81174"
+        "top.webp": "391ae12c6df7cebce101d54497718b835810606fffe5871ca20ee9e4615543a9",
+        "interior-1.webp": "0141b23003b6171b1c2d1762b295246f548c5f3f419e8e50ee6514f295b4640e",
+        "interior-2.webp": "9740695c7bdb3d523ba4a768b736b5d43766055e4f748bc432abcdb8627783f1"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Dogleg Climb",
       "kind": "Room",
       "category": "standard",
@@ -2202,13 +2202,13 @@
       },
       "doors": 2,
       "id": "dual_route_gallery",
-      "source_hash": "e2daf4f9c1d5e31c48021f8b94e035e697a412d3b51a05e8f7a97b9f9089172b",
+      "source_hash": "42ead4070861cc7ae0ebfbd5657a46f5eb78f2b70fe3138f108572ea1e4ac836",
       "image_hashes": {
-        "top.webp": "627400c6ded140c8d268bc0d457b00abefa9c0b7ec18ce3bab5607c0257f99d1",
-        "interior-1.webp": "85245ebaac7bdd5026b4922bf4f40322bf223c29a10a6d6194e4147a0bf7aefe",
-        "interior-2.webp": "801430d08b30c90ec4c0fa1e949c49349a4abd72cee6416d136450b4bf5ea1fa"
+        "top.webp": "d017f00e791a51cce8beda25e82354b1a6f33f2bd0fb5438dbf1449716ff7f09",
+        "interior-1.webp": "602daf0dcad17f290087be3a912a36c52ca86f9fc4adf5a522bffe6960986423",
+        "interior-2.webp": "404fe4fbd6e44df24de915bbee37b73719d49934560906f2703e76a3b4f985a4"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Dual Route Gallery",
       "kind": "Room",
       "category": "standard",
@@ -2278,13 +2278,13 @@
       },
       "doors": 1,
       "id": "eye_ra",
-      "source_hash": "621382fb2dbb11529cc5515567484ae5add2bf4d551f706092b564513ee22d31",
+      "source_hash": "49c6565fadfe1352d04acd5bc56bbe6564d66ca31ea3f2d987fabdc68863dfcd",
       "image_hashes": {
-        "top.webp": "ce74d4025e21dadaa0d299b3512c4e9fbe3c9a543a8d7648f7048b1b8f70884b",
-        "interior-1.webp": "9266cf5f98d2828aa1550f1b13d9dd0dce59ae89a858d7c9147a4ce43f474a65",
-        "interior-2.webp": "85fd62ab22dcfc69af01c5d985a77ced22b1bda1847e2399eb7664b42c136093"
+        "top.webp": "da1f7f067da407fb5230ee69be0f2caca01926a36ff9f91ee740ae1a506f785b",
+        "interior-1.webp": "c681afb10c52094e2794da5e6355837e462fe34e4edc9b12c6ebe0e7ba00bef1",
+        "interior-2.webp": "87ecb45cbba82d053920490330eb414acd04997a780b3e257b6610c7e02b6897"
       },
-      "images_updated_on": "2026-12-21",
+      "images_updated_on": "2026-12-24",
       "name": "Eye of Ra",
       "kind": "Room",
       "category": "treasure",
@@ -2354,13 +2354,13 @@
       },
       "doors": 3,
       "id": "fallen_queen",
-      "source_hash": "d0edec735b551d1a1aeea173e1d333b00153e9688d9812e4f8c9654cf9fa53c6",
+      "source_hash": "c22b1ada73af5a294d232da5c14ce1dd4386b588bff22659af8b5a42d83f0ff9",
       "image_hashes": {
-        "top.webp": "ece71588ea77d4330814e05b49fea68fe93c8447c3334fde71f8810e65362841",
-        "interior-1.webp": "e14539acb377a8d74d32df4923698dec1fd9ab8104cca1c57947ecbb9b593614",
-        "interior-2.webp": "ad46900686ba9d1745e8c762c9cb3eff159084c742c561596076abc862fb1130"
+        "top.webp": "0a137053924d748e7d1f242e287e405fa0a7cf104461fa4d770fcffe1af0ce7c",
+        "interior-1.webp": "a65fed081816cd65366a74ae80b06552ad43ce84bd7d199abc3e7f5450f90b06",
+        "interior-2.webp": "0001bc192b62feb6ef8a9bfde233fdcc35ef05be25f222e8d872622e3c31492d"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Fallen Queen",
       "kind": "Room",
       "category": "standard",
@@ -2430,13 +2430,13 @@
       },
       "doors": 2,
       "id": "falling_causeway",
-      "source_hash": "e80985ef63d2c7683b3e5946b128583aa71ea9822f15ac49ce5db2757f140f20",
+      "source_hash": "adca499283cc925e1af70eff92082ba21fca1a0514d368ecc94dc6aafd54122b",
       "image_hashes": {
-        "top.webp": "219114bfc0e83cb6033a9fd56e3d85213fc4928b3be1c21c0f9293cbe53a19b3",
-        "interior-1.webp": "637306ab2615582c016f7fcc5e8e8b527e89d178445062287999bfc977cdf5a1",
-        "interior-2.webp": "ab164a49e1bf29f144652ae20af6122a086d36ba912046a3ce63a4fcc74b26c1"
+        "top.webp": "770da6430ec123bd704cebdfbd7a02669a2c6d1be0b8a792c2f7ac703aabbe3d",
+        "interior-1.webp": "adfc6ea6a714feb5e8b3d3555f537ccba44f9abce4759d2286ee22d9b1c35d79",
+        "interior-2.webp": "4e4399d50d3281113aef0af917609da52ba1007a5ade58a3d3ecc9de70bc30c9"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Falling Causeway",
       "kind": "Room",
       "category": "standard",
@@ -2506,13 +2506,13 @@
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "76a264c0d1db62e626f3998e34ad9deb3ff345c0bc91412d56b8686127a6ca8c",
+      "source_hash": "02535a0a6c093f13cd372ec385d17d69bb0decb3b15c38dc74c534f8bef6473c",
       "image_hashes": {
-        "top.webp": "5199f65ce450665c53bb0042b74f25a45573c7308f8f685e7eec9f0efb25cde4",
-        "interior-1.webp": "4302fe4e189c68db6ef4493761b2c809609eeb5fb3df3533045dbb7284272b12",
-        "interior-2.webp": "1a0f1b9d6d60eab9d8b1f69e2eba8cdf342e83763a65f8a218af346d04ce8eee"
+        "top.webp": "cde518996d1bdf80ff2596bf4e44564685ba5e50ff99ac0804f5cd9856a93bb1",
+        "interior-1.webp": "e47bd05dd7df946b285cdf626382fb2ed4fd88d028af5ffcaf00da21f86d7b4a",
+        "interior-2.webp": "73b69832e1a896cc39a2f48b9edcd77f424f1dd4607790317c70ca53ffe3338f"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Fuel Shrine",
       "kind": "Room",
       "category": "standard",
@@ -2582,13 +2582,13 @@
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "31a1be6aa699224d90a0cdc3841d4435b7332eff85e7d5e4f7e872b1d05517a1",
+      "source_hash": "19939b536e4e657b70ccef81e6bf67c388ffbc5c79b8e2a9ccdbc1b0aa447d3e",
       "image_hashes": {
-        "top.webp": "efd52ef2d80c2f41afc9e746c0f2022f50e99afaf82f8c6160737df8ee9234fc",
-        "interior-1.webp": "5a33e6e188b5bcf58f0aca59d916bba571dce397388701ebec7731bcfe0d9a01",
-        "interior-2.webp": "a0c4c0cfba6fac2ed324be871dca60e8049a91fa8849556538ba7c7314136ec5"
+        "top.webp": "f2884d78562c24ee74b8898c62ac0bad5d82c458d75051c7252bd1c5317b1b05",
+        "interior-1.webp": "bd334196bac27b10592f8c20c9ade4d3f3a431c2904ad5287562a31d0452eb5a",
+        "interior-2.webp": "a471fa065475afb9b17d7331ab7a3575a39c9c3f5ca281d7640223cfc9d7e571"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Grand Hypostyle Hall",
       "kind": "Room",
       "category": "standard",
@@ -2658,13 +2658,13 @@
       },
       "doors": 3,
       "id": "guardian_landing",
-      "source_hash": "b35fa9cee50bf8eca65b9c74280ebe5b58e7352573cb6156a7f132d03c6477d1",
+      "source_hash": "4057dc31520f0827c02ee3cce8f5d4cc68cd2dfb651dd4495911c7f307f7bc51",
       "image_hashes": {
-        "top.webp": "14d441598dce49e965bb6045b627d01eaadaac88121219049e735b415dbde139",
-        "interior-1.webp": "1d8e29b795c2e6f61de73bc7874386bf7af51bc9373eeee16a42b66c60791883",
-        "interior-2.webp": "c17f9247ebc75ff1778ffe2db000d406fb3c118014a21603b84f8bf28f4156e1"
+        "top.webp": "da2426ca395ccad4fa7bd86b187d9af87a991afb47fe4a268568bbfd217015fc",
+        "interior-1.webp": "e76e0fc4854b6247ebede0fbdfccbadb1c795afa521f88ad75ee8ca3f2bfd504",
+        "interior-2.webp": "fb626fbc1e50e9bb5085bd6cba4b7eebdf1cdf0c5eeb24aca5c248fb2922b597"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Guardian Landing",
       "kind": "Entrance",
       "category": "standard",
@@ -2734,13 +2734,13 @@
       },
       "doors": 1,
       "id": "guardians_bell",
-      "source_hash": "cd08f6ff2f76f89e5a8a33804e7b2d535f4dcbe74d68953e587df406cb6c7bc7",
+      "source_hash": "e64d52e4514b5c347fde1decb81e3229c1d9ade5d455c5f5e35cc0183ec1f3e8",
       "image_hashes": {
-        "top.webp": "7d0306306ea71557e2b1ebbb6f9f05c962d452ff0c2f17fab4427f6fd40e10dd",
-        "interior-1.webp": "f8e345adb7098a3ed224c68a2d53db737ccc0d5d3c10cae668a89c541a2e3534",
-        "interior-2.webp": "2e3823891ca3e0b080a91ef4209d0d675f454c0ce771a835116d314e6e472da7"
+        "top.webp": "cb78a373bee5c8b0dc37b50e4ae34bf56257abfbaf8fe417dba3369c6ba049ee",
+        "interior-1.webp": "2a4d00796cf64aaf73351358c4084f385d27af5d3390e9a982fd0d1c13408d0b",
+        "interior-2.webp": "0094cfab1814928be86b4238c1e7036b9b9faa0fc7e9853396f24f02cf17c897"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Guardian's Bell",
       "kind": "Room",
       "category": "treasure",
@@ -2810,13 +2810,13 @@
       },
       "doors": 1,
       "id": "hall_echoes",
-      "source_hash": "442cdfa08d773628497e0a60e74fe680b64015c5ae9fff394a11102021b51e5d",
+      "source_hash": "2860b8788d514702e253838b6ef05c80ab6c7cc131797721a12ed8e309483c73",
       "image_hashes": {
-        "top.webp": "cd02e89d4f1d62dbb7466fe875bbc2338e9b1b9b90de8e807333ee0441a0b37d",
-        "interior-1.webp": "58c08d72fc95507f42c9b81de0074c79f7ea345f9810be809e48b37c37dc1eba",
-        "interior-2.webp": "b1f12a7969b23b9dc7d60f4a6728a15fdf8d70102ece4c174832dc829cececaa"
+        "top.webp": "2266c481656c89939e8a51895ccbadd96c3a62a432f44ca8b38ffa6fc0f64f38",
+        "interior-1.webp": "a01c8cb06219e85bb641784a788e19a3c349c508e18e32877328bab4b0fa0818",
+        "interior-2.webp": "24c1cad1c4967d61354fb3740801f5acee16572e4bd2836d01a92d94a27c3388"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Hall of Echoes",
       "kind": "Room",
       "category": "treasure",
@@ -2886,13 +2886,13 @@
       },
       "doors": 2,
       "id": "hall_of_pendulums",
-      "source_hash": "5eed0db20909a2b0a4862b3f61e47f077c2d7189ae2e9842822752603c7c43ae",
+      "source_hash": "785a18bb7dae969137342560f52643dff47a2ca27e08d9363c59a5568f46b5f3",
       "image_hashes": {
-        "top.webp": "f98e8f6e28e62cf4892705fddbad9c36635eeb4e2a8abbc3d235614d39a57050",
-        "interior-1.webp": "bc1ca5259a24105b7453c40dff8161acb4041a58cd7d41ffd1b0950dbf8f04c8",
-        "interior-2.webp": "3ea8492a45ffe6a976be9f5b86ca6f542fb9a08710f7c60a4813f3ecc248839a"
+        "top.webp": "03e854978d8cab612298ce81a464d5df17fdcf7c715c38f10763ba2a6688a6ff",
+        "interior-1.webp": "bdd7513ace29b4490c47dabd080a8495fa95d3cc9dc80f6fbe648cb16bb7c6af",
+        "interior-2.webp": "0305660884114dfd34e36769f47b31f35e20259f69189494be02aad132612957"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Hall Of Pendulums",
       "kind": "Room",
       "category": "standard",
@@ -2962,13 +2962,13 @@
       },
       "doors": 4,
       "id": "pillar_hall_baffles",
-      "source_hash": "0a014010fe70dc7f328ae93918fdf8304eae97cb6c3c6bc054808fa3c8493173",
+      "source_hash": "3cb7f32220885c5cc60152dd53bf92381b00f4faba4ee91ca1acd07960553b9b",
       "image_hashes": {
-        "top.webp": "f775c572277e213f58129c74d3090b36162f7b086f6a3ba502b5dc9de6172499",
-        "interior-1.webp": "12c2f6b5edc36ba02ee148387153d962554d4a880632033a444a036e67379d73",
-        "interior-2.webp": "f9ffed865b87973ce34b864dd5f04a23f4aef92d41d764db05b3fb5a3ebb3f99"
+        "top.webp": "d6b234b4d3447657442ae341b8b92eb6c304394dc26d4dc1e6d5594716746aac",
+        "interior-1.webp": "f46baa102192e602bdd27d10a691e199b19914ab41eba3f9d4e6e1340a56209a",
+        "interior-2.webp": "8fd22661b664f5a4bdd8a1cff0bf75a2e7d7e9675c957b83309cb109b67dcefe"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Hall of Two Jaws",
       "kind": "Room",
       "category": "standard",
@@ -3038,13 +3038,13 @@
       },
       "doors": 3,
       "id": "house_of_linen",
-      "source_hash": "a890d5ec7a41a544b3246f648c02f8e9fa517de07a756bf278ddca944b35b059",
+      "source_hash": "8d2854a4b4dff0f6fbbeb7e661957cf36713ee8b9d358c359a20be2cc847cdc2",
       "image_hashes": {
-        "top.webp": "46b8fe2cdc188c22ca19a2882e93883c81322e7fd7008e3439f1e0bc1e132da9",
-        "interior-1.webp": "44bbda032981fcb10d4bd99d8b6fa2719c0bfdc2c40b4411b6337d4df29b9edb",
-        "interior-2.webp": "cce0c5acafe516368fe238fefc304fc46d8bf98a661177ecd8152f1117af0e6c"
+        "top.webp": "bab079b8159f85e068aeb0205b176243057cd92e56e86598d624fa59bdfb0cb6",
+        "interior-1.webp": "9d6c1caf93aec0ee7cbd1f195e1242d3f9c9c459a7b1933357a8667d82e7644c",
+        "interior-2.webp": "d00cf2b12d9e955f9b8eff5ed8e4c9c30d511b345a4ea67441ecc3338b8f4538"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "House Of Linen",
       "kind": "Room",
       "category": "standard",
@@ -3114,13 +3114,13 @@
       },
       "doors": 4,
       "id": "house_of_the_west",
-      "source_hash": "6c205c72d4b46a0e224896740f89e97b2d5520ec21c2d155a42c2f18ca43c13c",
+      "source_hash": "5dd9b7cd8fa69e6660f0beed46e5976594a216dc3066b7a521eb2d98326ee362",
       "image_hashes": {
-        "top.webp": "494e6dc4b72ef00c73068bdcd66f03c09108ac73d96b8edb6351aa60a7714e4b",
-        "interior-1.webp": "3e6af34ea9d422e5d67da46ef5d13f28416c188cf44562544940b0950689533b",
-        "interior-2.webp": "0bc11dce513e4085210bda6b7f47e18508c94f92db4401bc78bb6b74b2070cf7"
+        "top.webp": "1668c70f99de946e6700cbadccf53075d677d6baf6a60a5ee47aa20c82c4cc1b",
+        "interior-1.webp": "f6e5d00caea285b7f2453c5db878a98f472f39eded113bb5c66248d011fe1f93",
+        "interior-2.webp": "1139e16e864e19d2d2dbc852326751e7cda12587439a89aa78bb3ca5fdf069b5"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "House of the West",
       "kind": "Room",
       "category": "standard",
@@ -3190,13 +3190,13 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "c09b87c66a126c62c60efc5deb7b0845cebca6d59cb7edafb3bf17ea38b79d95",
+      "source_hash": "4c3a8870609c9c208958b7a51fe0599c9e949b5833eb8928fbd80e910b7fd976",
       "image_hashes": {
         "top.webp": "2a9a36f186d105e4417b6adeed3eb0c13ee7802c934dca6e7a1755c7532c58a0",
-        "interior-1.webp": "0f9d02c5cab821e718d88c772ada04cee0ac6aa9f43d1391373e3ada095a2f38",
-        "interior-2.webp": "199de37f995e10081bc8734c933402ee955fd7229fbe9259ecae5f1a3b1483ba"
+        "interior-1.webp": "7be9d9faa20440f9dab89833f6b2bc630d5a6ca6acf42c8ebad24247844e6c75",
+        "interior-2.webp": "b48522efa58134645df3a2c573010f6fec1c53d71ea0d49615d5e1af420a0eff"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Hundred Pillars",
       "kind": "Room",
       "category": "relic",
@@ -3266,13 +3266,13 @@
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "ed631d45a5c8b481a816ed869d3edf91694f92d26fda361d277e82d7617c7039",
+      "source_hash": "3f5bdfc319452071aef139ae3886fc3fd4b02501723db078adba228cc3e28382",
       "image_hashes": {
-        "top.webp": "2790892188f2862e42567165ab94b6be78bfe9f2f9b509c2f0910f8235881177",
-        "interior-1.webp": "614d037a254c7435db47d549c151a1a2583e081d9600fbf84211e7abc6436db5",
-        "interior-2.webp": "0418e69d77d170917043604946787042e29dde9fe748414b5e904ac24ec9beac"
+        "top.webp": "d2d4ecb0068833211ce431b3c6b98269351dcc027ecb808d19d7feaabe524ee8",
+        "interior-1.webp": "4efdae0c35f09b25e2334826e2e4d721a4aef4c2381c1758be1264c811903fa0",
+        "interior-2.webp": "117e9fcef08ede7fb965eaf4b15c4ca685e1aaff6cf8f09e38856b4716eca2fa"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Hypostyle Hall",
       "kind": "Room",
       "category": "standard",
@@ -3342,13 +3342,13 @@
       },
       "doors": 3,
       "id": "inner_route_landing",
-      "source_hash": "23781a04f3c3d40439dd6207d61b0465216bf853687b4e30d982fa5784d39a9f",
+      "source_hash": "70aeaa63df5826387cfca9c02b288af95cd039694802b88c79551ce2742bffad",
       "image_hashes": {
-        "top.webp": "c7fe09116a3306366f06e85103048bbe5ffe5e30a62eab20bda8b9fa1d7df7cb",
-        "interior-1.webp": "be6aba52ebb15faa21be73b73c876d8ec1b879d4f75aca8e0d3dca2bae912c0f",
-        "interior-2.webp": "3d172b152856cd5d09cef2d8b557f65573674c7fb054324316fcee81623cc162"
+        "top.webp": "bf9a64461936d404b3e217c4a213a6014206bdfe3a11a3d8445e4235ab57dd55",
+        "interior-1.webp": "c11c55771e54f2cb408e897dfeaa26efeb676761294455cc033de6c2cd847266",
+        "interior-2.webp": "807f294d1fd6be2385187a1c0b5ffca220e548f050a11c199fd23ab9fed6566c"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Inner Route Landing",
       "kind": "Room",
       "category": "standard",
@@ -3418,13 +3418,13 @@
       },
       "doors": 0,
       "id": "intro_room_spikes",
-      "source_hash": "11293b893f127fbb903fb434fd27a2543828b9b4fa888812d1794a096a32db14",
+      "source_hash": "06736dbb1fa3d824f2151c0768ca63dd809f0229c432644d308f8565ac4da5da",
       "image_hashes": {
-        "top.webp": "e0c4d081a66157e870165a0386427dbe4cc232463a4150ec5838f5dd0a0a3869",
-        "interior-1.webp": "d699639ffb28322972a7b138be5d02f37aac77d1dae149240ccce66068d6d59f",
-        "interior-2.webp": "39ec497ce964e0db6e41ba9a1dea698b7e0a1abe892bbfeb5ed4a916446ea297"
+        "top.webp": "c6dbeb0c46443d834dd83204f32b1fc27bfc82809e571e97b62fe6c792334709",
+        "interior-1.webp": "806f7aec0f95d8142b6eaf067443bc13ea77c885a6ce0c8bd95a81fae154a071",
+        "interior-2.webp": "d59eb51d6539bbd54384793910f474083950202b918090627bb0925807a258db"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Intro Room Spikes",
       "kind": "Entrance",
       "category": "standard",
@@ -3494,13 +3494,13 @@
       },
       "doors": 2,
       "id": "jackal_measure",
-      "source_hash": "8e33df719b792145863d99d91eb44c7b69684f14010dfc8c7d7476785468fe2a",
+      "source_hash": "93d2a9de560e2dcc18de9596d561bb03b7b114ad3e4208b3a7e36455809d43e1",
       "image_hashes": {
-        "top.webp": "ac051e94d172e230fdceb7c61bca0fe4ab9da5424c9e7accd887f0d3b837c15a",
-        "interior-1.webp": "f8997d5bde94e71b9bf97cf653bbafac8fd9f1874ae01656802d43eedf398296",
-        "interior-2.webp": "e88f1c420ad46c4fafd36f755d88ed6389a80e5bc599c6806c2f4e619b540fb5"
+        "top.webp": "5a84b9c1f88a9904252fbd14fa0d71bdfb9bb74897114f8f602742833f79e19f",
+        "interior-1.webp": "c2bc59fc2b4222f6f25e1ed23ea52e3bc51b386cc58cf9378988f9f4e3123012",
+        "interior-2.webp": "4946f45593661d561e10344ea5169cd01419140f1e6a1da51ce5e83ec66a856c"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Jackal Measure",
       "kind": "Room",
       "category": "standard",
@@ -3570,13 +3570,13 @@
       },
       "doors": 3,
       "id": "jackal_watch",
-      "source_hash": "25eb817cafcdb8cb29b80943dbbd98f81dda804b5f7edcc304698e2940ccff52",
+      "source_hash": "e8a12d221e7b78b72199d7b47c783fe3b5e1c97939f28518f7f7430234ddc4c6",
       "image_hashes": {
-        "top.webp": "6c97ed34cca1ea0a84fe56f88c1fb798dbe4043948534157b50cd4d66f2ced24",
-        "interior-1.webp": "091beeb7c4301d07f6af7107964243416c2095e1652b69150dae641367ee5f13",
-        "interior-2.webp": "91e7f65a2bf5184bad61c6c560187f54c876114af33d944ee40a1678a34d8fee"
+        "top.webp": "6019c012b07a33c25951dae1ad629883143b7f75d24cd816334849d344c52196",
+        "interior-1.webp": "aac45cef055f225e56f0f0d87ecb40f9316a6780efda6bfea3f9fcdd14abfed3",
+        "interior-2.webp": "4d78f6fb971bf8c595d7cee2874476b61cf9f93172f050f523225199af9e23d7"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Jackal Watch",
       "kind": "Room",
       "category": "standard",
@@ -3646,11 +3646,11 @@
       },
       "doors": 4,
       "id": "jackals_jaw",
-      "source_hash": "a3af342aabb4219fcbb9d89ef023d2bdeae423678bfe690a0e032d5540b9d0f2",
+      "source_hash": "518fcb46b876fcb3c94c20752814ff194fb6a88464f98585de48ef87aed172d1",
       "image_hashes": {
-        "top.webp": "ba2b3ef17528cd7febe5cbfc0ff22b0232dc4e9a4bf2c3770f8834d646c16ab3",
-        "interior-1.webp": "74c5e9039f36ff6589e33ee59f880ae362090c359390af2f197780ef5cbad8e1",
-        "interior-2.webp": "5c24a1b686f09a9083fb08dba7d7bb30ef7a00cd604b8d17073ccafdb23b26ab"
+        "top.webp": "c5f7c94a36fd8e5b340f45b4512d5e58ccae538deb6e8a9a52e1253ac95c56c0",
+        "interior-1.webp": "c969a9c5ee04aff1ae58d084bd1e5cdd2a49dceea1e3ac3481e443af651c1f5c",
+        "interior-2.webp": "b8046d8a917b0d263c28f070089ff1c43a1fdfd30dda51df579d4e31219902f3"
       },
       "images_updated_on": "2026-12-24",
       "name": "Jackals Jaw",
@@ -3722,13 +3722,13 @@
       },
       "doors": 4,
       "id": "jackals_jaw_sprawling",
-      "source_hash": "13882fcbb8ddeb26f8d7bcd6662f7482be95f13feb45740bbe614e9958ec4a8d",
+      "source_hash": "12ba1cdd0d292077e5c2b89df97757e1296f083e59566d075e21b3ced129eaef",
       "image_hashes": {
-        "top.webp": "5078570b6343b46aee1087b4df86f06c33e58e7f540f9bbf580398c30989a2c2",
-        "interior-1.webp": "e199b7f40184537f91877747a12bb69f59ef1c614f6eb28d7cee644a8cde117f",
-        "interior-2.webp": "49153b6e0362149be343fd1a713b0e954040d155240afaf3d59ddfba9d81766c"
+        "top.webp": "cfdf4bd940dc8ce7debad8eee34cc3aa342ae5cef931f93242fd7c0d838bb3e9",
+        "interior-1.webp": "c4dca8fca6858d027c2086d5c6b717dbd0a93e629013baa8ae6fc63becd6ed8e",
+        "interior-2.webp": "9e14f4f20cd7410110d85dd55d4fd06d28ca0f23a0d54cb072f5a890e037185b"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Jackals Jaw · Experimental",
       "kind": "Room",
       "category": "relic",
@@ -3798,13 +3798,13 @@
       },
       "doors": 1,
       "id": "judgment_path",
-      "source_hash": "c5ba2d979aa1847569cc3ac098110fd64772e1877eea88f8128ab60e59084807",
+      "source_hash": "faf60168474cac2dfb9df2cf5b7834f645d150a7ad326e5164bf7526004a8526",
       "image_hashes": {
-        "top.webp": "bff78a70de9016856d94c7bd3f42906e2ddf93f03e91e82ea34472441d268d59",
-        "interior-1.webp": "4b69accdece1cd8e228c2119b0d7e3158100a7b204aead2b0689eccccfe0f265",
-        "interior-2.webp": "2ab088dc3d19fb71287d44d68e6467e7477c3273d39f98495a09f003f45219e5"
+        "top.webp": "d255a9f03656b0b2a1c7a3c14a5b0ba93dd5c26f2f2e967abdedafe0d5945d51",
+        "interior-1.webp": "70c2df772420f7e547ffe48d8649d208d377ed2a976f87af2c66911c399d2115",
+        "interior-2.webp": "fafa2b9d4bf5faffd16336bc518db5f96f73ddb5c6430d6f1896b00fbb975eab"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Judgment Path",
       "kind": "Room",
       "category": "treasure",
@@ -3874,13 +3874,13 @@
       },
       "doors": 4,
       "id": "junction_room",
-      "source_hash": "0d97af85def07a6168c0a8ab9ea7f4eba758923e7f3faf46e3613b5ed2bb0425",
+      "source_hash": "bd9d36eec591f416873cc124b2efe6fec50104efd178a9b0cdb6b19b50b87744",
       "image_hashes": {
-        "top.webp": "83f188a516e7b86d1ee3991f4beff17baa98c21aecd90387663f7608375a61c8",
-        "interior-1.webp": "15be5380844ca08739bc233f9fe539c96e8922b605dfeb5b0d35c8bb7899a86e",
-        "interior-2.webp": "852fab38c7c27d2d295662d11a21638dffad6040ebfc32731039f444f1930399"
+        "top.webp": "840a3cae47b2eedc472864558ae735e33a491d035dc11a189df358230ab3b14c",
+        "interior-1.webp": "79073d96c688d8c63b7de466a54fb97515adc8cf4ff171d9c8e6ee9ae408469a",
+        "interior-2.webp": "8a5f714b17daa3e66ca24304d8eb4d1898b92a291a72c1f2552230498c01d143"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Junction Room",
       "kind": "Room",
       "category": "standard",
@@ -3950,13 +3950,13 @@
       },
       "doors": 3,
       "id": "keyed_route_threshold",
-      "source_hash": "8416326c7c184af209847719db144c3c86f1a3a085cbb0a49b401b1f5ec28d8a",
+      "source_hash": "1425e26d5c8c419e44905369b4de173766b19f78ecd6bcdba594e0faa70f54c4",
       "image_hashes": {
-        "top.webp": "8a7dfd0a3d3c7fcc13e18c29e7931d94a64d5c9b5484e2e0d7bed7da52a51dce",
-        "interior-1.webp": "f145c4da42981adbade38e233c5bc54348ccf1e227014e491ca08849b82bb614",
-        "interior-2.webp": "ca72626825dca5fae645437071af43d631468576ba453356a5be1d16f49f7068"
+        "top.webp": "29a2a1a67780e347a06b9fa4ba5f790a0f645557bd685924d99e163848549d5d",
+        "interior-1.webp": "d4f411cf7e3eb45da1984ef627d8c444104164b034b74732a52bd03efcac24d9",
+        "interior-2.webp": "43d47356acf2ae53f1c51934a19650f6342034ec4ecd1f5973f9e13919788e0e"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Keyed Route Threshold",
       "kind": "Room",
       "category": "standard",
@@ -4026,13 +4026,13 @@
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "ce1f66c9df0d582fb3747e4c1f618f35e92554dae0fd7dbdd7339353626b2f92",
+      "source_hash": "dbe001fb9ef66a4eae1d08183cf57b73fca8cfeb34357ec5d3929f027aaab20b",
       "image_hashes": {
-        "top.webp": "7b0fe85520b5b4802f1a903a844be1b1d214f5d5c931c9c95d52f73c1337f438",
-        "interior-1.webp": "b0735f18e9c74952073d2e2a47fc2c3984cb001f7777a0c68d843391c254f9f7",
-        "interior-2.webp": "b808bfed141693ff154afb696ddbbe363f58fb3dc763140916feb320e5b083d7"
+        "top.webp": "560cbc7800477f927ecc7769832d2301f9547f584969185baf6b5863f206b483",
+        "interior-1.webp": "52177950688468f08b94c4b485078474f5c6d46d8573eb96d72cdf19d7cc7e0a",
+        "interior-2.webp": "e5923726933dc43fe34dbe1281af20aa08a6fbe582eb50ac64e95e7c16174c32"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "L Shaped Passage",
       "kind": "Room",
       "category": "standard",
@@ -4102,13 +4102,13 @@
       },
       "doors": 2,
       "id": "long_gallery",
-      "source_hash": "068858a42ec20e5e9096f961018b720e0b9c196a9445eabb30151719ba4c8a1d",
+      "source_hash": "30a2086cbb8f3077f75f40247757f9eac6f88653c1e3cd1a835fcb1adbc7679b",
       "image_hashes": {
-        "top.webp": "0e905e1d01260b93364ce777d5f61287e584120e95bc6d5f3d2e38d477cfa497",
-        "interior-1.webp": "da014c3e911bc2ead603131956712c48cd9b6b10e673663db034e1d31703be23",
-        "interior-2.webp": "93f02eb6bf1b6badb0e44f3e6ece16d0c21f61b7efaf94250e9638ec5a40ec60"
+        "top.webp": "5c5cc416c01bfdbf7b74caab211256d22f4e1f82d65207a82ea6bc9fdda6f60a",
+        "interior-1.webp": "ea6f0fa3eea94ef5e1e6a4f32a820e36c50c61cc9453f0f3d892893f980d4790",
+        "interior-2.webp": "6959883030f4d01fe431b831f25cbc0396a0bc5c600818d7600a8514c81609be"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Long Gallery",
       "kind": "Room",
       "category": "standard",
@@ -4178,13 +4178,13 @@
       },
       "doors": 2,
       "id": "long_gallery_encounters",
-      "source_hash": "48b5aa75263f1492104b80f5cda5cb007f7f3bd0cffa69c2bbda4686b5ae98aa",
+      "source_hash": "e2984d87d315ba8025daacf3f9b3323482df0c3109b90f39a5f885a40a0a571e",
       "image_hashes": {
-        "top.webp": "469ce5433b178573cab4b48791ef19ff5580f0b3374327ed986bcfe24c9dfc98",
-        "interior-1.webp": "1b1768dab8a22366778d8b58b753835d3eebc598143efb592240933c0fe0e467",
-        "interior-2.webp": "72edb8893cc90063ab3a2f3baaee51b940eeca2fe878b73e960f4c4a0e178ba0"
+        "top.webp": "6052df0fd31173ab9df6a9042b37998f13829f10c8682fd23427fa46d4fbfdd2",
+        "interior-1.webp": "5be50145ea7cda8175ab3cf992d3b77ada7ef842dd646502e9d3428aa3667023",
+        "interior-2.webp": "1953cafb82c162861a92844ece9d432fffdeace63a36945e73d94696a5b80369"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Long Gallery Encounters",
       "kind": "Room",
       "category": "standard",
@@ -4254,13 +4254,13 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "019e3c6cb5c71b722e5d7d6ce3010d286d4cfc610158e9b9bcf1271054f6c224",
+      "source_hash": "439728852d1402e41eb3040859bb78dfbbfaee4a21fb7502bb22a29deaa366a3",
       "image_hashes": {
-        "top.webp": "630436d09725e8916351394899547cebbe9c0e7342a902d46306054e7ecdfb23",
-        "interior-1.webp": "01fed6fe9dd164c1d3df0f3e75e6f920fedd80c96d483dd78ecf299ee0e15d16",
-        "interior-2.webp": "ff8246e77981ed29edbc11e771bcd5c452eaf1ad361d7e60922577536c301cd2"
+        "top.webp": "9d73e77928bda9d0fc9249c68728c7158ba96f16f7da40a6521ea1159e303ebe",
+        "interior-1.webp": "eeff9b506bae830ab5578c4e20f2a5a6bb647e91a3a9a235310fccaa19c1c440",
+        "interior-2.webp": "073d583d0899d1d4e4cc724072a18d1458683ceb47a5943702a7a4e621ecb512"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Long Trap Gallery",
       "kind": "Room",
       "category": "standard",
@@ -4330,13 +4330,13 @@
       },
       "doors": 4,
       "id": "obelisk_junction",
-      "source_hash": "ed273cc163122e2a848484612f32db69b6a421afb784785efb3509570da76141",
+      "source_hash": "10ae2a7590d4f3aa6d352d996c889a092d260d52bfb69060b7e3fe133ecc2277",
       "image_hashes": {
-        "top.webp": "b6c1a50ca4c9ef735538f297f3a697779ad1250c241a19871f65327236a50e46",
-        "interior-1.webp": "5f9cd7e506e91a8d6e75ca1b73d01b76b4be10c32184b78a5d001eb59526632d",
-        "interior-2.webp": "ac5301576e5fe541c87be6671ebfd103639352a1b2df906dd4ba09d5ce7d9a8c"
+        "top.webp": "c6d6b70ed88ddc15ccf07dbae370019b4785a968d95e52ec2af6817924597bfa",
+        "interior-1.webp": "de2e74663f20d017a22fb113913753fc16365f36b1ecb0a6f43ce6ac3e259afc",
+        "interior-2.webp": "7c22676023b82f309cdd62384237ad95095e522bbe93d3f4756362d7cac2e3ae"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Obelisk Junction",
       "kind": "Room",
       "category": "standard",
@@ -4406,13 +4406,13 @@
       },
       "doors": 4,
       "id": "obelisk_terrace",
-      "source_hash": "da3ca1d28872479b0884500dd1695b58dea1bd6fb886a216fc3a55debcd7990f",
+      "source_hash": "e4ec625b98ec1122d5c23f65afa2323f4682294dde0033232d9801de0e1ee7c7",
       "image_hashes": {
-        "top.webp": "ed14feec004b04240d8a328d2e2d12148b2f8b595b43e9ab67ee69116447611b",
-        "interior-1.webp": "6f918cea3f239405c0df09f4cb0062dd67dac3d052e6519659f245b4da5a4ef4",
-        "interior-2.webp": "925b4393392e4b6816a32abbe6fa3ce799ec41257a55004c08fa5a23cab06568"
+        "top.webp": "70bb412b36306b60ea1b7e128ac42f6816bfc277e56de47255cb690a96713b4c",
+        "interior-1.webp": "9a1715395b1a1a80484e565eafb6e397e5e1ad624520122902e484bef6e229ba",
+        "interior-2.webp": "3bca82fe1f4fcf2f7209696ca55657b64d0bbc90e6fb939160c0dee79e732d29"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Obelisk Terrace",
       "kind": "Room",
       "category": "standard",
@@ -4482,13 +4482,13 @@
       },
       "doors": 4,
       "id": "pillar_hall",
-      "source_hash": "3b6ee6c4b9f4f1dbb612ed7a60f53719c091a6106f95b504b0c3e8d9e0afce31",
+      "source_hash": "d54cf48167baacd0995e6beaaac8463300c9f8312aca51ef90358a3901050445",
       "image_hashes": {
-        "top.webp": "15a99ce5f847ad01b905841925cecc3c93715074178e14118e36fb89adfa04ac",
-        "interior-1.webp": "847e33460d58341056e8be35f136917764fc82caf765bc486a3e1426a1e1252a",
-        "interior-2.webp": "76c231a4ec55d6744261cf207748064448d63cab6fc8b660e71c399cc9583db7"
+        "top.webp": "c8eef64feb16150c8d869de5991b40ec8c06c5740c4e10f69f57f9a35b14bbf4",
+        "interior-1.webp": "3525d8d36eabb7b2c16ae37ff8f875434d5eee0a3c26153941d71421d079197b",
+        "interior-2.webp": "1a1ff04bebc403b8f58ac81764f0deed24f5376cdcd99bd20377b3a9d16b445e"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Offering Court",
       "kind": "Room",
       "category": "standard",
@@ -4558,13 +4558,13 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex",
-      "source_hash": "8ca1289fea392d812cd17b64c9cf38884b11b21dcae727c1e682830d0a0a925e",
+      "source_hash": "9d0fbda24eec6bc2d87d1f02164e4c7bb1b0fd6e8bd3eaf868aa89494a343d54",
       "image_hashes": {
-        "top.webp": "af5ee57a8061cb0e1abf5b09906927e271717ac8eb2c26b382ee9ec378a7f47a",
-        "interior-1.webp": "a8fa3573ed754eb400f84abe8e83a98d74e0d75b13af77b4601772eed148c52a",
-        "interior-2.webp": "57308c055ae44a3cb94ff7fb75c636fbd78560104c16221c6993b4eb9d065c26"
+        "top.webp": "fe5d21dee97b0b836fee471e50e39a4c03f63ff1f3a93f93966c826ef6f1c379",
+        "interior-1.webp": "76d048763815440e6a4e266ae54c30e50e5f5f75af76cfbe8bc18ae6279c668a",
+        "interior-2.webp": "f4c0ef0bb73cc3271ab3d1cec71dba8be5b24720a30dd171c92eedc5a8bfd034"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Offset Terrace Complex",
       "kind": "Room",
       "category": "standard",
@@ -4634,13 +4634,13 @@
       },
       "doors": 2,
       "id": "offset_terrace_complex_sprawling",
-      "source_hash": "c1b3378c1b4697e5924319f6dcc2c3087d5e95c0e8122797ef47a0061d2c6d59",
+      "source_hash": "a33cc610c77d7a22b50261383a58f7dc639bb85a0919b6371ebf2ff8ad6ba46d",
       "image_hashes": {
-        "top.webp": "61aa2cd218d73b45270536c8de2b4f522c847dd66d0453157b56ef71332e9e69",
-        "interior-1.webp": "a661209a1ccc480422515016aead721d6400ee18b1d113ce36dd81336390ebb2",
-        "interior-2.webp": "693a61754c7b74227fce99daee5f96d356d89084d7e0381bf9a162f5b0e4b2b8"
+        "top.webp": "d7d98f05b45dfdc5ad6ad69c4bc57bc81341796ac6b08ede4bc54b27117374b7",
+        "interior-1.webp": "d691caa7f0b0cd3b20ae8ce91ccccadb5b60a76b4d30a3667d34ed8f5736bdb9",
+        "interior-2.webp": "16dc575e95b7ab22836833973f56d9d7b7dd26145fabbaa440a0d47375819ebe"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Offset Terrace Complex · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -4710,13 +4710,13 @@
       },
       "doors": 2,
       "id": "pendulum_court",
-      "source_hash": "b6ca81754a892176ce7512595d91b6487345d3757ccfaef57b7548396e512bd1",
+      "source_hash": "4f8cc97f92be2642f6a1a96d0a0284e5ea7df65b99ea1b4fb2b50fd4198b7ba8",
       "image_hashes": {
-        "top.webp": "932b3f98b07e5b595e89815c0661b04517897e4e673f56d17e216338250245fe",
-        "interior-1.webp": "3f619c1e5fe358387a1f6a880c199622a4beb92ded34bf98868204647ab34c67",
-        "interior-2.webp": "1cac7af0bbecdd7fc11b8772de3546146a91c259b5d0718b04d977afa7157972"
+        "top.webp": "039d749e68f3dbb3e81da578b5fe91612883622346ec96d8a072400e7e85a0f2",
+        "interior-1.webp": "a5226bc8fb7eed76ca101d338d782b251ed8010e39f1dc9edac50d28ff89ed83",
+        "interior-2.webp": "7d2ea29a11030849b8336e4ba9f1c357322b9cab137dcdac61cc064fa92df1db"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Pendulum Court",
       "kind": "Room",
       "category": "standard",
@@ -4786,13 +4786,13 @@
       },
       "doors": 2,
       "id": "pit_ledge_room",
-      "source_hash": "0a870e4ca9e4ad518a5abdafd56a16f3b8af9ba22612ec09e6c0375b82ce8364",
+      "source_hash": "d3c002c715d70152ae67e8955d669c5c30a7b188eac2b1bedf0a41c9e4038f25",
       "image_hashes": {
-        "top.webp": "1ab57dda7ec983bb2db751a16a10f08d24f9affbb3c38d281cf927a92ab1e2f5",
-        "interior-1.webp": "d429dbe47a2056ea3f245711a14cf4097ef67ff8c9d63f44c35af59b4c0b3b49",
-        "interior-2.webp": "3c69abc3d636f2e3e730dcfb8c8e248e746205934529a196dd693de871d70237"
+        "top.webp": "07de72bd40fc73a3597f99ec847f29ccfa963403f926060cd566cdfe6ab9e7a1",
+        "interior-1.webp": "ccaf6ceb2c1487181b2b4ca983741160f92e07391ab6e59f72b304985e6c3c97",
+        "interior-2.webp": "edf013f4cc4f138ce598ba804a539912148ecb4588c419225e6dea522255375f"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Pit Ledge Room",
       "kind": "Room",
       "category": "standard",
@@ -4862,13 +4862,13 @@
       },
       "doors": 2,
       "id": "pit_planks_room",
-      "source_hash": "34e92e61e2feaffbb38edb6f7f998c6665654e0326dfab5cc2ff878e18fb7a37",
+      "source_hash": "0759f038517356034d04cf862347b0f676d4de4e8acbad7431fcce2dd9988b2c",
       "image_hashes": {
-        "top.webp": "f42d4cdce1278c6e533c499fc0fd5aaff59e728ec8af3e9c67d47150fa57aae8",
-        "interior-1.webp": "d7f809749f1608404e37d943032bf587d7e212025311477da09eb8c882fedef0",
-        "interior-2.webp": "e18089df4093cf55ace68990706c4b46cb53fc73f117baee74ce4b34add3ba16"
+        "top.webp": "99421741f6bcbf61a57b225fe1e18d0dc0fe99f88856fd89a28cd8202cd74391",
+        "interior-1.webp": "345f158953e3cdf3d9a2f7d724bae1e29723bb367d839a0368afe615f7e8dd7b",
+        "interior-2.webp": "0b1e8e2d65a0b8a8e0e250f684f47a48a3fe6399b4eac80f7037e7cb325989ba"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Pit Planks Room",
       "kind": "Room",
       "category": "standard",
@@ -4938,13 +4938,13 @@
       },
       "doors": 2,
       "id": "procession_of_stone",
-      "source_hash": "0ae288a068b1938456210e0dff6d37a23074ddd1065fc61fbb52b0fd58c5c845",
+      "source_hash": "7ef12d77d5fd78af4030fa92fbf901519e5942c9bcae12c505156d7d2615b9aa",
       "image_hashes": {
-        "top.webp": "1e57da894c9d44f07eb348812b775d61053fff1c3851a13ab9ffe18ca2892316",
-        "interior-1.webp": "e5f68ba1a6214a1aa81f0c705634a94cfe8e16c0d515592481735bad9c07ee09",
-        "interior-2.webp": "329a480402acd5808681f1b7a83e9c7a8c131269ffa6cb891a2b732a821cd4f4"
+        "top.webp": "b0e336ff23557cfddb04d941964ccc025a1374ed1172c57e83b4fad612359bcc",
+        "interior-1.webp": "62c5c9aa72763ac585fcf11e4ce169b43c01876f6040b786d34369458f8fb0e9",
+        "interior-2.webp": "f225ada26e0bce69a56c9f3585cc05b4cbffe1855fc46afc1bb371f0857b594f"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Procession Of Stone",
       "kind": "Room",
       "category": "standard",
@@ -5014,13 +5014,13 @@
       },
       "doors": 2,
       "id": "processional_hall",
-      "source_hash": "18fe53bb4018a622426aea4f2acda3bf070c2b69131b3eea7505f026f755dc55",
+      "source_hash": "376416f00d84397717108253134d72b5f9d614da142c445801bfde68c06b5b7d",
       "image_hashes": {
-        "top.webp": "a9c1dad1eb14519567b0abdede243b378f85576b05279c5b583b35736922f1d6",
-        "interior-1.webp": "794444a36724f1ae67429d46abc43d13d65d0eb11f1e1bb846a1af4c3d3e99fe",
-        "interior-2.webp": "7a7b0d52771136774c89bbb3a436828d84e52a6bf333b9e849abb124ba2cb10f"
+        "top.webp": "bbe3a4270061ea2e7e23e67c3c7a25f61b1215fc0f5497968937dd17c42ad56f",
+        "interior-1.webp": "8982cce5025a039ffbb40553b1de8f5ece83a231fbb636c03af6830ab6bbba1a",
+        "interior-2.webp": "3ba6c6d5d48af2d568a46dc0763f9a79e3015c032961120fddeeed0f8173299f"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Processional Hall",
       "kind": "Room",
       "category": "standard",
@@ -5090,13 +5090,13 @@
       },
       "doors": 2,
       "id": "queens_gallery",
-      "source_hash": "2c49a28dbda6e37d790ec3840ea759895bb4f2c2046fac79314ed44897be85e4",
+      "source_hash": "85a7a6ee34f838566028d92bf26d048f45df3dc8ccb4e6fa70d57602982ddaf7",
       "image_hashes": {
-        "top.webp": "377404716cd31cde309e620f9d6652dd10024951db85167f40e385a0b8e7b0d5",
-        "interior-1.webp": "9cfa79ce9557ac11a1ad42c0b73374b6b3245dd854984acc56e907012b4d9deb",
-        "interior-2.webp": "b2b795ce11da97286f6d1e851eb9d95cbdeacca44d57e56f578f5dee198c4fcd"
+        "top.webp": "5239aa3773189a2db7f7e1d80f1167a9e1afda4af1b330dc15c04fb7f3bc4c67",
+        "interior-1.webp": "72f10d925861273e8539dc7c40240ef478bd0403a9323614ae84b82f91f194b9",
+        "interior-2.webp": "5fb677bda0a42d8b131ee684b148540a482a94fc8d09036f42f5a8ee2c77dab9"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Queen’s Gallery",
       "kind": "Room",
       "category": "standard",
@@ -5166,13 +5166,13 @@
       },
       "doors": 1,
       "id": "relic_encounter_playground",
-      "source_hash": "b6644b1b86bf2d044bad080ccebbb70611853eed4a1eb374340cdab89d79531f",
+      "source_hash": "ed25b18974e48f49361bf526bf860ae7f1d8a446edf35e8eb411636f731f9013",
       "image_hashes": {
-        "top.webp": "cd699f161912c8af710c58c373da6dca4b03ad996152cb6fa1b971cbdc47b0f8",
-        "interior-1.webp": "f19a522a76fe94c8359f4960788bab420a38817d33250c52ddbe255cffd11299",
-        "interior-2.webp": "dcaea77b31e0f3e5db71084280911d22a88e686b0fc6d7589828f41c547f8832"
+        "top.webp": "607e4812b94d45a782956f3e4bf6bd1171e72094b73f162806780eea0e9ebe8c",
+        "interior-1.webp": "c4d7e7c9e9f5297264293e695bb935ce456c0eca159c990672b24096949530b3",
+        "interior-2.webp": "9283a698d3a5730e52594dc01a69b34e653cf76d8416fe437bba947c9ab15ad3"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Relic Encounter Playground (debug only)",
       "kind": "Room",
       "category": "standard",
@@ -5242,13 +5242,13 @@
       },
       "doors": 4,
       "id": "rhythm_corridor",
-      "source_hash": "5574c34760f293e9c2e33a392e464802210f2db87c2379c431a1e855375d1052",
+      "source_hash": "49fbab4ef07d52cc0847c737ace05b48f54ec9767d2312b3f393711cef9284d8",
       "image_hashes": {
-        "top.webp": "f6f68b85b65467c0125a11e4385d1c52f333e56dc9499c6a2d22a2247baf0c30",
-        "interior-1.webp": "0a0e5e7f99b953e0bc6f0cb7a414527c0cef2ad48bb7174e57d560da5360ec7a",
-        "interior-2.webp": "4645a4183e0efdfe2a72a1ae46d7068d8b1982d112c80f6205b6b1f1ded99cbe"
+        "top.webp": "27f875c9a61df010cdd7a1b71af5840e16ee95b78ed0ef6c0bcd76ca4a9b79e8",
+        "interior-1.webp": "cf481936279d5635d89b60da3b879f7071b24db3031602edff81ae109f514b18",
+        "interior-2.webp": "a78cae82a8459895fec381c8051de3732bb45818b606c4a3c75d91c9d97d83e9"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Rhythm Corridor",
       "kind": "Corridor",
       "category": "standard",
@@ -5318,13 +5318,13 @@
       },
       "doors": 2,
       "id": "rising_procession",
-      "source_hash": "7982affe4a36445be8b297fe0c379f1ea59c7f83d6677c7579a0c41f995f8507",
+      "source_hash": "30f92b68bf8922820f768deaeed5f32d0747a55db68b1bc2e4047b7375e5c3ca",
       "image_hashes": {
-        "top.webp": "92a0ed80add4759d188a1ac5e4f6eaaa79223e0887d9172c746068975616c1ab",
-        "interior-1.webp": "e986c68254a3a4d1f23fe24908bdff7b951d43b5e9d8250d2929ba9924c1edc2",
-        "interior-2.webp": "8e97559ac5a830f311b9eca26cb6b39063dd6952367e10f673197ddde50b72b8"
+        "top.webp": "545c4d356d82ee97a749cf4207e11130dbd8b8496083c431f4161476e90b0d32",
+        "interior-1.webp": "1cd2f444bcfb601614e6e982b71b66cc1797e6f5c040fce38474967ca22f1146",
+        "interior-2.webp": "2c7f7c0d44b35335e266eed45e7c7cb56d98b2a77c04bce66815dd4800f2e0a0"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Rising Procession",
       "kind": "Room",
       "category": "standard",
@@ -5394,13 +5394,13 @@
       },
       "doors": 2,
       "id": "RiskRewardShrineChamber",
-      "source_hash": "3fda9b2f33264442e100dc199ce981de25d12d3507950f6c699657f3e3e7485a",
+      "source_hash": "1b32ead9341cfb9d7a51ac61e8ee3323b726354ed0481c6246fd0d336bf86cb5",
       "image_hashes": {
-        "top.webp": "abd929860bd1c1d12faca6d89a985fc0080358080ba2b56ca9d0e909ee0e06f8",
-        "interior-1.webp": "a3bb48246d05497b7f087f6768e034a9b2cc12a1836f4d0c08968ffd05e3eb30",
-        "interior-2.webp": "fd1caf0802e51ce931bcb5228d616c2f645ed6bc130a7e04124f1be819207ebe"
+        "top.webp": "989774c81a93a55ce46f8dc537a5f0ece524eee98a5dfd07fc40dc5acc23cbc1",
+        "interior-1.webp": "50e44df240d40e85bf10882af8f8c75ceb9967bacf48e15c4c7e97814e84fb35",
+        "interior-2.webp": "79450db4de6a9bfe9669b40aca54f796a1336b839ee31d6f0a4bcbf6da6d9c57"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Risk Reward Shrine Chamber",
       "kind": "Room",
       "category": "standard",
@@ -5470,13 +5470,13 @@
       },
       "doors": 3,
       "id": "rolling_suns_quarry",
-      "source_hash": "917119af75cf2d182c91d566c45a462ed8c040b2798f7232c6536133bf12f2da",
+      "source_hash": "99a12758143a1199ac2423f72ca00124831674b4ca462aea70d7d5e2d5f7397a",
       "image_hashes": {
-        "top.webp": "cc8959dd3708ba5c6c384ce551bbec19bb57813f283f61903e916c13aa7a1266",
-        "interior-1.webp": "5055f5c02e35bf7261871ef6be6f92fb9af64805d044caab32048bb0352834d8",
-        "interior-2.webp": "9e62380d17c9689377e5c98b8a4a7f073624c53a9b52f637773bc36cdb32097f"
+        "top.webp": "d353d5f89b709bda1accba380f9b8ec0acb0f2d09ce04632c3d2ba8886aab5c3",
+        "interior-1.webp": "71f569ef71dfbb752cbfee24b5109cd18859128082afbcabf47fa27a9afcbac7",
+        "interior-2.webp": "f753c867a0ddaf19ca69cc0e8a6272a2b3b342bd5dcfb0572be99ddd0199aac8"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Rolling Suns Quarry",
       "kind": "Room",
       "category": "standard",
@@ -5546,13 +5546,13 @@
       },
       "doors": 3,
       "id": "royal_mint",
-      "source_hash": "4b9a068b1663c4587561facd5da04d3fec06066837808f51a113f2f74e55369a",
+      "source_hash": "575885066b0dc92ae1d8df52513c089e7f6f6f1b2040be79d7a33ed405e2b7b0",
       "image_hashes": {
-        "top.webp": "21ce4cd8db8654dcf09c6fdd1d0a33ae69b99aa697c9839f43678f0485f8bf5b",
-        "interior-1.webp": "ebbc6fe11dd3a7269206ee9ed4bc2a8f4e3c9c571f049b8077acd10aca8f9df1",
-        "interior-2.webp": "11bf110d2fc904011ce17c8f4de5370244d50eb4aaf8832d91c4a73bb16b6ded"
+        "top.webp": "90b3364cf19ba5a84c4ee7a7ee4f1db50971a422f7202f612ba7d8168a261e01",
+        "interior-1.webp": "33ead802973d7bdef170cfdf834d7571277c0717bd9d2b7ac1e637cbe3afd38d",
+        "interior-2.webp": "966d49c7278250b39155041c27777a05ae472474f02c3bd57105d35adf126260"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Royal Mint",
       "kind": "Room",
       "category": "standard",
@@ -5622,13 +5622,13 @@
       },
       "doors": 4,
       "id": "pillar_hall_ring",
-      "source_hash": "cdc1053641aec9d1afc31b78618db7063d949cbc84c9bac036e2b7463625bc78",
+      "source_hash": "2e50030beaf909868e64e80762974b52dc40500e43ec8e88301312bc8509465c",
       "image_hashes": {
-        "top.webp": "9849df68599390b3cf0f2324cd6dab6e0fa2c76993de2f8867268075203e4ac4",
-        "interior-1.webp": "5028d7f4c2fae55c67afe1161d0004a7eb791366438b298eefb28737cb5d151f",
-        "interior-2.webp": "311da7c11f20ea3c8d89811c47592dff396978a13c5ce6bc7064ce1018985b3c"
+        "top.webp": "b904ba088e61a2018d828e9e2e84fcdf8d36a88442480e0712b87537f9b1eebb",
+        "interior-1.webp": "f5050e3ab40291ad20c1b9e84ceaddf4be2d815159166564e7a0e7ea1d3f88a8",
+        "interior-2.webp": "695f83c294f41792b9190d54de6f4d8ac22f92800e2689593b866af5f6839217"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Scarab Chasm",
       "kind": "Room",
       "category": "standard",
@@ -5698,13 +5698,13 @@
       },
       "doors": 2,
       "id": "scarab_switchback",
-      "source_hash": "2826feb9c6d37a8f72182ca07b54e4faca34cee0aae8673e22bd4aab8c646d2f",
+      "source_hash": "4b4635a321f345b019554a3020b3f239a4662fd4e25b361ef0d83340f020f63a",
       "image_hashes": {
-        "top.webp": "79e64d6673530e56548abc70c48c6dff2f95d05ac4ef9e85ed3d56fc19def35f",
-        "interior-1.webp": "93ba5362e238389749603c381bb0fac6e6ee161a480bdaa17452030ab2c9a333",
-        "interior-2.webp": "3f095a9e2baacd4708447437dec84233526b7bc8cfe65774755910169d379b78"
+        "top.webp": "a38d15d70320c4491fb071f8382254e002c016f20570af13b7bfbf0ce62095fb",
+        "interior-1.webp": "130784f4c93dd0e51a9c20cdf94d2ffb9f62858334141dda2072371d5e6912fd",
+        "interior-2.webp": "08b4f90f9b51d94da603ed7db3232dcc597855eb4f6d4819c73fc80e36f7bfc2"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Scarab Switchback",
       "kind": "Room",
       "category": "standard",
@@ -5774,11 +5774,11 @@
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "35e9bc3dd39991c1af3aeaa3aa65c536ab16ac9fd95f04a7175e84511b25297b",
+      "source_hash": "414798fdce669cd410abad56758be829fae6ad38f286dd0b4c4c89c651fca673",
       "image_hashes": {
-        "top.webp": "7fad9415717f8e5688aa6506a271849f331d0fc68a47f6629320b04c202df3fa",
-        "interior-1.webp": "e4965dde54a5c57f388bf4ef03f301e76c61d0788bbfb6e115aa29a92d39b2ae",
-        "interior-2.webp": "cbdadeb6192485179346b7c01040886a7267e61f2b7505e8de516c4da9c2806b"
+        "top.webp": "9bcfa2ff0c3072c35619fd0052cbb90f4830f85869bef1b627cad9af94c9a353",
+        "interior-1.webp": "7263103dd8ed50d6f0bb6dace84fb42ac4f406ceb48e72868232d274c9aa75a1",
+        "interior-2.webp": "24db043d078fc5cc10c3ace1e3f1f3b51c061b6cd67ecbe51c561097a5c2ac74"
       },
       "images_updated_on": "2026-12-24",
       "name": "Skyless Ziggurat",
@@ -5850,13 +5850,13 @@
       },
       "doors": 3,
       "id": "spawn_room",
-      "source_hash": "1b39c18539d6678fd91a1357c8a74d79fff84e747cdc270c4779e6ee62be4033",
+      "source_hash": "cfb1706cab162dce8088a45fc9cc66e01692b6001bafc26ea30cbfa470df6241",
       "image_hashes": {
-        "top.webp": "99e122f606b20061f6d1d808bba3e8c803a4520c6b99910369c41d0c0dec7750",
-        "interior-1.webp": "5d7d86e56e61280fa8b2b55d628ebd79bc7e70f15415ae28e3fab5bb079fce3f",
-        "interior-2.webp": "c9abc2a2a7f33667ff3bd128d85402cbe43c6208ff2179e63ed3aefef147cce9"
+        "top.webp": "8185520bed067a625007c2988930cb609597c8afab99eae2e6092c1e629789f4",
+        "interior-1.webp": "bbd534bb5bed7b50bb716afbdfc52a2e28b2e690f7bc41c4cd72b6be9f983c1d",
+        "interior-2.webp": "4ec0f412f151220ee8f019e1d608eb5cf48520ba93135b5670d90203d92eee9f"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Spawn Room",
       "kind": "Entrance",
       "category": "standard",
@@ -5926,13 +5926,13 @@
       },
       "doors": 3,
       "id": "sphinx_turn_ne",
-      "source_hash": "949708d536bff71fa5e94cc97716999ccde3d2c2e6c1aa4034c5e59a200a3ca8",
+      "source_hash": "0de1d495d0c4fc463546fe8dae3bdaff9f59aae433ebf00ae81015d43c19cfa0",
       "image_hashes": {
-        "top.webp": "5f5de328387113c39bbb6bee9d990258e121ae0ea8569125f0561898dcfb6fb7",
-        "interior-1.webp": "6003fd7c651c0afa5ebb0799bbae18ce68ebc207895bd4d474d6fe7f2ce5e2bf",
-        "interior-2.webp": "5555228f64cde3236f568a71754069cbe688f74d85d3b053cee7b9e2a0c1dbbd"
+        "top.webp": "dee09a74a28ba67985087d6a8f14d90616d551ed810cf036efaa6120890e2884",
+        "interior-1.webp": "bf50ad8f5e29bd8da3f95b41da3019459833e1e012c5b11bb5c8f088ef1e0822",
+        "interior-2.webp": "2d97a9f1e135ef477f5a65c5831ae014e33305feb9ab14ccba748000363b0c1d"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sphinx Turn · NE",
       "kind": "Room",
       "category": "standard",
@@ -6002,13 +6002,13 @@
       },
       "doors": 3,
       "id": "sphinx_turn_nw",
-      "source_hash": "77933ca40024b20ebccdec2e91a29153bcd40aac4f8b4cf89e0dec258a924056",
+      "source_hash": "67227d87f11563718e19821c96ad18756505d1e9d7de3db9641856064f566790",
       "image_hashes": {
-        "top.webp": "f7ff22244458029bf8be3f01fe2f0cc146a1c2dd9409e62a8a23961c661b4b7b",
-        "interior-1.webp": "65bc3c7478d59421e45357706b681042b908558181ce376c73b06fe33cff4f2d",
-        "interior-2.webp": "beb0d0f23fecdbe609626ecd758fd3e51a66205bdf44fe890ac80534f6c3327a"
+        "top.webp": "55c553efcc714ce5090148d517e462dbe7bcd540b702aea77ae4b0d600b8d7ea",
+        "interior-1.webp": "99763118c5dc62432cffef85cf987e07839ff5dc440bff1bdb56be4c038f06b1",
+        "interior-2.webp": "ee55510e9a0323dca24cd7d485ee61a5c4d9b56f58d1d76350f1f9a6508d0a3c"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sphinx Turn · NW",
       "kind": "Room",
       "category": "standard",
@@ -6078,13 +6078,13 @@
       },
       "doors": 2,
       "id": "SplitLevelKillbox",
-      "source_hash": "cf7b965f12a31ec7a6ef77255bdf0c2e3ca8c492c77d35ea3c5d1760a1b2a968",
+      "source_hash": "13bc1d9267535ea33325700db65866a44148908a49dc8de6cb9b688ca3a66f7e",
       "image_hashes": {
-        "top.webp": "1b8537287f54ae92240fee604b6c5aba9e12c33fc1bf5ab331e04dc7f98a5373",
-        "interior-1.webp": "d8cdb134184d11b01b95a141a296cbbf7fed10bba67a5e3aed13a903cc57ef4a",
-        "interior-2.webp": "528e2860401fea6c98c1c51758bab1dcaa4899c5ef47cd2055bf8801cd0ec823"
+        "top.webp": "3f95924d224694adb25f2ff8ab33c95639c5cfa6bb4f3f502f66ecfa9d47aba7",
+        "interior-1.webp": "6709a4e7a14c8643a735553fbb76b9d62e2c2da8cc848c18779de631af84109e",
+        "interior-2.webp": "17d6cf1ac17db2f109f031b9c442f71788b6be170b73da7d83cfbad6b3ebf52e"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Split Level Killbox",
       "kind": "Room",
       "category": "standard",
@@ -6154,13 +6154,13 @@
       },
       "doors": 3,
       "id": "split_room",
-      "source_hash": "50deb857144aaca8037caf70a471b1cb3b9998ac17d075706961392544c0c8e2",
+      "source_hash": "fc4bcccce501fce13c1a41314913e5ff46262a0462529436bd6fe35f76fdf406",
       "image_hashes": {
-        "top.webp": "640fd5a783883880b7b99b6cd3d9bfa1dce4a87fd3158f1a266c553f7093d49f",
-        "interior-1.webp": "d60e873a1de176c75dca6e30bb3f53a222902d12720808489feb8ae29cee1806",
-        "interior-2.webp": "e66f790561eec3cdf94a0b896b79eff1e4b6a544a6ddb2b1a076cb15914f8ca0"
+        "top.webp": "027585dddc5de2f28fba7133b4219d6a446ecb3f1e5f17e913dcd27887b3baac",
+        "interior-1.webp": "a8167d34c81b2805bbdd9c2502362b9dc78fe9efd3b741c723b28da7a4ce0b2c",
+        "interior-2.webp": "3aafac2b542f059343bb6ddea5246b66bdc50eb7bf276be179e74a6c1b7a1471"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Split Room",
       "kind": "Room",
       "category": "standard",
@@ -6230,13 +6230,13 @@
       },
       "doors": 1,
       "id": "sun_shadow",
-      "source_hash": "83975c8303157ed68e62b06d97c8b6d8c043a23d6d5ee16a1d803f566f0bb2cc",
+      "source_hash": "0a65ce70cb73979a88a2f46933c7c54f920f0ce88ccbbf3b068f2fd1104612c4",
       "image_hashes": {
-        "top.webp": "9dd8bf5ebc8297d76f19bc18a8971124c638c6f5b8e9960251b50d73b028e550",
-        "interior-1.webp": "bc062d752f64dc3fc016c5226442f3407e57dc2b3d2cfa72a981c41fb66193f4",
-        "interior-2.webp": "0302d49d3dbd8d2ae7b00f59c935b81e8568371e36a5e3efbcaf2a4cc61481cc"
+        "top.webp": "a772aed43538fbdba92296d93c083979d2b4c44b945bf005e3de22c65095685a",
+        "interior-1.webp": "6c10481111f4ccd52e00e4ba8a3c141a69898593947bcda0b0120816896333cf",
+        "interior-2.webp": "355270382184c85e5fd6606f7a75e99560aaf9db2c96531df34297e5e02b6dbe"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Sun Shadow",
       "kind": "Room",
       "category": "treasure",
@@ -6306,13 +6306,13 @@
       },
       "doors": 4,
       "id": "sundered_processional_court",
-      "source_hash": "d648ccdc060b199595d3aaf9248277253be855fc32e65a9a3594774d22d9aa57",
+      "source_hash": "565db7d01576967585193263dc6b110fd493b7c2d11adb7dc975dfa743d0e675",
       "image_hashes": {
-        "top.webp": "42bd8252895c55312c5828c6f521d4daf32fc9c8437a749828e878fe64f1b14b",
-        "interior-1.webp": "5462eeb7f0e7295d3f9c9f8e2e754cb7b3e3edea6744985af68be39e475f5129",
-        "interior-2.webp": "4682f99c971614a6dc1d0f5e1e3950b12aafcb5ff529e963883f99f882b974d7"
+        "top.webp": "59972203528cb57190ecfd6be3d868a320bf09d138169a54d58682c33921e9e5",
+        "interior-1.webp": "1c5dccfde44235ef3f87ffe87ca44fb20bb6ca2d59559652c531478960487625",
+        "interior-2.webp": "bdec3268de98511958e287603181570b4db403a29a8746481434c3335ae19c20"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sundered Processional Court",
       "kind": "Room",
       "category": "standard",
@@ -6382,13 +6382,13 @@
       },
       "doors": 4,
       "id": "sundered_processional_court_sprawling",
-      "source_hash": "8c38beeb063c4bf6db4c34696ef6aa79afbca60756121a4df937f62654aab84a",
+      "source_hash": "064c698bc8578c2fe38387fbdcb7458f394dbc319f287ce42734c503addb1e78",
       "image_hashes": {
-        "top.webp": "8b7052fd2cd3a745a26b32435603df860e0474e4aa9976703f4b55d2612a7853",
-        "interior-1.webp": "174ec5b404083040544decf468e66cdf2db0f86584a4476ff95ae2874cc9bf09",
-        "interior-2.webp": "6fc455c5b470d85c4097835aea94b98863ae67d07dd3e31b4c7f00d4ae4df484"
+        "top.webp": "a75b86bf3edec59da58c331fc274dd8f3033030e03498950e0000522b5c26539",
+        "interior-1.webp": "99aded00eb4c10df48dcdfbc482bc5b882886b191c391e11ed975c58512feab5",
+        "interior-2.webp": "5dea82fb007d5c6f1f0bd49c702aade35db150289b2a039ff161dc4cf82514dd"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sundered Processional Court · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -6458,13 +6458,13 @@
       },
       "doors": 2,
       "id": "sunken_hourglass",
-      "source_hash": "a30fe3af18eb0ac95692f4028294848d7bfe41b6a826b49a53005a06ffcf8fc4",
+      "source_hash": "07417619003990f6f2edfa89b88f6b7cf7e34630a55a571d16ed087d686e4a10",
       "image_hashes": {
-        "top.webp": "11816bb6f3d2f409413a2824b7a7e3cf859091ccb5e55d1c0c811865fd87da06",
-        "interior-1.webp": "fdd32803ee189b9212da2d8c2703ea4d713a2eab361f6e125f93c1140a4116f7",
-        "interior-2.webp": "6a76653525147a038ab932348519c86cbb48ca2112045d4efd9ae54ff495a736"
+        "top.webp": "e7dfd1611d4e3b400a9e950e9f922da8aaec632a3d3ff16028502ca5230bc758",
+        "interior-1.webp": "f76477fa0dfaccb370fbfeb31bd0a8e3928375ff959f508533264d08cd2c294c",
+        "interior-2.webp": "f415b56848a602357e33f3bf3dd862df2306960842d40cb926702fcca7cc4bd2"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Sunken Hourglass",
       "kind": "Room",
       "category": "standard",
@@ -6534,13 +6534,13 @@
       },
       "doors": 4,
       "id": "sunken_shrine",
-      "source_hash": "b0bdd1cfe121388f2b872fd5fc2c939d889ff9e0f712cc52d4f593c98e671163",
+      "source_hash": "7241fec1d0348ecd5d4bb7b504531900a935c255f97b120beae6b8516a986562",
       "image_hashes": {
-        "top.webp": "a6aa60700ceb4f38ed540e5d399a92708defa34b38082acb1908e54da5ea27d7",
-        "interior-1.webp": "4b2cf318ddadad3164cf2a431cf8de0e568dc86e4996edaab8298d5745196f52",
-        "interior-2.webp": "0f14185c939bc834d45ed4fb23be403f8bc33bc131ddf2ed22699827b5e61ede"
+        "top.webp": "51d076115c58a070b82699261849fdd726169b652f0c7282acbd0854e3ebba14",
+        "interior-1.webp": "9b7a7922ffba9221dd00110057f0ed75036cca09bc2266c0c4c8ad4e11871e1e",
+        "interior-2.webp": "dde98127673623167c72cb9f6be17447583a99c53c14d44ec685f325f3c6ffd7"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sunken Shrine",
       "kind": "Room",
       "category": "standard",
@@ -6610,13 +6610,13 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "2a72e5ca1ef981b5b5aa90081ecf64730a2049d3bf8d2eecb5339ea83a9c6e77",
+      "source_hash": "64dbfdf0ab5662b8a16313f894eaf2aec24ee2b4dcce0f81734ab8bc09b2a1b1",
       "image_hashes": {
-        "top.webp": "08a5f6a69b18695b3c8cadac4339f61f05f987357c2dc9b773d6481e0de08116",
-        "interior-1.webp": "550cf9ad785b43c1ca5ed8f4e357c543542e81b261c6941efb2cba028a685aaf",
-        "interior-2.webp": "e5ce34618058c8d6f99170dfe002d55f5d436ea9f9e9023f00815465b0d197b7"
+        "top.webp": "489875a89da1374fd9eaee579c2a47fb704ed22457717f3d7a172d50792e2ace",
+        "interior-1.webp": "6fe3f08cc65db516922664a57a000b2b6144ebf136eda07fd2af2051f12f2709",
+        "interior-2.webp": "211d7340e5a340df10feb39f2eb892c810d14b55202206a9ef90b3c4ad1036fb"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sunken Sun",
       "kind": "Room",
       "category": "relic",
@@ -6686,13 +6686,13 @@
       },
       "doors": 4,
       "id": "sunken_sun_sprawling",
-      "source_hash": "39413ba105c15e658e6b91f7feb2ede1ee72481a343de53f51e6f1d0e647e7a0",
+      "source_hash": "c633e543b6ddf170de547fd80fb68b76e7bdd2af97b13004024b307fe1d45a8e",
       "image_hashes": {
-        "top.webp": "09dc36d64d16862b69b764c21cc421719282f4a25474e5aadc3e25b5c2c65f2d",
-        "interior-1.webp": "8891f33d5a3686dbdad12ab1eb397a130190bd6eee67bd9afe60641b7c54335b",
-        "interior-2.webp": "98cccfc7a40fde5966860179acd8520fe8bb1ee70b342a7136b98b012d8a8015"
+        "top.webp": "474bfa5d31827052e8af3f5eca4c76afdef4a44cf029ebbdec6f3f7785010d83",
+        "interior-1.webp": "8ed7de3b41ba858281859b7f17b4ee2abe0d18fdedf64e15b353d16f788e3369",
+        "interior-2.webp": "402f7e8b89bf92a1dcd904c77978c5cad5786b51241685326c96e91ef8f9fb73"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sunken Sun · Experimental",
       "kind": "Room",
       "category": "relic",
@@ -6762,13 +6762,13 @@
       },
       "doors": 4,
       "id": "sunwheel_arena",
-      "source_hash": "b6884b8d0cfcad1ce15bdb50a0df9d94954c401e13f9084ffe756763814a89f6",
+      "source_hash": "bc1cd70b99e2fec7c8ff752bbd4f4acb3c0162d394b8a3567ecfc15674b663c4",
       "image_hashes": {
-        "top.webp": "e4e206ce5fbe17eddc5b70ee35096b14cd1e860712d79cb5efe424fffc122046",
-        "interior-1.webp": "60155158afaefcb38c9527d6e3c5a3b350cf814ba3cc23e06f047ab8b7714dd9",
-        "interior-2.webp": "79239b697ccd92de0b679de5a1c710119426660bd4adf5c4c4671cd775ac8b5e"
+        "top.webp": "e5c8bef1d4e64a3a650a0ab43e19c79ef9c9bc84e1f3b1d67936079ad29c5f87",
+        "interior-1.webp": "971045ea9a0d554bf6aa3ae5d3dd3b748075a890ad3a91187dc455282f67fa38",
+        "interior-2.webp": "2a8b9e50245ee1cf301af210ca471e640701686468ea91def8050ff4f14f2265"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sunwheel Arena",
       "kind": "Room",
       "category": "standard",
@@ -6838,13 +6838,13 @@
       },
       "doors": 4,
       "id": "sunwheel_arena_sprawling",
-      "source_hash": "cd2613a30afec1b5fe56e1fb2dc8be448a8fc832ab4549c7901b53679a8716e7",
+      "source_hash": "2caba0a99444feaa6dd27c3b2550446ddd29650f37fabbbd79d1f39fe4f28b93",
       "image_hashes": {
-        "top.webp": "850f9057b0fb3ad33413b4940f50711f9dcf23a9a16dc6607e82b45f2ea5648f",
-        "interior-1.webp": "24fb9b839b9b240211b1dc3fbff3e1c9fb1e75a98c236e7e8e2639bd51c49667",
-        "interior-2.webp": "07d49fccb1ecc4bc642c1c6c48e371c260231c10f75bb860bf0a3a2890c592b8"
+        "top.webp": "967f640d8f1b28f3dc7ed3a854478065b9fcbc24119f1b66d166e9e19a0f9145",
+        "interior-1.webp": "d9cb28d88f008e075837075d142a38f88d85efdc56ab944130e6cd9898a2cc9b",
+        "interior-2.webp": "a030ecb1f4c031775fbcba68dfea352c21df257b8b698d42ec17019550b163ef"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sunwheel Arena · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -6914,13 +6914,13 @@
       },
       "doors": 4,
       "id": "sunwheel_guardians_sprawling",
-      "source_hash": "e04c89ee50a4fe3a2a7e6a71e5f69f4c6a5368b5144813d8bb7fc4a375775202",
+      "source_hash": "8b79050551e40c73a55bc3d22f88d46f352c05386c4393503f181befa6f2b03d",
       "image_hashes": {
-        "top.webp": "a72d60d4eba28c82c6d34c6e5e37e9af66c048a9a8ff785641f0217199179720",
-        "interior-1.webp": "27cdf73f187a072d180c543652f116050547db55f107d99fe816bc4a8e58b505",
-        "interior-2.webp": "4144dbcb1c1b2a8e010cbb8e65fcfde8f6f48ad3a2d339bf6e69da3ca8b27b32"
+        "top.webp": "7baff99251ed344426eb5ae29e312c202f21ff188a2f59f10e42dc81da4aa397",
+        "interior-1.webp": "75864ea973959b628aa164081bf3554150476fbf8b82bdc07e8d11974789aa02",
+        "interior-2.webp": "c5d26354d252ebebf7eabcf4d0fd507aca8c37148fc83ee9d3dad84cb0753a2e"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Sunwheel Guardians · Experimental",
       "kind": "Room",
       "category": "standard",
@@ -6990,13 +6990,13 @@
       },
       "doors": 2,
       "id": "switchback_ascent",
-      "source_hash": "a2b42787cf613831db05190ed3a8c0b6c4e045c3e596389e0cb7c0f64e0459ec",
+      "source_hash": "0544bb8245837afec0f9f244b3d69f4e4b43fda334d1c37d6fc217f136a7f2ca",
       "image_hashes": {
-        "top.webp": "d5ca8c2be2c814662854f2d51bad727adab26721f2749d7c4c0996abd3d5dd8e",
-        "interior-1.webp": "5b24ce5cd1e6e68d1ab8d00a341d16e6113e91835f77444625bc86a0ffeb0c08",
-        "interior-2.webp": "a7ce12691b52e0817fca9710a8b758b91696e1a62eb5a9e99c59715781d39342"
+        "top.webp": "8b34b7d41daabc69c4f7df808a19a0e6e18e3bb1864f2b97356d67d351ad233d",
+        "interior-1.webp": "a98fd0c7a6a0a5b082b6bde81de59f944e03f08238d1f0599696d04f66cd6d62",
+        "interior-2.webp": "119071acdcf846a9667091eb62b0098105851e7fcf03fc0d910d8e6ec2a75c8c"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Switchback Ascent",
       "kind": "Room",
       "category": "standard",
@@ -7066,13 +7066,13 @@
       },
       "doors": 2,
       "id": "terraced_court",
-      "source_hash": "193ae3b789a531054d6f51685a8c5789f02d87093ddc755618b74024153bb362",
+      "source_hash": "09155f0a0a95f5a5a6c2314d35b20c0f5a370dff4cf927075837b1a18850c7e2",
       "image_hashes": {
-        "top.webp": "844813553cf15fd4c555916927fbcbd181fa5234517c0d3ec9531a7a271ca10d",
-        "interior-1.webp": "d5baa8653ca9f8265b73ce37c83d98bef5f121a0c4a011ecfe346e21e0d5f167",
-        "interior-2.webp": "9cca2091b3876ae52e64bd45f87df84fee34afb283d36edf344792441e0584fb"
+        "top.webp": "47f7376078070d6e4de6a65f77207b52b039a6fd0b7d037433ca45716dcb9db5",
+        "interior-1.webp": "3c1f5055894985edfbdf23dc6af9f61903d1d7d40977f48769ecb55a85444de1",
+        "interior-2.webp": "722562ee62b3109a4bc3ae1061f4c382b7edf70c1237c97ff2c25d0c85f6911f"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Terraced Court",
       "kind": "Room",
       "category": "standard",
@@ -7142,13 +7142,13 @@
       },
       "doors": 1,
       "id": "breathing_walls",
-      "source_hash": "d898cad093663db42e9791acef2f283d0c7e601d57470168998932dc881f3775",
+      "source_hash": "23ad3834bcc4cd3890fe8979449c32f5096b3140032c6fbac96eb8d5518f9b72",
       "image_hashes": {
-        "top.webp": "a559939646d74c9eba613ac611dc0a6870afbe611fdd372fab11e44aeb5548d1",
-        "interior-1.webp": "a408cb8e4f4dfddc4222c9d6d5ac7e0202036bec4150e4d0403cfb20e5f73bd7",
-        "interior-2.webp": "ef1866f7bb9e747f170a580599c288b17cdb51fb4944ace7b24b4eddb46a889b"
+        "top.webp": "0069db07d0be8558784037d92900c5a0113fb8a63997574649c98e25a25c6158",
+        "interior-1.webp": "576bf1f0004f628b47bf0707f3ce7c4f3621460889ea346677fd8c5c5b180671",
+        "interior-2.webp": "b14734fe916f6cf381a226f1e53aad68e6401748146811cd386945556012e4aa"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "The Breathing Walls",
       "kind": "Room",
       "category": "treasure",
@@ -7218,13 +7218,13 @@
       },
       "doors": 1,
       "id": "fractured_timeline",
-      "source_hash": "6b221f03e068aa38ce8a1c3d991160b9b12f2fb4e6d7e642725aad4af7fe88db",
+      "source_hash": "59d36ac771b60bfbf8a21b86e29dc0435df89b4d7be2daeb039a7ddb51e82d49",
       "image_hashes": {
-        "top.webp": "683c26e4c3af8e67ca4b0b419f4a6e6a9f428dddc8ebd3fffacad81056c1db46",
-        "interior-1.webp": "c55fe03d9d214f4664df82dff077a79ab8ab6b6b3a109e7c8bf3fb689fdadf3c",
-        "interior-2.webp": "21ce76fa8ce8424dddc32cc30a50573efe412d1c9e8b36ad47f5d82eb1c06532"
+        "top.webp": "a9e69e799bb085824d44973b18b9001f08eda2407cbd0a265e1784fdca715bca",
+        "interior-1.webp": "c554cbd705de3968eb023698c73e9cb8b9ab3257a4d96ce282fbe338cdc0cafd",
+        "interior-2.webp": "f7f4569e9bd48b6ba20c5cd5d542576aea666448e11da6faba4602891bc6528e"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "The Fractured Timeline",
       "kind": "Room",
       "category": "treasure",
@@ -7294,13 +7294,13 @@
       },
       "doors": 1,
       "id": "oracle_chamber",
-      "source_hash": "7539fcbcfab23e81dcd0c0052843626749ede614e739ea5ab44932e9b75d5a65",
+      "source_hash": "573747e3ca8212c3d5be8c20e6c095787703e5467bb02a35390849e04cf4e3ab",
       "image_hashes": {
-        "top.webp": "23c56ae554fa135c86ed253e7c5d6ed4094660cb8f9141288951125e86ab7098",
-        "interior-1.webp": "1a5a1de297fe86c26f59b7eb56fba960b07247d87779654703819e2aa1d1d4d3",
-        "interior-2.webp": "d854a9ab5778d70288a23c11ed94c1450e5f2215306e0daae523d28b47ccca50"
+        "top.webp": "7df5270b32951061ab159e0e30550e3537a427142764c72edd47da566f962f7f",
+        "interior-1.webp": "1f9b6820a3d37fdd8b41db1ed324ea4b95220048787377c8fc4f77885867768a",
+        "interior-2.webp": "aad64b4825aa5bba93a0c208f1166e873c611a3539e8e78402778beda36c0faf"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "The Oracle's Chamber",
       "kind": "Room",
       "category": "treasure",
@@ -7370,13 +7370,13 @@
       },
       "doors": 2,
       "id": "processional_gallery",
-      "source_hash": "571df3f2df709c7791b16b787b577d364e9a22f88d1e173f554d465338a766a1",
+      "source_hash": "0e1af1f8f0aca2c762f61fa49cc550e8e9ce588e153f27150b83d795712d4c99",
       "image_hashes": {
-        "top.webp": "6239122f07354fa0528be37a27e1a0a7706b9dfee103763a4ef58cf3ff285ba9",
-        "interior-1.webp": "7bad0c4716328b776724c40186b77daf417e7581b52c62c1fe8bd81b48993228",
-        "interior-2.webp": "18637f3b9886f5f51d5d2f443c8a5f8cc4e6ced3f22589b360176a7f3cc2e491"
+        "top.webp": "0da145da728072a7838d92065a5a5ea618228e9e948eaef9c6ea5782b6583511",
+        "interior-1.webp": "3c2f3abd63e9ddc1b3150dd1d0b3ecab89ab1d064a1c5dee41424415af396370",
+        "interior-2.webp": "0e4cfcb0b00c3d0287106c76943009db585906c93b97b5dd8b0cdda32f710216"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "The Processional Gallery",
       "kind": "Room",
       "category": "standard",
@@ -7446,13 +7446,13 @@
       },
       "doors": 1,
       "id": "sands_of_time",
-      "source_hash": "5f23de317098fabd1a17619f3b2826b3950261aa3864d6a25066c971ed76c917",
+      "source_hash": "a48774c8c0b8b78799d103650799b87608ab29c6938f7333c4b174e581b9e7ab",
       "image_hashes": {
-        "top.webp": "e99afc328c7ad2e84d327d00869ef84c7494c3608bb01a45fde2b69aca62161e",
-        "interior-1.webp": "01d937991146dfea2655cfcc63606de32341fc6a7a56ff89b5c39eb50a208914",
-        "interior-2.webp": "86e93481d8879ceb6988f1a8e8e2599b7bfe3351f9cfd8a90b8c5e273f451fdb"
+        "top.webp": "7580a56ebbe8b00f21bbc1a924dc6b6317ca502be2dd449d0e47ea519f0d79cf",
+        "interior-1.webp": "035ec9fd0d8f6816e415527ff1be868ba8f23b29f40d8869c0696b632d9ffd90",
+        "interior-2.webp": "891e87f0773e894eec79b7c58c43349325023f13fd52b963fb722395c8ed1205"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "The Sands of Time",
       "kind": "Room",
       "category": "treasure",
@@ -7522,13 +7522,13 @@
       },
       "doors": 3,
       "id": "scribe_court",
-      "source_hash": "a3f849e54eaccff581d65cabcb1c0e6d8743ab58a544bb567751e8fc70c798b4",
+      "source_hash": "21139e32bf823e9a4fac7fed9502966890fac970dc3d3150b5a2c95434339746",
       "image_hashes": {
-        "top.webp": "87a1c11c7f7a672fafec80db6012973b6932df22c553673a891f3f0df56ec648",
-        "interior-1.webp": "ddf6db81cc74074f30d4ffdd2cd0ccf2d2bfb944f6a3089198222d497231adfb",
-        "interior-2.webp": "89f98fe85758ffe6bea6cb1e45b27d3ca1e58ce6fd5f6f1916bb3a49c9d22462"
+        "top.webp": "b3c52dfe1aa586f062da4fb2eda0ae8f87348296cfff2ca4da9d7f2355ebcc88",
+        "interior-1.webp": "2e66fc9f6a012ea86e9605d08b3c2c0427c3f9df2f73c9be263b3a1d7a4b326f",
+        "interior-2.webp": "c8642297b642f2a4ef9e243c6c729eff7fb221e859f849a93c25136cf6504088"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "The Scribes’ Court",
       "kind": "Room",
       "category": "standard",
@@ -7598,13 +7598,13 @@
       },
       "doors": 2,
       "id": "silent_king",
-      "source_hash": "542a3f3a1991f960c0942c3dfbebd6dce38b5c4f648ce451dc0becc4194cd3f8",
+      "source_hash": "c40b81b0b116770f473646b2bcc7a93d63a7757fa5f5f61a40e15b0890ca5f41",
       "image_hashes": {
-        "top.webp": "7bef9ed74d032660ab19a1985e5d7c67d941ff377798642b4aa61eca25d14845",
-        "interior-1.webp": "70c4c1ac20d8ede737300aea3d61459f177742184e52350323266630c25bf3b6",
-        "interior-2.webp": "9ae27596430e47e372fbd2f1dd0e2580dd2e6c8c77aa6a34f8daa14fa88f0689"
+        "top.webp": "a68c7f6c114be4574ded639eee757f2f62e60e472be20b74132466df475bc6ae",
+        "interior-1.webp": "1708fb2e6d2bc70b5f7c82686bb8d1f71c32aa20be8868406f21e0fb0f19114f",
+        "interior-2.webp": "4705f0768f3459d54e5c0eac019b48901b7d08025c4c4ee2b03ae42e09db0a00"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "The Silent King",
       "kind": "Room",
       "category": "standard",
@@ -7674,13 +7674,13 @@
       },
       "doors": 2,
       "id": "star_well",
-      "source_hash": "17f512115639db343cf22b7d0aab08106e5fe34c340770235632e3431093d1a8",
+      "source_hash": "84a188c4e02fa2e8db817cc30c09ab92e1c89e6accfe9a816338982ba7188ef0",
       "image_hashes": {
-        "top.webp": "f3bed30efb89d2e275ea37c3d3eb9ed1e49684ad3f7edb16a4bb40f936ed55b1",
-        "interior-1.webp": "b5b09c3dc9b1068f73f894ba46e37047d5a95e07221cba107164923a6022df69",
-        "interior-2.webp": "f2d4345d3af579f6ecd56eb01620b00ce092f250bdbf4868947bbdcc5e0b18bd"
+        "top.webp": "cbc636b94f96e7a5e41c36cb6cbb25203f8bcab401a99510edb1a4d7c68824dc",
+        "interior-1.webp": "d71c5e4855d40d0c84fba4217b889dcc4acb1e6a557e0df67c181a3013a11da6",
+        "interior-2.webp": "030f873c08a1879df43fb58e5ff7fd032731b6006ca21790e7f79d857bec9239"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "The Star Well",
       "kind": "Room",
       "category": "standard",
@@ -7750,13 +7750,13 @@
       },
       "doors": 3,
       "id": "sun_needle",
-      "source_hash": "ab0a3562059148f839361de81224e9906cfd4c9c16fb3bd50ffe72ec49166aa1",
+      "source_hash": "77d0bc6fdcf26c3cd093b6ea74def83e0214cfac76f1fecf894db6895980d48a",
       "image_hashes": {
-        "top.webp": "6d9f1afcf9c300def74496ec102cde36a0868b9f62de6c3e6053fb6aa3a4490f",
-        "interior-1.webp": "2b14913ba2cf11d6d48a2a46412287d483ec3e080cb8c60f81bf1b3d13326e14",
-        "interior-2.webp": "3bd251bda15bdb837dc2556d8bc0e0667a9db921bea21d28fc284cbcdf239918"
+        "top.webp": "bca11af81f9860708de7e3df038bc9d6d8c8912f419b7d0a60da510dc55d8bbc",
+        "interior-1.webp": "7b507c8f608e50416eae03ca6a7f7d8723ba20cc08ad824ae97ec28d62a49f32",
+        "interior-2.webp": "bb858f6b0c77b6c3f0517e20501f3efd82cd63c86fd8bffeb3fd39e47b8d69ad"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "The Sun Needle",
       "kind": "Room",
       "category": "standard",
@@ -7826,13 +7826,13 @@
       },
       "doors": 1,
       "id": "turning_causeway",
-      "source_hash": "4c1f912d2fdf87deff67ed7170427d83d671844879b87e29bbb1449681298131",
+      "source_hash": "122c87a74bf0fce47ad52357ba6aaf056a3572a98a7497e45f74b3f53e455897",
       "image_hashes": {
-        "top.webp": "7996ea9a3cc4aef9f2163dc8d32cb02a23bc1253067eee374d1a3df34c9077fe",
-        "interior-1.webp": "72f6d4d4aa4543022b4e70bfad87640f6725ca9b63c28dc0c4fd264534140350",
-        "interior-2.webp": "fce6ba3e9b68cedbf0e72650188fe820e70866a0ec58e481dd77fcd602a7e852"
+        "top.webp": "74f370d1f94b992ecdd7f6f568f5da0d9d1bd244231204f65276f0639d4bfa28",
+        "interior-1.webp": "32ec2ce9adfac63795651960038e190fa6f9151238c07af009311499df2b0fd9",
+        "interior-2.webp": "10e14b04243d40c6a54d425848e402dea57478a7e313482c29a5ce0caea1d6b2"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "The Turning Causeway",
       "kind": "Room",
       "category": "treasure",
@@ -7902,13 +7902,13 @@
       },
       "doors": 1,
       "id": "waters_nile",
-      "source_hash": "3560b745a0514d463c9d9b452eb0077479a0855e2821a5af41da154e69548268",
+      "source_hash": "b575999329e907ac35091c223bc70f370215df9b239d658114971e7f780bb27a",
       "image_hashes": {
-        "top.webp": "803612224d2c45cd6e7bb872975af434ac7e161d745f852d536b81f2db86d83f",
-        "interior-1.webp": "1a78a0c901eaec564e235ed45529a17f997e115a1a637bfefc8970be2fcbffcd",
-        "interior-2.webp": "61e595cb77ab9fd4756d2f7eed776c56232c30dcee49b25d35c8ffa95ab784fa"
+        "top.webp": "50273b47ec715bb68e348fb1ee51b4baf4dffd5a6ff62c17d6fed541fd272019",
+        "interior-1.webp": "c503066666bf987723d212a0aeb72dab82e658a6ed8b88952f6636f8ed2a4b1e",
+        "interior-2.webp": "81e576f04e1cca3d85890168aebc385abc18b7282cafec3e8b370b460143eecc"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "The Waters of the Nile",
       "kind": "Room",
       "category": "treasure",
@@ -7978,13 +7978,13 @@
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "fe6715b2557681aafe237ec0bb7ac15aaa9bc6a59f63edcdd823fe8143c2bf75",
+      "source_hash": "e0ed6b739e0d4c01e670fa5ad03dbfa616e927a125e079dfc867e9f4ab6220f5",
       "image_hashes": {
-        "top.webp": "e41cf54d684533cfb59bab288fa19cbe41130d41d0afb1429c0cc3dade149a8e",
-        "interior-1.webp": "b0a0f52efa2f839432da00fddd617b0cf76297382ecb20ab16f8f6b2167a0102",
-        "interior-2.webp": "41ffd22dce78481525130fd3686103e9b979f43f305ac55738184be995d212be"
+        "top.webp": "cfd4f7332eacf15dd6210e9849f8cceb694e7a45f6a0fd590e7dc35ebec7f2e7",
+        "interior-1.webp": "6d1e4d92a00a30b0c4a2d981dee8eba99f9ce1770631cd0577a1705efa6aad0f",
+        "interior-2.webp": "3c75ab0b9697654f00721c8d9134014e90e261b22bf3ae88a679f03e49a2019d"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Trap Gallery",
       "kind": "Room",
       "category": "standard",
@@ -8054,13 +8054,13 @@
       },
       "doors": 1,
       "id": "treasure_room",
-      "source_hash": "c048f21263f97945947cdb2901247f864faa8fb42843e88f977e68be10134882",
+      "source_hash": "a64d5927bcc35dd877ecc2e4ad76c8931e3b802b989d957415906291f06135e6",
       "image_hashes": {
-        "top.webp": "8839063da12956865283df6e6389fd8e716abaa0434a227f2569a35f0c4b5694",
-        "interior-1.webp": "91482da26ebca2ad910fbfb129af610a54bdbfd84da9695e17c3d323502dae84",
-        "interior-2.webp": "d3ebf97c1581590eac594766aa2ecab4cc06389638441acaf386f89bc7c5f298"
+        "top.webp": "bcea4f50aec8d163489fb81486d55b1726bf0320f236a3fe941ba0e71c653510",
+        "interior-1.webp": "044894a07e53112646499bd0ea8f3f59d424db527f53fbcdfc73c7e5c537a41a",
+        "interior-2.webp": "013af975f44af59a096709c9be1b461ab256f5ad380335bed4b72ef0bb30ddce"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Treasure Room",
       "kind": "Room",
       "category": "treasure",
@@ -8130,13 +8130,13 @@
       },
       "doors": 2,
       "id": "treasury_of_weights",
-      "source_hash": "f0cb570c024868d4d16eb278feb0a9ea9f8a4b0606a364c4abb9f5bac6c88a0e",
+      "source_hash": "9580a1d08c41b14f5031ccaca8877909501db91f44e35bc7ff9828d367feb691",
       "image_hashes": {
-        "top.webp": "6724fbb928ad7f055b9ed101a794988e5e046aabd74d2b3308722fe9c6f42bfc",
-        "interior-1.webp": "be55cef3e8b90e5e2929cf83980685375eb4c4f07026d4592dd26a740d944c09",
-        "interior-2.webp": "7d0a5dda9343b2cf0c7a5781c00f61a11b1b38d5c7a2fcd9b90423c0c2fefd3f"
+        "top.webp": "1d35bd9eec41b6e4319034b800099e6cd98ec3e1d9101e67a684da936167939c",
+        "interior-1.webp": "a94b9b57a33d4f28b5f98be965b959ed9f414aaeeb0b5e795a91ff3f0755ac47",
+        "interior-2.webp": "6c4c849f7b6d6c20cc6647b630b5e83afa7025be8ef63d9285d883dc34e5f3e8"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Treasury Of Weights",
       "kind": "Room",
       "category": "treasure",
@@ -8206,13 +8206,13 @@
       },
       "doors": 1,
       "id": "eternal_flame",
-      "source_hash": "e9f9dabbe35a8f010fa51050acae9d62777bf11c00dd4cd51d0675ff728b901e",
+      "source_hash": "48844050854ff4680075a120872c3fba41a5035e79de5a0b4b02ec9d366f8f04",
       "image_hashes": {
-        "top.webp": "f0f3e2e2444d572e74f8194167ac01374bdb27338c31fccf3377255c8e21b152",
-        "interior-1.webp": "0813517ca65621df0366fd6a6f132acb45224e3af9869c62905b5ee40350501d",
-        "interior-2.webp": "9396fe05f832310dd4f17914f299c372dc6689a9593f22c52afbc31856ab8858"
+        "top.webp": "ef96b869617fc5dec138c6c09cb006adbf9f9bf84f1aab00d8d1277bbc8ffb01",
+        "interior-1.webp": "625c420c41261a2e369a5fcbaee590b4db3c62edcc7b689a2b12443953deb2e9",
+        "interior-2.webp": "2b6acf6794f7b96aff993ac851dad125ec17d8e64a8d78c316a80d9659c74dca"
       },
-      "images_updated_on": "2026-12-22",
+      "images_updated_on": "2026-12-24",
       "name": "Trial of the Eternal Flame",
       "kind": "Room",
       "category": "treasure",
@@ -8282,13 +8282,13 @@
       },
       "doors": 4,
       "id": "twin_court_crypt",
-      "source_hash": "d8fe7d77e5fd5422dde9af06d16977d8b6e954ec6bad7e58843406599860721e",
+      "source_hash": "6657538abf3aa0bc97a407dbc5973bd06848ea9079ad7bcfbb7f98c62e123568",
       "image_hashes": {
-        "top.webp": "377a3492a24512d326c2fbb768e92b4d5f35e437b7757c324cc049d347719d41",
-        "interior-1.webp": "52e3361e1484b4d0dc64c7c51353c4b9e0bf09a6ca1cee93e0edbd59d4a87781",
-        "interior-2.webp": "67fa22eb9a497508fa6b3c1c87c58d18c643aec9b44a3fe4ff1028e069646020"
+        "top.webp": "a51a98b7442444975cf9330cb915d80a6ad5da4d1cc2abafd504f0a1d814ad18",
+        "interior-1.webp": "065cbbc859f732b6b3c095ae72f5802b0b124d62d50310167eae3844a433c012",
+        "interior-2.webp": "e50b519d9e23ce8869896a694f78b8c13e13293d515207d30005ea22615b4ffb"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Twin Court Crypt",
       "kind": "Room",
       "category": "standard",
@@ -8358,13 +8358,13 @@
       },
       "doors": 3,
       "id": "unfinished_tomb",
-      "source_hash": "e97fed432c8d3ce2b6ddf6f900c2b2487fc437cdce7fb0f4f430fb28ae48910a",
+      "source_hash": "5603042c5aac8393975673b5ec0db9287da786a1c3172dda478a679dc834ff52",
       "image_hashes": {
-        "top.webp": "6d138c3b0711411557801754ead28e15087feaae065665f16e80d5cefb115170",
-        "interior-1.webp": "225cbfa8f21e28c3aac2c378fed8ab69cd5ca5a752e52af9669b058864aebf0d",
-        "interior-2.webp": "39446c0e82bd743452eac7f9d3ad27b45ff67696ae426346e925352611cfcfc9"
+        "top.webp": "4603f5aab2a5c903bec627976b5119e4c0ea202f635f493d9e5009b04394f244",
+        "interior-1.webp": "4cf6d61c5884d5dfb71e7a44d3dc8e4bf52379ee33f8ac7edac5e9142989c9b0",
+        "interior-2.webp": "cb1f83e1bd45b8577c7ddb837c54b069c855350a2432af31a8bad372d2d7fa02"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Unfinished Tomb",
       "kind": "Room",
       "category": "standard",
@@ -8434,13 +8434,13 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "d7c075ab76392c46ff046c3a89800524db467d0fea864ab13b40eb9c2b05a02c",
+      "source_hash": "d50de6b374d754930faa928316326f02f5e960d94cca2cba3bd4fcc38eaf1e98",
       "image_hashes": {
-        "top.webp": "619138d6e2617c42080d3084f3eaf5b11432c4528cebecc5cd58886666a41e19",
-        "interior-1.webp": "9f825bc3a17c6c023d436443cdf3bfc9378806945e90908b19248ab8c9059797",
-        "interior-2.webp": "477f329f74350a4813e0e5e7ccee8dab2fc6a4151983e7beeff855b27998c5f4"
+        "top.webp": "399bee092a537719705568ae31aa0c78ff624b4e28cfa0318de68dded8473d77",
+        "interior-1.webp": "ca8c9e4c6382c1983bb2a79aef049b1483717cf85dda496d86dbd68cb6d0d2da",
+        "interior-2.webp": "5b30367f65e4eb39b86e5172cba7d21ad8a9a146f7e5644757641252dc7a2ddb"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Vault Room",
       "kind": "Room",
       "category": "treasure",
@@ -8510,13 +8510,13 @@
       },
       "doors": 3,
       "id": "SpikeWheelChamber",
-      "source_hash": "91a4f7c8d3d19c9876f08343f1a97e1ece75da0e3a3129586e7e4e69a1ba2e6e",
+      "source_hash": "75a2a57e31c2b0cb1f49b1014ff1afb903e3cd9ed4dbc2eb2527bf04889b7b12",
       "image_hashes": {
-        "top.webp": "a9bec50fa106d98d969a182c77402a230817791331af4a7a6744aae29e1d1a57",
-        "interior-1.webp": "f07df66e3881d4380e34886314df0e49c8b3ae21b8186f301e44eea6c33b43f1",
-        "interior-2.webp": "03ae44968e2173dc76af8c1fc292861c36f4bd004ec37026cc49ceafc9ed4882"
+        "top.webp": "aae17cfba1dd42e848a0690a4bc274ba5b326b7207c0a8403c18ea3cb707c245",
+        "interior-1.webp": "fe62438bfb093df499f948bc0d6b90f889e67e7dab6560b94694bb2844dc205a",
+        "interior-2.webp": "05849f24fee7a7010632c2db1ac648b887dd9820f7d6fd2f90534ed963bc5ea9"
       },
-      "images_updated_on": "2026-12-23",
+      "images_updated_on": "2026-12-24",
       "name": "Wheel Chamber",
       "kind": "Room",
       "category": "standard",
