@@ -8662,10 +8662,10 @@
       },
       "doors": 3,
       "id": "unfinished_tomb",
-      "source_hash": "25e0f792258a96b4ed3461a7aea4f6cd8713eb6378275b9b6166dcfc39853e15",
+      "source_hash": "3ed31c973a1725a730d8ebde95be31b58c8932fbb6180d8a729ded8c26ebc14a",
       "image_hashes": {
-        "top.webp": "532dd38880e0a994663a3a5a24dfcd379a6a76f7fe6431e5f56fcee3abac1125",
-        "interior-1.webp": "7e00dd4c8fcc2b78ddbdee54151a11df290fc90d0e9b2e23bc9af6b5aec762de",
+        "top.webp": "72e206bad0c56e4af4e75d1015dfa82da8803fabdc5a57a56f76c19308ce5252",
+        "interior-1.webp": "8c8b020d26344a8f3edffddbe4f09a4f97e7988059f9f1e8cae65fbdc12e419e",
         "interior-2.webp": "aff8a75e1e1a36fb67a8a61f22649a73dc0a267a5931585ff0c43a9947694a02"
       },
       "images_updated_on": "2026-12-24",
