@@ -8282,11 +8282,11 @@
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "54905d402e7a99e603362311bc38870de38a3eecae2b5ab72c3c18b61f43d57e",
+      "source_hash": "3ad03b4988120b267eda369a0797950d515207d245775466210335f0077c37fb",
       "image_hashes": {
-        "top.webp": "f7b11d6e7ad3222bfbcde49478b967f09c4b0ee9cb979928eb9631c58fb9e8f3",
-        "interior-1.webp": "9085fe8f763f351ede6a075e4360871aced26c87e331c25c87419db15c261c1c",
-        "interior-2.webp": "b8835975540df86082a3dd962961bd145533a7a08a9432ead6dc2b2abc1bcc55"
+        "top.webp": "2617c3199f0ee10a6504f94b184c7673b6d4453473b3238333069ce38ec8a37b",
+        "interior-1.webp": "9fab82a50f6d889575c2a855fe7f9266c713c2bda47fdaeb54047a4ba09a5851",
+        "interior-2.webp": "242ffe52d5ba41d2fa240948fb1a19d23fb12b84ece22d8b6cb616bedd0c2f6b"
       },
       "images_updated_on": "2026-12-24",
       "name": "Trap Gallery",
