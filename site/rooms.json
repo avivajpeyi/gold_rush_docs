@@ -4254,11 +4254,11 @@
       },
       "doors": 2,
       "id": "long_gallery_encounters",
-      "source_hash": "e2984d87d315ba8025daacf3f9b3323482df0c3109b90f39a5f885a40a0a571e",
+      "source_hash": "3e5b12bd1974ea3bf78021d9f6a70b054debd2fc57756bba5c7ca2f2621ac3ef",
       "image_hashes": {
-        "top.webp": "6052df0fd31173ab9df6a9042b37998f13829f10c8682fd23427fa46d4fbfdd2",
-        "interior-1.webp": "5be50145ea7cda8175ab3cf992d3b77ada7ef842dd646502e9d3428aa3667023",
-        "interior-2.webp": "1953cafb82c162861a92844ece9d432fffdeace63a36945e73d94696a5b80369"
+        "top.webp": "b6ff62ed5abbfd0985755f70c0c68d0ed0517544cc42789df0d95a5ddae5fe0e",
+        "interior-1.webp": "387a335751e07a77548b0f548f62c56d7bf2d5b556c65a01f39c29d15fffa4c7",
+        "interior-2.webp": "d42735a49cebafdd3fd7d1b68f0ad8b58f62cd9d6802cc66e72355f06353a2ea"
       },
       "images_updated_on": "2026-12-24",
       "name": "Long Gallery Encounters",
@@ -4330,11 +4330,11 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "6d8e67fd4a699c5430413afd78e605e1fa92f1ff14058ad94916481832543b7e",
+      "source_hash": "55d1ada016c4364a825990d66125aaad2ac7daf76c5f654fab075a03dbcb87aa",
       "image_hashes": {
-        "top.webp": "bbcf7b196d8e4e7226b99003a2715860026d218b1b349e30d05767e57f2754c2",
-        "interior-1.webp": "38ad37ab0df6ff6569e314be28adce9c3e4a0f4e98e635d6e616b1d87310fb98",
-        "interior-2.webp": "759384b37efca697b18480dfc7b15b523a59576da7d18551b3d9026b7a998f45"
+        "top.webp": "58b1d2f9671c4e9182f3a27b37fc1b08dc30008e8088ecba6e607edf889536f3",
+        "interior-1.webp": "d609ee9931e0a488fbd08b3471aaa81072e3845e187dbe88302d073b36ba0191",
+        "interior-2.webp": "ee67d3d5ceb94bb78bc7c1418adffb1686a39fa5afd81aa0fc62f49dcd3b22d3"
       },
       "images_updated_on": "2026-12-24",
       "name": "Long Trap Gallery",
@@ -4862,11 +4862,11 @@
       },
       "doors": 2,
       "id": "pit_ledge_room",
-      "source_hash": "d3c002c715d70152ae67e8955d669c5c30a7b188eac2b1bedf0a41c9e4038f25",
+      "source_hash": "7c3c93d65a7faafd55443ece0fc3cd4590ae2302b0f9a9b0d51800adb156ea28",
       "image_hashes": {
-        "top.webp": "07de72bd40fc73a3597f99ec847f29ccfa963403f926060cd566cdfe6ab9e7a1",
-        "interior-1.webp": "ccaf6ceb2c1487181b2b4ca983741160f92e07391ab6e59f72b304985e6c3c97",
-        "interior-2.webp": "edf013f4cc4f138ce598ba804a539912148ecb4588c419225e6dea522255375f"
+        "top.webp": "79ca7ab85f12fe3a1a9d72c97771957e3aedb83b8e88fe4e17db827d96c05610",
+        "interior-1.webp": "cb3b901d7e6e709dfcdadc70f5f0922b0c726462c421e5aeeee8e5232225f72b",
+        "interior-2.webp": "55893ba6067018a59d6d5caf3165b298fff5ee8976458861bc8667f89a21cb9d"
       },
       "images_updated_on": "2026-12-24",
       "name": "Pit Ledge Room",
@@ -8125,16 +8125,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 4,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "e0ed6b739e0d4c01e670fa5ad03dbfa616e927a125e079dfc867e9f4ab6220f5",
+      "source_hash": "54905d402e7a99e603362311bc38870de38a3eecae2b5ab72c3c18b61f43d57e",
       "image_hashes": {
-        "top.webp": "cfd4f7332eacf15dd6210e9849f8cceb694e7a45f6a0fd590e7dc35ebec7f2e7",
-        "interior-1.webp": "6d1e4d92a00a30b0c4a2d981dee8eba99f9ce1770631cd0577a1705efa6aad0f",
-        "interior-2.webp": "3c75ab0b9697654f00721c8d9134014e90e261b22bf3ae88a679f03e49a2019d"
+        "top.webp": "f7b11d6e7ad3222bfbcde49478b967f09c4b0ee9cb979928eb9631c58fb9e8f3",
+        "interior-1.webp": "9085fe8f763f351ede6a075e4360871aced26c87e331c25c87419db15c261c1c",
+        "interior-2.webp": "b8835975540df86082a3dd962961bd145533a7a08a9432ead6dc2b2abc1bcc55"
       },
       "images_updated_on": "2026-12-24",
       "name": "Trap Gallery",
