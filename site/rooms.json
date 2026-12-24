@@ -2582,11 +2582,11 @@
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "02535a0a6c093f13cd372ec385d17d69bb0decb3b15c38dc74c534f8bef6473c",
+      "source_hash": "94067b3714a35762885dd00d6988fe17c9cfeef12f7ea1c1ce7dc16acd045dc1",
       "image_hashes": {
-        "top.webp": "cde518996d1bdf80ff2596bf4e44564685ba5e50ff99ac0804f5cd9856a93bb1",
-        "interior-1.webp": "e47bd05dd7df946b285cdf626382fb2ed4fd88d028af5ffcaf00da21f86d7b4a",
-        "interior-2.webp": "73b69832e1a896cc39a2f48b9edcd77f424f1dd4607790317c70ca53ffe3338f"
+        "top.webp": "b1cc448e87786ba74052cdcc17b85a957566805b21c7f46a5e8e2c60d7a8f4ce",
+        "interior-1.webp": "8e4aed85e528855dc72e9381c977ff195ab5dd6ab2e7505b7cdbdf2c7cb9cf56",
+        "interior-2.webp": "0697f7bd93a959b526f782c958f8c2aab52f8a916834c03edd0a96d2801712b8"
       },
       "images_updated_on": "2026-12-24",
       "name": "Fuel Shrine",
@@ -2658,11 +2658,11 @@
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "19939b536e4e657b70ccef81e6bf67c388ffbc5c79b8e2a9ccdbc1b0aa447d3e",
+      "source_hash": "6e275c442118fcff593d1e922e712714795f0e15c82bf6808b2801787769b3ce",
       "image_hashes": {
-        "top.webp": "f2884d78562c24ee74b8898c62ac0bad5d82c458d75051c7252bd1c5317b1b05",
-        "interior-1.webp": "bd334196bac27b10592f8c20c9ade4d3f3a431c2904ad5287562a31d0452eb5a",
-        "interior-2.webp": "a471fa065475afb9b17d7331ab7a3575a39c9c3f5ca281d7640223cfc9d7e571"
+        "top.webp": "ac051c70431734fd96a9d6d5de541582ad6526aff2f03ffc2b0f66488e952d91",
+        "interior-1.webp": "420c8b4bfc3a56a8eac30c6c6d11f9e22b5532777d719daeabc9e2e5de4e7a89",
+        "interior-2.webp": "813bbebb665cfa1c3f71a94bbb187b634f262519b108c649ef2afa84f18bd681"
       },
       "images_updated_on": "2026-12-24",
       "name": "Grand Hypostyle Hall",
@@ -8586,11 +8586,11 @@
       },
       "doors": 1,
       "id": "vault_room",
-      "source_hash": "d50de6b374d754930faa928316326f02f5e960d94cca2cba3bd4fcc38eaf1e98",
+      "source_hash": "787dd97f147374b8a29ce7704c2bcfa38c3497befa77e601cf2e67b602d1c4d5",
       "image_hashes": {
-        "top.webp": "399bee092a537719705568ae31aa0c78ff624b4e28cfa0318de68dded8473d77",
-        "interior-1.webp": "ca8c9e4c6382c1983bb2a79aef049b1483717cf85dda496d86dbd68cb6d0d2da",
-        "interior-2.webp": "5b30367f65e4eb39b86e5172cba7d21ad8a9a146f7e5644757641252dc7a2ddb"
+        "top.webp": "5211cb4204cbf6af56d6e17222e7f7d8c9c376ff5b97c363a0c01f685d01b484",
+        "interior-1.webp": "5f2392a8e97348c62fb40d0f3e791b051f410b8918a338137dfcf4141f448634",
+        "interior-2.webp": "7f5cb8f736eeccc54c46c553b4448a492233bf2d2318e4da219cac49938ef99b"
       },
       "images_updated_on": "2026-12-24",
       "name": "Vault Room",

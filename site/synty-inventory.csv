@@ -432,9 +432,9 @@ SM_Env_Rock_04,Environment,1.45,1.028,0.987,110,res://scenes/environment/synty/l
 SM_Env_Rock_05,Environment,2.482,1.29,1.424,196,res://scenes/environment/synty/library/Environment/SM_Env_Rock_05.tscn,,
 SM_Env_Rock_06,Environment,1.049,0.901,1.064,64,res://scenes/environment/synty/library/Environment/SM_Env_Rock_06.tscn,,
 SM_Env_Rock_Pebbles_01,Environment,0.927,0.128,1.09,114,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_01.tscn,,
-SM_Env_Rock_Pebbles_02,Environment,0.912,0.129,1.35,150,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_02.tscn,,Stranded Barge
+SM_Env_Rock_Pebbles_02,Environment,0.912,0.129,1.35,150,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_02.tscn,,"Grand Hypostyle Hall, Stranded Barge"
 SM_Env_Rock_Pebbles_03,Environment,1.184,0.171,1.034,134,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_03.tscn,,
-SM_Env_Rock_Pebbles_04,Environment,0.593,0.142,0.493,156,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_04.tscn,,
+SM_Env_Rock_Pebbles_04,Environment,0.593,0.142,0.493,156,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_04.tscn,,Fuel Shrine
 SM_Env_Rock_Pebbles_05,Environment,0.67,0.16,0.588,194,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_05.tscn,,
 SM_Env_Rock_Pebbles_06,Environment,1.105,0.298,0.892,204,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Pebbles_06.tscn,,
 SM_Env_Rock_Wall_01,Environment,4.616,3.595,1.56,948,res://scenes/environment/synty/library/Environment/SM_Env_Rock_Wall_01.tscn,,
@@ -442,10 +442,10 @@ SM_Env_Rock_Wall_02,Environment,4.64,3.349,1.325,948,res://scenes/environment/sy
 SM_Env_SandDunes_01,Environment,32.696,3.373,25.173,302,res://scenes/environment/synty/library/Environment/SM_Env_SandDunes_01.tscn,,
 SM_Env_SandDunes_02,Environment,35.47,3.348,24.085,368,res://scenes/environment/synty/library/Environment/SM_Env_SandDunes_02.tscn,,
 SM_Env_SandDunes_03,Environment,52.64,3.22,30.227,531,res://scenes/environment/synty/library/Environment/SM_Env_SandDunes_03.tscn,,
-SM_Env_Sand_Corner_01,Environment,3.589,0.479,3.129,37,res://scenes/environment/synty/library/Environment/SM_Env_Sand_Corner_01.tscn,,"Buried Twins, Collapse Passage, Stranded Barge"
+SM_Env_Sand_Corner_01,Environment,3.589,0.479,3.129,37,res://scenes/environment/synty/library/Environment/SM_Env_Sand_Corner_01.tscn,,"Buried Twins, Collapse Passage, Fuel Shrine, Stranded Barge"
 SM_Env_Sand_Corner_02,Environment,2.45,0.638,2.013,39,res://scenes/environment/synty/library/Environment/SM_Env_Sand_Corner_02.tscn,,Unfinished Tomb
 SM_Env_Sand_Straight_01,Environment,4.141,0.681,1.812,73,res://scenes/environment/synty/library/Environment/SM_Env_Sand_Straight_01.tscn,,"Anubis Burial Chamber (Playable Study), Buried Twins, Collapse Passage"
-SM_Env_Sand_Straight_02,Environment,3.955,0.503,0.926,48,res://scenes/environment/synty/library/Environment/SM_Env_Sand_Straight_02.tscn,,"Boulder Descent, Collapse Passage"
+SM_Env_Sand_Straight_02,Environment,3.955,0.503,0.926,48,res://scenes/environment/synty/library/Environment/SM_Env_Sand_Straight_02.tscn,,"Boulder Descent, Collapse Passage, Grand Hypostyle Hall"
 SM_Env_Shrub_01,Environment,0.583,0.606,0.603,64,res://scenes/environment/synty/library/Environment/SM_Env_Shrub_01.tscn,,
 SM_Env_Shrub_02,Environment,1.613,0.994,0.957,238,res://scenes/environment/synty/library/Environment/SM_Env_Shrub_02.tscn,,
 SM_Env_Shrub_03,Environment,1.246,0.656,0.805,186,res://scenes/environment/synty/library/Environment/SM_Env_Shrub_03.tscn,,
@@ -514,7 +514,7 @@ SM_Prop_Bench_02,Props,2.579,0.46,0.667,416,res://scenes/environment/synty/libra
 SM_Prop_Boat_Ramp_01,Props,2.547,1.112,7.083,2316,res://scenes/environment/synty/library/Props/SM_Prop_Boat_Ramp_01.tscn,,
 SM_Prop_Bowl_01,Props,0.591,0.161,0.591,192,res://scenes/environment/synty/library/Props/SM_Prop_Bowl_01.tscn,,"Court Of Cats, House Of Linen, Pit Planks Room, Royal Mint"
 SM_Prop_Bowl_02,Props,0.757,0.325,0.591,422,res://scenes/environment/synty/library/Props/SM_Prop_Bowl_02.tscn,,
-SM_Prop_Bowl_03,Props,0.249,0.127,0.315,224,res://scenes/environment/synty/library/Props/SM_Prop_Bowl_03.tscn,,
+SM_Prop_Bowl_03,Props,0.249,0.127,0.315,224,res://scenes/environment/synty/library/Props/SM_Prop_Bowl_03.tscn,,Fuel Shrine
 SM_Prop_Bracelet_01,Props,0.124,0.115,0.107,96,res://scenes/environment/synty/library/Props/SM_Prop_Bracelet_01.tscn,,
 SM_Prop_Bracelet_02,Props,0.458,0.19,0.158,274,res://scenes/environment/synty/library/Props/SM_Prop_Bracelet_02.tscn,,
 SM_Prop_Brazier_01,Props,0.766,0.826,0.746,328,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_01.tscn,fire_bowl,"Eye of Ra, Hall of Echoes, The Oracle's Chamber, The Waters of the Nile"
@@ -539,9 +539,9 @@ SM_Prop_Brick_Stack_05,Props,1.091,0.575,1.388,762,res://scenes/environment/synt
 SM_Prop_Bust_01,Props,0.383,0.826,0.424,1042,res://scenes/environment/synty/library/Props/SM_Prop_Bust_01.tscn,,"Fallen Queen, Queen’s Gallery"
 SM_Prop_Cage_Hanging_01,Props,0.261,1.451,0.261,1028,res://scenes/environment/synty/library/Props/SM_Prop_Cage_Hanging_01.tscn,,
 SM_Prop_Candle_Holder_01,Props,0.826,2.145,0.755,2536,res://scenes/environment/synty/library/Props/SM_Prop_Candle_Holder_01.tscn,,
-SM_Prop_Canopic_Jar_01,Props,0.268,0.67,0.268,584,res://scenes/environment/synty/library/Props/SM_Prop_Canopic_Jar_01.tscn,canopic_01,"Anubis Burial Chamber (Playable Study), Canopic Bend, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, Dogleg Climb, Grand Hypostyle Hall, Hall of Two Jaws, House of the West, Junction Room, Obelisk Junction, Pit Planks Room, Scarab Chasm, Sundered Processional Court · Experimental, The Processional Gallery, Twin Court Crypt"
+SM_Prop_Canopic_Jar_01,Props,0.268,0.67,0.268,584,res://scenes/environment/synty/library/Props/SM_Prop_Canopic_Jar_01.tscn,canopic_01,"Anubis Burial Chamber (Playable Study), Canopic Bend, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, Dogleg Climb, Grand Hypostyle Hall, Hall of Two Jaws, House of the West, Junction Room, Obelisk Junction, Pit Planks Room, Scarab Chasm, Sundered Processional Court · Experimental, The Processional Gallery, Twin Court Crypt, Vault Room"
 SM_Prop_Canopic_Jar_02,Props,0.268,0.765,0.268,670,res://scenes/environment/synty/library/Props/SM_Prop_Canopic_Jar_02.tscn,canopic_02,"Anubis Burial Chamber (Playable Study), Canopic Bend, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, Grand Hypostyle Hall, House of the West, Junction Room, Obelisk Junction, Pit Planks Room, Scarab Chasm, The Processional Gallery, Twin Court Crypt, Vault Room"
-SM_Prop_Canopic_Jar_03,Props,0.268,0.678,0.276,550,res://scenes/environment/synty/library/Props/SM_Prop_Canopic_Jar_03.tscn,canopic_03,"Anubis Burial Chamber (Playable Study), Canopic Bend, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, House of the West, Obelisk Junction, Pit Planks Room, Scarab Chasm, The Processional Gallery, Twin Court Crypt"
+SM_Prop_Canopic_Jar_03,Props,0.268,0.678,0.276,550,res://scenes/environment/synty/library/Props/SM_Prop_Canopic_Jar_03.tscn,canopic_03,"Anubis Burial Chamber (Playable Study), Canopic Bend, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, House of the West, Obelisk Junction, Pit Planks Room, Scarab Chasm, The Processional Gallery, Twin Court Crypt, Vault Room"
 SM_Prop_Canopic_Jar_04,Props,0.268,0.714,0.268,764,res://scenes/environment/synty/library/Props/SM_Prop_Canopic_Jar_04.tscn,canopic_04,"Canopic Bend, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, House of the West, Inner Route Landing, Obelisk Junction, Pit Planks Room, Scarab Chasm, Twin Court Crypt, Vault Room"
 SM_Prop_Cat_Mummy_01,Props,0.14,0.556,0.162,1267,res://scenes/environment/synty/library/Props/SM_Prop_Cat_Mummy_01.tscn,cat_mummy,
 SM_Prop_Chair_01,Props,1.098,1.379,0.675,1456,res://scenes/environment/synty/library/Props/SM_Prop_Chair_01.tscn,,
@@ -607,7 +607,7 @@ SM_Prop_Fish_Net_Standing_01,Props,7.298,3.598,0.562,630,res://scenes/environmen
 SM_Prop_Fish_Net_Wall_01,Props,5.914,3.617,0.573,1182,res://scenes/environment/synty/library/Props/SM_Prop_Fish_Net_Wall_01.tscn,,
 SM_Prop_Fish_Net_Wall_02,Props,5.857,3.638,0.573,1182,res://scenes/environment/synty/library/Props/SM_Prop_Fish_Net_Wall_02.tscn,,
 SM_Prop_Flail_01,Props,0.041,0.515,0.408,538,res://scenes/environment/synty/library/Props/SM_Prop_Flail_01.tscn,,
-SM_Prop_Food_Bread_01,Props,0.454,0.11,0.454,456,res://scenes/environment/synty/library/Props/SM_Prop_Food_Bread_01.tscn,,
+SM_Prop_Food_Bread_01,Props,0.454,0.11,0.454,456,res://scenes/environment/synty/library/Props/SM_Prop_Food_Bread_01.tscn,,Fuel Shrine
 SM_Prop_Food_Fish_01,Props,0.709,0.309,0.127,388,res://scenes/environment/synty/library/Props/SM_Prop_Food_Fish_01.tscn,,
 SM_Prop_Food_Lettuce_01,Props,0.23,0.537,0.24,1182,res://scenes/environment/synty/library/Props/SM_Prop_Food_Lettuce_01.tscn,,
 SM_Prop_Food_Lettuce_02,Props,0.26,0.197,0.266,192,res://scenes/environment/synty/library/Props/SM_Prop_Food_Lettuce_02.tscn,,
@@ -644,9 +644,9 @@ SM_Prop_Hammer_02,Props,0.213,0.184,0.348,128,res://scenes/environment/synty/lib
 SM_Prop_Headrest_01,Props,0.625,0.466,0.237,484,res://scenes/environment/synty/library/Props/SM_Prop_Headrest_01.tscn,,
 SM_Prop_Incense_Burner_01,Props,0.138,0.226,0.891,800,res://scenes/environment/synty/library/Props/SM_Prop_Incense_Burner_01.tscn,,Court Of Cats
 SM_Prop_Incense_Burner_02,Props,0.901,1.443,0.901,1943,res://scenes/environment/synty/library/Props/SM_Prop_Incense_Burner_02.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Dogleg Climb, Hall of Two Jaws, Hundred Pillars, Jackals Jaw, Twin Court Crypt"
-SM_Prop_Jar_01,Props,0.43,0.55,0.43,422,res://scenes/environment/synty/library/Props/SM_Prop_Jar_01.tscn,,"Court Of Cats, House Of Linen, Pit Planks Room"
+SM_Prop_Jar_01,Props,0.43,0.55,0.43,422,res://scenes/environment/synty/library/Props/SM_Prop_Jar_01.tscn,,"Court Of Cats, Fuel Shrine, House Of Linen, Pit Planks Room"
 SM_Prop_Jar_02,Props,0.681,1.058,0.681,666,res://scenes/environment/synty/library/Props/SM_Prop_Jar_02.tscn,,"Court Of Cats, House Of Linen, Pit Planks Room"
-SM_Prop_Jar_03,Props,0.467,0.868,0.614,388,res://scenes/environment/synty/library/Props/SM_Prop_Jar_03.tscn,,
+SM_Prop_Jar_03,Props,0.467,0.868,0.614,388,res://scenes/environment/synty/library/Props/SM_Prop_Jar_03.tscn,,Grand Hypostyle Hall
 SM_Prop_Jar_Pile_01,Props,0.896,0.55,0.92,1888,res://scenes/environment/synty/library/Props/SM_Prop_Jar_Pile_01.tscn,,"Jackals Jaw, Queen’s Gallery, Sphinx Turn · NE, Sphinx Turn · NW, Stranded Barge"
 SM_Prop_Jewellery_Box_01,Props,0.617,0.328,0.4,830,res://scenes/environment/synty/library/Props/SM_Prop_Jewellery_Box_01.tscn,,"Canopic Passage Chicane, Inner Route Landing, Queen’s Gallery, Sunken Sun, Twin Court Crypt"
 SM_Prop_Kiln_01,Props,3.742,2.817,3.666,2433,res://scenes/environment/synty/library/Props/SM_Prop_Kiln_01.tscn,,Royal Mint
@@ -710,7 +710,7 @@ SM_Prop_Plow_01,Props,0.688,0.586,0.131,452,res://scenes/environment/synty/libra
 SM_Prop_Pole_01,Props,0.173,3.328,0.15,156,res://scenes/environment/synty/library/Props/SM_Prop_Pole_01.tscn,,House Of Linen
 SM_Prop_Pot_01,Props,0.912,1.298,0.912,192,res://scenes/environment/synty/library/Props/SM_Prop_Pot_01.tscn,,
 SM_Prop_Pot_01_Insert_01,Props,0.543,0.066,0.561,158,res://scenes/environment/synty/library/Props/SM_Prop_Pot_01_Insert_01.tscn,,
-SM_Prop_Pot_02,Props,0.624,1.051,0.62,250,res://scenes/environment/synty/library/Props/SM_Prop_Pot_02.tscn,,Pit Planks Room
+SM_Prop_Pot_02,Props,0.624,1.051,0.62,250,res://scenes/environment/synty/library/Props/SM_Prop_Pot_02.tscn,,"Grand Hypostyle Hall, Pit Planks Room"
 SM_Prop_Pot_02_Insert_01,Props,0.381,0.104,0.381,48,res://scenes/environment/synty/library/Props/SM_Prop_Pot_02_Insert_01.tscn,,
 SM_Prop_Pot_03,Props,0.612,1.139,0.613,270,res://scenes/environment/synty/library/Props/SM_Prop_Pot_03.tscn,,
 SM_Prop_Pot_03_Insert_01,Props,0.439,0.162,0.439,56,res://scenes/environment/synty/library/Props/SM_Prop_Pot_03_Insert_01.tscn,,
@@ -725,10 +725,10 @@ SM_Prop_Rope_03,Props,0.597,0.364,0.807,138,res://scenes/environment/synty/libra
 SM_Prop_Rope_04,Props,0.738,0.464,1.351,270,res://scenes/environment/synty/library/Props/SM_Prop_Rope_04.tscn,,Unfinished Tomb
 SM_Prop_Rug_01,Props,1.656,0.139,4.536,228,res://scenes/environment/synty/library/Props/SM_Prop_Rug_01.tscn,,"House Of Linen, Queen’s Gallery, Unfinished Tomb"
 SM_Prop_Rug_02,Props,1.627,0.101,2.634,248,res://scenes/environment/synty/library/Props/SM_Prop_Rug_02.tscn,,
-SM_Prop_Rug_03,Props,2.302,0.033,2.292,96,res://scenes/environment/synty/library/Props/SM_Prop_Rug_03.tscn,,"Court Of Cats, Hundred Pillars, Skyless Ziggurat, Sunken Sun"
+SM_Prop_Rug_03,Props,2.302,0.033,2.292,96,res://scenes/environment/synty/library/Props/SM_Prop_Rug_03.tscn,,"Court Of Cats, Fuel Shrine, Hundred Pillars, Skyless Ziggurat, Sunken Sun"
 SM_Prop_Rug_04,Props,0.984,0.091,1.551,64,res://scenes/environment/synty/library/Props/SM_Prop_Rug_04.tscn,,
 SM_Prop_Rug_05,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_05.tscn,,Jackals Jaw
-SM_Prop_Rug_06,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_06.tscn,,Skyless Ziggurat
+SM_Prop_Rug_06,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_06.tscn,,"Skyless Ziggurat, Vault Room"
 SM_Prop_Rug_Drape_01,Props,1.141,0.803,0.96,76,res://scenes/environment/synty/library/Props/SM_Prop_Rug_Drape_01.tscn,,
 SM_Prop_Rug_Drape_02,Props,1.133,0.784,0.246,84,res://scenes/environment/synty/library/Props/SM_Prop_Rug_Drape_02.tscn,,
 SM_Prop_Rug_Folded_01,Props,0.702,0.194,0.834,92,res://scenes/environment/synty/library/Props/SM_Prop_Rug_Folded_01.tscn,,
@@ -808,7 +808,7 @@ SM_Prop_Straw_Floor_01,Props,2.132,0.301,1.917,539,res://scenes/environment/synt
 SM_Prop_Straw_Floor_Corner_01,Props,1.41,0.289,1.306,229,res://scenes/environment/synty/library/Props/SM_Prop_Straw_Floor_Corner_01.tscn,,
 SM_Prop_Straw_Floor_Corner_02,Props,1.002,0.294,2.565,384,res://scenes/environment/synty/library/Props/SM_Prop_Straw_Floor_Corner_02.tscn,,
 SM_Prop_Sundial_01,Props,1.236,1.045,0.497,462,res://scenes/environment/synty/library/Props/SM_Prop_Sundial_01.tscn,,
-SM_Prop_Table_01,Props,1.521,0.722,0.785,472,res://scenes/environment/synty/library/Props/SM_Prop_Table_01.tscn,preparation_table,"Anubis Burial Chamber (Playable Study), Court Of Cats, Courts of Anubis, House Of Linen, House of the West, Scarab Chasm, Sun Shadow, Twin Court Crypt"
+SM_Prop_Table_01,Props,1.521,0.722,0.785,472,res://scenes/environment/synty/library/Props/SM_Prop_Table_01.tscn,preparation_table,"Anubis Burial Chamber (Playable Study), Court Of Cats, Courts of Anubis, House Of Linen, House of the West, Scarab Chasm, Sun Shadow, Twin Court Crypt, Vault Room"
 SM_Prop_Table_02,Props,1.396,0.816,0.955,430,res://scenes/environment/synty/library/Props/SM_Prop_Table_02.tscn,,
 SM_Prop_Table_03,Props,2.304,0.816,0.955,476,res://scenes/environment/synty/library/Props/SM_Prop_Table_03.tscn,,"Inner Route Landing, Keyed Route Threshold, Royal Mint"
 SM_Prop_Toilet_01,Props,2.527,0.468,0.587,778,res://scenes/environment/synty/library/Props/SM_Prop_Toilet_01.tscn,,
@@ -820,8 +820,8 @@ SM_Prop_Torch_04,Props,0.154,1.032,0.394,442,res://scenes/environment/synty/libr
 SM_Prop_Torch_05,Props,0.135,0.568,0.119,474,res://scenes/environment/synty/library/Props/SM_Prop_Torch_05.tscn,,
 SM_Prop_Treasure_Chest_01,Props,0.952,1.028,0.662,1298,res://scenes/environment/synty/library/Props/SM_Prop_Treasure_Chest_01.tscn,,"Courts of Anubis, House of the West, Intro Room Spikes"
 SM_Prop_UFO_01,Props,19.558,7.063,19.558,1552,res://scenes/environment/synty/library/Props/SM_Prop_UFO_01.tscn,,
-SM_Prop_Vase_01,Props,0.532,1.031,0.531,284,res://scenes/environment/synty/library/Props/SM_Prop_Vase_01.tscn,,Canopic Bend
-SM_Prop_Vase_02,Props,0.62,0.459,0.619,222,res://scenes/environment/synty/library/Props/SM_Prop_Vase_02.tscn,,"Canopic Bend, Court Of Cats"
+SM_Prop_Vase_01,Props,0.532,1.031,0.531,284,res://scenes/environment/synty/library/Props/SM_Prop_Vase_01.tscn,,"Canopic Bend, Fuel Shrine"
+SM_Prop_Vase_02,Props,0.62,0.459,0.619,222,res://scenes/environment/synty/library/Props/SM_Prop_Vase_02.tscn,,"Canopic Bend, Court Of Cats, Grand Hypostyle Hall"
 SM_Prop_Vase_03,Props,0.396,0.939,0.396,252,res://scenes/environment/synty/library/Props/SM_Prop_Vase_03.tscn,,Canopic Bend
 SM_Prop_Vase_04,Props,1.251,1.044,1.19,456,res://scenes/environment/synty/library/Props/SM_Prop_Vase_04.tscn,,
 SM_Prop_Vase_04_Insert_01,Props,1.395,1.684,1.222,310,res://scenes/environment/synty/library/Props/SM_Prop_Vase_04_Insert_01.tscn,,
