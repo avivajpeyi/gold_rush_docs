@@ -12,7 +12,7 @@ SM_Bld_Base_Ceiling_01,Buildings,2.5,0.0,2.5,2,res://scenes/environment/synty/li
 SM_Bld_Base_Door_01,Buildings,1.003,1.967,0.247,124,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Door_01.tscn,,
 SM_Bld_Base_Door_Large_01,Buildings,1.125,2.467,0.247,124,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Door_Large_01.tscn,,
 SM_Bld_Base_Floor_01,Buildings,2.5,0.0,2.5,2,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_01.tscn,,"Court Of Cats, House Of Linen"
-SM_Bld_Base_Floor_Combined_01,Buildings,2.5,0.101,2.5,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Combined_01.tscn,,Court Of Cats
+SM_Bld_Base_Floor_Combined_01,Buildings,2.5,0.101,2.5,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Combined_01.tscn,,"Court Of Cats, Hundred Pillars, Jackals Jaw, Skyless Ziggurat, Sunken Sun"
 SM_Bld_Base_Floor_Half_01,Buildings,2.5,0.101,1.25,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Half_01.tscn,,
 SM_Bld_Base_Floor_Quarter_01,Buildings,1.25,0.101,1.25,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Floor_Quarter_01.tscn,,
 SM_Bld_Base_Pillar_01,Buildings,0.428,3.007,0.428,46,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Pillar_01.tscn,,"Court Of Cats, Long Trap Gallery, Trap Gallery, Treasury Of Weights"
@@ -44,7 +44,7 @@ SM_Bld_Base_Stair_Quarter_01,Buildings,2.5,0.702,0.625,28,res://scenes/environme
 SM_Bld_Base_Stair_Wall_01,Buildings,2.5,1.505,0.225,14,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Stair_Wall_01.tscn,,
 SM_Bld_Base_Stairs_01,Buildings,2.5,1.827,2.5,104,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Stairs_01.tscn,,"Anubis Burial Chamber (Playable Study), Court Of Cats, Fallen Queen, House Of Linen, Royal Mint, Unfinished Tomb"
 SM_Bld_Base_Stairs_02,Buildings,2.5,3.327,2.5,220,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Stairs_02.tscn,,
-SM_Bld_Base_Stairwell_Wall_01,Buildings,2.5,1.505,0.225,14,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Stairwell_Wall_01.tscn,,"Court Of Cats, Fallen Queen, House Of Linen, Royal Mint, Unfinished Tomb"
+SM_Bld_Base_Stairwell_Wall_01,Buildings,2.5,1.505,0.225,14,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Stairwell_Wall_01.tscn,,"Court Of Cats, Fallen Queen, House Of Linen, Royal Mint, Sunken Sun, Unfinished Tomb"
 SM_Bld_Base_Wall_01,Buildings,2.5,3.006,0.225,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_01.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Dogleg Climb, Hall of Two Jaws, Jackals Jaw, Keyed Route Threshold, Offering Court, Pit Planks Room, Rising Procession, Sundered Processional Court, Sunken Shrine, Sunken Sun, Sunwheel Arena, Terraced Court, Twin Court Crypt"
 SM_Bld_Base_Wall_Angle_01,Buildings,2.5,3.006,0.225,14,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Angle_01.tscn,,
 SM_Bld_Base_Wall_Angle_02,Buildings,2.5,3.006,0.225,14,res://scenes/environment/synty/library/Buildings/SM_Bld_Base_Wall_Angle_02.tscn,,
@@ -83,7 +83,7 @@ SM_Bld_Obelisk_Medium_01,Buildings,1.548,7.305,1.548,252,res://scenes/environmen
 SM_Bld_Pergola_01,Buildings,2.835,3.177,2.862,3592,res://scenes/environment/synty/library/Buildings/SM_Bld_Pergola_01.tscn,,
 SM_Bld_Pergola_02,Buildings,2.92,3.182,3.058,2118,res://scenes/environment/synty/library/Buildings/SM_Bld_Pergola_02.tscn,,
 SM_Bld_Pillar_Ornate_01,Buildings,0.903,3.0,0.903,1668,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_01.tscn,column_blue,"Anubis Burial Chamber (Playable Study), Courts of Anubis, Dart Court V2, Fallen Queen, Hall of Two Jaws, House Of Linen, Inner Route Landing, Intro Room Spikes, Keyed Route Threshold, Obelisk Junction, Obelisk Terrace, Queen’s Gallery, Rising Procession, Royal Mint, Sphinx Turn · NE, Sphinx Turn · NW, Sundered Processional Court, Terraced Court, Trial of the Eternal Flame, Unfinished Tomb"
-SM_Bld_Pillar_Ornate_02,Buildings,0.613,3.0,0.613,844,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_02.tscn,column_red,"Burial Hall Complex, Canopic Passage Chicane, Court Of Cats, Courts of Anubis, Dart Court V2, Eye of Ra, Fallen Queen, Hall of Two Jaws, Intro Room Spikes, Jackals Jaw, Keyed Route Threshold, Obelisk Junction, Pit Planks Room, Rising Procession, Sunken Sun, Sunwheel Arena, Terraced Court, The Silent King, Twin Court Crypt"
+SM_Bld_Pillar_Ornate_02,Buildings,0.613,3.0,0.613,844,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_02.tscn,column_red,"Burial Hall Complex, Canopic Passage Chicane, Court Of Cats, Courts of Anubis, Dart Court V2, Eye of Ra, Fallen Queen, Hall of Two Jaws, Hundred Pillars, Intro Room Spikes, Jackals Jaw, Keyed Route Threshold, Obelisk Junction, Pit Planks Room, Rising Procession, Skyless Ziggurat, Sunken Sun, Sunwheel Arena, Terraced Court, The Silent King, Twin Court Crypt"
 SM_Bld_Pillar_Ornate_03,Buildings,0.906,3.001,0.906,1106,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_03.tscn,,"Burial Hall Complex, Court of the Two Winds, Dogleg Climb, Keyed Route Threshold, Offering Court, Pit Planks Room, Terraced Court, The Processional Gallery, Twin Court Crypt, Unfinished Tomb"
 SM_Bld_Pillar_Ornate_04,Buildings,0.81,2.999,0.81,1086,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_04.tscn,,"Chamber of Silence, Hall of Echoes, The Star Well"
 SM_Bld_Pillar_Ornate_05,Buildings,0.551,3.001,0.551,1916,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_05.tscn,column_dark,"Court Of Cats, Fallen Queen, Fuel Shrine, House Of Linen, Royal Mint, Sunken Hourglass, Sunken Sun, The Oracle's Chamber"
@@ -91,7 +91,7 @@ SM_Bld_Pillar_Ornate_Damaged_01,Buildings,1.278,0.661,1.586,574,res://scenes/env
 SM_Bld_Pillar_Ornate_Damaged_02,Buildings,0.795,3.0,0.903,1367,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Damaged_02.tscn,,Sundered Processional Court · Experimental
 SM_Bld_Pillar_Ornate_Damaged_03,Buildings,1.763,1.144,0.987,2296,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Damaged_03.tscn,,
 SM_Bld_Pillar_Ornate_Large_01,Buildings,3.156,10.83,3.002,2336,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Large_01.tscn,column_grand,"Awakening of the Gods, Diagonal Tribune, Dogleg Climb, Eye of Ra, Grand Hypostyle Hall, Guardian's Bell, Hundred Pillars, Rising Procession, Scarab Chasm, Sundered Processional Court, Sunken Shrine, Sunken Sun, Switchback Ascent, The Breathing Walls, The Sands of Time"
-SM_Bld_Pillar_Ornate_Large_02,Buildings,2.909,10.84,2.787,1083,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Large_02.tscn,,"Dogleg Climb, Hundred Pillars, Skyless Ziggurat"
+SM_Bld_Pillar_Ornate_Large_02,Buildings,2.909,10.84,2.787,1083,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Large_02.tscn,,"Dogleg Climb, Hundred Pillars, Jackals Jaw, Skyless Ziggurat, Sunken Sun"
 SM_Bld_Pillar_Ornate_Large_Damaged_01,Buildings,2.521,5.575,2.398,1278,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Large_Damaged_01.tscn,,"Dogleg Climb, Queen’s Gallery, Sundered Processional Court, Terraced Court, Unfinished Tomb"
 SM_Bld_Pillar_Ornate_Large_Damaged_02,Buildings,8.114,1.704,2.791,556,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Large_Damaged_02.tscn,,"Queen’s Gallery, Sundered Processional Court, Sundered Processional Court · Experimental"
 SM_Bld_Pillar_Ornate_Platform_01,Buildings,3.117,0.559,3.117,134,res://scenes/environment/synty/library/Buildings/SM_Bld_Pillar_Ornate_Platform_01.tscn,,
@@ -125,8 +125,8 @@ SM_Bld_Temple_Balcony_Pillar_03,Buildings,0.444,1.345,1.155,94,res://scenes/envi
 SM_Bld_Tent_01,Buildings,3.987,2.969,3.239,1804,res://scenes/environment/synty/library/Buildings/SM_Bld_Tent_01.tscn,,
 SM_Bld_Tent_02,Buildings,6.209,3.342,3.882,1146,res://scenes/environment/synty/library/Buildings/SM_Bld_Tent_02.tscn,,
 SM_Bld_Tent_03,Buildings,2.83,3.132,3.198,704,res://scenes/environment/synty/library/Buildings/SM_Bld_Tent_03.tscn,,
-SM_Bld_Trim_01,Buildings,2.5,0.317,0.212,12,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_01.tscn,,"Burial Hall Complex, Chamber of Silence, Dogleg Climb, Guardian's Bell, Pit Planks Room, Sundered Processional Court, Terraced Court"
-SM_Bld_Trim_02,Buildings,2.5,0.402,0.239,62,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_02.tscn,,"Anubis Burial Chamber (Playable Study), Anubis Trial, Burial Hall Complex, Canopic Passage, Chamber of Silence, Court Of Cats, Dual Route Gallery, Eye of Ra, Fallen Queen, Hall of Echoes, Hall of Two Jaws, House Of Linen, Intro Room Spikes, Keyed Route Threshold, Long Trap Gallery, Pit Planks Room, Rising Procession, Royal Mint, Scarab Chasm, Sundered Processional Court, Sunken Shrine, Switchback Ascent, Trap Gallery, Treasury Of Weights, Unfinished Tomb"
+SM_Bld_Trim_01,Buildings,2.5,0.317,0.212,12,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_01.tscn,,"Burial Hall Complex, Chamber of Silence, Dogleg Climb, Guardian's Bell, Pit Planks Room, Skyless Ziggurat, Sundered Processional Court, Terraced Court"
+SM_Bld_Trim_02,Buildings,2.5,0.402,0.239,62,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_02.tscn,,"Anubis Burial Chamber (Playable Study), Anubis Trial, Burial Hall Complex, Canopic Passage, Chamber of Silence, Court Of Cats, Dual Route Gallery, Eye of Ra, Fallen Queen, Hall of Echoes, Hall of Two Jaws, House Of Linen, Hundred Pillars, Intro Room Spikes, Jackals Jaw, Keyed Route Threshold, Long Trap Gallery, Pit Planks Room, Rising Procession, Royal Mint, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, Sunken Shrine, Sunken Sun, Switchback Ascent, Trap Gallery, Treasury Of Weights, Unfinished Tomb"
 SM_Bld_Trim_03,Buildings,2.5,0.32,0.112,286,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_03.tscn,,"Court Of Cats, Eye of Ra, Fallen Queen, Guardian's Bell, House Of Linen, Offering Court, Royal Mint, Scarab Chasm, Unfinished Tomb"
 SM_Bld_Trim_04,Buildings,2.5,0.793,0.138,276,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_04.tscn,,"Burial Hall Complex, Court Of Cats, Dual Route Gallery, Fallen Queen, Guardian's Bell, Hall of Two Jaws, House Of Linen, Hundred Pillars, Jackals Jaw, Keyed Route Threshold, Pit Planks Room, Rising Procession, Royal Mint, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, Sunken Sun, Sunwheel Arena, Switchback Ascent, Terraced Court, Unfinished Tomb"
 SM_Bld_Trim_05,Buildings,2.184,0.276,0.444,84,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_05.tscn,,
@@ -145,14 +145,14 @@ SM_Bld_Trim_Quarter_02,Buildings,0.5,0.4,0.351,40,res://scenes/environment/synty
 SM_Bld_Trim_Quarter_03,Buildings,0.5,0.309,0.112,96,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Quarter_03.tscn,,
 SM_Bld_Trim_Quarter_04,Buildings,0.5,0.793,0.138,138,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Quarter_04.tscn,,
 SM_Bld_Trim_Quarter_05,Buildings,0.303,0.252,0.426,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Quarter_05.tscn,,
-SM_Bld_Trim_Temple_Ground_01,Buildings,5.0,1.2,1.3,180,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Temple_Ground_01.tscn,,Court Of Cats
+SM_Bld_Trim_Temple_Ground_01,Buildings,5.0,1.2,1.3,180,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Temple_Ground_01.tscn,,"Court Of Cats, Sunken Sun"
 SM_Bld_Trim_Temple_Ground_Corner_01,Buildings,2.0,1.2,2.0,56,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Temple_Ground_Corner_01.tscn,,
 SM_Bld_Trim_Temple_Ground_Half_01,Buildings,2.5,1.2,1.3,90,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Temple_Ground_Half_01.tscn,,
 SM_Bld_Trim_Temple_Ground_Quarter_01,Buildings,1.255,1.3,1.32,90,res://scenes/environment/synty/library/Buildings/SM_Bld_Trim_Temple_Ground_Quarter_01.tscn,,
 SM_Bld_Wall_Balcony_01,Buildings,2.5,0.475,0.225,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_01.tscn,,
 SM_Bld_Wall_Balcony_02,Buildings,2.5,0.907,0.226,560,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_02.tscn,,
 SM_Bld_Wall_Balcony_03,Buildings,2.5,0.907,0.226,576,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_03.tscn,,
-SM_Bld_Wall_Balcony_04,Buildings,2.472,0.175,0.495,112,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_04.tscn,,
+SM_Bld_Wall_Balcony_04,Buildings,2.472,0.175,0.495,112,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_04.tscn,,Sunken Sun
 SM_Bld_Wall_Balcony_Corner_01,Buildings,0.113,0.475,0.113,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_Corner_01.tscn,,
 SM_Bld_Wall_Balcony_Corner_02,Buildings,0.113,0.895,0.113,20,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_Corner_02.tscn,,
 SM_Bld_Wall_Balcony_Corner_03,Buildings,0.556,0.295,0.548,64,res://scenes/environment/synty/library/Buildings/SM_Bld_Wall_Balcony_Corner_03.tscn,,
@@ -488,8 +488,8 @@ SM_Prop_Banner_03_B,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/l
 SM_Prop_Banner_03_C,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_C.tscn,,"Offering Court, Rising Procession, Sundered Processional Court"
 SM_Prop_Banner_03_D,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_D.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Canopic Passage Islands, Dogleg Climb, Keyed Route Threshold, Rising Procession, Scarab Chasm, Switchback Ascent, Terraced Court, Twin Court Crypt"
 SM_Prop_Banner_03_E,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_E.tscn,,"Canopic Passage Chicane, Dogleg Climb, Hall of Two Jaws, Rising Procession, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, Terraced Court"
-SM_Prop_Banner_03_F,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_F.tscn,,"Canopic Passage Islands, Court Of Cats, Royal Mint, Sundered Processional Court, Sunwheel Arena, Terraced Court, Twin Court Crypt, Unfinished Tomb"
-SM_Prop_Banner_03_G,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_G.tscn,,"Canopic Passage Chicane, Hall of Two Jaws, House Of Linen, Hundred Pillars, Rising Procession, Scarab Chasm, Sunken Shrine"
+SM_Prop_Banner_03_F,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_F.tscn,,"Canopic Passage Islands, Court Of Cats, Hundred Pillars, Royal Mint, Sundered Processional Court, Sunken Sun, Sunwheel Arena, Terraced Court, Twin Court Crypt, Unfinished Tomb"
+SM_Prop_Banner_03_G,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_G.tscn,,"Canopic Passage Chicane, Hall of Two Jaws, House Of Linen, Hundred Pillars, Rising Procession, Scarab Chasm, Skyless Ziggurat, Sunken Shrine"
 SM_Prop_Banner_03_H,Props,0.867,2.415,0.196,392,res://scenes/environment/synty/library/Props/SM_Prop_Banner_03_H.tscn,,"Hall of Two Jaws, Keyed Route Threshold, Sundered Processional Court, Terraced Court, Twin Court Crypt"
 SM_Prop_Banner_04,Props,4.867,1.093,0.127,264,res://scenes/environment/synty/library/Props/SM_Prop_Banner_04.tscn,,"Dogleg Climb, Jackals Jaw, Offering Court, Pit Planks Room, Sundered Processional Court, Twin Court Crypt"
 SM_Prop_Banner_05,Props,0.151,1.325,0.105,138,res://scenes/environment/synty/library/Props/SM_Prop_Banner_05.tscn,,
@@ -519,13 +519,13 @@ SM_Prop_Bracelet_01,Props,0.124,0.115,0.107,96,res://scenes/environment/synty/li
 SM_Prop_Bracelet_02,Props,0.458,0.19,0.158,274,res://scenes/environment/synty/library/Props/SM_Prop_Bracelet_02.tscn,,
 SM_Prop_Brazier_01,Props,0.766,0.826,0.746,328,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_01.tscn,fire_bowl,"Eye of Ra, Hall of Echoes, The Oracle's Chamber, The Waters of the Nile"
 SM_Prop_Brazier_01_Insert_01,Props,0.621,0.211,0.583,191,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_01_Insert_01.tscn,,Royal Mint
-SM_Prop_Brazier_02,Props,0.823,1.303,0.823,902,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_02.tscn,,"Anubis Trial, Burial Hall Complex, Pit Planks Room, Skyless Ziggurat, Sundered Processional Court, Sunken Sun, Switchback Ascent, Terraced Court, Treasure Room"
+SM_Prop_Brazier_02,Props,0.823,1.303,0.823,902,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_02.tscn,,"Anubis Trial, Burial Hall Complex, Hundred Pillars, Pit Planks Room, Skyless Ziggurat, Sundered Processional Court, Sunken Sun, Switchback Ascent, Terraced Court, Treasure Room"
 SM_Prop_Brazier_02_Insert_01,Props,0.65,0.239,0.683,148,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_02_Insert_01.tscn,,
-SM_Prop_Brazier_03,Props,1.066,2.578,1.066,470,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_03.tscn,bronze_brazier,"Anubis Burial Chamber (Playable Study), Chamber of Silence, Court Of Cats, Eye of Ra, Fallen Queen, House Of Linen, Jackal Measure, Queen’s Gallery, Royal Mint, Scarab Switchback, Sphinx Turn · NE, Sphinx Turn · NW, Sunken Hourglass, Sunken Sun, Unfinished Tomb, Vault Room"
+SM_Prop_Brazier_03,Props,1.066,2.578,1.066,470,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_03.tscn,bronze_brazier,"Anubis Burial Chamber (Playable Study), Chamber of Silence, Court Of Cats, Eye of Ra, Fallen Queen, House Of Linen, Jackal Measure, Queen’s Gallery, Royal Mint, Scarab Switchback, Skyless Ziggurat, Sphinx Turn · NE, Sphinx Turn · NW, Sunken Hourglass, Sunken Sun, Unfinished Tomb, Vault Room"
 SM_Prop_Brazier_03_Insert_01,Props,0.893,0.334,0.939,148,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_03_Insert_01.tscn,,
-SM_Prop_Brazier_04,Props,0.526,1.72,0.526,724,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_04.tscn,,The Silent King
+SM_Prop_Brazier_04,Props,0.526,1.72,0.526,724,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_04.tscn,,"Hundred Pillars, The Silent King"
 SM_Prop_Brazier_04_Insert_01,Props,0.47,0.154,0.446,148,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_04_Insert_01.tscn,,
-SM_Prop_Brazier_05,Props,0.87,1.086,0.87,1020,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_05.tscn,,
+SM_Prop_Brazier_05,Props,0.87,1.086,0.87,1020,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_05.tscn,,"Jackals Jaw, Skyless Ziggurat"
 SM_Prop_Brazier_05_Insert_01,Props,0.59,0.211,0.581,191,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_05_Insert_01.tscn,,
 SM_Prop_Brazier_06,Props,0.834,0.566,1.096,454,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_06.tscn,,
 SM_Prop_Brazier_06_Insert_01,Props,0.666,0.206,0.679,148,res://scenes/environment/synty/library/Props/SM_Prop_Brazier_06_Insert_01.tscn,,
@@ -549,8 +549,8 @@ SM_Prop_Chair_02,Props,0.66,0.525,0.572,1854,res://scenes/environment/synty/libr
 SM_Prop_Chair_03,Props,0.72,0.538,0.705,792,res://scenes/environment/synty/library/Props/SM_Prop_Chair_03.tscn,,
 SM_Prop_Chair_04,Props,0.627,0.966,0.678,652,res://scenes/environment/synty/library/Props/SM_Prop_Chair_04.tscn,,
 SM_Prop_Chair_05,Props,0.948,1.0,2.309,857,res://scenes/environment/synty/library/Props/SM_Prop_Chair_05.tscn,,
-SM_Prop_Chair_Throne_01,Props,0.927,1.227,0.642,1378,res://scenes/environment/synty/library/Props/SM_Prop_Chair_Throne_01.tscn,,"Sundered Processional Court, Sunken Sun"
-SM_Prop_Chair_Throne_02,Props,0.765,1.234,0.646,2710,res://scenes/environment/synty/library/Props/SM_Prop_Chair_Throne_02.tscn,,"Sunken Sun, Terraced Court"
+SM_Prop_Chair_Throne_01,Props,0.927,1.227,0.642,1378,res://scenes/environment/synty/library/Props/SM_Prop_Chair_Throne_01.tscn,,Sundered Processional Court
+SM_Prop_Chair_Throne_02,Props,0.765,1.234,0.646,2710,res://scenes/environment/synty/library/Props/SM_Prop_Chair_Throne_02.tscn,,Terraced Court
 SM_Prop_Chisel_01,Props,0.06,0.05,0.281,80,res://scenes/environment/synty/library/Props/SM_Prop_Chisel_01.tscn,,
 SM_Prop_Clothes_01,Props,0.641,1.147,0.172,238,res://scenes/environment/synty/library/Props/SM_Prop_Clothes_01.tscn,,
 SM_Prop_Clothes_02,Props,0.753,1.452,0.172,308,res://scenes/environment/synty/library/Props/SM_Prop_Clothes_02.tscn,,
@@ -599,7 +599,7 @@ SM_Prop_Embalming_Tool_06,Props,0.038,0.09,0.549,130,res://scenes/environment/sy
 SM_Prop_Embalming_Tool_07,Props,0.038,0.1,0.64,100,res://scenes/environment/synty/library/Props/SM_Prop_Embalming_Tool_07.tscn,,
 SM_Prop_Embalming_Tool_08,Props,0.127,0.066,0.495,292,res://scenes/environment/synty/library/Props/SM_Prop_Embalming_Tool_08.tscn,,
 SM_Prop_Embalming_Tool_09,Props,0.214,0.053,0.593,220,res://scenes/environment/synty/library/Props/SM_Prop_Embalming_Tool_09.tscn,,
-SM_Prop_Fan_01,Props,1.755,4.145,0.182,1477,res://scenes/environment/synty/library/Props/SM_Prop_Fan_01.tscn,,"Rising Procession, Sunken Sun"
+SM_Prop_Fan_01,Props,1.755,4.145,0.182,1477,res://scenes/environment/synty/library/Props/SM_Prop_Fan_01.tscn,,Rising Procession
 SM_Prop_Filer_01,Props,0.037,0.08,0.504,188,res://scenes/environment/synty/library/Props/SM_Prop_Filer_01.tscn,,
 SM_Prop_Fish_Net_01,Props,2.812,0.251,1.554,324,res://scenes/environment/synty/library/Props/SM_Prop_Fish_Net_01.tscn,,
 SM_Prop_Fish_Net_02,Props,1.539,0.309,1.596,324,res://scenes/environment/synty/library/Props/SM_Prop_Fish_Net_02.tscn,,
@@ -624,30 +624,30 @@ SM_Prop_Food_Watermelon_Slice_01,Props,0.249,0.149,0.06,176,res://scenes/environ
 SM_Prop_Food_Watermelon_Slice_02,Props,0.301,0.151,0.06,226,res://scenes/environment/synty/library/Props/SM_Prop_Food_Watermelon_Slice_02.tscn,,
 SM_Prop_Grain_Silo_01,Props,2.303,3.491,2.415,368,res://scenes/environment/synty/library/Props/SM_Prop_Grain_Silo_01.tscn,,
 SM_Prop_Grain_Silo_Grain_01,Props,1.098,0.592,1.615,96,res://scenes/environment/synty/library/Props/SM_Prop_Grain_Silo_Grain_01.tscn,,
-SM_Prop_Greeble_01,Props,1.389,0.967,0.11,658,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_01.tscn,,"Court Of Cats, Keyed Route Threshold, Pit Planks Room"
-SM_Prop_Greeble_02,Props,1.255,1.189,0.138,1912,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_02.tscn,,"Jackals Jaw, Keyed Route Threshold, Offering Court, Rising Procession, Sundered Processional Court, Terraced Court, Twin Court Crypt"
+SM_Prop_Greeble_01,Props,1.389,0.967,0.11,658,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_01.tscn,,"Court Of Cats, Keyed Route Threshold, Pit Planks Room, Sunken Sun"
+SM_Prop_Greeble_02,Props,1.255,1.189,0.138,1912,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_02.tscn,,"Hundred Pillars, Jackals Jaw, Keyed Route Threshold, Offering Court, Rising Procession, Skyless Ziggurat, Sundered Processional Court, Terraced Court, Twin Court Crypt"
 SM_Prop_Greeble_03,Props,0.876,1.034,0.112,1385,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_03.tscn,,
 SM_Prop_Greeble_04,Props,1.932,1.332,0.201,1660,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_04.tscn,,"Jackals Jaw, Keyed Route Threshold, Pit Planks Room, Rising Procession, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, Sunken Shrine, Sunwheel Arena, Terraced Court, Twin Court Crypt"
 SM_Prop_Greeble_05,Props,0.583,1.201,0.124,516,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_05.tscn,,
 SM_Prop_Greeble_06,Props,0.728,1.199,0.195,733,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_06.tscn,,
-SM_Prop_Greeble_07,Props,0.747,1.178,0.149,910,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_07.tscn,,
+SM_Prop_Greeble_07,Props,0.747,1.178,0.149,910,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_07.tscn,,Skyless Ziggurat
 SM_Prop_Greeble_08,Props,0.652,1.097,0.179,337,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_08.tscn,,
-SM_Prop_Greeble_09,Props,0.802,1.007,0.142,600,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_09.tscn,,
+SM_Prop_Greeble_09,Props,0.802,1.007,0.142,600,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_09.tscn,,Jackals Jaw
 SM_Prop_Greeble_10,Props,1.112,0.798,0.101,476,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_10.tscn,,"Canopic Passage Islands, Hall of Two Jaws, Jackals Jaw, Keyed Route Threshold, Pit Planks Room, Rising Procession, Skyless Ziggurat, Sunken Shrine, Sunwheel Arena, Terraced Court"
 SM_Prop_Greeble_11,Props,0.702,1.093,0.071,804,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_11.tscn,,"Jackals Jaw, Keyed Route Threshold, Sunwheel Arena, Terraced Court"
-SM_Prop_Greeble_12,Props,1.759,0.917,0.076,378,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_12.tscn,,"Dogleg Climb, Hundred Pillars, Keyed Route Threshold, Sunken Sun, Terraced Court"
+SM_Prop_Greeble_12,Props,1.759,0.917,0.076,378,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_12.tscn,,"Dogleg Climb, Hundred Pillars, Jackals Jaw, Keyed Route Threshold, Sunken Sun, Terraced Court"
 SM_Prop_Greeble_13,Props,0.486,0.943,0.066,250,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_13.tscn,,Court Of Cats
-SM_Prop_Greeble_14,Props,0.541,0.986,0.118,450,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_14.tscn,,
+SM_Prop_Greeble_14,Props,0.541,0.986,0.118,450,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_14.tscn,,Skyless Ziggurat
 SM_Prop_Greeble_15,Props,1.023,0.989,0.075,404,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_15.tscn,,
 SM_Prop_Hammer_01,Props,0.194,0.081,0.379,122,res://scenes/environment/synty/library/Props/SM_Prop_Hammer_01.tscn,,Royal Mint
 SM_Prop_Hammer_02,Props,0.213,0.184,0.348,128,res://scenes/environment/synty/library/Props/SM_Prop_Hammer_02.tscn,,
 SM_Prop_Headrest_01,Props,0.625,0.466,0.237,484,res://scenes/environment/synty/library/Props/SM_Prop_Headrest_01.tscn,,
 SM_Prop_Incense_Burner_01,Props,0.138,0.226,0.891,800,res://scenes/environment/synty/library/Props/SM_Prop_Incense_Burner_01.tscn,,Court Of Cats
-SM_Prop_Incense_Burner_02,Props,0.901,1.443,0.901,1943,res://scenes/environment/synty/library/Props/SM_Prop_Incense_Burner_02.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Dogleg Climb, Hall of Two Jaws, Twin Court Crypt"
+SM_Prop_Incense_Burner_02,Props,0.901,1.443,0.901,1943,res://scenes/environment/synty/library/Props/SM_Prop_Incense_Burner_02.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Dogleg Climb, Hall of Two Jaws, Hundred Pillars, Jackals Jaw, Twin Court Crypt"
 SM_Prop_Jar_01,Props,0.43,0.55,0.43,422,res://scenes/environment/synty/library/Props/SM_Prop_Jar_01.tscn,,"Court Of Cats, House Of Linen, Pit Planks Room"
 SM_Prop_Jar_02,Props,0.681,1.058,0.681,666,res://scenes/environment/synty/library/Props/SM_Prop_Jar_02.tscn,,"Court Of Cats, House Of Linen, Pit Planks Room"
 SM_Prop_Jar_03,Props,0.467,0.868,0.614,388,res://scenes/environment/synty/library/Props/SM_Prop_Jar_03.tscn,,
-SM_Prop_Jar_Pile_01,Props,0.896,0.55,0.92,1888,res://scenes/environment/synty/library/Props/SM_Prop_Jar_Pile_01.tscn,,"Queen’s Gallery, Sphinx Turn · NE, Sphinx Turn · NW"
+SM_Prop_Jar_Pile_01,Props,0.896,0.55,0.92,1888,res://scenes/environment/synty/library/Props/SM_Prop_Jar_Pile_01.tscn,,"Jackals Jaw, Queen’s Gallery, Sphinx Turn · NE, Sphinx Turn · NW"
 SM_Prop_Jewellery_Box_01,Props,0.617,0.328,0.4,830,res://scenes/environment/synty/library/Props/SM_Prop_Jewellery_Box_01.tscn,,"Canopic Passage Chicane, Inner Route Landing, Queen’s Gallery, Sunken Sun, Twin Court Crypt"
 SM_Prop_Kiln_01,Props,3.742,2.817,3.666,2433,res://scenes/environment/synty/library/Props/SM_Prop_Kiln_01.tscn,,Royal Mint
 SM_Prop_Ladder_01,Props,0.702,3.356,0.161,262,res://scenes/environment/synty/library/Props/SM_Prop_Ladder_01.tscn,,
@@ -704,7 +704,7 @@ SM_Prop_Plinth_07,Props,0.443,0.086,1.222,104,res://scenes/environment/synty/lib
 SM_Prop_Plinth_08,Props,0.436,0.508,0.436,186,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_08.tscn,,Royal Mint
 SM_Prop_Plinth_09,Props,1.735,0.621,4.218,192,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_09.tscn,,
 SM_Prop_Plinth_10,Props,0.805,0.286,0.887,286,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_10.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Court Of Cats, Dogleg Climb, Fallen Queen, House Of Linen, Jackals Jaw, Pit Planks Room, Rising Procession, Royal Mint, Scarab Chasm, Sundered Processional Court, Sunwheel Arena, Terraced Court, Twin Court Crypt, Unfinished Tomb"
-SM_Prop_Plinth_11,Props,1.143,0.28,1.143,510,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_11.tscn,,"Canopic Passage Islands, Chamber of Silence, Hall of Echoes, Inner Route Landing, Royal Mint"
+SM_Prop_Plinth_11,Props,1.143,0.28,1.143,510,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_11.tscn,,"Canopic Passage Islands, Chamber of Silence, Hall of Echoes, Hundred Pillars, Inner Route Landing, Jackals Jaw, Royal Mint, Skyless Ziggurat, Sunken Sun"
 SM_Prop_Plinth_12,Props,0.781,0.295,0.754,260,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_12.tscn,,"Canopic Passage, Canopic Passage Islands, Court Of Cats, Fallen Queen, House Of Linen, Royal Mint, Unfinished Tomb"
 SM_Prop_Plow_01,Props,0.688,0.586,0.131,452,res://scenes/environment/synty/library/Props/SM_Prop_Plow_01.tscn,,
 SM_Prop_Pole_01,Props,0.173,3.328,0.15,156,res://scenes/environment/synty/library/Props/SM_Prop_Pole_01.tscn,,House Of Linen
@@ -725,10 +725,10 @@ SM_Prop_Rope_03,Props,0.597,0.364,0.807,138,res://scenes/environment/synty/libra
 SM_Prop_Rope_04,Props,0.738,0.464,1.351,270,res://scenes/environment/synty/library/Props/SM_Prop_Rope_04.tscn,,Unfinished Tomb
 SM_Prop_Rug_01,Props,1.656,0.139,4.536,228,res://scenes/environment/synty/library/Props/SM_Prop_Rug_01.tscn,,"House Of Linen, Queen’s Gallery, Unfinished Tomb"
 SM_Prop_Rug_02,Props,1.627,0.101,2.634,248,res://scenes/environment/synty/library/Props/SM_Prop_Rug_02.tscn,,
-SM_Prop_Rug_03,Props,2.302,0.033,2.292,96,res://scenes/environment/synty/library/Props/SM_Prop_Rug_03.tscn,,Court Of Cats
+SM_Prop_Rug_03,Props,2.302,0.033,2.292,96,res://scenes/environment/synty/library/Props/SM_Prop_Rug_03.tscn,,"Court Of Cats, Hundred Pillars, Skyless Ziggurat, Sunken Sun"
 SM_Prop_Rug_04,Props,0.984,0.091,1.551,64,res://scenes/environment/synty/library/Props/SM_Prop_Rug_04.tscn,,
-SM_Prop_Rug_05,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_05.tscn,,
-SM_Prop_Rug_06,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_06.tscn,,
+SM_Prop_Rug_05,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_05.tscn,,Jackals Jaw
+SM_Prop_Rug_06,Props,0.808,0.033,2.864,102,res://scenes/environment/synty/library/Props/SM_Prop_Rug_06.tscn,,Skyless Ziggurat
 SM_Prop_Rug_Drape_01,Props,1.141,0.803,0.96,76,res://scenes/environment/synty/library/Props/SM_Prop_Rug_Drape_01.tscn,,
 SM_Prop_Rug_Drape_02,Props,1.133,0.784,0.246,84,res://scenes/environment/synty/library/Props/SM_Prop_Rug_Drape_02.tscn,,
 SM_Prop_Rug_Folded_01,Props,0.702,0.194,0.834,92,res://scenes/environment/synty/library/Props/SM_Prop_Rug_Folded_01.tscn,,
@@ -779,7 +779,7 @@ SM_Prop_Statue_04,Props,0.598,1.725,0.96,5754,res://scenes/environment/synty/lib
 SM_Prop_Statue_05,Props,1.072,1.841,0.62,5828,res://scenes/environment/synty/library/Props/SM_Prop_Statue_05.tscn,,Twin Court Crypt
 SM_Prop_Statue_06,Props,0.725,1.955,0.754,3764,res://scenes/environment/synty/library/Props/SM_Prop_Statue_06.tscn,guardian_anubis,"Anubis Burial Chamber (Playable Study), Anubis Trial, Awakening of the Gods, Burial Hall Complex, Burial Hall Complex · Experimental, Canopic Passage Islands, Chamber of Silence, Chamber of Two Moments, Courts of Anubis, Grand Hypostyle Hall, Guardian's Bell, Hall of Echoes, Inner Route Landing, Jackal Measure, Jackals Jaw, Jackals Jaw · Experimental, Judgment Path, Offset Terrace Complex · Experimental, Procession Of Stone, Processional Hall, Rising Procession, Scarab Chasm, Spawn Room, Sunken Shrine, Sunken Sun · Experimental, Sunwheel Guardians · Experimental, Switchback Ascent, The Breathing Walls, The Fractured Timeline, The Sands of Time, The Turning Causeway, The Waters of the Nile, Trial of the Eternal Flame"
 SM_Prop_Statue_07,Props,0.622,2.236,0.776,4744,res://scenes/environment/synty/library/Props/SM_Prop_Statue_07.tscn,guardian_horus,"Awakening of the Gods, Canopic Passage, Courts of Anubis, Dart Court, Diagonal Tribune, Eye of Ra, Hall Of Pendulums, Intro Room Spikes, Jackals Jaw, Long Trap Gallery, Processional Hall, Scarab Switchback, Sun Shadow, Switchback Ascent, The Oracle's Chamber, The Sands of Time, The Waters of the Nile"
-SM_Prop_Statue_08,Props,0.742,2.153,0.769,4048,res://scenes/environment/synty/library/Props/SM_Prop_Statue_08.tscn,,"Canopic Passage Chicane, Canopic Passage Islands, Inner Route Landing, Rising Procession, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, The Sun Needle"
+SM_Prop_Statue_08,Props,0.742,2.153,0.769,4048,res://scenes/environment/synty/library/Props/SM_Prop_Statue_08.tscn,,"Canopic Passage Chicane, Canopic Passage Islands, Inner Route Landing, Rising Procession, Scarab Chasm, Skyless Ziggurat, Sundered Processional Court, Sunken Sun, The Sun Needle"
 SM_Prop_Statue_09,Props,0.732,1.456,0.849,4636,res://scenes/environment/synty/library/Props/SM_Prop_Statue_09.tscn,offering_guardian,"Canopic Passage Islands, Dart Gallery Gauntlet, Dogleg Climb, Dual Route Gallery, Hall of Two Jaws, Hundred Pillars, Sunwheel Arena · Experimental"
 SM_Prop_Statue_10,Props,0.866,1.682,3.281,1756,res://scenes/environment/synty/library/Props/SM_Prop_Statue_10.tscn,,"Jackal Watch, Jackals Jaw, Sunken Sun"
 SM_Prop_Statue_11,Props,0.829,1.997,1.289,1848,res://scenes/environment/synty/library/Props/SM_Prop_Statue_11.tscn,onyx_cat,"Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Court Of Cats, Courts of Anubis, Fuel Shrine, Keyed Route Threshold, Split Room"
@@ -827,7 +827,7 @@ SM_Prop_Vase_04,Props,1.251,1.044,1.19,456,res://scenes/environment/synty/librar
 SM_Prop_Vase_04_Insert_01,Props,1.395,1.684,1.222,310,res://scenes/environment/synty/library/Props/SM_Prop_Vase_04_Insert_01.tscn,,
 SM_Prop_Vase_05,Props,1.22,2.438,1.147,576,res://scenes/environment/synty/library/Props/SM_Prop_Vase_05.tscn,,
 SM_Prop_Vase_05_Insert_01,Props,0.518,1.597,0.468,451,res://scenes/environment/synty/library/Props/SM_Prop_Vase_05_Insert_01.tscn,,
-SM_Prop_Vase_Pile_01,Props,1.696,1.058,1.323,1930,res://scenes/environment/synty/library/Props/SM_Prop_Vase_Pile_01.tscn,pottery_arrangement,"Anubis Burial Chamber (Playable Study), Court Of Cats, Courts of Anubis, Vault Room"
+SM_Prop_Vase_Pile_01,Props,1.696,1.058,1.323,1930,res://scenes/environment/synty/library/Props/SM_Prop_Vase_Pile_01.tscn,pottery_arrangement,"Anubis Burial Chamber (Playable Study), Court Of Cats, Courts of Anubis, Hundred Pillars, Jackals Jaw, Skyless Ziggurat, Sunken Sun, Vault Room"
 SM_Prop_Vase_Pile_02,Props,3.0,1.058,2.498,4518,res://scenes/environment/synty/library/Props/SM_Prop_Vase_Pile_02.tscn,,
 SM_Prop_Weapon_Rack_01,Props,1.58,1.386,1.078,820,res://scenes/environment/synty/library/Props/SM_Prop_Weapon_Rack_01.tscn,,
 SM_Prop_Weapon_Rack_01_Insert_01,Props,1.255,1.966,1.208,1688,res://scenes/environment/synty/library/Props/SM_Prop_Weapon_Rack_01_Insert_01.tscn,,
