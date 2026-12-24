@@ -8733,16 +8733,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 14,
+        "hidden_overhead_nodes": 16,
         "removed_roof_triangles": 0
       },
-      "doors": 1,
+      "doors": 3,
       "id": "vault_room",
-      "source_hash": "787dd97f147374b8a29ce7704c2bcfa38c3497befa77e601cf2e67b602d1c4d5",
+      "source_hash": "6026f79f253ed372bda84c4f7744f57a205d859b8afa38add24687acd3df213e",
       "image_hashes": {
-        "top.webp": "5211cb4204cbf6af56d6e17222e7f7d8c9c376ff5b97c363a0c01f685d01b484",
-        "interior-1.webp": "5f2392a8e97348c62fb40d0f3e791b051f410b8918a338137dfcf4141f448634",
-        "interior-2.webp": "7f5cb8f736eeccc54c46c553b4448a492233bf2d2318e4da219cac49938ef99b"
+        "top.webp": "9bcdc2ef3287276fb97f4185f24942df1bab4478be53ec972ab2d54db06cd50d",
+        "interior-1.webp": "f523c01dd6686d71ee9fab9b91c58815c5740c76d39eb78f694a229525025855",
+        "interior-2.webp": "3ee7aa51233305fbd3446477eef9e7e4ad4427e9fd0a96d5e32571b06d080dc8"
       },
       "images_updated_on": "2026-12-24",
       "name": "Vault Room",
