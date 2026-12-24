@@ -3266,11 +3266,11 @@
       },
       "doors": 4,
       "id": "hundred_pillars",
-      "source_hash": "4c3a8870609c9c208958b7a51fe0599c9e949b5833eb8928fbd80e910b7fd976",
+      "source_hash": "c3f1215c56417f2d17f85103273854ec3d74352d01c66a10f87be2d420f18de3",
       "image_hashes": {
-        "top.webp": "2a9a36f186d105e4417b6adeed3eb0c13ee7802c934dca6e7a1755c7532c58a0",
-        "interior-1.webp": "7be9d9faa20440f9dab89833f6b2bc630d5a6ca6acf42c8ebad24247844e6c75",
-        "interior-2.webp": "b48522efa58134645df3a2c573010f6fec1c53d71ea0d49615d5e1af420a0eff"
+        "top.webp": "86e58d371590df9099b5151e6c6ea350a52082fb5311aa1c530bcd1fe205a93b",
+        "interior-1.webp": "0f9d02c5cab821e718d88c772ada04cee0ac6aa9f43d1391373e3ada095a2f38",
+        "interior-2.webp": "8e9d6497de37c7a8748fafd3086951f17f438677ba2efb8d9c0a4a053ae88f0a"
       },
       "images_updated_on": "2026-12-24",
       "name": "Hundred Pillars",
@@ -5850,11 +5850,11 @@
       },
       "doors": 4,
       "id": "skyless_ziggurat",
-      "source_hash": "49b827309434d1f913939a15fc6b1e6a82c21c43d441e82bc838da54f571fcae",
+      "source_hash": "e20f3976c90ccaf05214f2e4d550ed05d95aa5a135189a240db942f3b9584b8f",
       "image_hashes": {
         "top.webp": "624a51263a6c234b32284b9fc2b3524ef1f558d281fb17cd4b3db78d369ccc67",
-        "interior-1.webp": "280a12b698858833d0c3b578dd9e01df6cac563c31757aa1d4ac4dd561e467f8",
-        "interior-2.webp": "99bf085c7882319f12289bdd74f6f7e5734f572a56b0e11d358e59904c19780f"
+        "interior-1.webp": "1734db26ac3edd0bc16a3dd0938821d0bcf5e46c8a4178049d6a98007f8e6ba0",
+        "interior-2.webp": "ad6d6b2c4e713fd1114df9de4a3ffc6cea0563a134df5722d5e5011b81efde04"
       },
       "images_updated_on": "2026-12-24",
       "name": "Skyless Ziggurat",
@@ -6762,11 +6762,11 @@
       },
       "doors": 4,
       "id": "sunken_sun",
-      "source_hash": "64dbfdf0ab5662b8a16313f894eaf2aec24ee2b4dcce0f81734ab8bc09b2a1b1",
+      "source_hash": "56b9387b64b8d384d751b4550e21d437ff40fa6bc0426725c50eb1f4deb09859",
       "image_hashes": {
-        "top.webp": "489875a89da1374fd9eaee579c2a47fb704ed22457717f3d7a172d50792e2ace",
-        "interior-1.webp": "6fe3f08cc65db516922664a57a000b2b6144ebf136eda07fd2af2051f12f2709",
-        "interior-2.webp": "211d7340e5a340df10feb39f2eb892c810d14b55202206a9ef90b3c4ad1036fb"
+        "top.webp": "625c13e29082e6ce4b6e3fc2bf28bc65932d9eaa3cd59081741c1d776ab2c40a",
+        "interior-1.webp": "f22e51f2711aa7e930259575ba6ac967d7855e09502720989b7b2b5ab1648a1c",
+        "interior-2.webp": "57417330a9c44b93f1175062015ac85cc2436cdfab4f2fdf4c041f49f9d9dfbc"
       },
       "images_updated_on": "2026-12-24",
       "name": "Sunken Sun",
