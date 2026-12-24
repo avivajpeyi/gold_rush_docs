@@ -2,7 +2,7 @@
 .summary, .actions, #rooms { display:flex; gap:12px; flex-wrap:wrap }
 .summary { justify-content:space-between; margin:22px 0; color:var(--muted); font-size:14px }
 .summary strong, small, #feedback { color:var(--gold) }
-#grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr)); gap:16px }
+.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr)); gap:16px }
 #grid a { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:8px;
   overflow:hidden; text-decoration:none; color:inherit; background:#191e22; padding:0 14px 15px }
 #grid img, #preview { object-fit:contain; background:radial-gradient(ellipse at 50% 55%,#3b4247,#22282e 82%) }
@@ -20,7 +20,7 @@ dialog p, #rooms, dialog h3 { font-size:14px; line-height:1.5 }
 dialog code { background:#0e1216; font-size:13px; padding:12px; margin:12px 0; user-select:all }
 #rooms { column-gap:18px }
 @media(max-width:520px) {
-  #grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
+  .cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
   #grid strong { font-size:14px }
   .atlas-nav { gap:12px }
   .atlas-nav a:last-child { margin-left:0 }
@@ -31,4 +31,16 @@ dialog code { background:#0e1216; font-size:13px; padding:12px; margin:12px 0; u
   .toolbar select { font-size:14px; padding-inline:7px }
   .toolbar button { min-height:44px }
   #grid span { font-size:11px; text-wrap:balance }
+}
+#collections { display:flex; flex-wrap:wrap; gap:8px }
+#collections button { font-size:14px; background:transparent; border-radius:20px; padding-inline:16px }
+#collections button[aria-pressed=true] { background:var(--gold); border-color:var(--gold); color:#17191a }
+#grid h2 { margin:36px 0 16px; font-size:22px; letter-spacing:-.025em }
+#grid h2:first-child { margin-top:0 }
+#grid small { overflow-wrap:anywhere }
+@media(max-width:520px) {
+  main { padding-top:22px }
+  #collections { gap:6px }
+  #collections button { font-size:12px; padding-inline:10px; min-height:36px }
+  #grid h2 { font-size:19px }
 }

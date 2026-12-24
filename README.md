@@ -7,7 +7,7 @@ discovery, enjoyment and difficulty testing remain pending.
 A visual catalogue of **112 active authored rooms, corridors and entrance spaces**.
 Each has a roofless top-down screenshot and two interior views.
 
-[Browse Synty assets](site/synty.html) or [download the inventory](site/synty-inventory.csv) for model dimensions, source triangle counts, Godot scene paths and static room references.
+[Browse the asset atlas](site/synty.html) or [download the inventory](site/assets.csv) for model dimensions, texture resolutions, triangle counts, resource paths and saved room references.
 
 Use **Reward category → Relics & major treasure** for the five designated
 relic-host rooms and the treasure/vault archetypes. Separate relic and major
