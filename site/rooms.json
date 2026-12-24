@@ -2653,16 +2653,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 22,
+        "hidden_overhead_nodes": 21,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "6e275c442118fcff593d1e922e712714795f0e15c82bf6808b2801787769b3ce",
+      "source_hash": "4d1aee1c82b8adb96f451188635731ec81c3a9442550fb4a84c258337607b98f",
       "image_hashes": {
-        "top.webp": "ac051c70431734fd96a9d6d5de541582ad6526aff2f03ffc2b0f66488e952d91",
-        "interior-1.webp": "420c8b4bfc3a56a8eac30c6c6d11f9e22b5532777d719daeabc9e2e5de4e7a89",
-        "interior-2.webp": "813bbebb665cfa1c3f71a94bbb187b634f262519b108c649ef2afa84f18bd681"
+        "top.webp": "5e3beff4edfc55c97bac0f4a7d45d4766001cc8db502776b30529656fa4667d3",
+        "interior-1.webp": "76c33eb7c7a9d933a8dcebd2ed8533169e675cdd38f312a84b1012f35759e4f6",
+        "interior-2.webp": "bc2355bb47c380ebbb43f668d6f1b49327283f3473ff830b58d44b10167e10ae"
       },
       "images_updated_on": "2026-12-24",
       "name": "Grand Hypostyle Hall",
