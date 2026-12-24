@@ -530,11 +530,11 @@
       },
       "doors": 2,
       "id": "broken_cartouche",
-      "source_hash": "adb1b8be21f16e6197af174e66b0da8db4704a4f65eb5d13c5a76585163ba8cb",
+      "source_hash": "c080d3eb70769ed1546238dde8e597800b67bae025f6c4951def8597d6b03d99",
       "image_hashes": {
-        "top.webp": "c9e47ee8d0eeeeee9566a3c6a29ac2b1f63d1ea00058eca48190a1955840aa21",
-        "interior-1.webp": "3d148ce93ffc94e1ffa3bf821df1dc7e60f0a5f53c397b70d286f6700557e155",
-        "interior-2.webp": "7078c9ac9e8c035c6ef82872c6bf4c1d9de4e6a59c39b782925bee10ff4e714d"
+        "top.webp": "78f13b9d38367cbc4b5ee13182c2da27c6db4fdc47ec07379237098b14111fa9",
+        "interior-1.webp": "9da8542a63b567bbdc832574eec09e82610ad99f1f8afb9b04e0276b65bafe53",
+        "interior-2.webp": "2515d5aefd7ada363392485fba82301939508d1d9ee88db437d5dbb45ac870ee"
       },
       "images_updated_on": "2026-12-24",
       "name": "Broken Cartouche",
