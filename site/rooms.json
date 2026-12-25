@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "room_count": 114,
-  "image_count": 342,
+  "room_count": 116,
+  "image_count": 348,
   "capture": {
     "size": [
       960,
@@ -470,12 +470,12 @@
     {
       "bounds": {
         "origin": [
-          -4.117,
+          -4.0,
           -2.32,
           -4.0
         ],
         "size": [
-          8.117,
+          8.0,
           5.84,
           8.0
         ]
@@ -483,14 +483,14 @@
       "captures": [
         {
           "eye": [
-            -0.058,
+            0.0,
             36.44,
             0.0
           ],
           "file": "top.webp",
           "label": "Top down · roof removed",
           "target": [
-            -0.058,
+            0.0,
             0.6,
             0.0
           ]
@@ -506,19 +506,19 @@
           "target": [
             0.0,
             -0.45,
-            -5.517
+            -5.4
           ]
         },
         {
           "eye": [
-            1.294,
+            1.333,
             -0.45,
             -2.667
           ],
           "file": "interior-2.webp",
           "label": "Interior",
           "target": [
-            -0.058,
+            0.0,
             -0.7,
             0.0
           ]
@@ -530,11 +530,11 @@
       },
       "doors": 2,
       "id": "broken_cartouche",
-      "source_hash": "e90fdeb99a9c45b1275f4d2ead3ebad6aba08b359cf0e99c22f047d7ea486f7f",
+      "source_hash": "c080d3eb70769ed1546238dde8e597800b67bae025f6c4951def8597d6b03d99",
       "image_hashes": {
-        "top.webp": "d6cc2da43656280bee388187c3984e80903f82d34f6d0d58ec019fadc8def131",
-        "interior-1.webp": "bda50d041611b1ae3bf3d051a2395c554c06d94ae97ed9bef974816748509d31",
-        "interior-2.webp": "dbe5a9ea722cd17519fbaf33a964dc012ca097c378bd0604bc92a365849989f3"
+        "top.webp": "78f13b9d38367cbc4b5ee13182c2da27c6db4fdc47ec07379237098b14111fa9",
+        "interior-1.webp": "9da8542a63b567bbdc832574eec09e82610ad99f1f8afb9b04e0276b65bafe53",
+        "interior-2.webp": "2515d5aefd7ada363392485fba82301939508d1d9ee88db437d5dbb45ac870ee"
       },
       "images_updated_on": "2026-12-24",
       "name": "Broken Cartouche",
@@ -1361,18 +1361,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 10,
+        "hidden_overhead_nodes": 11,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "two_moments",
-      "source_hash": "69fd88082a3258a94e5851c0a0e3613e5af02e3401ec8adafbf65e18bc538bd2",
+      "source_hash": "4154e19ebe9c9729cf158de55b8eca06a38a13d057bc25b13cdaf3276d1cc54c",
       "image_hashes": {
-        "top.webp": "ef8f74ab52450b9da36bf47e876589bc54f7f543971ce12eb77fcc25dff8b560",
-        "interior-1.webp": "d1b35df7b35991ee5cddea65b30c19685af8d80ccc811fad638dc6abf6fea2ea",
-        "interior-2.webp": "e470aa7a0d12b803e99c426ee4f0f4b2c80423109a5a89321f8172f0fce857dc"
+        "top.webp": "f9e990099172883cc393f2c1419e289ace75930ba45bdac48296775d6933882c",
+        "interior-1.webp": "da1a2a981dd86bcdfc3e1b426227cb3ae5b9ee96e606ff57ecf0ffa0b1892902",
+        "interior-2.webp": "f4e10615e177b567f11a8d2e476ec043d74f4b44189cdb255d52392f62e87f70"
       },
-      "images_updated_on": "2026-12-24",
+      "images_updated_on": "2026-12-25",
       "name": "Chamber of Two Moments",
       "kind": "Room",
       "category": "treasure",
@@ -1442,11 +1442,11 @@
       },
       "doors": 2,
       "id": "collapse_passage",
-      "source_hash": "893f7d04e0d45667b5b14e772612303046c174f700ddc4ee44c248629fed2886",
+      "source_hash": "cdad1f3c98cde88fa35d2d56dd85110b181c1838916b59bb2ba1c8966f662160",
       "image_hashes": {
-        "top.webp": "f15fc263715eba9562c92f8a480f05f459f7b937c4a40515501f8ad42e672e15",
-        "interior-1.webp": "07332428a74ae34662a91e5c0aaaa57f84e226f12a740d762f1fec26c8726bc8",
-        "interior-2.webp": "9df857ebe877412cb757bd5a80133dc05aea37d007790364cda43ade3fd45f22"
+        "top.webp": "1efe73f780bfb7385f9f481afc3310696b3ad4a67f6f44d423da64686d5be946",
+        "interior-1.webp": "f8957e1dc93be6d75d5e0828f45b14ea7847dad03a31b1dbb77e24c44a9dc0b6",
+        "interior-2.webp": "03bf3cac59b45e2de1d43148cc31d8042bef24a952dd9cda1cff9dc6d0eb4038"
       },
       "images_updated_on": "2026-12-24",
       "name": "Collapse Passage",
@@ -1898,11 +1898,11 @@
       },
       "doors": 3,
       "id": "dart_court",
-      "source_hash": "148a5da839781c714f54470317e4b75a1ff1d9fe6fcd22dedf71a58fe129b1c4",
+      "source_hash": "d3702981aafb16a7dd877470716a17c77ca556e4b72db0bc68ae6e99fa14ebce",
       "image_hashes": {
-        "top.webp": "7bcd582a4320b36dc1570e463db0de4a8873a5a4f1e98246be4642839978cd8e",
-        "interior-1.webp": "cd4eb027e5074e9d670b64ec92364bbfe9026581379f294ddd7f4615a8e60b2d",
-        "interior-2.webp": "ac01bf59b622c8200aee437a8f88e98a700b2379ef1bcfb3d3d0b85356c36b9e"
+        "top.webp": "609d373063e7453e34db6ee6e8decaf4dff3d973576d36220cd8a20cd8137963",
+        "interior-1.webp": "815c114b64fe38e3d66b2f63350b46aa59ee18d8406ebbebe4e8c933acc9322e",
+        "interior-2.webp": "af4d65a5b088eed867d85cad52cfc3cd4cc4d47e366ccbf47357939c1eab2141"
       },
       "images_updated_on": "2026-12-24",
       "name": "Dart Court",
@@ -1974,11 +1974,11 @@
       },
       "doors": 3,
       "id": "dart_court_v2",
-      "source_hash": "750eee90769cb025bab4694e0584d39897cf8e2c75a06620d342a77fafaf442c",
+      "source_hash": "7f86da8995723f0343193fe964603758c047fd1898b715e27ec2c2abab8b0cae",
       "image_hashes": {
-        "top.webp": "176a54392cef52a35a6caefaecf88f031768941d3791e02561ac02b746fe3707",
-        "interior-1.webp": "85f405a75b1bf8a5fb693e43589ce86e968916a13b31d1b63d5b2d219120b7cc",
-        "interior-2.webp": "c74dd11fec3e979a66839284527e8e90330e250e2f5a5d5895c17eb2ea88b8ee"
+        "top.webp": "f7e62c6a591dd25b9de5831fe40c85cda4eafbf060ca8c5c71a485b5419d4082",
+        "interior-1.webp": "e0fb08ae65ab090fa0bb02de0ebd381d64f9174c45032f1f82cabcac2e5f5171",
+        "interior-2.webp": "668c9a181425db0841fb51b2abb574d7490cd443be772931754dd08d65b0db65"
       },
       "images_updated_on": "2026-12-24",
       "name": "Dart Court V2",
@@ -2582,11 +2582,11 @@
       },
       "doors": 2,
       "id": "fuel_shrine",
-      "source_hash": "02535a0a6c093f13cd372ec385d17d69bb0decb3b15c38dc74c534f8bef6473c",
+      "source_hash": "94067b3714a35762885dd00d6988fe17c9cfeef12f7ea1c1ce7dc16acd045dc1",
       "image_hashes": {
-        "top.webp": "cde518996d1bdf80ff2596bf4e44564685ba5e50ff99ac0804f5cd9856a93bb1",
-        "interior-1.webp": "e47bd05dd7df946b285cdf626382fb2ed4fd88d028af5ffcaf00da21f86d7b4a",
-        "interior-2.webp": "73b69832e1a896cc39a2f48b9edcd77f424f1dd4607790317c70ca53ffe3338f"
+        "top.webp": "b1cc448e87786ba74052cdcc17b85a957566805b21c7f46a5e8e2c60d7a8f4ce",
+        "interior-1.webp": "8e4aed85e528855dc72e9381c977ff195ab5dd6ab2e7505b7cdbdf2c7cb9cf56",
+        "interior-2.webp": "0697f7bd93a959b526f782c958f8c2aab52f8a916834c03edd0a96d2801712b8"
       },
       "images_updated_on": "2026-12-24",
       "name": "Fuel Shrine",
@@ -2653,16 +2653,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 22,
+        "hidden_overhead_nodes": 21,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "19939b536e4e657b70ccef81e6bf67c388ffbc5c79b8e2a9ccdbc1b0aa447d3e",
+      "source_hash": "4d1aee1c82b8adb96f451188635731ec81c3a9442550fb4a84c258337607b98f",
       "image_hashes": {
-        "top.webp": "f2884d78562c24ee74b8898c62ac0bad5d82c458d75051c7252bd1c5317b1b05",
-        "interior-1.webp": "bd334196bac27b10592f8c20c9ade4d3f3a431c2904ad5287562a31d0452eb5a",
-        "interior-2.webp": "a471fa065475afb9b17d7331ab7a3575a39c9c3f5ca281d7640223cfc9d7e571"
+        "top.webp": "5e3beff4edfc55c97bac0f4a7d45d4766001cc8db502776b30529656fa4667d3",
+        "interior-1.webp": "76c33eb7c7a9d933a8dcebd2ed8533169e675cdd38f312a84b1012f35759e4f6",
+        "interior-2.webp": "bc2355bb47c380ebbb43f668d6f1b49327283f3473ff830b58d44b10167e10ae"
       },
       "images_updated_on": "2026-12-24",
       "name": "Grand Hypostyle Hall",
@@ -3874,11 +3874,11 @@
       },
       "doors": 1,
       "id": "judgment_path",
-      "source_hash": "faf60168474cac2dfb9df2cf5b7834f645d150a7ad326e5164bf7526004a8526",
+      "source_hash": "6b1dd0de563f4c8d3541a05bdfc7f0a053dbd86b98be0791f0981e01ae53b7a1",
       "image_hashes": {
-        "top.webp": "d255a9f03656b0b2a1c7a3c14a5b0ba93dd5c26f2f2e967abdedafe0d5945d51",
-        "interior-1.webp": "70c2df772420f7e547ffe48d8649d208d377ed2a976f87af2c66911c399d2115",
-        "interior-2.webp": "fafa2b9d4bf5faffd16336bc518db5f96f73ddb5c6430d6f1896b00fbb975eab"
+        "top.webp": "f54dda4f844a2083aea8f3fe107de7d8e3944be7da9e1c9ff82976cafb1aeb95",
+        "interior-1.webp": "3f6f7e3d5e2169845b779a9e28dcf8aa1a21a0ba11be4a5c10514f75723d8d58",
+        "interior-2.webp": "dc29938ef7001167266811a320018337cb050efeafa6c6e3adde880dd3dd8282"
       },
       "images_updated_on": "2026-12-24",
       "name": "Judgment Path",
@@ -4097,16 +4097,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 5,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "l_shaped_passage",
-      "source_hash": "dbe001fb9ef66a4eae1d08183cf57b73fca8cfeb34357ec5d3929f027aaab20b",
+      "source_hash": "8267373fcd2780f546be1243574699383ef6200ae6685b57e9638ad6f0448b1b",
       "image_hashes": {
-        "top.webp": "560cbc7800477f927ecc7769832d2301f9547f584969185baf6b5863f206b483",
-        "interior-1.webp": "52177950688468f08b94c4b485078474f5c6d46d8573eb96d72cdf19d7cc7e0a",
-        "interior-2.webp": "e5923726933dc43fe34dbe1281af20aa08a6fbe582eb50ac64e95e7c16174c32"
+        "top.webp": "a6069eaceb2f81155c7b386238e4dc293b96ce860cca7926b8397e9f3bac49c8",
+        "interior-1.webp": "aefa7ff103a7be80c701af940766d8419adb0df087b111e254e2abd44de60ef6",
+        "interior-2.webp": "d3470c41cdfae11726654b7a26aff8305599877e79d0f1ae5d1479eb8cca1ab0"
       },
       "images_updated_on": "2026-12-24",
       "name": "L Shaped Passage",
@@ -4254,11 +4254,11 @@
       },
       "doors": 2,
       "id": "long_gallery_encounters",
-      "source_hash": "e2984d87d315ba8025daacf3f9b3323482df0c3109b90f39a5f885a40a0a571e",
+      "source_hash": "3e5b12bd1974ea3bf78021d9f6a70b054debd2fc57756bba5c7ca2f2621ac3ef",
       "image_hashes": {
-        "top.webp": "6052df0fd31173ab9df6a9042b37998f13829f10c8682fd23427fa46d4fbfdd2",
-        "interior-1.webp": "5be50145ea7cda8175ab3cf992d3b77ada7ef842dd646502e9d3428aa3667023",
-        "interior-2.webp": "1953cafb82c162861a92844ece9d432fffdeace63a36945e73d94696a5b80369"
+        "top.webp": "b6ff62ed5abbfd0985755f70c0c68d0ed0517544cc42789df0d95a5ddae5fe0e",
+        "interior-1.webp": "387a335751e07a77548b0f548f62c56d7bf2d5b556c65a01f39c29d15fffa4c7",
+        "interior-2.webp": "d42735a49cebafdd3fd7d1b68f0ad8b58f62cd9d6802cc66e72355f06353a2ea"
       },
       "images_updated_on": "2026-12-24",
       "name": "Long Gallery Encounters",
@@ -4330,11 +4330,11 @@
       },
       "doors": 2,
       "id": "long_trap_gallery",
-      "source_hash": "6d8e67fd4a699c5430413afd78e605e1fa92f1ff14058ad94916481832543b7e",
+      "source_hash": "55d1ada016c4364a825990d66125aaad2ac7daf76c5f654fab075a03dbcb87aa",
       "image_hashes": {
-        "top.webp": "bbcf7b196d8e4e7226b99003a2715860026d218b1b349e30d05767e57f2754c2",
-        "interior-1.webp": "38ad37ab0df6ff6569e314be28adce9c3e4a0f4e98e635d6e616b1d87310fb98",
-        "interior-2.webp": "759384b37efca697b18480dfc7b15b523a59576da7d18551b3d9026b7a998f45"
+        "top.webp": "58b1d2f9671c4e9182f3a27b37fc1b08dc30008e8088ecba6e607edf889536f3",
+        "interior-1.webp": "d609ee9931e0a488fbd08b3471aaa81072e3845e187dbe88302d073b36ba0191",
+        "interior-2.webp": "ee67d3d5ceb94bb78bc7c1418adffb1686a39fa5afd81aa0fc62f49dcd3b22d3"
       },
       "images_updated_on": "2026-12-24",
       "name": "Long Trap Gallery",
@@ -4862,11 +4862,11 @@
       },
       "doors": 2,
       "id": "pit_ledge_room",
-      "source_hash": "d3c002c715d70152ae67e8955d669c5c30a7b188eac2b1bedf0a41c9e4038f25",
+      "source_hash": "28e071d6720600bdf79387845fa1e20e36db34d51c2ef18462e183aa8b84dbfc",
       "image_hashes": {
-        "top.webp": "07de72bd40fc73a3597f99ec847f29ccfa963403f926060cd566cdfe6ab9e7a1",
-        "interior-1.webp": "ccaf6ceb2c1487181b2b4ca983741160f92e07391ab6e59f72b304985e6c3c97",
-        "interior-2.webp": "edf013f4cc4f138ce598ba804a539912148ecb4588c419225e6dea522255375f"
+        "top.webp": "41c5b774b9e70446e4a0bfe97d90729fc5f47cae4a9a58a8d12f8cd645937439",
+        "interior-1.webp": "e6a083a5c0982aa688e690b3e8f487b62f221b738106265ba41a87623fa00730",
+        "interior-2.webp": "3e6593d085c8fc8443e94494c189bdcf42cca5992e32cea53edb4aa47e984a16"
       },
       "images_updated_on": "2026-12-24",
       "name": "Pit Ledge Room",
@@ -4874,6 +4874,158 @@
       "category": "standard",
       "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_room.tscn",
       "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_room.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -4.0,
+          -5.74,
+          -8.0
+        ],
+        "size": [
+          8.0,
+          9.18,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.03,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            -1.15,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -6.6
+          ],
+          "file": "interior-1.webp",
+          "label": "From F doorway",
+          "target": [
+            0.0,
+            -0.45,
+            9.4
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            6.6
+          ],
+          "file": "interior-2.webp",
+          "label": "From B doorway",
+          "target": [
+            0.0,
+            -0.45,
+            -9.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 3,
+        "removed_roof_triangles": 0
+      },
+      "doors": 2,
+      "id": "pit_ledge_east",
+      "source_hash": "2bd13141a8c122e7c439347af99d4253504121d037d42e5cedd59e52b4390b2d",
+      "image_hashes": {
+        "top.webp": "1980f15a8c0c91ecf59e0630c0b6fc35a45ce1cd632b4835ca1df2aa4c29d7d0",
+        "interior-1.webp": "3deb1a1bbb9ea857885401f2ade1efb6bcbd0a73b0470e29f2fc6a8f0000c875",
+        "interior-2.webp": "d58f345392edbcb85ee7ac0ce264079a405f59815b7745e5a15ca7d079496b73"
+      },
+      "images_updated_on": "2026-12-24",
+      "name": "Pit Ledge · East Elbow",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_east.tscn",
+      "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_east.map"
+    },
+    {
+      "bounds": {
+        "origin": [
+          -4.0,
+          -5.74,
+          -8.0
+        ],
+        "size": [
+          8.0,
+          9.18,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            38.03,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            -1.15,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -6.6
+          ],
+          "file": "interior-1.webp",
+          "label": "From F doorway",
+          "target": [
+            0.0,
+            -0.45,
+            9.4
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            6.6
+          ],
+          "file": "interior-2.webp",
+          "label": "From B doorway",
+          "target": [
+            0.0,
+            -0.45,
+            -9.4
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 3,
+        "removed_roof_triangles": 0
+      },
+      "doors": 2,
+      "id": "pit_ledge_weave",
+      "source_hash": "f19497a43a1a0f56cdf19613bd4c76a0631db1cc82327dfbd3cb2ba9ea3a7d9b",
+      "image_hashes": {
+        "top.webp": "e13c93f625bea56a44c412dd7562dceea627e721046366cd01599599596b4f58",
+        "interior-1.webp": "8c2ac03bba68b2258f3d63253b240745eee360accf31c8036e68e8dde1c8d663",
+        "interior-2.webp": "e0bedb431a10360adef305c21357a341bbe41d33bfddc80a54202fb4bf0a7069"
+      },
+      "images_updated_on": "2026-12-24",
+      "name": "Pit Ledge · Serpent Crossing",
+      "kind": "Room",
+      "category": "standard",
+      "scene": "res://scenes/dungeon/procedural/rooms/pit_ledge_weave.tscn",
+      "map": "res://levels/trenchbroom/maps/migrated/pit_ledge_weave.map"
     },
     {
       "bounds": {
@@ -5622,11 +5774,11 @@
       },
       "doors": 3,
       "id": "royal_mint",
-      "source_hash": "575885066b0dc92ae1d8df52513c089e7f6f6f1b2040be79d7a33ed405e2b7b0",
+      "source_hash": "b234cb71d6a4d1f678a310f609861ee97b5d6fd1f0b76cb74a7502ae90e3f06e",
       "image_hashes": {
-        "top.webp": "90b3364cf19ba5a84c4ee7a7ee4f1db50971a422f7202f612ba7d8168a261e01",
-        "interior-1.webp": "33ead802973d7bdef170cfdf834d7571277c0717bd9d2b7ac1e637cbe3afd38d",
-        "interior-2.webp": "966d49c7278250b39155041c27777a05ae472474f02c3bd57105d35adf126260"
+        "top.webp": "74f6e63e79c23788a14f17083de03a62877b1eef45819928cf816b352c84f69f",
+        "interior-1.webp": "bedd54ad5855edb694f25d9eb72677f574e2eeb5efc01dbc718b2a7c4cef378e",
+        "interior-2.webp": "3eb10ee4a9ea0a1d4c5b5f641e4d2880e31c2e99ea4f0c63f44c862925520da6"
       },
       "images_updated_on": "2026-12-24",
       "name": "Royal Mint",
@@ -5698,11 +5850,11 @@
       },
       "doors": 4,
       "id": "pillar_hall_ring",
-      "source_hash": "2e50030beaf909868e64e80762974b52dc40500e43ec8e88301312bc8509465c",
+      "source_hash": "0591799e609c75d3863bbf6f15881595870a61d7bde173eec0b0c6c09be97ee0",
       "image_hashes": {
-        "top.webp": "b904ba088e61a2018d828e9e2e84fcdf8d36a88442480e0712b87537f9b1eebb",
-        "interior-1.webp": "f5050e3ab40291ad20c1b9e84ceaddf4be2d815159166564e7a0e7ea1d3f88a8",
-        "interior-2.webp": "695f83c294f41792b9190d54de6f4d8ac22f92800e2689593b866af5f6839217"
+        "top.webp": "1188d913858d16096bd9827ad4f7ac5ce374cde3f33a05fa789070b31f2618dd",
+        "interior-1.webp": "2195010467604d9fe4c589a21f8522013c28a57220b74401f6830f8b7730f877",
+        "interior-2.webp": "ea4d276283788a59e93dcfeb659eca4355ececcb4e28b3f30d0f52d5aa808b94"
       },
       "images_updated_on": "2026-12-24",
       "name": "Scarab Chasm",
@@ -6225,16 +6377,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 6,
+        "hidden_overhead_nodes": 4,
         "removed_roof_triangles": 0
       },
       "doors": 3,
       "id": "split_room",
-      "source_hash": "fc4bcccce501fce13c1a41314913e5ff46262a0462529436bd6fe35f76fdf406",
+      "source_hash": "52b3f876195bd187578051636df1df1188bf9c10f7a6cea3055c7b85d54263aa",
       "image_hashes": {
-        "top.webp": "027585dddc5de2f28fba7133b4219d6a446ecb3f1e5f17e913dcd27887b3baac",
-        "interior-1.webp": "a8167d34c81b2805bbdd9c2502362b9dc78fe9efd3b741c723b28da7a4ce0b2c",
-        "interior-2.webp": "3aafac2b542f059343bb6ddea5246b66bdc50eb7bf276be179e74a6c1b7a1471"
+        "top.webp": "48e530da75e6a33856b891e6d49559328ba0593f87f61d8284f859e1fbba9291",
+        "interior-1.webp": "7b14956a096a9a071ce44ceab069fd2ce408ef8877d1150e855c5194b62e2c66",
+        "interior-2.webp": "417729c3d8eadc9534cc5dce0c2edb46d203e1f536c891c234d9b4ef4e018c24"
       },
       "images_updated_on": "2026-12-24",
       "name": "Split Room",
@@ -7365,18 +7517,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "fractured_timeline",
-      "source_hash": "59d36ac771b60bfbf8a21b86e29dc0435df89b4d7be2daeb039a7ddb51e82d49",
+      "source_hash": "556b2fe88cecbe1a69d9450610bdb4ca8ee137fe60a8742d347c017dd2d049d5",
       "image_hashes": {
-        "top.webp": "a9e69e799bb085824d44973b18b9001f08eda2407cbd0a265e1784fdca715bca",
-        "interior-1.webp": "c554cbd705de3968eb023698c73e9cb8b9ab3257a4d96ce282fbe338cdc0cafd",
-        "interior-2.webp": "f7f4569e9bd48b6ba20c5cd5d542576aea666448e11da6faba4602891bc6528e"
+        "top.webp": "2539b3a0e571150f3da94edc77ada887bd008b879e3ee5c5a616ea6b49ffdf4a",
+        "interior-1.webp": "d41d43fbfa65080a4944f92fbaa233d0f1c65217d20f9ccda84ea7f58ddd9dd6",
+        "interior-2.webp": "dfedd7481fdff9721838cab36bf5ad97e97791b3329164b1c7c528c1ef6d9095"
       },
-      "images_updated_on": "2026-12-24",
+      "images_updated_on": "2026-12-25",
       "name": "The Fractured Timeline",
       "kind": "Room",
       "category": "treasure",
@@ -7441,18 +7593,18 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 7,
+        "hidden_overhead_nodes": 8,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "oracle_chamber",
-      "source_hash": "573747e3ca8212c3d5be8c20e6c095787703e5467bb02a35390849e04cf4e3ab",
+      "source_hash": "ababd4a918230fdbe36c22e5e52d58fd29a6c669ffa5f4f20ec6ec941a6ba504",
       "image_hashes": {
-        "top.webp": "7df5270b32951061ab159e0e30550e3537a427142764c72edd47da566f962f7f",
-        "interior-1.webp": "1f9b6820a3d37fdd8b41db1ed324ea4b95220048787377c8fc4f77885867768a",
-        "interior-2.webp": "aad64b4825aa5bba93a0c208f1166e873c611a3539e8e78402778beda36c0faf"
+        "top.webp": "c29c178093c41826463ba75758286dd8cf3ca46178c8e39d8a88b827fce01d62",
+        "interior-1.webp": "123871ac6c30d6f3533a3f6e1e250bb41b3219fa7db063de3cf978bc84231006",
+        "interior-2.webp": "d4c7f0acfcce4c7d17a97d7ba5f1b76ddfbbbe7600444d65fcf33f105fbf3064"
       },
-      "images_updated_on": "2026-12-24",
+      "images_updated_on": "2026-12-25",
       "name": "The Oracle's Chamber",
       "kind": "Room",
       "category": "treasure",
@@ -7593,16 +7745,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "sands_of_time",
-      "source_hash": "a48774c8c0b8b78799d103650799b87608ab29c6938f7333c4b174e581b9e7ab",
+      "source_hash": "25f2df9358634ee9ebf6ffb35dd01c80418e0876938e0226845a0fa24e73a6d7",
       "image_hashes": {
-        "top.webp": "7580a56ebbe8b00f21bbc1a924dc6b6317ca502be2dd449d0e47ea519f0d79cf",
-        "interior-1.webp": "035ec9fd0d8f6816e415527ff1be868ba8f23b29f40d8869c0696b632d9ffd90",
-        "interior-2.webp": "891e87f0773e894eec79b7c58c43349325023f13fd52b963fb722395c8ed1205"
+        "top.webp": "1c449dbf7ad9e35f58884951dd1a6775b1e23c58822ee8619d2fc24ba9b86402",
+        "interior-1.webp": "6231278a2f2fd68a06a52d173ccf43c2c8a49e110129fec9c2bae39ac20dae6e",
+        "interior-2.webp": "c2881c13505e60a751c9aeb67179acde93961ddc37bb38d9cdbdaebf3810a19e"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Sands of Time",
@@ -7973,16 +8125,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 8,
+        "hidden_overhead_nodes": 9,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "turning_causeway",
-      "source_hash": "122c87a74bf0fce47ad52357ba6aaf056a3572a98a7497e45f74b3f53e455897",
+      "source_hash": "0c769681b890f8192fd4cd0b747ee7b11d8fdf34d04232c4a760765500e80d82",
       "image_hashes": {
-        "top.webp": "74f370d1f94b992ecdd7f6f568f5da0d9d1bd244231204f65276f0639d4bfa28",
-        "interior-1.webp": "32ec2ce9adfac63795651960038e190fa6f9151238c07af009311499df2b0fd9",
-        "interior-2.webp": "10e14b04243d40c6a54d425848e402dea57478a7e313482c29a5ce0caea1d6b2"
+        "top.webp": "e48447ca9914f9db080cee59c3801f1bad8fc7ca28aa81dda2149d8f15d9dd6e",
+        "interior-1.webp": "ce09f22b0e757ce56ec7cd235570ab26183d2141ad681b60ddd18ce7dad64779",
+        "interior-2.webp": "b074a43ca5e8f9c2d84f9a0d4935167fa8dc8e32301bca28d9d9b180761f8d09"
       },
       "images_updated_on": "2026-12-24",
       "name": "The Turning Causeway",
@@ -8125,16 +8277,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 3,
+        "hidden_overhead_nodes": 4,
         "removed_roof_triangles": 0
       },
       "doors": 2,
       "id": "trap_gallery",
-      "source_hash": "e0ed6b739e0d4c01e670fa5ad03dbfa616e927a125e079dfc867e9f4ab6220f5",
+      "source_hash": "3ad03b4988120b267eda369a0797950d515207d245775466210335f0077c37fb",
       "image_hashes": {
-        "top.webp": "cfd4f7332eacf15dd6210e9849f8cceb694e7a45f6a0fd590e7dc35ebec7f2e7",
-        "interior-1.webp": "6d1e4d92a00a30b0c4a2d981dee8eba99f9ce1770631cd0577a1705efa6aad0f",
-        "interior-2.webp": "3c75ab0b9697654f00721c8d9134014e90e261b22bf3ae88a679f03e49a2019d"
+        "top.webp": "2617c3199f0ee10a6504f94b184c7673b6d4453473b3238333069ce38ec8a37b",
+        "interior-1.webp": "9fab82a50f6d889575c2a855fe7f9266c713c2bda47fdaeb54047a4ba09a5851",
+        "interior-2.webp": "242ffe52d5ba41d2fa240948fb1a19d23fb12b84ece22d8b6cb616bedd0c2f6b"
       },
       "images_updated_on": "2026-12-24",
       "name": "Trap Gallery",
@@ -8353,16 +8505,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 5,
+        "hidden_overhead_nodes": 6,
         "removed_roof_triangles": 0
       },
       "doors": 1,
       "id": "eternal_flame",
-      "source_hash": "48844050854ff4680075a120872c3fba41a5035e79de5a0b4b02ec9d366f8f04",
+      "source_hash": "8d4dba90e30c4002cd4c4aa3325ec304784bab997e4b21a3ac9c0c5839322e98",
       "image_hashes": {
-        "top.webp": "ef96b869617fc5dec138c6c09cb006adbf9f9bf84f1aab00d8d1277bbc8ffb01",
-        "interior-1.webp": "625c420c41261a2e369a5fcbaee590b4db3c62edcc7b689a2b12443953deb2e9",
-        "interior-2.webp": "2b6acf6794f7b96aff993ac851dad125ec17d8e64a8d78c316a80d9659c74dca"
+        "top.webp": "86315676d144897b061b4d2373a74001d84b4b636c61e49a830aa6b0fbc4d894",
+        "interior-1.webp": "81d59068cab729e6a8257701d90138a7c9b01ddf411324024dbe040a78c55ac8",
+        "interior-2.webp": "70e52d3097278116eef717833de3c25236fbe578af03bff9ec73f3782d0bc6cd"
       },
       "images_updated_on": "2026-12-24",
       "name": "Trial of the Eternal Flame",
@@ -8510,11 +8662,11 @@
       },
       "doors": 3,
       "id": "unfinished_tomb",
-      "source_hash": "5603042c5aac8393975673b5ec0db9287da786a1c3172dda478a679dc834ff52",
+      "source_hash": "3ed31c973a1725a730d8ebde95be31b58c8932fbb6180d8a729ded8c26ebc14a",
       "image_hashes": {
-        "top.webp": "4603f5aab2a5c903bec627976b5119e4c0ea202f635f493d9e5009b04394f244",
-        "interior-1.webp": "4cf6d61c5884d5dfb71e7a44d3dc8e4bf52379ee33f8ac7edac5e9142989c9b0",
-        "interior-2.webp": "cb1f83e1bd45b8577c7ddb837c54b069c855350a2432af31a8bad372d2d7fa02"
+        "top.webp": "72e206bad0c56e4af4e75d1015dfa82da8803fabdc5a57a56f76c19308ce5252",
+        "interior-1.webp": "8c8b020d26344a8f3edffddbe4f09a4f97e7988059f9f1e8cae65fbdc12e419e",
+        "interior-2.webp": "aff8a75e1e1a36fb67a8a61f22649a73dc0a267a5931585ff0c43a9947694a02"
       },
       "images_updated_on": "2026-12-24",
       "name": "Unfinished Tomb",
@@ -8581,16 +8733,16 @@
         }
       ],
       "cutaway": {
-        "hidden_overhead_nodes": 14,
+        "hidden_overhead_nodes": 16,
         "removed_roof_triangles": 0
       },
-      "doors": 1,
+      "doors": 3,
       "id": "vault_room",
-      "source_hash": "d50de6b374d754930faa928316326f02f5e960d94cca2cba3bd4fcc38eaf1e98",
+      "source_hash": "6026f79f253ed372bda84c4f7744f57a205d859b8afa38add24687acd3df213e",
       "image_hashes": {
-        "top.webp": "399bee092a537719705568ae31aa0c78ff624b4e28cfa0318de68dded8473d77",
-        "interior-1.webp": "ca8c9e4c6382c1983bb2a79aef049b1483717cf85dda496d86dbd68cb6d0d2da",
-        "interior-2.webp": "5b30367f65e4eb39b86e5172cba7d21ad8a9a146f7e5644757641252dc7a2ddb"
+        "top.webp": "9bcdc2ef3287276fb97f4185f24942df1bab4478be53ec972ab2d54db06cd50d",
+        "interior-1.webp": "f523c01dd6686d71ee9fab9b91c58815c5740c76d39eb78f694a229525025855",
+        "interior-2.webp": "3ee7aa51233305fbd3446477eef9e7e4ad4427e9fd0a96d5e32571b06d080dc8"
       },
       "images_updated_on": "2026-12-24",
       "name": "Vault Room",
@@ -8662,11 +8814,11 @@
       },
       "doors": 3,
       "id": "SpikeWheelChamber",
-      "source_hash": "75a2a57e31c2b0cb1f49b1014ff1afb903e3cd9ed4dbc2eb2527bf04889b7b12",
+      "source_hash": "08591dda76fd95f8c1c4b673ea48ed3eb568d5adfdc0fe2e3dd7cf6310fe280f",
       "image_hashes": {
-        "top.webp": "aae17cfba1dd42e848a0690a4bc274ba5b326b7207c0a8403c18ea3cb707c245",
-        "interior-1.webp": "fe62438bfb093df499f948bc0d6b90f889e67e7dab6560b94694bb2844dc205a",
-        "interior-2.webp": "05849f24fee7a7010632c2db1ac648b887dd9820f7d6fd2f90534ed963bc5ea9"
+        "top.webp": "f72ad4fce3ab3bfe84fe74cb64ae8612eac8b5438c2a2e2a4d709108283b085a",
+        "interior-1.webp": "f4668cb74f0a895a451d17633260778a52243fa52e64644954151b9081d58cca",
+        "interior-2.webp": "e60f0a9c039ee9b046aeebfa93f459f3ac9be3a4c636399b116e5094fdc6c0fa"
       },
       "images_updated_on": "2026-12-24",
       "name": "Wheel Chamber",
