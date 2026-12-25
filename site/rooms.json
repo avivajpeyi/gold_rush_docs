@@ -455,8 +455,8 @@
               -2.0,
               -10.0
             ],
-            "status": "authored",
-            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. May carry the shrine key rather than gold.",
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Alternative to the shrine key; only a gold reward in cache mode.",
             "source": "DungeonRunPopulator.populate / gold_spawn_point",
             "chance": 1.0,
             "base_value": 45
@@ -20662,17 +20662,17 @@
             "kind": "gold",
             "label": "VaultReward",
             "position_m": [
-              4.0,
+              2.78,
               -0.9782,
               -10.0
             ],
             "capture_position_m": [
-              4.0,
+              2.78,
               -0.9782,
               -10.0
             ],
-            "status": "authored",
-            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. May carry the shrine key rather than gold.",
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Alternative to the shrine key; only a gold reward in cache mode. Current return-mode position shown; older layouts use original marker.",
             "source": "DungeonRunPopulator.populate / gold_spawn_point",
             "chance": 1.0,
             "base_value": 45
