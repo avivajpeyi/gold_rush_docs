@@ -164,6 +164,41 @@
         ],
         "tombs": 16,
         "percent": 16.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "BurialOffering",
+            "position_m": [
+              4.0,
+              -1.9,
+              -5.5
+            ],
+            "capture_position_m": [
+              4.0,
+              0.1,
+              -5.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 40
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -403,6 +438,58 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "VaultReward",
+            "position_m": [
+              4.5,
+              -2.0,
+              -10.0
+            ],
+            "capture_position_m": [
+              4.5,
+              -2.0,
+              -10.0
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Alternative to the shrine key; only a gold reward in cache mode.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 45
+          },
+          {
+            "kind": "relic",
+            "label": "Golden Scarab key",
+            "position_m": [
+              4.5,
+              -2.0,
+              -10.0
+            ],
+            "capture_position_m": [
+              4.5,
+              -2.0,
+              -10.0
+            ],
+            "status": "conditional",
+            "note": "Shrine reward when key mode is active; the same marker may instead spawn a gold cache.",
+            "source": "ShrineReturnStage._prepare_room / DungeonRunPopulator.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -578,6 +665,21 @@
         ],
         "tombs": 36,
         "percent": 36.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -737,6 +839,60 @@
         ],
         "tombs": 11,
         "percent": 11.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointAltar",
+            "position_m": [
+              0.0,
+              -1.65,
+              12.8
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.65,
+              12.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 35
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointSideNook",
+            "position_m": [
+              9.6,
+              -2.0,
+              5.7
+            ],
+            "capture_position_m": [
+              9.6,
+              -2.0,
+              5.7
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -909,6 +1065,58 @@
         ],
         "tombs": 11,
         "percent": 11.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "NicheGold",
+            "position_m": [
+              6.6,
+              -2.0,
+              4.0
+            ],
+            "capture_position_m": [
+              6.6,
+              -2.0,
+              4.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 52
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              9.67,
+              -1.97,
+              -5.0
+            ],
+            "capture_position_m": [
+              9.67,
+              -1.97,
+              -5.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -1068,6 +1276,41 @@
         ],
         "tombs": 10,
         "percent": 10.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RewardGold",
+            "position_m": [
+              4.9,
+              -1.82,
+              0.0
+            ],
+            "capture_position_m": [
+              4.9,
+              -1.82,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 48
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -1315,6 +1558,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -1485,6 +1743,92 @@
         ],
         "tombs": 9,
         "percent": 9.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -3.0,
+              -6.0,
+              7.6
+            ],
+            "capture_position_m": [
+              -3.0,
+              -6.0,
+              7.6
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCaseLeft emergence",
+            "position_m": [
+              -5.67,
+              -5.97,
+              -0.8
+            ],
+            "capture_position_m": [
+              -5.67,
+              -5.97,
+              -0.8
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCaseRight emergence",
+            "position_m": [
+              5.67,
+              -5.97,
+              1.5
+            ],
+            "capture_position_m": [
+              5.67,
+              -5.97,
+              1.5
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              2.75,
+              -6.0,
+              8.5
+            ],
+            "capture_position_m": [
+              2.75,
+              -6.0,
+              8.5
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -1647,6 +1991,41 @@
         ],
         "tombs": 14,
         "percent": 14.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              1.5,
+              1.05,
+              -6.8
+            ],
+            "capture_position_m": [
+              1.5,
+              1.05,
+              -6.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 100
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -1810,6 +2189,41 @@
         ],
         "tombs": 14,
         "percent": 14.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              1.5,
+              1.05,
+              -6.8
+            ],
+            "capture_position_m": [
+              1.5,
+              1.05,
+              -6.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 100
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -1985,6 +2399,75 @@
         ],
         "tombs": 28,
         "percent": 28.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "JackalCache",
+            "position_m": [
+              -1.53,
+              1.1,
+              -9.42
+            ],
+            "capture_position_m": [
+              -1.53,
+              1.1,
+              -9.42
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 32
+          },
+          {
+            "kind": "archer",
+            "label": "Veiled WatchWest",
+            "position_m": [
+              -7.44,
+              3.12,
+              1.52
+            ],
+            "capture_position_m": [
+              -7.44,
+              3.12,
+              1.52
+            ],
+            "status": "conditional",
+            "note": "Ambush post installed with the fitted slide route; triggered by cache theft.",
+            "source": "SandAmbush.install"
+          },
+          {
+            "kind": "archer",
+            "label": "Veiled WatchEast",
+            "position_m": [
+              7.44,
+              3.12,
+              -6.4
+            ],
+            "capture_position_m": [
+              7.44,
+              3.12,
+              -6.4
+            ],
+            "status": "conditional",
+            "note": "Ambush post installed with the fitted slide route; triggered by cache theft.",
+            "source": "SandAmbush.install"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -2232,6 +2715,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -2410,6 +2908,60 @@
         ],
         "tombs": 29,
         "percent": 29.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -2.0,
+              -2.0,
+              -7.0
+            ],
+            "capture_position_m": [
+              -2.0,
+              -2.0,
+              -7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              2.0,
+              -2.0,
+              7.0
+            ],
+            "capture_position_m": [
+              2.0,
+              -2.0,
+              7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -2587,6 +3139,60 @@
         ],
         "tombs": 28,
         "percent": 28.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -2.0,
+              -2.0,
+              -7.0
+            ],
+            "capture_position_m": [
+              -2.0,
+              -2.0,
+              -7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              2.0,
+              -2.0,
+              7.0
+            ],
+            "capture_position_m": [
+              2.0,
+              -2.0,
+              7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -2779,6 +3385,60 @@
         ],
         "tombs": 43,
         "percent": 43.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -2.0,
+              -2.0,
+              -7.0
+            ],
+            "capture_position_m": [
+              -2.0,
+              -2.0,
+              -7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              2.0,
+              -2.0,
+              7.0
+            ],
+            "capture_position_m": [
+              2.0,
+              -2.0,
+              7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -2927,6 +3587,41 @@
         ],
         "tombs": 8,
         "percent": 8.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "VaultReward",
+            "position_m": [
+              8.5,
+              2.05,
+              7.0
+            ],
+            "capture_position_m": [
+              8.5,
+              2.05,
+              7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -3085,6 +3780,21 @@
         ],
         "tombs": 19,
         "percent": 19.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -3455,6 +4165,74 @@
         ],
         "tombs": 82,
         "percent": 82.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -6.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -6.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -6.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -6.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -6.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -6.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -3632,6 +4410,41 @@
         ],
         "tombs": 28,
         "percent": 28.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GreedGold",
+            "position_m": [
+              -1.05,
+              -2.0,
+              0.0
+            ],
+            "capture_position_m": [
+              -1.05,
+              -2.0,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -3778,6 +4591,41 @@
         ],
         "tombs": 8,
         "percent": 8.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              8.5,
+              2.05,
+              7.0
+            ],
+            "capture_position_m": [
+              8.5,
+              2.05,
+              7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -4007,6 +4855,41 @@
         ],
         "tombs": 55,
         "percent": 55.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Prize4376",
+            "position_m": [
+              8.5,
+              -1.97,
+              -0.15
+            ],
+            "capture_position_m": [
+              8.5,
+              -1.97,
+              -0.15
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -4267,6 +5150,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -4419,6 +5317,158 @@
         ],
         "tombs": 13,
         "percent": 13.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "relic",
+            "label": "Sarcophagus loot (one niche: Treasure)",
+            "position_m": [
+              -9.15,
+              -0.8,
+              -0.0
+            ],
+            "capture_position_m": [
+              -9.15,
+              1.2,
+              -0.0
+            ],
+            "status": "conditional",
+            "note": "Intro sarcophagus artefact; position follows chosen niche.",
+            "source": "intro_sarcophagus.tscn / Loot"
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus occupant (one niche: Treasure)",
+            "position_m": [
+              -8.91,
+              -1.78,
+              0.0
+            ],
+            "capture_position_m": [
+              -8.91,
+              0.22,
+              0.0
+            ],
+            "status": "conditional",
+            "note": "Dormant actor in the intro encounter; wakes on theft.",
+            "source": "intro_sarcophagus.tscn / Mummy"
+          },
+          {
+            "kind": "relic",
+            "label": "Sarcophagus loot (one niche: Horus)",
+            "position_m": [
+              9.15,
+              -0.8,
+              -0.0
+            ],
+            "capture_position_m": [
+              9.15,
+              1.2,
+              -0.0
+            ],
+            "status": "conditional",
+            "note": "Intro sarcophagus artefact; position follows chosen niche.",
+            "source": "intro_sarcophagus.tscn / Loot"
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus occupant (one niche: Horus)",
+            "position_m": [
+              8.91,
+              -1.78,
+              0.0
+            ],
+            "capture_position_m": [
+              8.91,
+              0.22,
+              0.0
+            ],
+            "status": "conditional",
+            "note": "Dormant actor in the intro encounter; wakes on theft.",
+            "source": "intro_sarcophagus.tscn / Mummy"
+          },
+          {
+            "kind": "relic",
+            "label": "Sarcophagus loot (one niche: Bastet)",
+            "position_m": [
+              -9.15,
+              -0.8,
+              -8.0
+            ],
+            "capture_position_m": [
+              -9.15,
+              1.2,
+              -8.0
+            ],
+            "status": "conditional",
+            "note": "Intro sarcophagus artefact; position follows chosen niche.",
+            "source": "intro_sarcophagus.tscn / Loot"
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus occupant (one niche: Bastet)",
+            "position_m": [
+              -8.91,
+              -1.78,
+              -8.0
+            ],
+            "capture_position_m": [
+              -8.91,
+              0.22,
+              -8.0
+            ],
+            "status": "conditional",
+            "note": "Dormant actor in the intro encounter; wakes on theft.",
+            "source": "intro_sarcophagus.tscn / Mummy"
+          },
+          {
+            "kind": "relic",
+            "label": "Sarcophagus loot (one niche: Pharaoh)",
+            "position_m": [
+              9.15,
+              -0.8,
+              -8.0
+            ],
+            "capture_position_m": [
+              9.15,
+              1.2,
+              -8.0
+            ],
+            "status": "conditional",
+            "note": "Intro sarcophagus artefact; position follows chosen niche.",
+            "source": "intro_sarcophagus.tscn / Loot"
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus occupant (one niche: Pharaoh)",
+            "position_m": [
+              8.91,
+              -1.78,
+              -8.0
+            ],
+            "capture_position_m": [
+              8.91,
+              0.22,
+              -8.0
+            ],
+            "status": "conditional",
+            "note": "Dormant actor in the intro encounter; wakes on theft.",
+            "source": "intro_sarcophagus.tscn / Mummy"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 4,
+          "archer": 0,
+          "mummy": 4,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -4582,6 +5632,58 @@
         ],
         "tombs": 2,
         "percent": 2.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "ExposedGold",
+            "position_m": [
+              -3.0,
+              -2.0,
+              0.0
+            ],
+            "capture_position_m": [
+              -3.0,
+              -2.0,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 64
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              -13.67,
+              -1.97,
+              -9.0
+            ],
+            "capture_position_m": [
+              -13.67,
+              -1.97,
+              -9.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -4840,6 +5942,41 @@
         ],
         "tombs": 97,
         "percent": 97.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              -8.0,
+              -1.72,
+              10.6
+            ],
+            "capture_position_m": [
+              -8.0,
+              -1.72,
+              10.6
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -5006,6 +6143,41 @@
         ],
         "tombs": 18,
         "percent": 18.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointCover",
+            "position_m": [
+              2.6,
+              -2.0,
+              -5.1
+            ],
+            "capture_position_m": [
+              2.6,
+              -2.0,
+              -5.1
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 12
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -5164,6 +6336,41 @@
         ],
         "tombs": 10,
         "percent": 10.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "UpperLandingGold",
+            "position_m": [
+              10.0,
+              0.3,
+              0.0
+            ],
+            "capture_position_m": [
+              10.0,
+              0.3,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -5327,6 +6534,41 @@
         ],
         "tombs": 14,
         "percent": 14.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "UpperLandingGold",
+            "position_m": [
+              10.0,
+              0.3,
+              8.0
+            ],
+            "capture_position_m": [
+              10.0,
+              0.3,
+              8.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -5485,6 +6727,41 @@
         ],
         "tombs": 11,
         "percent": 11.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "DangerTreasure",
+            "position_m": [
+              -6.1,
+              -2.0,
+              2.8
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              2.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 84
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -5646,6 +6923,21 @@
         ],
         "tombs": 22,
         "percent": 22.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -5855,6 +7147,94 @@
         ],
         "tombs": 35,
         "percent": 35.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Prize4301",
+            "position_m": [
+              5.0,
+              2.04,
+              -6.6
+            ],
+            "capture_position_m": [
+              5.0,
+              2.04,
+              -6.6
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          },
+          {
+            "kind": "gold",
+            "label": "Prize4412",
+            "position_m": [
+              4.62,
+              -1.97,
+              0.67
+            ],
+            "capture_position_m": [
+              4.62,
+              -1.97,
+              0.67
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          },
+          {
+            "kind": "archer",
+            "label": "ArcherCase1",
+            "position_m": [
+              -0.49,
+              2.0,
+              -9.08
+            ],
+            "capture_position_m": [
+              -0.49,
+              2.0,
+              -9.08
+            ],
+            "status": "conditional",
+            "note": "Buried archer from a fixed coffin; spawned by campaign guardians.",
+            "source": "CampaignGuardians.populate / buried_archer.tscn"
+          },
+          {
+            "kind": "archer",
+            "label": "ArcherCase2",
+            "position_m": [
+              8.8672,
+              -2.0,
+              3.721
+            ],
+            "capture_position_m": [
+              8.8672,
+              -2.0,
+              3.721
+            ],
+            "status": "conditional",
+            "note": "Buried archer from a fixed coffin; spawned by campaign guardians.",
+            "source": "CampaignGuardians.populate / buried_archer.tscn"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -6012,6 +7392,41 @@
         ],
         "tombs": 8,
         "percent": 8.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              1.0,
+              -1.95,
+              10.6
+            ],
+            "capture_position_m": [
+              1.0,
+              -1.95,
+              10.6
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -6260,6 +7675,41 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint3",
+            "position_m": [
+              -2.7,
+              -2.0,
+              -1.8
+            ],
+            "capture_position_m": [
+              -2.7,
+              -2.0,
+              -1.8
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.3.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.3,
+            "base_value": 5
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -6449,6 +7899,94 @@
         ],
         "tombs": 30,
         "percent": 30.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GalleryGold",
+            "position_m": [
+              -12.5,
+              0.0,
+              2.0
+            ],
+            "capture_position_m": [
+              -12.5,
+              0.0,
+              2.0
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.8.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.8,
+            "base_value": 30
+          },
+          {
+            "kind": "gold",
+            "label": "ColumnAlcoveGold",
+            "position_m": [
+              -3.0,
+              -3.5,
+              6.0
+            ],
+            "capture_position_m": [
+              -3.0,
+              -3.5,
+              6.0
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.8.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.8,
+            "base_value": 20
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              5.0,
+              -1.97,
+              -8.97
+            ],
+            "capture_position_m": [
+              5.0,
+              -1.97,
+              -8.97
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "sentinel",
+            "label": "Anubis",
+            "position_m": [
+              -14.8,
+              0.36,
+              0.0
+            ],
+            "capture_position_m": [
+              -14.8,
+              0.36,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Saved statue post. Activation and attack behaviour depend on campaign role and theft.",
+            "source": "res://scenes/npcs/sentinel/anubis.tscn"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 1
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -6677,6 +8215,21 @@
         ],
         "tombs": 68,
         "percent": 68.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -6823,6 +8376,21 @@
         ],
         "tombs": 7,
         "percent": 7.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -6984,6 +8552,21 @@
         ],
         "tombs": 22,
         "percent": 22.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -7213,6 +8796,60 @@
         ],
         "tombs": 81,
         "percent": 81.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "AlcoveGold-6_0",
+            "position_m": [
+              -2.6,
+              -2.0,
+              -6.0
+            ],
+            "capture_position_m": [
+              -2.6,
+              -2.0,
+              -6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 36
+          },
+          {
+            "kind": "gold",
+            "label": "AlcoveGold6_0",
+            "position_m": [
+              -2.6,
+              -2.0,
+              6.0
+            ],
+            "capture_position_m": [
+              -2.6,
+              -2.0,
+              6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 36
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -7482,6 +9119,111 @@
         ],
         "tombs": 95,
         "percent": 95.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -6.0,
+              -2.0,
+              -5.5
+            ],
+            "capture_position_m": [
+              -6.0,
+              -2.0,
+              -5.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              5.9,
+              -2.0,
+              0.0
+            ],
+            "capture_position_m": [
+              5.9,
+              -2.0,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 12
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus emergence",
+            "position_m": [
+              -9.67,
+              -1.97,
+              -6.4
+            ],
+            "capture_position_m": [
+              -9.67,
+              -1.97,
+              -6.4
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCaseRight emergence",
+            "position_m": [
+              9.67,
+              -1.97,
+              6.4
+            ],
+            "capture_position_m": [
+              9.67,
+              -1.97,
+              6.4
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "archer",
+            "label": "Ranged post",
+            "position_m": [
+              -1.0,
+              -2.0,
+              -4.0
+            ],
+            "capture_position_m": [
+              -1.0,
+              -2.0,
+              -4.0
+            ],
+            "status": "conditional",
+            "note": "Conditional guard of GoldSpawnPoint0; requires reward, clearance, existing population constraints and treasury-route hall selection.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 1,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -7699,6 +9441,58 @@
         ],
         "tombs": 56,
         "percent": 56.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "mummy",
+            "label": "LinenCase emergence",
+            "position_m": [
+              0.2436,
+              -4.97,
+              4.2025
+            ],
+            "capture_position_m": [
+              0.2436,
+              -4.97,
+              4.2025
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "gold",
+            "label": "Prize6499",
+            "position_m": [
+              6.6,
+              -4.97,
+              7.3
+            ],
+            "capture_position_m": [
+              6.6,
+              -4.97,
+              7.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -7875,6 +9669,56 @@
         ],
         "tombs": 5,
         "percent": 5.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "relic",
+            "label": "Sarcophagus loot",
+            "position_m": [
+              0.0,
+              1.36,
+              -2.66
+            ],
+            "capture_position_m": [
+              0.0,
+              1.36,
+              -2.66
+            ],
+            "status": "authored",
+            "note": "Intro sarcophagus artefact; position follows chosen niche.",
+            "source": "intro_sarcophagus.tscn / Loot"
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus occupant",
+            "position_m": [
+              0.0,
+              0.38,
+              -2.9
+            ],
+            "capture_position_m": [
+              0.0,
+              0.38,
+              -2.9
+            ],
+            "status": "authored",
+            "note": "Dormant actor in the intro encounter; wakes on theft.",
+            "source": "intro_sarcophagus.tscn / Mummy"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -8057,6 +9901,221 @@
         ],
         "tombs": 9,
         "percent": 9.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "PierGold-1_-12",
+            "position_m": [
+              -14.0,
+              -2.0,
+              -12.8
+            ],
+            "capture_position_m": [
+              -14.0,
+              -2.0,
+              -12.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          },
+          {
+            "kind": "gold",
+            "label": "PierGold-1_12",
+            "position_m": [
+              -14.0,
+              -2.0,
+              11.2
+            ],
+            "capture_position_m": [
+              -14.0,
+              -2.0,
+              11.2
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          },
+          {
+            "kind": "gold",
+            "label": "OverlookCache-1",
+            "position_m": [
+              -15.0,
+              1.0,
+              20.0
+            ],
+            "capture_position_m": [
+              -15.0,
+              1.0,
+              20.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 30
+          },
+          {
+            "kind": "gold",
+            "label": "PierGold1_-12",
+            "position_m": [
+              14.0,
+              -2.0,
+              -12.8
+            ],
+            "capture_position_m": [
+              14.0,
+              -2.0,
+              -12.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          },
+          {
+            "kind": "gold",
+            "label": "PierGold1_12",
+            "position_m": [
+              14.0,
+              -2.0,
+              11.2
+            ],
+            "capture_position_m": [
+              14.0,
+              -2.0,
+              11.2
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          },
+          {
+            "kind": "gold",
+            "label": "OverlookCache1",
+            "position_m": [
+              15.0,
+              1.0,
+              20.0
+            ],
+            "capture_position_m": [
+              15.0,
+              1.0,
+              20.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 30
+          },
+          {
+            "kind": "mummy",
+            "label": "ArenaSarcophagus-1 emergence",
+            "position_m": [
+              -29.59,
+              -1.97,
+              -19.5
+            ],
+            "capture_position_m": [
+              -29.59,
+              -1.97,
+              -19.5
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "mummy",
+            "label": "ArenaSarcophagus1 emergence",
+            "position_m": [
+              29.59,
+              -1.97,
+              -4.5
+            ],
+            "capture_position_m": [
+              29.59,
+              -1.97,
+              -4.5
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          },
+          {
+            "kind": "archer",
+            "label": "WestQuiver",
+            "position_m": [
+              -10.8,
+              -2.0,
+              -0.14
+            ],
+            "capture_position_m": [
+              -10.8,
+              -2.0,
+              -0.14
+            ],
+            "status": "conditional",
+            "note": "Relic sanctum guard; appears when selected as the sanctum.",
+            "source": "CampaignRanged.populate"
+          },
+          {
+            "kind": "archer",
+            "label": "EastQuiver",
+            "position_m": [
+              10.8,
+              -2.0,
+              -0.14
+            ],
+            "capture_position_m": [
+              10.8,
+              -2.0,
+              -0.14
+            ],
+            "status": "conditional",
+            "note": "Relic sanctum guard; appears when selected as the sanctum.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 6,
+          "relic": 1,
+          "archer": 2,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -8257,6 +10316,94 @@
         ],
         "tombs": 40,
         "percent": 40.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldBehindSouthColumn",
+            "position_m": [
+              -6.6,
+              -2.0,
+              8.8
+            ],
+            "capture_position_m": [
+              -6.6,
+              -2.0,
+              8.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          },
+          {
+            "kind": "gold",
+            "label": "GoldOnWestLedge",
+            "position_m": [
+              -9.5,
+              0.0,
+              2.0
+            ],
+            "capture_position_m": [
+              -9.5,
+              0.0,
+              2.0
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.8.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.8,
+            "base_value": 24
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              -5.0,
+              -1.97,
+              8.97
+            ],
+            "capture_position_m": [
+              -5.0,
+              -1.97,
+              8.97
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "archer",
+            "label": "Ranged post",
+            "position_m": [
+              -7.0,
+              -2.0,
+              3.0
+            ],
+            "capture_position_m": [
+              -7.0,
+              -2.0,
+              3.0
+            ],
+            "status": "conditional",
+            "note": "Conditional guard of GoldBehindSouthColumn; requires reward, clearance, existing population constraints and treasury-route hall selection.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 1,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -8516,6 +10663,41 @@
         ],
         "tombs": 99,
         "percent": 99.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              0.0,
+              -1.95,
+              2.0
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.95,
+              2.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 7
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -8698,6 +10880,41 @@
         ],
         "tombs": 34,
         "percent": 34.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              2.0,
+              -1.9,
+              -6.0
+            ],
+            "capture_position_m": [
+              2.0,
+              -1.9,
+              -6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 45
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -8958,6 +11175,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -9147,6 +11379,94 @@
         ],
         "tombs": 15,
         "percent": 15.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "WingCache-1",
+            "position_m": [
+              -17.0,
+              -2.0,
+              -13.0
+            ],
+            "capture_position_m": [
+              -17.0,
+              -2.0,
+              -13.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "gold",
+            "label": "WingCache1",
+            "position_m": [
+              17.0,
+              -2.0,
+              -13.0
+            ],
+            "capture_position_m": [
+              17.0,
+              -2.0,
+              -13.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "mummy",
+            "label": "WestGuardian emergence",
+            "position_m": [
+              -21.58,
+              1.03,
+              13.0
+            ],
+            "capture_position_m": [
+              -21.58,
+              1.03,
+              13.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              -6.0,
+              1.0,
+              16.0
+            ],
+            "capture_position_m": [
+              -6.0,
+              1.0,
+              16.0
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -9337,6 +11657,94 @@
         ],
         "tombs": 16,
         "percent": 16.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "WingCache-1",
+            "position_m": [
+              -17.0,
+              -2.0,
+              -13.0
+            ],
+            "capture_position_m": [
+              -17.0,
+              -2.0,
+              -13.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "gold",
+            "label": "WingCache1",
+            "position_m": [
+              17.0,
+              -2.0,
+              -13.0
+            ],
+            "capture_position_m": [
+              17.0,
+              -2.0,
+              -13.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "mummy",
+            "label": "WestGuardian emergence",
+            "position_m": [
+              -20.35,
+              1.03,
+              13.0
+            ],
+            "capture_position_m": [
+              -20.35,
+              1.03,
+              13.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              -6.0,
+              1.0,
+              16.0
+            ],
+            "capture_position_m": [
+              -6.0,
+              1.0,
+              16.0
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -9501,6 +11909,41 @@
         ],
         "tombs": 25,
         "percent": 25.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "VaultReward",
+            "position_m": [
+              4.0,
+              -1.55,
+              -10.0
+            ],
+            "capture_position_m": [
+              4.0,
+              -1.55,
+              -10.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 45
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -9762,6 +12205,58 @@
         ],
         "tombs": 90,
         "percent": 90.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              2.5,
+              -2.0,
+              -2.5
+            ],
+            "capture_position_m": [
+              2.5,
+              -2.0,
+              -2.5
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.35.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.35,
+            "base_value": 5
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              -5.67,
+              -1.97,
+              -2.7
+            ],
+            "capture_position_m": [
+              -5.67,
+              -1.97,
+              -2.7
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -10001,6 +12496,21 @@
         ],
         "tombs": 79,
         "percent": 79.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -10230,6 +12740,41 @@
         ],
         "tombs": 82,
         "percent": 82.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "BendTreasure",
+            "position_m": [
+              -3.6,
+              -1.86,
+              6.25
+            ],
+            "capture_position_m": [
+              -3.6,
+              -1.86,
+              6.25
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -10416,6 +12961,41 @@
         ],
         "tombs": 39,
         "percent": 39.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "AlcoveGold",
+            "position_m": [
+              -2.7,
+              -1.2,
+              0.8
+            ],
+            "capture_position_m": [
+              -2.7,
+              -1.2,
+              0.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -10588,6 +13168,41 @@
         ],
         "tombs": 25,
         "percent": 25.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "AlcoveGold",
+            "position_m": [
+              -2.7,
+              -1.2,
+              0.8
+            ],
+            "capture_position_m": [
+              -2.7,
+              -1.2,
+              0.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -10766,6 +13381,60 @@
         ],
         "tombs": 30,
         "percent": 30.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -2.8,
+              -2.0,
+              0.0
+            ],
+            "capture_position_m": [
+              -2.8,
+              -2.0,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 22
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              2.8,
+              -2.0,
+              0.0
+            ],
+            "capture_position_m": [
+              2.8,
+              -2.0,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 22
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -11036,6 +13705,75 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldAtBrokenColumn",
+            "position_m": [
+              5.6,
+              -2.0,
+              -0.2
+            ],
+            "capture_position_m": [
+              5.6,
+              -2.0,
+              -0.2
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.7.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.7,
+            "base_value": 7
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              2.8,
+              -1.97,
+              -4.97
+            ],
+            "capture_position_m": [
+              2.8,
+              -1.97,
+              -4.97
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "archer",
+            "label": "Ranged post",
+            "position_m": [
+              5.7,
+              -2.0,
+              4.1
+            ],
+            "capture_position_m": [
+              5.7,
+              -2.0,
+              4.1
+            ],
+            "status": "conditional",
+            "note": "Conditional guard of GoldAtBrokenColumn; requires reward, clearance, existing population constraints and ward brazier.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 1,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -11257,6 +13995,94 @@
         ],
         "tombs": 50,
         "percent": 50.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "VisibleUpperGold",
+            "position_m": [
+              -3.5,
+              2.0,
+              -9.0
+            ],
+            "capture_position_m": [
+              -3.5,
+              2.0,
+              -9.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 35
+          },
+          {
+            "kind": "gold",
+            "label": "MiddleGold",
+            "position_m": [
+              -4.0,
+              0.0,
+              4.5
+            ],
+            "capture_position_m": [
+              -4.0,
+              0.0,
+              4.5
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.65.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.65,
+            "base_value": 12
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              13.67,
+              -1.97,
+              8.5
+            ],
+            "capture_position_m": [
+              13.67,
+              -1.97,
+              8.5
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "sentinel",
+            "label": "Ranged post",
+            "position_m": [
+              3.7,
+              0.0,
+              4.5
+            ],
+            "capture_position_m": [
+              3.7,
+              0.0,
+              4.5
+            ],
+            "status": "conditional",
+            "note": "Conditional guard of MiddleGold; requires reward, clearance, existing population constraints and ward brazier.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 1
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -11530,6 +14356,94 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -6.0,
+              -2.0,
+              -5.5
+            ],
+            "capture_position_m": [
+              -6.0,
+              -2.0,
+              -5.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              1.25,
+              -0.85,
+              1.05
+            ],
+            "capture_position_m": [
+              1.25,
+              -0.85,
+              1.05
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 12
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus emergence",
+            "position_m": [
+              -9.67,
+              -1.97,
+              -1.7
+            ],
+            "capture_position_m": [
+              -9.67,
+              -1.97,
+              -1.7
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCaseRight emergence",
+            "position_m": [
+              9.67,
+              -1.97,
+              -5.5
+            ],
+            "capture_position_m": [
+              9.67,
+              -1.97,
+              -5.5
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -11687,6 +14601,41 @@
         ],
         "tombs": 9,
         "percent": 9.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              -8.0,
+              -3.45,
+              5.2
+            ],
+            "capture_position_m": [
+              -8.0,
+              -3.45,
+              5.2
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -11839,6 +14788,41 @@
         ],
         "tombs": 3,
         "percent": 3.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              -8.0,
+              -3.45,
+              5.2
+            ],
+            "capture_position_m": [
+              -8.0,
+              -3.45,
+              5.2
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -11993,6 +14977,41 @@
         ],
         "tombs": 6,
         "percent": 6.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              10.5,
+              -1.95,
+              0.0
+            ],
+            "capture_position_m": [
+              10.5,
+              -1.95,
+              0.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -12150,6 +15169,41 @@
         ],
         "tombs": 20,
         "percent": 20.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "PillarOffering",
+            "position_m": [
+              0.0,
+              -1.12,
+              -5.0
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.12,
+              -5.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 40
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -12331,6 +15385,41 @@
         ],
         "tombs": 32,
         "percent": 32.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RewardGold",
+            "position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "capture_position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 24
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -12512,6 +15601,41 @@
         ],
         "tombs": 32,
         "percent": 32.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RewardGold",
+            "position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "capture_position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 24
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -12694,6 +15818,41 @@
         ],
         "tombs": 33,
         "percent": 33.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RewardGold",
+            "position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "capture_position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 24
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -12939,6 +16098,41 @@
         ],
         "tombs": 96,
         "percent": 96.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RewardGold",
+            "position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "capture_position_m": [
+              1.1,
+              -2.0,
+              6.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 32
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -13097,6 +16291,41 @@
         ],
         "tombs": 10,
         "percent": 10.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              7.0,
+              -1.95,
+              9.5
+            ],
+            "capture_position_m": [
+              7.0,
+              -1.95,
+              9.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -13283,6 +16512,60 @@
         ],
         "tombs": 38,
         "percent": 38.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -1.7,
+              -2.0,
+              -6.0
+            ],
+            "capture_position_m": [
+              -1.7,
+              -2.0,
+              -6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              -1.7,
+              -2.0,
+              6.0
+            ],
+            "capture_position_m": [
+              -1.7,
+              -2.0,
+              6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 18
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -13528,6 +16811,41 @@
         ],
         "tombs": 98,
         "percent": 98.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RoyalOffering",
+            "position_m": [
+              -2.34,
+              -1.945,
+              7.53
+            ],
+            "capture_position_m": [
+              -2.34,
+              -1.945,
+              7.53
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 4
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -13802,6 +17120,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -13997,6 +17330,41 @@
         ],
         "tombs": 46,
         "percent": 46.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "UpperLandingGold",
+            "position_m": [
+              0.0,
+              0.3,
+              9.0
+            ],
+            "capture_position_m": [
+              0.0,
+              0.3,
+              9.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -14153,6 +17521,60 @@
         ],
         "tombs": 8,
         "percent": 8.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointShrine",
+            "position_m": [
+              0.0,
+              -1.6,
+              -0.1
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.6,
+              -0.1
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 35
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointNook",
+            "position_m": [
+              -10.1,
+              -2.0,
+              -0.9
+            ],
+            "capture_position_m": [
+              -10.1,
+              -2.0,
+              -0.9
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -14333,6 +17755,41 @@
         ],
         "tombs": 18,
         "percent": 18.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              -8.0,
+              -1.95,
+              2.8
+            ],
+            "capture_position_m": [
+              -8.0,
+              -1.95,
+              2.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 50
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -14538,6 +17995,41 @@
         ],
         "tombs": 32,
         "percent": 32.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Prize5810",
+            "position_m": [
+              -1.6,
+              -4.608,
+              0.3
+            ],
+            "capture_position_m": [
+              -1.6,
+              -4.608,
+              0.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -14809,6 +18301,94 @@
         ],
         "tombs": 97,
         "percent": 97.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -3.2,
+              -2.0,
+              -6.3
+            ],
+            "capture_position_m": [
+              -3.2,
+              -2.0,
+              -6.3
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              0.4,
+              -2.0,
+              -0.65
+            ],
+            "capture_position_m": [
+              0.4,
+              -2.0,
+              -0.65
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 12
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus emergence",
+            "position_m": [
+              1.7,
+              -1.97,
+              -5.52
+            ],
+            "capture_position_m": [
+              1.7,
+              -1.97,
+              -5.52
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "archer",
+            "label": "Ranged post",
+            "position_m": [
+              0.0,
+              -2.0,
+              -4.0
+            ],
+            "capture_position_m": [
+              0.0,
+              -2.0,
+              -4.0
+            ],
+            "status": "conditional",
+            "note": "Conditional guard of GoldSpawnPoint0; requires reward, clearance, existing population constraints and treasury-route hall selection.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 1,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -15057,6 +18637,41 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              6.0,
+              -1.9,
+              -6.0
+            ],
+            "capture_position_m": [
+              6.0,
+              -1.9,
+              -6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 45
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -15240,6 +18855,179 @@
         ],
         "tombs": 10,
         "percent": 10.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "SideCache-1",
+            "position_m": [
+              -21.0,
+              -2.0,
+              -15.0
+            ],
+            "capture_position_m": [
+              -21.0,
+              -2.0,
+              -15.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 36
+          },
+          {
+            "kind": "mummy",
+            "label": "CobraCrypt-1 emergence",
+            "position_m": [
+              -4.5,
+              1.03,
+              9.82
+            ],
+            "capture_position_m": [
+              -4.5,
+              1.03,
+              9.82
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "gold",
+            "label": "SideCache1",
+            "position_m": [
+              21.0,
+              -2.0,
+              -15.0
+            ],
+            "capture_position_m": [
+              21.0,
+              -2.0,
+              -15.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 36
+          },
+          {
+            "kind": "mummy",
+            "label": "CobraCrypt1 emergence",
+            "position_m": [
+              4.5,
+              1.03,
+              9.82
+            ],
+            "capture_position_m": [
+              4.5,
+              1.03,
+              9.82
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "sentinel",
+            "label": "WestSentinel",
+            "position_m": [
+              -4.25,
+              3.93,
+              -2.1
+            ],
+            "capture_position_m": [
+              -4.25,
+              3.93,
+              -2.1
+            ],
+            "status": "authored",
+            "note": "Saved statue post. Activation and attack behaviour depend on campaign role and theft.",
+            "source": "res://scenes/npcs/sentinel/sentinel.tscn"
+          },
+          {
+            "kind": "sentinel",
+            "label": "EastSentinel",
+            "position_m": [
+              4.25,
+              3.93,
+              -2.1
+            ],
+            "capture_position_m": [
+              4.25,
+              3.93,
+              -2.1
+            ],
+            "status": "authored",
+            "note": "Saved statue post. Activation and attack behaviour depend on campaign role and theft.",
+            "source": "res://scenes/npcs/sentinel/sentinel.tscn"
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              0.0,
+              4.0,
+              -5.0
+            ],
+            "capture_position_m": [
+              0.0,
+              4.0,
+              -5.0
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          },
+          {
+            "kind": "archer",
+            "label": "Roof bow west",
+            "position_m": [
+              -2.7,
+              4,
+              -5.05
+            ],
+            "capture_position_m": [
+              -2.7,
+              4.0,
+              -5.05
+            ],
+            "status": "conditional",
+            "note": "Relic sanctum guard; roof start, then scripted movement.",
+            "source": "CampaignRanged.populate"
+          },
+          {
+            "kind": "archer",
+            "label": "Roof bow east",
+            "position_m": [
+              2.7,
+              4,
+              -5.05
+            ],
+            "capture_position_m": [
+              2.7,
+              4.0,
+              -5.05
+            ],
+            "status": "conditional",
+            "note": "Relic sanctum guard; roof start, then scripted movement.",
+            "source": "CampaignRanged.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 1,
+          "archer": 2,
+          "mummy": 2,
+          "sentinel": 2
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -15432,6 +19220,21 @@
         ],
         "tombs": 32,
         "percent": 32.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -15632,6 +19435,21 @@
         ],
         "tombs": 41,
         "percent": 41.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -15846,6 +19664,21 @@
         ],
         "tombs": 55,
         "percent": 55.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -15998,6 +19831,41 @@
         ],
         "tombs": 4,
         "percent": 4.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointNook",
+            "position_m": [
+              -10.5,
+              -2.0,
+              -7.8
+            ],
+            "capture_position_m": [
+              -10.5,
+              -2.0,
+              -7.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 20
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -16259,6 +20127,41 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              5.8,
+              -2.0,
+              2.2
+            ],
+            "capture_position_m": [
+              5.8,
+              -2.0,
+              2.2
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 12
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -16443,6 +20346,75 @@
         ],
         "tombs": 11,
         "percent": 11.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "RoyalCargo",
+            "position_m": [
+              -0.56,
+              0.28,
+              -2.86
+            ],
+            "capture_position_m": [
+              -0.56,
+              0.28,
+              -2.86
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 32
+          },
+          {
+            "kind": "archer",
+            "label": "Veiled WatchWest",
+            "position_m": [
+              -11.44,
+              3.12,
+              2.92
+            ],
+            "capture_position_m": [
+              -11.44,
+              3.12,
+              2.92
+            ],
+            "status": "conditional",
+            "note": "Ambush post installed with the fitted slide route; triggered by cache theft.",
+            "source": "SandAmbush.install"
+          },
+          {
+            "kind": "archer",
+            "label": "Veiled WatchEast",
+            "position_m": [
+              11.44,
+              3.12,
+              -6.5
+            ],
+            "capture_position_m": [
+              11.44,
+              3.12,
+              -6.5
+            ],
+            "status": "conditional",
+            "note": "Ambush post installed with the fitted slide route; triggered by cache theft.",
+            "source": "SandAmbush.install"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -16682,6 +20654,58 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "VaultReward",
+            "position_m": [
+              2.78,
+              -0.9782,
+              -10.0
+            ],
+            "capture_position_m": [
+              2.78,
+              -0.9782,
+              -10.0
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Alternative to the shrine key; only a gold reward in cache mode. Current return-mode position shown; older layouts use original marker.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 45
+          },
+          {
+            "kind": "relic",
+            "label": "Mask of Ra key",
+            "position_m": [
+              2.78,
+              -0.9782,
+              -10.0
+            ],
+            "capture_position_m": [
+              2.78,
+              -0.9782,
+              -10.0
+            ],
+            "status": "conditional",
+            "note": "Shrine reward when key mode is active; the same marker may instead spawn a gold cache. Return-mode position shown (older layouts use original marker).",
+            "source": "ShrineReturnStage._prepare_room / DungeonRunPopulator.populate"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -16864,6 +20888,60 @@
         ],
         "tombs": 11,
         "percent": 11.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint0",
+            "position_m": [
+              -4.5,
+              -3.8,
+              4.0
+            ],
+            "capture_position_m": [
+              -4.5,
+              -3.8,
+              4.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint1",
+            "position_m": [
+              4.5,
+              -3.8,
+              -4.0
+            ],
+            "capture_position_m": [
+              4.5,
+              -3.8,
+              -4.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -17041,6 +21119,60 @@
         ],
         "tombs": 5,
         "percent": 5.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint0",
+            "position_m": [
+              -4.5,
+              -3.8,
+              4.0
+            ],
+            "capture_position_m": [
+              -4.5,
+              -3.8,
+              4.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint1",
+            "position_m": [
+              4.5,
+              -3.8,
+              -4.0
+            ],
+            "capture_position_m": [
+              4.5,
+              -3.8,
+              -4.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -17192,6 +21324,41 @@
         ],
         "tombs": 3,
         "percent": 3.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "OptionalCache",
+            "position_m": [
+              10.0,
+              -3.15,
+              -6.0
+            ],
+            "capture_position_m": [
+              10.0,
+              -3.15,
+              -6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 45
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -17404,6 +21571,58 @@
         ],
         "tombs": 40,
         "percent": 40.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "QuietGold",
+            "position_m": [
+              6.0,
+              -5.0,
+              0.0
+            ],
+            "capture_position_m": [
+              6.0,
+              -5.0,
+              0.0
+            ],
+            "status": "conditional",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted. Spawn roll 0.6.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 0.6,
+            "base_value": 8
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCase emergence",
+            "position_m": [
+              -13.67,
+              -1.97,
+              -6.0
+            ],
+            "capture_position_m": [
+              -13.67,
+              -1.97,
+              -6.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 1,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -17602,6 +21821,145 @@
         ],
         "tombs": 23,
         "percent": 23.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "mummy",
+            "label": "CourtSarcophagus-1 emergence",
+            "position_m": [
+              -21.87,
+              -4.97,
+              6.02
+            ],
+            "capture_position_m": [
+              -21.87,
+              -4.97,
+              6.02
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "gold",
+            "label": "LowerTombCache-1",
+            "position_m": [
+              -19.0,
+              -5.0,
+              9.5
+            ],
+            "capture_position_m": [
+              -19.0,
+              -5.0,
+              9.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "mummy",
+            "label": "CourtSarcophagus1 emergence",
+            "position_m": [
+              21.87,
+              -4.97,
+              6.02
+            ],
+            "capture_position_m": [
+              21.87,
+              -4.97,
+              6.02
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "gold",
+            "label": "LowerTombCache1",
+            "position_m": [
+              19.0,
+              -5.0,
+              9.5
+            ],
+            "capture_position_m": [
+              19.0,
+              -5.0,
+              9.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "sentinel",
+            "label": "WestSentinel",
+            "position_m": [
+              -3.46,
+              -3.0,
+              8.24
+            ],
+            "capture_position_m": [
+              -3.46,
+              -3.0,
+              8.24
+            ],
+            "status": "authored",
+            "note": "Saved statue post. Activation and attack behaviour depend on campaign role and theft.",
+            "source": "res://scenes/npcs/sentinel/ziggurat_sentinel.gd"
+          },
+          {
+            "kind": "sentinel",
+            "label": "EastSentinel",
+            "position_m": [
+              3.46,
+              -3.0,
+              8.24
+            ],
+            "capture_position_m": [
+              3.46,
+              -3.0,
+              8.24
+            ],
+            "status": "authored",
+            "note": "Saved statue post. Activation and attack behaviour depend on campaign role and theft.",
+            "source": "res://scenes/npcs/sentinel/ziggurat_sentinel.gd"
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              0.0,
+              -3.0,
+              6.0
+            ],
+            "capture_position_m": [
+              0.0,
+              -3.0,
+              6.0
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 2,
+          "sentinel": 2
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -17795,6 +22153,111 @@
         ],
         "tombs": 18,
         "percent": 18.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "mummy",
+            "label": "CourtSarcophagus-1 emergence",
+            "position_m": [
+              -17.0,
+              -4.97,
+              7.65
+            ],
+            "capture_position_m": [
+              -17.0,
+              -4.97,
+              7.65
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "gold",
+            "label": "LowerTombCache-1",
+            "position_m": [
+              -19.0,
+              -5.0,
+              9.5
+            ],
+            "capture_position_m": [
+              -19.0,
+              -5.0,
+              9.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "mummy",
+            "label": "CourtSarcophagus1 emergence",
+            "position_m": [
+              17.0,
+              -4.97,
+              7.65
+            ],
+            "capture_position_m": [
+              17.0,
+              -4.97,
+              7.65
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "gold",
+            "label": "LowerTombCache1",
+            "position_m": [
+              19.0,
+              -5.0,
+              9.5
+            ],
+            "capture_position_m": [
+              19.0,
+              -5.0,
+              9.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          },
+          {
+            "kind": "relic",
+            "label": "Main relic",
+            "position_m": [
+              0.0,
+              -3.0,
+              6.0
+            ],
+            "capture_position_m": [
+              0.0,
+              -3.0,
+              6.0
+            ],
+            "status": "conditional",
+            "note": "MainRelic insert origin when this shell is selected as the sanctum. Other shells/roles omit it.",
+            "source": "DungeonRunPopulator._populate_sanctum"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 1,
+          "archer": 0,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -18001,6 +22464,60 @@
         ],
         "tombs": 35,
         "percent": 35.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint0",
+            "position_m": [
+              3.5,
+              0.2,
+              3.5
+            ],
+            "capture_position_m": [
+              3.5,
+              0.2,
+              3.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint1",
+            "position_m": [
+              -16.0,
+              -1.8,
+              12.0
+            ],
+            "capture_position_m": [
+              -16.0,
+              -1.8,
+              12.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -18183,6 +22700,60 @@
         ],
         "tombs": 10,
         "percent": 10.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint0",
+            "position_m": [
+              3.5,
+              0.2,
+              3.5
+            ],
+            "capture_position_m": [
+              3.5,
+              0.2,
+              3.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint1",
+            "position_m": [
+              -16.0,
+              -1.8,
+              12.0
+            ],
+            "capture_position_m": [
+              -16.0,
+              -1.8,
+              12.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -18364,6 +22935,60 @@
         ],
         "tombs": 9,
         "percent": 9.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint0",
+            "position_m": [
+              3.5,
+              0.2,
+              3.5
+            ],
+            "capture_position_m": [
+              3.5,
+              0.2,
+              3.5
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint1",
+            "position_m": [
+              -16.0,
+              -1.8,
+              12.0
+            ],
+            "capture_position_m": [
+              -16.0,
+              -1.8,
+              12.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -18517,6 +23142,41 @@
         ],
         "tombs": 5,
         "percent": 5.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "UpperLandingGold",
+            "position_m": [
+              8.0,
+              0.3,
+              -8.0
+            ],
+            "capture_position_m": [
+              8.0,
+              0.3,
+              -8.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -18682,6 +23342,41 @@
         ],
         "tombs": 17,
         "percent": 17.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "UpperLandingGold",
+            "position_m": [
+              0.0,
+              0.3,
+              10.7
+            ],
+            "capture_position_m": [
+              0.0,
+              0.3,
+              10.7
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -18847,6 +23542,74 @@
         ],
         "tombs": 26,
         "percent": 26.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -19062,6 +23825,74 @@
         ],
         "tombs": 12,
         "percent": 12.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -19312,6 +24143,74 @@
         ],
         "tombs": 72,
         "percent": 72.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -6.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -6.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -6.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -6.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -6.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -6.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -19494,6 +24393,56 @@
         ],
         "tombs": 35,
         "percent": 35.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "mummy",
+            "label": "Coffin0_1 emergence",
+            "position_m": [
+              -5.2,
+              -1.82,
+              -4.0
+            ],
+            "capture_position_m": [
+              -5.2,
+              -1.82,
+              -4.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "mummy",
+            "label": "Coffin2_3 emergence",
+            "position_m": [
+              5.2,
+              -1.82,
+              4.0
+            ],
+            "capture_position_m": [
+              5.2,
+              -1.82,
+              4.0
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -19664,6 +24613,74 @@
         ],
         "tombs": 31,
         "percent": 31.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -19924,6 +24941,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -20171,6 +25203,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -20418,6 +25465,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -20678,6 +25740,21 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -20827,6 +25904,74 @@
         ],
         "tombs": 10,
         "percent": 10.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -20970,6 +26115,74 @@
         ],
         "tombs": 4,
         "percent": 4.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Treasury cache",
+            "position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "capture_position_m": [
+              0.0,
+              -1.4,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Treasury-route revision only; base value 35, optional reward.",
+            "source": "ShrineReturnStage._prepare_room",
+            "base_value": 35
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard west",
+            "position_m": [
+              -6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              -6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          },
+          {
+            "kind": "archer",
+            "label": "Treasury guard east",
+            "position_m": [
+              6.1,
+              -2,
+              -10.3
+            ],
+            "capture_position_m": [
+              6.1,
+              -2.0,
+              -10.3
+            ],
+            "status": "conditional",
+            "note": "Alternative post opposite the fitted escape passage; one guard if a reward is present.",
+            "source": "CampaignRanged._guard_treasury"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 2,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -21217,6 +26430,98 @@
         ],
         "tombs": 99,
         "percent": 99.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint2",
+            "position_m": [
+              -1.1,
+              -2.0,
+              5.8
+            ],
+            "capture_position_m": [
+              -1.1,
+              -2.0,
+              5.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 24
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint3",
+            "position_m": [
+              1.1,
+              -2.0,
+              -5.8
+            ],
+            "capture_position_m": [
+              1.1,
+              -2.0,
+              -5.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 16
+          },
+          {
+            "kind": "gold",
+            "label": "AlcoveGoldEntry",
+            "position_m": [
+              -3.03,
+              -2.0,
+              -1.8
+            ],
+            "capture_position_m": [
+              -3.03,
+              -2.0,
+              -1.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 16
+          },
+          {
+            "kind": "gold",
+            "label": "AlcoveGoldExit",
+            "position_m": [
+              3.03,
+              -2.0,
+              1.8
+            ],
+            "capture_position_m": [
+              3.03,
+              -2.0,
+              1.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 16
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 4,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -21456,6 +26761,113 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -1.8,
+              -2.0,
+              1.7
+            ],
+            "capture_position_m": [
+              -1.8,
+              -2.0,
+              1.7
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 22
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              0.0,
+              -2.0,
+              1.7
+            ],
+            "capture_position_m": [
+              0.0,
+              -2.0,
+              1.7
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 30
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint2",
+            "position_m": [
+              1.8,
+              -2.0,
+              1.7
+            ],
+            "capture_position_m": [
+              1.8,
+              -2.0,
+              1.7
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 22
+          },
+          {
+            "kind": "mummy",
+            "label": "Sarcophagus emergence",
+            "position_m": [
+              -5.67,
+              -1.97,
+              -1.7
+            ],
+            "capture_position_m": [
+              -5.67,
+              -1.97,
+              -1.7
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          },
+          {
+            "kind": "mummy",
+            "label": "WallCaseRight emergence",
+            "position_m": [
+              5.67,
+              -1.97,
+              -1.7
+            ],
+            "capture_position_m": [
+              5.67,
+              -1.97,
+              -1.7
+            ],
+            "status": "conditional",
+            "note": "Open wall-case emergence candidate. Director checks navigation, clearance and pressure; excludes shrine/puzzle rooms.",
+            "source": "RelicHuntController.configure / sarcophagus Arrival"
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 3,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -21613,6 +27025,60 @@
         ],
         "tombs": 9,
         "percent": 9.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              3.0,
+              -2.0,
+              8.8
+            ],
+            "capture_position_m": [
+              3.0,
+              -2.0,
+              8.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 100
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              5.5,
+              -2.0,
+              8.8
+            ],
+            "capture_position_m": [
+              5.5,
+              -2.0,
+              8.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 80
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -21764,6 +27230,21 @@
         ],
         "tombs": 12,
         "percent": 12.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -21971,6 +27452,60 @@
         ],
         "tombs": 36,
         "percent": 36.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint0",
+            "position_m": [
+              -15.0,
+              -1.8,
+              7.0
+            ],
+            "capture_position_m": [
+              -15.0,
+              -1.8,
+              7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          },
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldPoint1",
+            "position_m": [
+              15.0,
+              -1.8,
+              -7.0
+            ],
+            "capture_position_m": [
+              15.0,
+              -1.8,
+              -7.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 8
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -22151,6 +27686,41 @@
         ],
         "tombs": 18,
         "percent": 18.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Prize5036",
+            "position_m": [
+              -5.15,
+              -1.884,
+              -6.0
+            ],
+            "capture_position_m": [
+              -5.15,
+              -1.884,
+              -6.0
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 10
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -22415,6 +27985,79 @@
         ],
         "tombs": 100,
         "percent": 100.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint0",
+            "position_m": [
+              -0.68,
+              -2.0,
+              2.78
+            ],
+            "capture_position_m": [
+              -0.68,
+              -2.0,
+              2.78
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 65
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint1",
+            "position_m": [
+              0.64,
+              -2.0,
+              2.78
+            ],
+            "capture_position_m": [
+              0.64,
+              -2.0,
+              2.78
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 100
+          },
+          {
+            "kind": "gold",
+            "label": "GoldSpawnPoint2",
+            "position_m": [
+              1.96,
+              -2.0,
+              2.78
+            ],
+            "capture_position_m": [
+              1.96,
+              -2.0,
+              2.78
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 65
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 3,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     },
     {
@@ -22577,6 +28220,41 @@
         ],
         "tombs": 2,
         "percent": 2.0
+      },
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [
+          {
+            "kind": "gold",
+            "label": "Gameplay/GoldSpawnPointRearOffering",
+            "position_m": [
+              0.0,
+              -2.0,
+              7.8
+            ],
+            "capture_position_m": [
+              0.0,
+              -2.0,
+              7.8
+            ],
+            "status": "authored",
+            "note": "Authored gold marker; value scales with depth, collected loot stays depleted.",
+            "source": "DungeonRunPopulator.populate / gold_spawn_point",
+            "chance": 1.0,
+            "base_value": 28
+          }
+        ],
+        "counts_by_kind": {
+          "gold": 1,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
       }
     }
   ],

@@ -461,6 +461,23 @@ grid.addEventListener("change", toggleGrid);
 toggle.addEventListener("click", () => { grid.checked = !grid.checked; toggleGrid(); });
 toggleGrid();
 
+const placementToggle = document.querySelector("#placements-toggle");
+const placementViewerToggle = document.querySelector("#toggle-placement-view");
+function updatePlacementToggle() {
+  document.body.classList.toggle("no-placement-sites", !placementToggle.checked);
+  placementViewerToggle.textContent = placementToggle.checked ? "Hide sites" : "Show sites";
+}
+placementToggle.addEventListener("change", updatePlacementToggle);
+placementViewerToggle.addEventListener("click", () => {
+  placementToggle.checked = !placementToggle.checked;
+  updatePlacementToggle();
+});
+for (const control of document.querySelectorAll("[data-placement]")) {
+  control.addEventListener("change", () => document.body.classList.toggle(
+    "no-placement-" + control.dataset.placement, !control.checked));
+}
+updatePlacementToggle();
+
 const dialog = document.querySelector("#viewer");
 const full = document.querySelector("#full-image");
 let selection = null;
@@ -471,6 +488,10 @@ function showImage(link, review = !panel.hidden) {
   document.querySelector("#full-frame .plan")?.remove();
   toggle.hidden = !plan;
   if (plan) full.after(plan.cloneNode(true));
+  const placementPlan = link.querySelector(".placement-plan");
+  document.querySelector("#full-frame .placement-plan")?.remove();
+  placementViewerToggle.hidden = !placementPlan;
+  if (placementPlan) document.querySelector("#full-frame").append(placementPlan.cloneNode(true));
   full.alt = link.querySelector("img").alt;
   document.querySelector("#view-title").textContent = link.dataset.title;
   document.querySelector("#original").href = link.href;
