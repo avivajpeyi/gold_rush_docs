@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gold Rush · Art references</title>
+  <title>Gold Rush · Tomb interiors</title>
   <link rel="stylesheet" href="style.css">
   <style>
     main { max-width: 1480px }
@@ -12,13 +12,29 @@
     h2 { font-size:clamp(24px,3vw,32px); letter-spacing:-.03em }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr)); gap:30px 24px }
     figure { margin:0; scroll-margin-top:20px }
-    figure:target img { outline:2px solid var(--gold) }
-    figure a { display:block; cursor:zoom-in }
+    figure:target .crop { outline:2px solid var(--gold) }
+    figure .crop { display:block; cursor:zoom-in }
     figure img { display:block; width:100%; aspect-ratio:16/9; background:#1c2227; border-radius:6px }
     h3 { margin:14px 0 5px; font-size:19px }
     figcaption p { color:#c2c7c9; line-height:1.5; margin:0; max-width:65ch }
     .viewer-bottom { flex-wrap:wrap }
     #caption { font-size:14px; line-height:1.5; color:#c2c7c9; margin-bottom:0 }
+    header { max-width:100% }
+    .intro { max-width:72ch }
+    .crop { overflow:hidden; border-radius:6px; aspect-ratio:16/9; background:#1c2227 }
+    .crop img, #frame.detail img { transform-origin:0 0; transform:scale(var(--zoom)) translate(var(--x),var(--y)) }
+    .crop:hover { outline:2px solid var(--gold) }
+    section { padding-top:28px }
+    h2 { margin:8px 0 }
+    section > p { margin:0 0 24px; line-height:1.55; color:#c2c7c9 }
+    .assets { display:flex; gap:6px 16px; flex-wrap:wrap; margin-top:12px; font-size:13px }
+    .assets a { overflow-wrap:anywhere }
+    #frame { width:min(100%,102vh); margin:auto; aspect-ratio:16/9; overflow:hidden }
+    #frame img { width:100%; height:100%; display:block }
+    .viewer-bar { flex-wrap:wrap; padding:8px 0 }
+    .viewer-bar p { margin:0 auto 0 0 }
+    .viewer-bottom button { font-size:14px }
+    @media(max-width:600px) { .viewer-bar p { flex-basis:100% } }
   </style>
 </head>
 <body>
@@ -30,175 +46,171 @@
     <a href="references.html" aria-current="page">Art references</a>
   </nav>
   <header>
-    <div class="eyebrow">Gold Rush / Art library</div>
-    <h1>Art references<span class="accent">.</span></h1>
-    <p class="intro">20 images from <a href="https://syntystore.com/products/polygon-ancient-egypt">Synty Studios’ POLYGON Ancient Egypt</a> with design notes for Gold Rush. See the <a href="index.html">room atlas</a> for in-game screenshots.</p>
+    <div class="eyebrow">Gold Rush / Art references</div>
+    <h1>Tomb interiors<span class="accent">.</span></h1>
+    <p class="intro">Build the stone enclosure first. Use paint to frame a landmark, firelight to reveal the route and a small group of objects to explain the room. Leave enough bare stone for each detail to stand out.</p>
+    <p class="note">Select a detail to see the whole scene. Asset links suggest pieces to try in Gold Rush. Artwork from <a href="https://syntystore.com/products/polygon-ancient-egypt">Synty Studios’ POLYGON Ancient Egypt</a>.</p>
   </header>
   <nav class="jump" aria-label="Sections">
-    <a href="#tombs">Tombs &amp; lighting</a>
-    <a href="#figures">Characters &amp; props</a>
-    <a href="#places">Architecture &amp; daily life</a>
+    <a href="#structure">Stonework &amp; paint</a>
+    <a href="#light">Light &amp; movement</a>
+    <a href="#ritual">What happened here?</a>
+    <a href="#review">Room review</a>
+    <a href="reference-archive.html">All 20 source images ↗</a>
   </nav>
-  <section id="tombs">
-    <h2>Tombs &amp; lighting</h2>
+  <section id="structure">
+    <div class="eyebrow">01 / Essential</div>
+    <h2>Stonework &amp; paint</h2>
+    <p>Start with the surfaces the torch reaches first. A corridor can stop here.</p>
     <div class="grid">
-      <figure id="hall-of-guardians">
-        <a href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967"><img fetchpriority="high" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=960" alt="Hall of guardians"></a>
+      <figure id="ceiling-slabs-and-capitals">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967" style="--x:-26.855%; --y:0.000%; --zoom:2.1333">
+          <img fetchpriority="high" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=2048" alt="Ceiling slabs and capitals">
+        </a>
         <figcaption>
-          <h3>Hall of guardians</h3>
-          <p>Paired braziers frame the figures. Keep the centre aisle clear so a moving statue breaks the symmetry.</p>
+          <h3>Ceiling slabs and capitals</h3>
+          <p>Broad stone courses cross the ceiling. The flared column tops meet a continuous painted band just below it. Carry that band around the corners, then leave the centre of the ceiling plain.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Base_Ceiling_01">Base Ceiling 01</a> <a href="synty.html#SM_Bld_Pillar_Ornate_01">Pillar Ornate 01</a></div>
         </figcaption>
       </figure>
-      <figure id="the-mummy-wakes">
-        <a href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=960" alt="The mummy wakes"></a>
+      <figure id="a-painted-strip-between-plain-blocks">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:-17.334%; --y:0.000%; --zoom:1.9505">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="A painted strip between plain blocks">
+        </a>
         <figcaption>
-          <h3>The mummy wakes</h3>
-          <p>Place the relic low enough to see the coffin open behind it. Light the scarabs against the mural.</p>
+          <h3>A painted strip between plain blocks</h3>
+          <p>A narrow patterned border separates the mural from courses of bare stone. Align the border across wall modules and end the scene at a pier or doorway. Leave the lower blocks exposed to torchlight.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Trim_01">Trim 01</a> <a href="synty.html#SM_Bld_Trim_Corner_01">Trim Corner 01</a></div>
         </figcaption>
       </figure>
-      <figure id="burial-chamber">
-        <a href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=960" alt="Burial chamber"></a>
+      <figure id="one-large-figure-on-the-wall">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967" style="--x:-5.127%; --y:0.000%; --zoom:2.5761">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=2048" alt="One large figure on the wall">
+        </a>
         <figcaption>
-          <h3>Burial chamber</h3>
-          <p>Steps separate the raised sarcophagus from the fight below. Leave space to circle the altar.</p>
+          <h3>One large figure on the wall</h3>
+          <p>The painted figure fills a whole wall bay. A red line and flower border run behind it. Use one recognisable figure on the wall facing the entrance so the player can identify the room on the way back.</p>
         </figcaption>
       </figure>
-      <figure id="court-of-cats">
-        <a href="https://syntystore.com/cdn/shop/files/15_POL_Egypt_Cat.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/15_POL_Egypt_Cat.png?v=1723589967&amp;width=960" alt="Court of Cats"></a>
+      <figure id="colour-in-narrow-bands">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967" style="--x:0.000%; --y:-4.167%; --zoom:2.6771">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=2048" alt="Colour in narrow bands">
+        </a>
         <figcaption>
-          <h3>Court of Cats</h3>
-          <p>Repeat the cat silhouette in stone and shadow. Reserve the violet light for the ankh.</p>
-        </figcaption>
-      </figure>
-      <figure id="embalming-room">
-        <a href="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967&amp;width=960" alt="Embalming room"></a>
-        <figcaption>
-          <h3>Embalming room</h3>
-          <p>Group tools beside the wrapped body. Four jars on a raised table give the far wall a clear purpose.</p>
-        </figcaption>
-      </figure>
-      <figure id="garden-ambush">
-        <a href="https://syntystore.com/cdn/shop/files/17_POL_Egypt_Garden.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/17_POL_Egypt_Garden.png?v=1723589967&amp;width=960" alt="Garden ambush"></a>
-        <figcaption>
-          <h3>Garden ambush</h3>
-          <p>The braziers reveal the path below while the archer holds the high ground. Keep the bow visible against the water.</p>
+          <h3>Colour in narrow bands</h3>
+          <p>Green leaves, red triangles and dark outlines wrap the column. The broad stone between bands gives the eye a rest. Repeat one palette on the doorway and nearest column, keeping gold for the burial focus.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Pillar_Ornate_02">Pillar Ornate 02</a></div>
         </figcaption>
       </figure>
     </div>
   </section>
-  <section id="figures">
-    <h2>Characters &amp; props</h2>
+  <section id="light">
+    <div class="eyebrow">02 / Essential</div>
+    <h2>Light &amp; movement</h2>
+    <p>From the doorway, check what the player can see beyond the flame and where they can put their feet.</p>
     <div class="grid">
-      <figure id="mummies-and-coffins">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Mummies.png?v=1723590040"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Mummies.png?v=1723590040&amp;width=960" alt="Mummies and coffins"></a>
+      <figure id="warm-edges-cooler-distance">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967" style="--x:-20.215%; --y:-19.792%; --zoom:1.6623">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=2048" alt="Warm edges, cooler distance">
+        </a>
         <figcaption>
-          <h3>Mummies and coffins</h3>
-          <p>Compare the wrapped face, exposed skull and striped headdress at torch range. Each changes the outline of the head.</p>
+          <h3>Warm edges, cooler distance</h3>
+          <p>The two bowls light the sides of the aisle. The doorway behind the figures stays cooler and dimmer. Place the flames outside the player’s line of sight to the exit and check that the silhouettes still separate at low fuel.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Brazier_01">Brazier 01</a> <a href="synty.html#SM_Prop_Brazier_01_Insert_01">Brazier 01 Insert 01</a></div>
         </figcaption>
       </figure>
-      <figure id="animal-masks">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Chars3.png?v=1723590041"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Chars3.png?v=1723590041&amp;width=960" alt="Animal masks"></a>
+      <figure id="a-clear-floor-around-the-coffin">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:-34.180%; --y:-22.135%; --zoom:1.8124">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="A clear floor around the coffin">
+        </a>
         <figcaption>
-          <h3>Animal masks</h3>
-          <p>Jackal ears, a falcon crest and a long crocodile jaw give guardians distinct profiles even in shadow.</p>
+          <h3>A clear floor around the coffin</h3>
+          <p>The stair, tile seams and raised platform pick out a change of level. Keep the approach and the turn around the sarcophagus free of pots. Test the escape route while looking back at the mummy.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Stairs_Straight_01">Stairs Straight 01</a> <a href="synty.html#SM_Prop_Sarcophagus_Holder_01">Sarcophagus Holder 01</a></div>
         </figcaption>
       </figure>
-      <figure id="royal-dress">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Chars1.png?v=1723590040"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Chars1.png?v=1723590040&amp;width=960" alt="Royal dress"></a>
+      <figure id="debris-with-a-source">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:0.000%; --y:-27.604%; --zoom:2.3540">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="Debris with a source">
+        </a>
         <figcaption>
-          <h3>Royal dress</h3>
-          <p>Compare the silhouettes of the shield, staff and spear. Pick one strip of coloured cloth to echo on the weapon.</p>
+          <h3>Debris with a source</h3>
+          <p>Bones, coins and fragments collect beside the seated statues. Leave gaps between clusters. Put fallen stone beneath a damaged feature and keep the centre clear enough to read a pressure plate.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Limestone_Rubble_01">Limestone Rubble 01</a> <a href="synty.html#SM_Prop_Statue_Damaged_01">Statue Damaged 01</a></div>
         </figcaption>
       </figure>
-      <figure id="the-falcon-guardian">
-        <a href="https://syntystore.com/cdn/shop/files/16_POL_Egypt_Courtyard.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/16_POL_Egypt_Courtyard.png?v=1723589967&amp;width=960" alt="The falcon guardian"></a>
+      <figure id="metal-catches-a-small-light">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967" style="--x:-51.270%; --y:-48.872%; --zoom:2.2705">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=2048" alt="Metal catches a small light">
+        </a>
         <figcaption>
-          <h3>The falcon guardian</h3>
-          <p>A human figure beside the towering guard establishes scale. Leave room above the axe for its swing.</p>
-        </figcaption>
-      </figure>
-      <figure id="statues,-banners-and-furniture">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Items1.png?v=1723590040"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Items1.png?v=1723590040&amp;width=960" alt="Statues, banners and furniture"></a>
-        <figcaption>
-          <h3>Statues, banners and furniture</h3>
-          <p>Use a matching banner and throne to mark a shrine. A broken counterpart can hint at a missing statue.</p>
-        </figcaption>
-      </figure>
-      <figure id="treasure-and-symbols">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Items2.png?v=1723590041"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Items2.png?v=1723590041&amp;width=960" alt="Treasure and symbols"></a>
-        <figcaption>
-          <h3>Treasure and symbols</h3>
-          <p>Repeat a scarab or ankh relief near its matching relic. Keep loose coins away from the puzzle surface.</p>
+          <h3>Metal catches a small light</h3>
+          <p>The rims of vessels and the edges of coin stacks catch the fire while their sides stay dark. Test the pickup against these highlights. If everything sparkles, dull the nearby props before brightening the relic.</p>
         </figcaption>
       </figure>
     </div>
   </section>
-  <section id="places">
-    <h2>Architecture &amp; daily life</h2>
+  <section id="ritual">
+    <div class="eyebrow">03 / Room specific</div>
+    <h2>What happened here?</h2>
+    <p>Choose one activity or burial group. Repeating the same coffin, guards and treasure in every room weakens the clues.</p>
     <div class="grid">
-      <figure id="temple-gateway">
-        <a href="https://syntystore.com/cdn/shop/files/08_POL_Egypt_Template-Entrance.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/08_POL_Egypt_Template-Entrance.png?v=1723589967&amp;width=960" alt="Temple gateway"></a>
+      <figure id="crypt-upright-coffins">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:-34.277%; --y:-6.510%; --zoom:2.7162">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="Crypt · upright coffins">
+        </a>
         <figcaption>
-          <h3>Temple gateway</h3>
-          <p>Two sloping towers frame a distant pyramid. Check the view through the entrance before placing foreground statues.</p>
+          <h3>Crypt · upright coffins</h3>
+          <p>Painted lids lean against the back wall, with jars at their feet. Group secondary burials in a recess. Give the opening coffin a different orientation and enough clearance for the lid.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Sarcophagus_01">Sarcophagus 01</a> <a href="synty.html#SM_Prop_Sarcophagus_02">Sarcophagus 02</a></div>
         </figcaption>
       </figure>
-      <figure id="painted-colonnade">
-        <a href="https://syntystore.com/cdn/shop/files/11_POL_Egypt_Street.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/11_POL_Egypt_Street.png?v=1723589967&amp;width=960" alt="Painted colonnade"></a>
+      <figure id="royal-tomb-the-reveal">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967" style="--x:-37.109%; --y:0.000%; --zoom:1.8028">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=2048" alt="Royal tomb · the reveal">
+        </a>
         <figcaption>
-          <h3>Painted colonnade</h3>
-          <p>Cloth spans the gaps between columns. Repeat the trim at a consistent height to tie separate bays together.</p>
+          <h3>Royal tomb · the reveal</h3>
+          <p>The tilted gold lid, dark opening and standing attendants form one group. From the relic pickup position, keep the lid and the mummy’s head visible together. Check that the player’s torch does not hide the opening.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Sarcophagus_02">Sarcophagus 02</a> <a href="synty.html#SM_Prop_Statue_01">Statue 01</a></div>
         </figcaption>
       </figure>
-      <figure id="household-stores">
-        <a href="https://syntystore.com/cdn/shop/files/14_POL_Egypt_House2.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/14_POL_Egypt_House2.png?v=1723589967&amp;width=960" alt="Household stores"></a>
+      <figure id="embalming-room-four-jars">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967" style="--x:-41.309%; --y:-7.465%; --zoom:2.4556">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967&amp;width=2048" alt="Embalming room · four jars">
+        </a>
         <figcaption>
-          <h3>Household stores</h3>
-          <p>Stock shelves in clusters of baskets and jars. Leave empty stretches between them so the individual shapes stand out.</p>
+          <h3>Embalming room · four jars</h3>
+          <p>Four different heads form a single row on a painted stand. Repeat the spacing and let the dark mural frame the pale lids. Keep this group intact so it reads as a set across the room.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Canopic_Jar_01">Canopic Jar 01</a> <a href="synty.html#SM_Prop_Canopic_Jar_02">Canopic Jar 02</a> <a href="synty.html#SM_Prop_Canopic_Jar_03">Canopic Jar 03</a> <a href="synty.html#SM_Prop_Canopic_Jar_04">Canopic Jar 04</a></div>
         </figcaption>
       </figure>
-      <figure id="market-street">
-        <a href="https://syntystore.com/cdn/shop/files/21_POL_Egypt_Market.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/21_POL_Egypt_Market.png?v=1723589967&amp;width=960" alt="Market street"></a>
+      <figure id="embalming-room-a-working-surface">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967" style="--x:-21.973%; --y:-42.622%; --zoom:1.8618">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967&amp;width=2048" alt="Embalming room · a working surface">
+        </a>
         <figcaption>
-          <h3>Market street</h3>
-          <p>Stalls and awnings crowd the edges while a winding strip of sand stays open down the middle.</p>
-        </figcaption>
-      </figure>
-      <figure id="dockside-crane">
-        <a href="https://syntystore.com/cdn/shop/files/18_POL_Egypt_DockRoof.png?v=1723589967"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/18_POL_Egypt_DockRoof.png?v=1723589967&amp;width=960" alt="Dockside crane"></a>
-        <figcaption>
-          <h3>Dockside crane</h3>
-          <p>Trace the ropes from the crane to its load. Use the same visible connection for the Unfinished Tomb hoist.</p>
-        </figcaption>
-      </figure>
-      <figure id="temple-grounds-at-dusk">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Aerial2.png?v=1723590041"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Aerial2.png?v=1723590041&amp;width=960" alt="Temple grounds at dusk"></a>
-        <figcaption>
-          <h3>Temple grounds at dusk</h3>
-          <p>Look for the pools of light at gates and crossings. Dark stretches between them make each turn easier to spot.</p>
-        </figcaption>
-      </figure>
-      <figure id="riverfront-rooftops">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Aerial-Shore.png?v=1723590044"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Aerial-Shore.png?v=1723590044&amp;width=960" alt="Riverfront rooftops"></a>
-        <figcaption>
-          <h3>Riverfront rooftops</h3>
-          <p>Stairs link the quay to the roof terraces. Check where a player on the upper path can see the route below.</p>
-        </figcaption>
-      </figure>
-      <figure id="desert-settlement">
-        <a href="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Aerial1.png?v=1723590041"><img loading="lazy" src="https://syntystore.com/cdn/shop/files/00_POL_Egypt_Aerial1.png?v=1723590041&amp;width=960" alt="Desert settlement"></a>
-        <figcaption>
-          <h3>Desert settlement</h3>
-          <p>Follow the broad road from the temple steps into smaller lanes. The palms mark junctions from above.</p>
+          <h3>Embalming room · a working surface</h3>
+          <p>Blades lie together on a low table beside the body, with a bowl underneath. Put tools within arm’s reach of the slab. A single lamp can show the relationship between the two surfaces.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Embalming_Table_01">Embalming Table 01</a> <a href="synty.html#SM_Prop_Embalming_Tool_01">Embalming Tool 01</a></div>
         </figcaption>
       </figure>
     </div>
   </section>
-  <footer>Artwork © Synty Studios · <a href="#top">Back to top ↑</a></footer>
+  <section id="review">
+    <div class="eyebrow">04 / In game</div>
+    <h2>Review from the doorway</h2>
+    <p>Compare the <a href="index.html">room atlas</a> views at normal and low torch fuel. Walk the room in both directions.</p>
+    <div class="grid">
+      <div><h3>At the threshold</h3><p>Can you name the room from one feature? If a row of flames hides it, move the bowls to the sides. If every wall has a mural, strip one back to stone.</p></div>
+      <div><h3>On the way out</h3><p>Can you spot the step, trap and exit while backing away? Move loose props to the edges. Keep the brightest metal highlight on something worth approaching.</p></div>
+    </div>
+  </section>
+  <footer>Artwork © Synty Studios · <a href="reference-archive.html">Source gallery</a> · <a href="#top">Back to top ↑</a></footer>
 </main>
 <dialog aria-labelledby="title">
-  <div class="viewer-bar"><p id="title" aria-live="polite"></p><button id="close">Close</button></div>
-  <img id="full-image" alt="">
+  <div class="viewer-bar"><p id="title" aria-live="polite"></p><button id="toggle">Show detail</button><button id="close">Close</button></div>
+  <div id="frame"><img id="full-image" alt=""></div>
   <p id="caption"></p>
   <div class="viewer-bottom">
     <button id="prev">← Previous</button>
@@ -208,14 +220,23 @@
 </dialog>
 <script>
   const viewer = document.querySelector('dialog');
-  const links = [...document.querySelectorAll('figure a')];
+  const links = [...document.querySelectorAll('.crop')];
+  const frame = document.querySelector('#frame');
+  const toggle = document.querySelector('#toggle');
+  function detail(enabled) {
+    frame.classList.toggle('detail', enabled);
+    toggle.textContent = enabled ? 'Show scene' : 'Show detail';
+  }
+  toggle.onclick = () => detail(!frame.classList.contains('detail'));
   let current;
   function show(index) {
     current = (index + links.length) % links.length;
     const link = links[current];
     const image = document.querySelector('#full-image');
     image.alt = link.querySelector('img').alt;
-    image.src = link.href;
+    frame.style.cssText = link.style.cssText;
+    detail(false);
+    image.src = link.querySelector('img').src;
     document.querySelector('#title').textContent = (current + 1) + ' / ' + links.length + ' · ' + image.alt;
     document.querySelector('#caption').textContent = link.parentElement.querySelector('p').textContent;
     document.querySelector('#original').href = link.href;
