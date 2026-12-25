@@ -47,6 +47,15 @@ count. Unknown bakes are not counted. Sort by largest nav rise to find vertical
 rooms. An entrance treatment/experimental-studies section explains the
 independent entrance designs without double-counting their host rooms.
 
+The top-down placement overlay marks authored and conditional gold, relic,
+archer, mummy and sentinel sites. Expand each room's placement details for the
+room-local X/Y/Z elevation, base gold and source/status, or [download placement
+sites CSV](site/room-placements.csv). These are design locations, not observed
+campaign populations. Procedurally selected small gold, moving actors, trap
+spawns and depleted rewards can differ. The dashed outline marks conditional
+sites; it does not indicate measured spawn frequency. Legacy unused mummy
+markers are excluded.
+
 **[Browse the searchable gallery](https://avivajpeyi.github.io/gold_rush_docs/)** ·
 [Capture metadata](site/rooms.json)
 
