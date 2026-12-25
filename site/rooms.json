@@ -1,7 +1,8 @@
 {
   "version": 1,
   "room_count": 114,
-  "image_count": 342,
+  "image_count": 390,
+  "supplemental_reviewed_rooms": 24,
   "capture": {
     "size": [
       960,
@@ -66,6 +67,38 @@
             3.1,
             -9.5
           ]
+        },
+        {
+          "eye": [
+            -5.658,
+            1.55,
+            -8.208
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north west · elevation -0.0 m",
+          "sha256": "9e89fce623becdab117db451bcbcfa1db109bc02a7eb09586c10c09ba8d67718",
+          "source": "floor-supported sample",
+          "target": [
+            -5.658,
+            1.55,
+            1.792
+          ]
+        },
+        {
+          "eye": [
+            6.908,
+            1.55,
+            3.917
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from south east · elevation -0.0 m",
+          "sha256": "331edd028557510c99573a85a82dc2aa24e8b0c5b3e6d1cb7f866c9c3e6b4dc1",
+          "source": "floor-supported sample",
+          "target": [
+            -3.092,
+            1.55,
+            3.917
+          ]
         }
       ],
       "cutaway": {
@@ -78,7 +111,9 @@
       "image_hashes": {
         "top.webp": "5673f6fd82a98b568d735e6ad6ba379d2b999856bc15d12767584d42a8bf2d5e",
         "interior-1.webp": "53371339a4839f87d505beb3212f18c447f4dc104d4a6c6663d7a658d0fb2bf0",
-        "interior-2.webp": "b8a1dc410f4fd7ab0f88727080af7fa41b788d79cced5b8111ed0cb0f85ea977"
+        "interior-2.webp": "b8a1dc410f4fd7ab0f88727080af7fa41b788d79cced5b8111ed0cb0f85ea977",
+        "interior-3.webp": "9e89fce623becdab117db451bcbcfa1db109bc02a7eb09586c10c09ba8d67718",
+        "interior-4.webp": "331edd028557510c99573a85a82dc2aa24e8b0c5b3e6d1cb7f866c9c3e6b4dc1"
       },
       "images_updated_on": "2026-12-25",
       "name": "Anubis Burial Chamber",
@@ -136,6 +171,7 @@
         "Optional doorway",
         "Single doorway"
       ],
+      "extra_source_hash": "bd8f975c7ba16b466eb17c57c75b9ad8732a28219f07292507b291e49bd05f4e",
       "usage": {
         "connected": {
           "1": 16
@@ -256,6 +292,38 @@
             0.0,
             -3.0
           ]
+        },
+        {
+          "eye": [
+            3.2,
+            -0.45,
+            3.2
+          ],
+          "file": "interior-3.webp",
+          "label": "Return",
+          "sha256": "ff4d5c769fe9603d8628385f731e0aeab801473753530b81d575afc6037c67d9",
+          "source": "curated review pose",
+          "target": [
+            0.0,
+            -0.5,
+            10.0
+          ]
+        },
+        {
+          "eye": [
+            9.3,
+            -0.45,
+            -3.5
+          ],
+          "file": "interior-4.webp",
+          "label": "East frieze",
+          "sha256": "3c48ba735e0d43a11a0202bf4910380d54014430ba130101bbcddef8cefd8a4d",
+          "source": "curated review pose",
+          "target": [
+            11.55,
+            1.1,
+            -3.5
+          ]
         }
       ],
       "cutaway": {
@@ -268,7 +336,9 @@
       "image_hashes": {
         "top.webp": "7d95d7496cb16d9760922ccc8607307108333e8074ce70ab52946e2d764debc3",
         "interior-1.webp": "50b2a66a32143ed73d871cdb13261ec045ec8d40b4f6770e59fee2c7e441ce54",
-        "interior-2.webp": "67f0bd9a5573de2185bb3aeba2b3448f1fe16d50dadb9d06366b95576e7c98d6"
+        "interior-2.webp": "67f0bd9a5573de2185bb3aeba2b3448f1fe16d50dadb9d06366b95576e7c98d6",
+        "interior-3.webp": "ff4d5c769fe9603d8628385f731e0aeab801473753530b81d575afc6037c67d9",
+        "interior-4.webp": "3c48ba735e0d43a11a0202bf4910380d54014430ba130101bbcddef8cefd8a4d"
       },
       "images_updated_on": "2026-12-24",
       "name": "Anubis Trial",
@@ -326,6 +396,7 @@
         "Puzzle",
         "Single doorway"
       ],
+      "extra_source_hash": "c967bd8b7ce8ba1168eb00f5a159c841b9c0b6e6431ec524e82486f52c5148e2",
       "usage": {
         "connected": {
           "1": 100
@@ -547,6 +618,38 @@
             1.3,
             0.0
           ]
+        },
+        {
+          "eye": [
+            5.333,
+            -0.45,
+            -4.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north east · elevation -2.0 m",
+          "sha256": "03d46baad88d2590b54685a42c859bddb61ed2fb064b66e74413583e3a4d4789",
+          "source": "floor-supported sample",
+          "target": [
+            -4.667,
+            -0.45,
+            -4.0
+          ]
+        },
+        {
+          "eye": [
+            -2.667,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from west · elevation -2.0 m",
+          "sha256": "cbaeaeedfa25ceef62a8eeede53c645ea17fec5464b9f7b2164ad0211a5b4bfd",
+          "source": "floor-supported sample",
+          "target": [
+            7.305,
+            -1.198,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -559,7 +662,9 @@
       "image_hashes": {
         "top.webp": "121d4a3daa062e596a858dcdb96a87c60ee10f6d4a271ee74254cbd1a91ae667",
         "interior-1.webp": "9529054f408b0160b29149b30df5479deb4595c6369a66eaa48651dbcfb8eb41",
-        "interior-2.webp": "902cd55e522faf158d1419f2a7499e55a37bd5390c58c833ccb940433894fcf3"
+        "interior-2.webp": "902cd55e522faf158d1419f2a7499e55a37bd5390c58c833ccb940433894fcf3",
+        "interior-3.webp": "03d46baad88d2590b54685a42c859bddb61ed2fb064b66e74413583e3a4d4789",
+        "interior-4.webp": "cbaeaeedfa25ceef62a8eeede53c645ea17fec5464b9f7b2164ad0211a5b4bfd"
       },
       "images_updated_on": "2026-12-24",
       "name": "Awakening of the Gods",
@@ -617,6 +722,7 @@
         "Puzzle",
         "Single doorway"
       ],
+      "extra_source_hash": "76baecd4441328c38553416f466bf71c08943729c300558413ac7f1fe91aa51d",
       "usage": {
         "connected": {
           "1": 36
@@ -737,6 +843,38 @@
             -1.5,
             -7.0
           ]
+        },
+        {
+          "eye": [
+            9.7,
+            -0.35,
+            -2.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Pit",
+          "sha256": "5b5adfc1dd65af7763714628b726f719ce0bd17280ba35d382c0f1dafaac5712",
+          "source": "authored review marker",
+          "target": [
+            -1.0,
+            -2.0,
+            1.0
+          ]
+        },
+        {
+          "eye": [
+            -8.0,
+            -0.45,
+            -10.667
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from north west · elevation -2.0 m",
+          "sha256": "9963abb5581a3855b26448f3c21fa7112ce0641e36d981551ca5d3a473dd6368",
+          "source": "floor-supported sample",
+          "target": [
+            2.0,
+            -0.45,
+            -10.667
+          ]
         }
       ],
       "cutaway": {
@@ -749,7 +887,9 @@
       "image_hashes": {
         "top.webp": "f5705222772cfb4fd2a86328d9c57e6649b59f4bfa936d02643db50cb6956c9b",
         "interior-1.webp": "22e9d55cf6c83b33a7bf3a0a184a7bdd69b6d644c02c61633c98c78bcc8a6d9c",
-        "interior-2.webp": "c7b7a1cd30763e0d0254d6e72dea22cdc96edf371e8f5c41d263c9143a43317f"
+        "interior-2.webp": "c7b7a1cd30763e0d0254d6e72dea22cdc96edf371e8f5c41d263c9143a43317f",
+        "interior-3.webp": "5b5adfc1dd65af7763714628b726f719ce0bd17280ba35d382c0f1dafaac5712",
+        "interior-4.webp": "9963abb5581a3855b26448f3c21fa7112ce0641e36d981551ca5d3a473dd6368"
       },
       "images_updated_on": "2026-12-24",
       "name": "Black Pit Causeway Chamber",
@@ -815,6 +955,7 @@
         "Nav rise <1 m",
         "Trap"
       ],
+      "extra_source_hash": "89e7fe1cb827c870ac4522a95e5b9361c085f8a525dc8cc92b2853cc2d563bff",
       "usage": {
         "connected": {
           "2": 11
@@ -950,6 +1091,38 @@
             -1.8,
             9.5
           ]
+        },
+        {
+          "eye": [
+            -5.333,
+            -3.022,
+            4.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from south west · elevation -4.6 m",
+          "sha256": "993135ecbc954f5f32ea064f44de1960851663ae4564fdd7d0180c6dcfc73e56",
+          "source": "floor-supported sample",
+          "target": [
+            2.663,
+            -3.321,
+            -1.997
+          ]
+        },
+        {
+          "eye": [
+            4.0,
+            -0.35,
+            10.6
+          ],
+          "file": "interior-4.webp",
+          "label": "Return",
+          "sha256": "a9c87155469ab66f7224611bb54816d7b8d21da739e67dc8bafa5262b5a16c35",
+          "source": "authored review marker",
+          "target": [
+            -3.0,
+            -4.0,
+            6.0
+          ]
         }
       ],
       "cutaway": {
@@ -962,7 +1135,9 @@
       "image_hashes": {
         "top.webp": "de30b9cdfba1f65f7c7bf83a9fa3dbf8b2b19aedc605cf73064cdd62e5b06254",
         "interior-1.webp": "7e6755bda876bc7773d50c2016192148e46918f2839a0189e9efa3ef2abda31d",
-        "interior-2.webp": "e5892fe3952b9e1382a57b90d9df636ac8084fbebd9b863b3cbead87080d5e2f"
+        "interior-2.webp": "e5892fe3952b9e1382a57b90d9df636ac8084fbebd9b863b3cbead87080d5e2f",
+        "interior-3.webp": "993135ecbc954f5f32ea064f44de1960851663ae4564fdd7d0180c6dcfc73e56",
+        "interior-4.webp": "a9c87155469ab66f7224611bb54816d7b8d21da739e67dc8bafa5262b5a16c35"
       },
       "images_updated_on": "2026-12-24",
       "name": "Boulder Descent",
@@ -1040,6 +1215,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "b49ad1f9d81e65668adc716d0344e802209f8ff5da12e019d722fc3dc1e3e6f0",
       "usage": {
         "connected": {
           "3": 11
@@ -1174,6 +1350,38 @@
             -0.45,
             -13.4
           ]
+        },
+        {
+          "eye": [
+            -5.333,
+            0.3,
+            -4.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north west · elevation -1.2 m",
+          "sha256": "2a3844114c4c9600bc7bbd5786193556bad800322dd166e5cf0f0e592f9092bf",
+          "source": "floor-supported sample",
+          "target": [
+            4.667,
+            0.3,
+            -4.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from centre · elevation -2.0 m",
+          "sha256": "b29ee1a94d57de6dd7ab70f7f24a8ae776a7192145e0a413f8f5fe7277ac3562",
+          "source": "floor-supported sample",
+          "target": [
+            -10.0,
+            -0.45,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -1186,7 +1394,9 @@
       "image_hashes": {
         "top.webp": "035ce229b74657955b17dbd0f0963526b6a9caaa1e90e47369cdb2bb241e61d5",
         "interior-1.webp": "ed6416e5ec259b251714962aefe9303f7d0b517b5f047bab82a247509a5e9ee1",
-        "interior-2.webp": "969299c4f04cc2138d18b4a6c1163b37ef75562c41b6a9c86368c3d5989dcab6"
+        "interior-2.webp": "969299c4f04cc2138d18b4a6c1163b37ef75562c41b6a9c86368c3d5989dcab6",
+        "interior-3.webp": "2a3844114c4c9600bc7bbd5786193556bad800322dd166e5cf0f0e592f9092bf",
+        "interior-4.webp": "b29ee1a94d57de6dd7ab70f7f24a8ae776a7192145e0a413f8f5fe7277ac3562"
       },
       "images_updated_on": "2026-12-24",
       "name": "Broken Bridge Chamber",
@@ -1253,6 +1463,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "11103b69ac38444d125410d96c8d2fa0aff1aa9ec02c89344e1022ffff5e2dbe",
       "usage": {
         "connected": {
           "2": 10
@@ -1368,6 +1579,38 @@
             -0.7,
             0.0
           ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -1.333
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north · elevation -2.0 m",
+          "sha256": "3c70091c8dd93d739a3d8e26495251f8e77953a80dbce68b928eef5633c1ba81",
+          "source": "floor-supported sample",
+          "target": [
+            8.0,
+            -0.45,
+            -1.333
+          ]
+        },
+        {
+          "eye": [
+            2.6,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "From DOOR_R doorway",
+          "sha256": "54917bd0df821eefb3e119e81c093f3f65f4e5a5686ef712540748ba80e086e1",
+          "source": "doorway",
+          "target": [
+            -5.4,
+            -0.45,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -1380,7 +1623,9 @@
       "image_hashes": {
         "top.webp": "78f13b9d38367cbc4b5ee13182c2da27c6db4fdc47ec07379237098b14111fa9",
         "interior-1.webp": "9da8542a63b567bbdc832574eec09e82610ad99f1f8afb9b04e0276b65bafe53",
-        "interior-2.webp": "2515d5aefd7ada363392485fba82301939508d1d9ee88db437d5dbb45ac870ee"
+        "interior-2.webp": "2515d5aefd7ada363392485fba82301939508d1d9ee88db437d5dbb45ac870ee",
+        "interior-3.webp": "3c70091c8dd93d739a3d8e26495251f8e77953a80dbce68b928eef5633c1ba81",
+        "interior-4.webp": "54917bd0df821eefb3e119e81c093f3f65f4e5a5686ef712540748ba80e086e1"
       },
       "images_updated_on": "2026-12-24",
       "name": "Broken Cartouche",
@@ -1445,6 +1690,7 @@
       "design_tags": [
         "Nav rise <1 m"
       ],
+      "extra_source_hash": "b5fe232a2c1222a7114defd7ad91358ccb693e07a9223afb6d3ad1fdeb46aaed",
       "usage": {
         "connected": {
           "2": 769
@@ -1630,6 +1876,38 @@
             -2.3,
             11.5
           ]
+        },
+        {
+          "eye": [
+            -2.667,
+            -4.45,
+            10.667
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from south west · elevation -6.0 m",
+          "sha256": "7637b6aa2bc42b1de919cf83dade5a7511023ca5207e3576f0b97c6e9e02134c",
+          "source": "floor-supported sample",
+          "target": [
+            -0.242,
+            -4.632,
+            0.967
+          ]
+        },
+        {
+          "eye": [
+            1.333,
+            -4.284,
+            -5.333
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from north east · elevation -5.8 m",
+          "sha256": "8fdfa36d338b2f310a2f259fd4710d38c8088608d4e31bffa0acfef9fc50ef7e",
+          "source": "floor-supported sample",
+          "target": [
+            -8.667,
+            -4.284,
+            -5.333
+          ]
         }
       ],
       "cutaway": {
@@ -1642,7 +1920,9 @@
       "image_hashes": {
         "top.webp": "87faede3f27e1d844ff6cd39ada446c2bcac026aa837c5117a0969807876237c",
         "interior-1.webp": "1ff55422c137c3e5dc6bf13d8485d3e653a922885f96b4bec04290515f16a029",
-        "interior-2.webp": "9bc5ec29293c73f87cb03922815d86ce815caccb34eed5bd136111afb294f39b"
+        "interior-2.webp": "9bc5ec29293c73f87cb03922815d86ce815caccb34eed5bd136111afb294f39b",
+        "interior-3.webp": "7637b6aa2bc42b1de919cf83dade5a7511023ca5207e3576f0b97c6e9e02134c",
+        "interior-4.webp": "8fdfa36d338b2f310a2f259fd4710d38c8088608d4e31bffa0acfef9fc50ef7e"
       },
       "images_updated_on": "2026-12-24",
       "name": "Burial Descent",
@@ -1719,6 +1999,7 @@
         "Nav rise ≥3 m",
         "Relic chamber"
       ],
+      "extra_source_hash": "db6f84b11741b20d3c156b5906b0e18e2ba4c5998d2bddfb7728a317257f1e22",
       "usage": {
         "connected": {
           "2": 6,
@@ -1886,6 +2167,38 @@
             0.52,
             -4.5
           ]
+        },
+        {
+          "eye": [
+            14.5,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Return",
+          "sha256": "c0d51eb7a11fab57639453d369256486c3d012d550d7ddd811d45afa9a0229f8",
+          "source": "authored review marker",
+          "target": [
+            4.0,
+            -2.0,
+            10.5
+          ]
+        },
+        {
+          "eye": [
+            -10.0,
+            2.55,
+            -5.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Upper Recognition",
+          "sha256": "05622f12d0322825cbf6c09f0ebeb6bec65a36105103bed860edc8eab4e7a907",
+          "source": "authored review marker",
+          "target": [
+            4.0,
+            -0.5,
+            4.0
+          ]
         }
       ],
       "cutaway": {
@@ -1898,7 +2211,9 @@
       "image_hashes": {
         "top.webp": "d2824ebd6594065c0192a9e0727665c3e9d1301b9fa088130c22167d1a3c4e56",
         "interior-1.webp": "16293d166a79aeb92fbaaa197a301b345d4978d63483181f521692f2c76b493c",
-        "interior-2.webp": "0f6a5a87ba2385d6f826a43b9613ec71c81932b217b9157e350bf595661df91c"
+        "interior-2.webp": "0f6a5a87ba2385d6f826a43b9613ec71c81932b217b9157e350bf595661df91c",
+        "interior-3.webp": "c0d51eb7a11fab57639453d369256486c3d012d550d7ddd811d45afa9a0229f8",
+        "interior-4.webp": "05622f12d0322825cbf6c09f0ebeb6bec65a36105103bed860edc8eab4e7a907"
       },
       "images_updated_on": "2026-12-24",
       "name": "Burial Hall Complex",
@@ -1964,6 +2279,7 @@
         "Nav rise ≥3 m",
         "Trap"
       ],
+      "extra_source_hash": "4125b69b555d14d1c999e36de6756087deab8de85da9dc472e6ec8651ddb2ce8",
       "usage": {
         "connected": {
           "2": 14
@@ -2083,6 +2399,38 @@
             -0.5,
             4.0
           ]
+        },
+        {
+          "eye": [
+            14.5,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Return",
+          "sha256": "22ecd1694dcd082d4697db317086bd2daee45a76fff733ac8abb7528843a880d",
+          "source": "authored review marker",
+          "target": [
+            4.0,
+            -2.0,
+            10.5
+          ]
+        },
+        {
+          "eye": [
+            -5.333,
+            -0.45,
+            4.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from south west · elevation -2.0 m",
+          "sha256": "f74d98011778b39cd608f1dc93439a8ffeca8598e822e319d4e4a7da160c8053",
+          "source": "floor-supported sample",
+          "target": [
+            2.663,
+            -0.75,
+            -1.997
+          ]
         }
       ],
       "cutaway": {
@@ -2095,7 +2443,9 @@
       "image_hashes": {
         "top.webp": "71947602f38ebffd29c5ef4d4c6de0d8ea01c13c59226c169507495738a5bca0",
         "interior-1.webp": "497bc79a019b97efe627fee7334dfe6ce88e3776263d884101c4f2923a5454a1",
-        "interior-2.webp": "41efbeb31cb643865b9c23d9ad81252d650a90b36a87a48c990bea0b88741403"
+        "interior-2.webp": "41efbeb31cb643865b9c23d9ad81252d650a90b36a87a48c990bea0b88741403",
+        "interior-3.webp": "22ecd1694dcd082d4697db317086bd2daee45a76fff733ac8abb7528843a880d",
+        "interior-4.webp": "f74d98011778b39cd608f1dc93439a8ffeca8598e822e319d4e4a7da160c8053"
       },
       "images_updated_on": "2026-12-24",
       "name": "Burial Hall Complex · Experimental",
@@ -2162,6 +2512,7 @@
         "Nav rise ≥3 m",
         "Trap"
       ],
+      "extra_source_hash": "4b1e471befe763713f615e9529b3753547ec7c9034722f59eb31d5936864a9dd",
       "usage": {
         "connected": {
           "2": 14
@@ -2281,6 +2632,38 @@
             1.7,
             -7.6
           ]
+        },
+        {
+          "eye": [
+            -2.667,
+            2.63,
+            -8.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north west · elevation 1.1 m",
+          "sha256": "9583164a027d833e35c10555d9ac04f69cf36a9838c03e0e0f457ff78297c36b",
+          "source": "floor-supported sample",
+          "target": [
+            0.495,
+            2.393,
+            1.484
+          ]
+        },
+        {
+          "eye": [
+            6.6,
+            -0.45,
+            8.0
+          ],
+          "file": "interior-4.webp",
+          "label": "From DOOR_R doorway",
+          "sha256": "373dddc770f4aa32239cb0a1b12ad7e26d7f1688449ace5704fc403b7a9144c3",
+          "source": "doorway",
+          "target": [
+            -17.4,
+            -0.45,
+            8.0
+          ]
         }
       ],
       "cutaway": {
@@ -2293,7 +2676,9 @@
       "image_hashes": {
         "top.webp": "0bc30f263c673ceb5fdfa900322eb225f0203171fed269e044da2731da1593e8",
         "interior-1.webp": "06978b2934d40fa485896db72e296549634ce1d00f1adf5df478d34d847da541",
-        "interior-2.webp": "0e61afcead4cda4895a1b06537a09fc7d14a5decb2ecdf83a58f94151affb0fc"
+        "interior-2.webp": "0e61afcead4cda4895a1b06537a09fc7d14a5decb2ecdf83a58f94151affb0fc",
+        "interior-3.webp": "9583164a027d833e35c10555d9ac04f69cf36a9838c03e0e0f457ff78297c36b",
+        "interior-4.webp": "373dddc770f4aa32239cb0a1b12ad7e26d7f1688449ace5704fc403b7a9144c3"
       },
       "images_updated_on": "2026-12-24",
       "name": "Buried Twins",
@@ -2358,6 +2743,7 @@
       "design_tags": [
         "Nav rise ≥3 m"
       ],
+      "extra_source_hash": "aa607cc7fc8d92aaae30809831836891d12a08a222141290d3017fff95d404e4",
       "usage": {
         "connected": {
           "2": 28
@@ -2525,6 +2911,38 @@
             -0.7,
             0.0
           ]
+        },
+        {
+          "eye": [
+            2.667,
+            -0.45,
+            -1.333
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north east · elevation -2.0 m",
+          "sha256": "66834ddb9305c4cf4cd31e68d3f96a8ee999334c89e434c76b2ff86804cc7ff8",
+          "source": "floor-supported sample",
+          "target": [
+            -4.473,
+            -0.985,
+            2.236
+          ]
+        },
+        {
+          "eye": [
+            2.667,
+            -0.45,
+            1.333
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from south east · elevation -2.0 m",
+          "sha256": "78569090f299ab6208149c7409613bcbb2316518c277e156dc19b0e012283df1",
+          "source": "floor-supported sample",
+          "target": [
+            -4.473,
+            -0.985,
+            -2.236
+          ]
         }
       ],
       "cutaway": {
@@ -2537,7 +2955,9 @@
       "image_hashes": {
         "top.webp": "202af44e7f911f2c615757954391403be61768b13db51bec967e61572d341e22",
         "interior-1.webp": "01e6e24c8984f36172fae78a19a1f0ae226c45bb1003835826184f6bcb375eea",
-        "interior-2.webp": "c469d4a4c89c825d0379a1d688c395984512e26ba2f9fc9f0d4d705ef1adf6ee"
+        "interior-2.webp": "c469d4a4c89c825d0379a1d688c395984512e26ba2f9fc9f0d4d705ef1adf6ee",
+        "interior-3.webp": "66834ddb9305c4cf4cd31e68d3f96a8ee999334c89e434c76b2ff86804cc7ff8",
+        "interior-4.webp": "78569090f299ab6208149c7409613bcbb2316518c277e156dc19b0e012283df1"
       },
       "images_updated_on": "2026-12-24",
       "name": "Canopic Bend",
@@ -2602,6 +3022,7 @@
       "design_tags": [
         "Nav rise <1 m"
       ],
+      "extra_source_hash": "4891936b4e9fbbcc36cc98aa03533f79543ac5610c27dd5f42a5b2910bb10e39",
       "usage": {
         "connected": {
           "2": 800
@@ -2787,6 +3208,38 @@
             -0.35,
             -4.42
           ]
+        },
+        {
+          "eye": [
+            -1.0,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "West bay",
+          "sha256": "a74563a596fd931937d9017bfbf806e89124d1c3a2e098871f62ac258eee57f9",
+          "source": "curated review pose",
+          "target": [
+            -3.687,
+            0.03,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -2.667,
+            -0.45,
+            -8.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from north west · elevation -2.0 m",
+          "sha256": "981bdcce10ae76b150e9cdfd60982f8a52cae305d78e895d7408daa06efdf5cc",
+          "source": "floor-supported sample",
+          "target": [
+            7.333,
+            -0.45,
+            -8.0
+          ]
         }
       ],
       "cutaway": {
@@ -2799,7 +3252,9 @@
       "image_hashes": {
         "top.webp": "5f55cc7a22d646c1e52694c3d44ffccd83d4b707367369e0cc74e72db8cea64b",
         "interior-1.webp": "7da9cf6053c52ef8bb57ba7828c2ace965729ab572a6067eef940517885a5f58",
-        "interior-2.webp": "ea53b4353bd742afed10e4148de5bc8517acc159aa8b15a39f260be515f507d4"
+        "interior-2.webp": "ea53b4353bd742afed10e4148de5bc8517acc159aa8b15a39f260be515f507d4",
+        "interior-3.webp": "a74563a596fd931937d9017bfbf806e89124d1c3a2e098871f62ac258eee57f9",
+        "interior-4.webp": "981bdcce10ae76b150e9cdfd60982f8a52cae305d78e895d7408daa06efdf5cc"
       },
       "images_updated_on": "2026-12-24",
       "name": "Canopic Passage",
@@ -2866,6 +3321,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "c10f518c1593f196ff46b837ba56851b714476c5d74846790fc69b9c4c8f35f1",
       "usage": {
         "connected": {
           "2": 29
@@ -3019,6 +3475,38 @@
             -0.49,
             0.8
           ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.45,
+            -10.6
+          ],
+          "file": "interior-3.webp",
+          "label": "Entry",
+          "sha256": "2f5125fe45807fbab53d8e88371af84cce56d6e4cf8aeaa54f76967b2fb285b4",
+          "source": "curated review pose",
+          "target": [
+            1.9,
+            -0.45,
+            -5.7
+          ]
+        },
+        {
+          "eye": [
+            2.667,
+            -0.45,
+            -4.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from north east · elevation -2.0 m",
+          "sha256": "b1d77f16c251d8a503e3054c049b63a5ee233c3a34361221a3d3d31032053a34",
+          "source": "floor-supported sample",
+          "target": [
+            -7.333,
+            -0.45,
+            -4.0
+          ]
         }
       ],
       "cutaway": {
@@ -3031,7 +3519,9 @@
       "image_hashes": {
         "top.webp": "66adfc84ca77a68aeca0be89b2b9b779bbac0b93b7aa94cff27ac7c815428415",
         "interior-1.webp": "f8916c61fe7717c254ac2c0b0213d7df2f71b56e26867485fd58620dfb9f28b6",
-        "interior-2.webp": "b0f52b759cb3daadc18256d4e11df1a898f536d4191df50bf41d70aa830305dc"
+        "interior-2.webp": "b0f52b759cb3daadc18256d4e11df1a898f536d4191df50bf41d70aa830305dc",
+        "interior-3.webp": "2f5125fe45807fbab53d8e88371af84cce56d6e4cf8aeaa54f76967b2fb285b4",
+        "interior-4.webp": "b1d77f16c251d8a503e3054c049b63a5ee233c3a34361221a3d3d31032053a34"
       },
       "images_updated_on": "2026-12-24",
       "name": "Canopic Passage Chicane",
@@ -3098,6 +3588,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "e61c63d5327545b93d4f436727b691dafbd61de9e5e9253c4690cb56ad8a1109",
       "usage": {
         "connected": {
           "2": 28
@@ -3250,6 +3741,38 @@
             -0.14,
             -6.41
           ]
+        },
+        {
+          "eye": [
+            -2.667,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from west · elevation -2.0 m",
+          "sha256": "58c4ebcdf11d86cadec6f6a1d665b1270a259c735e5d0c639f9df577e34c2aef",
+          "source": "floor-supported sample",
+          "target": [
+            7.305,
+            -1.198,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -1.0,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Wall field",
+          "sha256": "836e7aef8c88cfa2baa4eea2f131e4b2874a67460999b7a8911a05515ab3fd6c",
+          "source": "curated review pose",
+          "target": [
+            -3.687,
+            0.03,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -3262,7 +3785,9 @@
       "image_hashes": {
         "top.webp": "27ba1021e8c1026e4eed3b31c002364da2a2b29f832af897845af84d255f359b",
         "interior-1.webp": "3c5a487eda040d660bc67e22372317470b892279b6e4df4322be1415027ce898",
-        "interior-2.webp": "89792bdfd5a2ad1276e0750e125e203ae49bfd686367836283ee1c00aa97eac2"
+        "interior-2.webp": "89792bdfd5a2ad1276e0750e125e203ae49bfd686367836283ee1c00aa97eac2",
+        "interior-3.webp": "58c4ebcdf11d86cadec6f6a1d665b1270a259c735e5d0c639f9df577e34c2aef",
+        "interior-4.webp": "836e7aef8c88cfa2baa4eea2f131e4b2874a67460999b7a8911a05515ab3fd6c"
       },
       "images_updated_on": "2026-12-24",
       "name": "Canopic Passage Islands",
@@ -3329,6 +3854,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "f8f0bad40928d6a2fec4947e233b2f544a40cbcb578615f0b78a773e9d3dbc1f",
       "usage": {
         "connected": {
           "2": 43
@@ -3496,6 +4022,38 @@
             -2.0,
             -10.5
           ]
+        },
+        {
+          "eye": [
+            0.0,
+            1.55,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from centre · elevation 0.0 m",
+          "sha256": "a09ce2656b9deb53aef25159778c1d197f665f17eb150a7273a398ba224b2fe7",
+          "source": "floor-supported sample",
+          "target": [
+            10.0,
+            1.55,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -4.0,
+            -0.45,
+            -8.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from north west · elevation -2.0 m",
+          "sha256": "0bf0f439dcf4d9f8877b8edf37b6df4f16ad3e2c2e7365f90d1fa7704c3d916b",
+          "source": "floor-supported sample",
+          "target": [
+            -14.0,
+            -0.45,
+            -8.0
+          ]
         }
       ],
       "cutaway": {
@@ -3508,7 +4066,9 @@
       "image_hashes": {
         "top.webp": "7f23e2a9245c13c542bbd185d13379ef90384c988c1806a71383e6ac54b47867",
         "interior-1.webp": "f9d473178b983aded5e5995a0945fc81e2ad0d6c90e53f161bb75a0aad321e9d",
-        "interior-2.webp": "65072210f7a96959b63de50ce974113bf2f75781304c833e8915e38e730deda7"
+        "interior-2.webp": "65072210f7a96959b63de50ce974113bf2f75781304c833e8915e38e730deda7",
+        "interior-3.webp": "a09ce2656b9deb53aef25159778c1d197f665f17eb150a7273a398ba224b2fe7",
+        "interior-4.webp": "0bf0f439dcf4d9f8877b8edf37b6df4f16ad3e2c2e7365f90d1fa7704c3d916b"
       },
       "images_updated_on": "2026-12-24",
       "name": "Chamber of Counterweights",
@@ -3567,6 +4127,7 @@
         "Single doorway",
         "Trap"
       ],
+      "extra_source_hash": "d82b2bc90a73eef9c38acc2bf1e0b22481c784e13aaa2d875eae9a93f0969787",
       "usage": {
         "connected": {
           "1": 8
@@ -3679,6 +4240,38 @@
             -0.4,
             -2.0
           ]
+        },
+        {
+          "eye": [
+            -1.333,
+            -0.45,
+            -8.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north west · elevation -2.0 m",
+          "sha256": "0719d6c1daf0e4de27826cd5e3d676aab9d3f83cb489b56fbd3c7abc71c924c4",
+          "source": "floor-supported sample",
+          "target": [
+            0.31,
+            -0.697,
+            1.861
+          ]
+        },
+        {
+          "eye": [
+            -2.667,
+            -0.45,
+            4.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from south west · elevation -2.0 m",
+          "sha256": "42b2acda2ccb776992207f51dcd8b30f6c850abe1ab09b66eab7d7cac2ce8109",
+          "source": "floor-supported sample",
+          "target": [
+            7.333,
+            -0.45,
+            4.0
+          ]
         }
       ],
       "cutaway": {
@@ -3691,7 +4284,9 @@
       "image_hashes": {
         "top.webp": "619b106850fb09e190e9f485200a10c1dee2d1bc5c34f59a2087784e685b0c01",
         "interior-1.webp": "9474ebc0ce18ca38a8c6941fc2c56a7ee0a3dea86ace2976553e8bc051515028",
-        "interior-2.webp": "44dd74630481e169c06fae0755c6653c9cbddd86d1c1bbdaf3ac183311c03d1a"
+        "interior-2.webp": "44dd74630481e169c06fae0755c6653c9cbddd86d1c1bbdaf3ac183311c03d1a",
+        "interior-3.webp": "0719d6c1daf0e4de27826cd5e3d676aab9d3f83cb489b56fbd3c7abc71c924c4",
+        "interior-4.webp": "42b2acda2ccb776992207f51dcd8b30f6c850abe1ab09b66eab7d7cac2ce8109"
       },
       "images_updated_on": "2026-12-24",
       "name": "Chamber of Silence",
@@ -3749,6 +4344,7 @@
         "Puzzle",
         "Single doorway"
       ],
+      "extra_source_hash": "72c3171bafabff383d2f9eef0b7909cbad43c1cc34787a3f687337c2c3b1695b",
       "usage": {
         "connected": {
           "1": 19
@@ -4683,6 +5279,38 @@
             -0.7,
             0.0
           ]
+        },
+        {
+          "eye": [
+            10.6,
+            -0.45,
+            -8.0
+          ],
+          "file": "interior-3.webp",
+          "label": "From DOOR?_R doorway",
+          "sha256": "d2159a3116e5c3f7b634941fd52d57dc612fccf5c7f0d3db9dc069beb7cb29ab",
+          "source": "doorway",
+          "target": [
+            -13.4,
+            -0.45,
+            -8.0
+          ]
+        },
+        {
+          "eye": [
+            -10.6,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "From DOOR?_L doorway",
+          "sha256": "e8286ee39092334fe6cac0a13b5a360f55a74424d65e8e23cca431aaaf012a4d",
+          "source": "doorway",
+          "target": [
+            13.4,
+            -0.45,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -4695,7 +5323,9 @@
       "image_hashes": {
         "top.webp": "2915486f62df391bae050ca500a7f49248333eef82ca68ec56fd6f80d8166b4b",
         "interior-1.webp": "a31ec346f96353940bc792a97c7b7995a59636bdd78e9b39f810f04e3cec3a34",
-        "interior-2.webp": "aa2bbcfa0458018d38b937f30be42ce88f2e476eecf46f809f143d63e6f8337e"
+        "interior-2.webp": "aa2bbcfa0458018d38b937f30be42ce88f2e476eecf46f809f143d63e6f8337e",
+        "interior-3.webp": "d2159a3116e5c3f7b634941fd52d57dc612fccf5c7f0d3db9dc069beb7cb29ab",
+        "interior-4.webp": "e8286ee39092334fe6cac0a13b5a360f55a74424d65e8e23cca431aaaf012a4d"
       },
       "images_updated_on": "2026-12-24",
       "name": "Court Of Cats",
@@ -4783,6 +5413,7 @@
         "Optional doorway",
         "Puzzle"
       ],
+      "extra_source_hash": "5fb91cfed75f88dff2a67ec5df9e0d25608d4b8f1b2e9c91214b153b276d1b2f",
       "usage": {
         "connected": {
           "2": 8,
@@ -6995,6 +7626,38 @@
             -0.4,
             1.0
           ]
+        },
+        {
+          "eye": [
+            14.6,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "From DOOR?_R doorway",
+          "sha256": "a628fd11c5293d25111d5b63fa86a2f91e4cb44f7ad12ae4da2689cab1710db2",
+          "source": "doorway",
+          "target": [
+            -17.4,
+            -0.45,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -10.667,
+            2.511,
+            -4.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from north west · elevation 1.0 m",
+          "sha256": "0c510ee52fd20d130e195cfd46a476c011284f86307bbbc2cbbfa72463de5b72",
+          "source": "floor-supported sample",
+          "target": [
+            -1.305,
+            2.336,
+            -0.489
+          ]
         }
       ],
       "cutaway": {
@@ -7007,7 +7670,9 @@
       "image_hashes": {
         "top.webp": "0d84dd53c933660305bfb2f37202fb42a7dd0f4f3c97de74e1a08ca2146da04c",
         "interior-1.webp": "dd4d35e1897b49704170c623763d16a27b85c37923adbb6c236c19b6e84fb64a",
-        "interior-2.webp": "7d4661895c4eb70386e41e20cb1590639eee84d54cf9ad396d266eba35758bed"
+        "interior-2.webp": "7d4661895c4eb70386e41e20cb1590639eee84d54cf9ad396d266eba35758bed",
+        "interior-3.webp": "a628fd11c5293d25111d5b63fa86a2f91e4cb44f7ad12ae4da2689cab1710db2",
+        "interior-4.webp": "0c510ee52fd20d130e195cfd46a476c011284f86307bbbc2cbbfa72463de5b72"
       },
       "images_updated_on": "2026-12-25",
       "name": "Fallen Queen",
@@ -7095,6 +7760,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "b0f93d78a47e27b59841de0659894243cf0c1313ec9a6943be7c70accd164ce6",
       "usage": {
         "connected": {
           "2": 2,
@@ -9281,6 +9947,38 @@
             -2.8,
             3.4
           ]
+        },
+        {
+          "eye": [
+            8.0,
+            -0.45,
+            -10.6
+          ],
+          "file": "interior-3.webp",
+          "label": "From DOOR_F doorway",
+          "sha256": "8d4b73a5b0571ef0a77c552f0709d6b72032b60122f1b0ef17f151ca0816d56b",
+          "source": "doorway",
+          "target": [
+            8.0,
+            -0.45,
+            13.4
+          ]
+        },
+        {
+          "eye": [
+            -8.0,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from west · elevation -2.0 m",
+          "sha256": "a3d92ef8fefddf775e781f5402ad58119922e30062dc235cc2e698cb9f412495",
+          "source": "floor-supported sample",
+          "target": [
+            -18.0,
+            -0.45,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -9293,7 +9991,9 @@
       "image_hashes": {
         "top.webp": "bab079b8159f85e068aeb0205b176243057cd92e56e86598d624fa59bdfb0cb6",
         "interior-1.webp": "9d6c1caf93aec0ee7cbd1f195e1242d3f9c9c459a7b1933357a8667d82e7644c",
-        "interior-2.webp": "d00cf2b12d9e955f9b8eff5ed8e4c9c30d511b345a4ea67441ecc3338b8f4538"
+        "interior-2.webp": "d00cf2b12d9e955f9b8eff5ed8e4c9c30d511b345a4ea67441ecc3338b8f4538",
+        "interior-3.webp": "8d4b73a5b0571ef0a77c552f0709d6b72032b60122f1b0ef17f151ca0816d56b",
+        "interior-4.webp": "a3d92ef8fefddf775e781f5402ad58119922e30062dc235cc2e698cb9f412495"
       },
       "images_updated_on": "2026-12-24",
       "name": "House Of Linen",
@@ -9370,6 +10070,7 @@
         "Nav rise ≥3 m",
         "Optional doorway"
       ],
+      "extra_source_hash": "8d9c802fbb347234e1484c1d8702a3d6eb69f65a96e55a8660b1533fe35c2274",
       "usage": {
         "connected": {
           "2": 49,
@@ -9776,6 +10477,38 @@
             3.0,
             0.0
           ]
+        },
+        {
+          "eye": [
+            -24.0,
+            -0.45,
+            -12.1
+          ],
+          "file": "interior-3.webp",
+          "label": "Procession",
+          "sha256": "d64099ba278ea7900fd124a864375c70d8020082ccc34265c43fe2bc88ae7ae7",
+          "source": "curated review pose",
+          "target": [
+            -27.68,
+            0.17,
+            -12.1
+          ]
+        },
+        {
+          "eye": [
+            -11.0,
+            2.55,
+            20.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Rear course",
+          "sha256": "6c7b9340b7e247bb01cdc4eab6e169eb6a05820eb402f16f429e8580dd3bc633",
+          "source": "curated review pose",
+          "target": [
+            0.0,
+            5.7,
+            23.66
+          ]
         }
       ],
       "cutaway": {
@@ -9788,7 +10521,9 @@
       "image_hashes": {
         "top.webp": "ce8db43005c6a979bd1cc2616a37b161439dee2fbd4ec4cb75f7fa1fec420fda",
         "interior-1.webp": "bff93587ac02a6ae5aa9f1de4246fdb4d2f6a3f6507e6cf9e65154f340a7bbb3",
-        "interior-2.webp": "a42161ab38b680915026f17b05a2fc5176d552d080529f32417607036e18f1cf"
+        "interior-2.webp": "a42161ab38b680915026f17b05a2fc5176d552d080529f32417607036e18f1cf",
+        "interior-3.webp": "d64099ba278ea7900fd124a864375c70d8020082ccc34265c43fe2bc88ae7ae7",
+        "interior-4.webp": "6c7b9340b7e247bb01cdc4eab6e169eb6a05820eb402f16f429e8580dd3bc633"
       },
       "images_updated_on": "2026-12-24",
       "name": "Hundred Pillars",
@@ -9876,6 +10611,7 @@
         "Relic chamber",
         "Trap"
       ],
+      "extra_source_hash": "98df9db3949d9a03be806628be71c18776ed0c673297f09a6793f1690a40dac5",
       "usage": {
         "connected": {
           "2": 7,
@@ -13831,6 +14567,38 @@
             2.0,
             0.0
           ]
+        },
+        {
+          "eye": [
+            -10.8,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "West ascent",
+          "sha256": "0786c33703dba0feeebb8ef72b58a58b53d6b7fbefbb862aa4012fe8a37450f4",
+          "source": "curated review pose",
+          "target": [
+            -4.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -9.5,
+            -0.45,
+            -4.2
+          ],
+          "file": "interior-4.webp",
+          "label": "West fields",
+          "sha256": "3c5cc461eaa27a96a8e5a861644dbb74d868bf41789b33efbd5e02ad730d6c66",
+          "source": "curated review pose",
+          "target": [
+            -11.694,
+            1.51,
+            -4.2
+          ]
         }
       ],
       "cutaway": {
@@ -13843,7 +14611,9 @@
       "image_hashes": {
         "top.webp": "70bb412b36306b60ea1b7e128ac42f6816bfc277e56de47255cb690a96713b4c",
         "interior-1.webp": "9a1715395b1a1a80484e565eafb6e397e5e1ad624520122902e484bef6e229ba",
-        "interior-2.webp": "3bca82fe1f4fcf2f7209696ca55657b64d0bbc90e6fb939160c0dee79e732d29"
+        "interior-2.webp": "3bca82fe1f4fcf2f7209696ca55657b64d0bbc90e6fb939160c0dee79e732d29",
+        "interior-3.webp": "0786c33703dba0feeebb8ef72b58a58b53d6b7fbefbb862aa4012fe8a37450f4",
+        "interior-4.webp": "3c5cc461eaa27a96a8e5a861644dbb74d868bf41789b33efbd5e02ad730d6c66"
       },
       "images_updated_on": "2026-12-24",
       "name": "Obelisk Terrace",
@@ -13929,6 +14699,7 @@
         "3+ doorways",
         "Nav rise ≥3 m"
       ],
+      "extra_source_hash": "ffdd99b362763cc69bdde80831a4dfe662e3b84053f7399023647d010d5c9e14",
       "usage": {
         "connected": {
           "3": 10,
@@ -16903,6 +17674,38 @@
             -0.7,
             0.0
           ]
+        },
+        {
+          "eye": [
+            1.0,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-3.webp",
+          "label": "West register",
+          "sha256": "b2777d7326dc03d06052d7d97e4e096874d3e3a0895369eb0179d6f6a5b0d5ff",
+          "source": "curated review pose",
+          "target": [
+            -3.83,
+            -0.3,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -1.0,
+            -0.45,
+            0.0
+          ],
+          "file": "interior-4.webp",
+          "label": "East register",
+          "sha256": "e41b43b89e334e32c5a91c4c901324fefbb937241937646d944cfa171341fd7c",
+          "source": "curated review pose",
+          "target": [
+            3.83,
+            -0.3,
+            0.0
+          ]
         }
       ],
       "cutaway": {
@@ -16915,7 +17718,9 @@
       "image_hashes": {
         "top.webp": "27f875c9a61df010cdd7a1b71af5840e16ee95b78ed0ef6c0bcd76ca4a9b79e8",
         "interior-1.webp": "cf481936279d5635d89b60da3b879f7071b24db3031602edff81ae109f514b18",
-        "interior-2.webp": "a78cae82a8459895fec381c8051de3732bb45818b606c4a3c75d91c9d97d83e9"
+        "interior-2.webp": "a78cae82a8459895fec381c8051de3732bb45818b606c4a3c75d91c9d97d83e9",
+        "interior-3.webp": "b2777d7326dc03d06052d7d97e4e096874d3e3a0895369eb0179d6f6a5b0d5ff",
+        "interior-4.webp": "e41b43b89e334e32c5a91c4c901324fefbb937241937646d944cfa171341fd7c"
       },
       "images_updated_on": "2026-12-24",
       "name": "Rhythm Corridor",
@@ -17003,6 +17808,7 @@
         "Optional doorway",
         "Trap"
       ],
+      "extra_source_hash": "4a541ce8150cec36d007ab47fe9b4e672b90356ac24884e174eedec1185a66b3",
       "usage": {
         "connected": {
           "2": 2146,
@@ -21680,6 +22486,38 @@
             0.29,
             7.0
           ]
+        },
+        {
+          "eye": [
+            0.0,
+            -1.45,
+            9.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Altar",
+          "sha256": "bdf2ca10bc148f965ea3168f9c3bfb582832ac7b2a3dc6422a13311dca220729",
+          "source": "curated review pose",
+          "target": [
+            0.0,
+            -0.8,
+            6.0
+          ]
+        },
+        {
+          "eye": [
+            -16.0,
+            -3.45,
+            6.0
+          ],
+          "file": "interior-4.webp",
+          "label": "Lower court",
+          "sha256": "894815eaea6ea360d74ac43c62592c5faac5443271b8d7282e9c999191f9c9dc",
+          "source": "curated review pose",
+          "target": [
+            0.0,
+            -1.0,
+            6.0
+          ]
         }
       ],
       "cutaway": {
@@ -21692,7 +22530,9 @@
       "image_hashes": {
         "top.webp": "5a29dc9ebef70b228cb397d549d202d1fdf17a1ba309a64c877b6ac04fa4b445",
         "interior-1.webp": "a226a0a04fc6b907cc763643878bc0f6c07da31fa90c8da6810469ccee4cea25",
-        "interior-2.webp": "b97915793e2ebd1237469dc4b88cd8281faf7d5ac71da21a821bf8caf68c66d3"
+        "interior-2.webp": "b97915793e2ebd1237469dc4b88cd8281faf7d5ac71da21a821bf8caf68c66d3",
+        "interior-3.webp": "bdf2ca10bc148f965ea3168f9c3bfb582832ac7b2a3dc6422a13311dca220729",
+        "interior-4.webp": "894815eaea6ea360d74ac43c62592c5faac5443271b8d7282e9c999191f9c9dc"
       },
       "images_updated_on": "2026-12-24",
       "name": "Sunken Sun",
@@ -21780,6 +22620,7 @@
         "Relic chamber",
         "Trap"
       ],
+      "extra_source_hash": "c07d9f729f16ad6a84ad7120ced078bd89d3bdbfb31475cf7169d6ca046b1ca4",
       "usage": {
         "connected": {
           "1": 1,

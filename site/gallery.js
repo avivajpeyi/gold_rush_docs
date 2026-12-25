@@ -554,7 +554,7 @@ function updateBadges() {
       badge.className = "dimensions feedback-summary";
       row.querySelector("th").appendChild(badge);
     }
-    badge.textContent = count ? `Feedback on ${count} of 3 views` : "";
+    badge.textContent = count ? `Feedback on ${count} of ${row.querySelectorAll(".feedback").length} views` : "";
     badge.hidden = !count;
   }
 }
@@ -573,7 +573,7 @@ function syncIssue() {
 
 function showFeedback(link, review) {
   panel.hidden = !review;
-  activeFeedback = link.closest("td").querySelector(".feedback");
+  activeFeedback = link.closest(".capture-view").querySelector(".feedback");
   if (!review) return;
   const saved = readNote(activeFeedback);
   const older = Boolean(saved.text || saved.filed) && saved.capture !== activeFeedback.dataset.capture;
@@ -605,7 +605,7 @@ for (const link of document.querySelectorAll(".feedback")) {
   link.addEventListener("click", event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || typeof dialog.showModal !== "function") return;
     event.preventDefault();
-    showImage(link.closest("td").querySelector(".shot"), true);
+    showImage(link.closest(".capture-view").querySelector(".shot"), true);
   });
 }
 dialog.addEventListener("close", () => { panel.hidden = true; });

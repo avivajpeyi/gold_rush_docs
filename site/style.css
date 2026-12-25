@@ -159,3 +159,20 @@ tbody th details p{margin:4px 0}
  .toolbar .filter select{width:100%;max-width:none;min-width:0}
  #ranking li{grid-template-columns:1fr .75fr .75fr 1fr}
 }
+
+/* Preserve large plan previews while displaying up to four camera angles. */
+#inspection-views table{table-layout:fixed}
+#inspection-views thead th:first-child{width:19%}
+#inspection-views thead th:nth-child(2){width:33%}
+#inspection-views tbody th,#inspection-views td{vertical-align:top}
+.interior-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px}
+.capture-view{min-width:0}
+.capture-label{margin-top:5px;color:#c4cbd1;font-size:11px;line-height:1.35;overflow-wrap:anywhere}
+.capture-view .feedback{margin-top:3px;font-size:11px}
+@media(max-width:850px){
+ #inspection-views tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #inspection-views .top-view,#inspection-views .interior-views{grid-column:1/-1}
+ #inspection-views .top-view .shot{max-width:560px;margin:auto}
+ #inspection-views .top-view .capture-label,#inspection-views .top-view .feedback{margin-left:0}
+ .interior-grid{gap:10px}
+}
