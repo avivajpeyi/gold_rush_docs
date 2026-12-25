@@ -9,7 +9,7 @@ const playerGrid = document.querySelector("#player-grid");
 const playerLighting = document.querySelector("#player-lighting");
 const playerCards = new Map();
 function syncPlayerCards() {
-  if (!playerSection || !playerGrid) return;
+  if (!playerSection || !playerGrid) return 0;
   let visible = 0;
   for (const row of document.querySelectorAll("tbody tr")) {
     const card = playerCards.get(row.id);
@@ -18,7 +18,8 @@ function syncPlayerCards() {
     playerGrid.appendChild(card.element);
     if (!row.hidden) visible++;
   }
-  playerSection.hidden = visible === 0;
+  playerSection.hidden = mode !== "torch" || visible === 0;
+  return visible;
 }
 function updatePlayerLighting() {
   const lighting = playerLighting.value === "low" ? "low" : "full";
@@ -111,6 +112,7 @@ async function loadPlayerViews() {
       const heading = document.createElement("h3");
       const link = document.createElement("a");
       link.href = `#${id}`;
+      link.addEventListener("click", () => showRoom(row));
       link.textContent = row.dataset.name;
       heading.appendChild(link);
       const description = document.createElement("p");
@@ -126,46 +128,153 @@ async function loadPlayerViews() {
       element.append(photo, body);
       playerCards.set(id, {element, photo, image, label, images, name: row.dataset.name});
     }
+    document.querySelector('[data-mode="torch"]').hidden = !playerCards.size;
     updatePlayerLighting();
     filterRooms();
   } catch {
     // Optional photos must not prevent browsing the full inspection atlas.
     playerSection.hidden = true;
+  } finally {
+    if (mode === "torch" && !playerCards.size) {
+      mode = "gallery";
+      filterRooms();
+    }
   }
 }
 if (playerLighting) playerLighting.addEventListener("change", updatePlayerLighting);
+const ranking = document.querySelector("#ranking");
+const gallery = document.querySelector("#inspection-views");
+const frequency = document.querySelector("#frequency");
+const rankRows = new Map();
+let mode = "gallery";
+let scope = "all";
+
+function showRoom(row) {
+  mode = "gallery";
+  if (row.hidden) {
+    scope = "all";
+    search.value = kind.value = category.value = "";
+  }
+  filterRooms();
+  row.scrollIntoView({block: "start"});
+}
+
+function makeRank(row) {
+  const d = row.dataset;
+  const item = document.createElement("li");
+  const link = document.createElement("a");
+  link.href = "#" + row.id;
+  link.textContent = d.name;
+  link.addEventListener("click", () => showRoom(row));
+  const add = (value, label) => {
+    const text = document.createElement("span");
+    text.textContent = value;
+    text.dataset.label = label;
+    item.append(text);
+    return text;
+  };
+  item.append(link);
+  add(d.width + " × " + d.depth + " m", "Plan");
+  add(d.doors, "Doors");
+  const rate = add(d.rate < 0 ? "—" : Number(d.rate) + "%", "Tombs");
+  rate.className = "rank-rate";
+  const meter = row.querySelector(".meter");
+  if (meter) rate.prepend(meter.cloneNode(true));
+  add(d.copies < 0 ? "—" : Number(d.copies).toLocaleString("en"), "Placements");
+  return item;
+}
+for (const row of rows) rankRows.set(row, makeRank(row));
+
 function filterRooms() {
   const terms = search.value.toLowerCase().replaceAll("_", " ").trim().split(/\s+/);
   let count = 0;
   for (const row of rows) {
+    const p = Number(row.dataset.rate);
+    const matchesScope = scope === "all" || (scope === "seen" && p > 0) ||
+      (scope === "missed" && p === 0) || (scope === "rare" && p > 0 && p <= 5);
     const matchesCategory = category.value === "" || (category.value === "featured" ? row.dataset.category !== "standard" : row.dataset.category === category.value);
-    row.hidden = !terms.every(term => row.dataset.search.includes(term)) || (kind.value !== "" && row.dataset.kind !== kind.value) || !matchesCategory;
+    row.hidden = !matchesScope || !terms.every(term => row.dataset.search.includes(term)) ||
+      (kind.value !== "" && row.dataset.kind !== kind.value) || !matchesCategory;
+    rankRows.get(row).hidden = row.hidden;
     if (!row.hidden) count++;
   }
-  document.querySelector("#count").textContent = `${count} of ${rows.length} spaces`;
+  gallery.hidden = mode !== "gallery";
+  frequency.hidden = mode !== "usage";
+  const playerCount = syncPlayerCards();
+  if (mode === "torch") count = playerCount;
+  document.querySelector("#count").textContent = mode === "torch" ? count + " player views" : count + " of " + rows.length + " spaces";
   document.querySelector("#empty").hidden = count !== 0;
-  syncPlayerCards();
+  for (const button of document.querySelectorAll("[data-mode]")) button.setAttribute("aria-pressed", button.dataset.mode === mode);
+  for (const button of document.querySelectorAll("[data-scope]")) button.setAttribute("aria-pressed", button.dataset.scope === scope);
+}
+function sortRooms() {
+  const priority = {relic: 0, treasure: 1, standard: 2};
+  const ordered = [...rows].sort((a, b) => {
+    const x = a.dataset, y = b.dataset;
+    let difference = 0;
+    if (sort.value === "reward") difference = priority[x.category] - priority[y.category];
+    if (sort.value === "common") difference = y.rate - x.rate;
+    if (sort.value === "rare") difference = (x.rate < 0 ? 101 : x.rate) - (y.rate < 0 ? 101 : y.rate);
+    if (["area", "copies", "doors"].includes(sort.value)) difference = y[sort.value] - x[sort.value];
+    return difference || x.name.localeCompare(y.name);
+  });
+  for (const row of ordered) {
+    document.querySelector("tbody").appendChild(row);
+    ranking.appendChild(rankRows.get(row));
+  }
+  filterRooms();
 }
 search.addEventListener("input", filterRooms);
 kind.addEventListener("change", filterRooms);
 category.addEventListener("change", filterRooms);
-sort.addEventListener("change", () => {
-  const priority = {relic: 0, treasure: 1, standard: 2};
-  const ordered = [...rows].sort((a, b) => {
-    let difference = 0;
-    if (sort.value === "reward") difference = priority[a.dataset.category] - priority[b.dataset.category];
-    if (sort.value === "area") difference = Number(b.dataset.area) - Number(a.dataset.area);
-    return difference || a.dataset.name.localeCompare(b.dataset.name);
-  });
-  for (const row of ordered) document.querySelector("tbody").appendChild(row);
-  syncPlayerCards();
-});
+sort.addEventListener("change", sortRooms);
+// Keep room anchors intact and let reviewers share the exact frequency subset.
+function selectView() {
+  const view = mode === "usage" ? "frequency" : mode;
+  const anchor = view === "gallery" && scope === "all" ? "" : "#" + view + (scope === "all" ? "" : "/" + scope);
+  history.replaceState(null, "", location.pathname + location.search + anchor);
+  filterRooms();
+}
+for (const button of document.querySelectorAll("[data-mode]")) {
+  button.addEventListener("click", () => { mode = button.dataset.mode; selectView(); });
+}
+for (const button of document.querySelectorAll("[data-scope]")) {
+  button.addEventListener("click", () => { scope = button.dataset.scope; selectView(); });
+}
+function followAnchor() {
+  const row = document.getElementById(location.hash.slice(1));
+  if (row && rankRows.has(row)) return showRoom(row);
+  const match = /^#(frequency|gallery|torch)(?:\/(missed|seen|rare))?$/.exec(location.hash);
+  if (!match) return;
+  mode = match[1] === "frequency" ? "usage" : match[1];
+  scope = match[2] || "all";
+  filterRooms();
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", followAnchor);
+sortRooms();
+followAnchor();
+
+const grid = document.querySelector("#overlay");
+const toggle = document.querySelector("#toggle-plan");
+function toggleGrid() {
+  document.body.classList.toggle("no-plan", !grid.checked);
+  toggle.textContent = grid.checked ? "Hide grid & doors" : "Show grid & doors";
+}
+grid.addEventListener("change", toggleGrid);
+toggle.addEventListener("click", () => { grid.checked = !grid.checked; toggleGrid(); });
+toggleGrid();
+
 const dialog = document.querySelector("#viewer");
 const full = document.querySelector("#full-image");
 let selection = null;
 function showImage(link, review = !panel.hidden) {
   selection = link;
   full.src = link.href;
+  const plan = link.querySelector(".plan");
+  document.querySelector("#full-frame .plan")?.remove();
+  toggle.hidden = !plan;
+  if (plan) full.after(plan.cloneNode(true));
   full.alt = link.querySelector("img").alt;
   document.querySelector("#view-title").textContent = link.dataset.title;
   document.querySelector("#original").href = link.href;
