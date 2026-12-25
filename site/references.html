@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gold Rush · Tomb interiors</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main { max-width: 1480px }
+    .jump { display:flex; flex-wrap:wrap; gap:12px 24px; font-size:14px }
+    section { margin:40px 0; scroll-margin-top:20px; border-top:1px solid var(--line) }
+    h2 { font-size:clamp(24px,3vw,32px); letter-spacing:-.03em }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr)); gap:30px 24px }
+    figure { margin:0; scroll-margin-top:20px }
+    figure:target .crop { outline:2px solid var(--gold) }
+    figure .crop { display:block; cursor:zoom-in }
+    figure img { display:block; width:100%; aspect-ratio:16/9; background:#1c2227; border-radius:6px }
+    h3 { margin:14px 0 5px; font-size:19px }
+    figcaption p { color:#c2c7c9; line-height:1.5; margin:0; max-width:65ch }
+    #sand img, #kv9 img, #origins img { object-fit:contain }
+    #sand img { aspect-ratio:8/5 }
+    #sand .grid p { line-height:1.5; color:#c2c7c9; margin-top:0 }
+    #kv9 img { aspect-ratio:4/3 }
+    section > p.note { margin:24px 0 0 }
+    .viewer-bottom { flex-wrap:wrap }
+    #caption { font-size:14px; line-height:1.5; color:#c2c7c9; margin-bottom:0 }
+    header { max-width:100% }
+    .intro { max-width:72ch }
+    .crop { overflow:hidden; border-radius:6px; aspect-ratio:16/9; background:#1c2227 }
+    .crop img, #frame.detail img { transform-origin:0 0; transform:scale(var(--zoom)) translate(var(--x),var(--y)) }
+    .crop:hover { outline:2px solid var(--gold) }
+    section { padding-top:28px }
+    h2 { margin:8px 0 }
+    section > p { margin:0 0 24px; line-height:1.55; color:#c2c7c9 }
+    .assets { display:flex; gap:6px 16px; flex-wrap:wrap; margin-top:12px; font-size:13px }
+    .assets a { overflow-wrap:anywhere }
+    #frame { width:min(100%,102vh); margin:auto; aspect-ratio:16/9; overflow:hidden }
+    #frame img { width:100%; height:100%; display:block }
+    .viewer-bar { flex-wrap:wrap; padding:8px 0 }
+    .viewer-bar p { margin:0 auto 0 0 }
+    .viewer-bottom button { font-size:14px }
+    @media(max-width:600px) { .viewer-bar p { flex-basis:100% } }
+  </style>
+</head>
+<body id="top">
+<main>
+  <nav class="atlas-nav" aria-label="Atlas">
+    <a href="index.html">Room atlas</a>
+    <a href="layouts.html">Dungeon layouts</a>
+    <a href="synty.html">Asset atlas</a>
+    <a href="references.html" aria-current="page">Art references</a>
+  </nav>
+  <header>
+    <div class="eyebrow">Gold Rush / Art references</div>
+    <h1>Tomb interiors<span class="accent">.</span></h1>
+    <p class="intro">Build the stone enclosure first. Use paint to frame a landmark, firelight to reveal the route and a small group of objects to explain the room. Leave enough bare stone for each detail to stand out.</p>
+    <p class="note">Select a detail to see the whole scene. Asset links suggest pieces to try in Gold Rush. First three sections from <a href="https://syntystore.com/products/polygon-ancient-egypt">Synty Studios’ POLYGON Ancient Egypt</a>.</p>
+  </header>
+  <nav class="jump" aria-label="Sections">
+    <a href="#structure">Stonework &amp; paint</a>
+    <a href="#light">Light &amp; movement</a>
+    <a href="#ritual">What happened here?</a>
+    <a href="#origins">Origins</a>
+    <a href="#sand">Sand &amp; light shafts</a>
+    <a href="#kv9">Royal tombs</a>
+    <a href="#review">Room review</a>
+    <a href="reference-archive.html">All 20 Synty images ↗</a>
+  </nav>
+  <section id="structure">
+    <div class="eyebrow">01 / Essential</div>
+    <h2>Stonework &amp; paint</h2>
+    <p>Start with the surfaces the torch reaches first. A corridor can stop here.</p>
+    <div class="grid">
+      <figure id="ceiling-slabs-and-capitals">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967" style="--x:-26.855%; --y:0.000%; --zoom:2.1333">
+          <img fetchpriority="high" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=2048" alt="Ceiling slabs and capitals">
+        </a>
+        <figcaption>
+          <h3>Ceiling slabs and capitals</h3>
+          <p>Broad stone courses cross the ceiling. The flared column tops meet a continuous painted band just below it. Carry that band around the corners, then leave the centre of the ceiling plain.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Base_Ceiling_01">Base Ceiling 01</a> <a href="synty.html#SM_Bld_Pillar_Ornate_01">Pillar Ornate 01</a></div>
+        </figcaption>
+      </figure>
+      <figure id="a-painted-strip-between-plain-blocks">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:-17.334%; --y:0.000%; --zoom:1.9505">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="A painted strip between plain blocks">
+        </a>
+        <figcaption>
+          <h3>A painted strip between plain blocks</h3>
+          <p>A narrow patterned border separates the mural from courses of bare stone. Align the border across wall modules and end the scene at a pier or doorway. Leave the lower blocks exposed to torchlight.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Trim_01">Trim 01</a> <a href="synty.html#SM_Bld_Trim_Corner_01">Trim Corner 01</a></div>
+        </figcaption>
+      </figure>
+      <figure id="one-large-figure-on-the-wall">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967" style="--x:-5.127%; --y:0.000%; --zoom:2.5761">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=2048" alt="One large figure on the wall">
+        </a>
+        <figcaption>
+          <h3>One large figure on the wall</h3>
+          <p>The painted figure fills a whole wall bay. A red line and flower border run behind it. Use one recognisable figure on the wall facing the entrance so the player can identify the room on the way back.</p>
+        </figcaption>
+      </figure>
+      <figure id="colour-in-narrow-bands">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967" style="--x:0.000%; --y:-4.167%; --zoom:2.6771">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=2048" alt="Colour in narrow bands">
+        </a>
+        <figcaption>
+          <h3>Colour in narrow bands</h3>
+          <p>Green leaves, red triangles and dark outlines wrap the column. The broad stone between bands gives the eye a rest. Repeat one palette on the doorway and nearest column, keeping gold for the burial focus.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Pillar_Ornate_02">Pillar Ornate 02</a></div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="light">
+    <div class="eyebrow">02 / Essential</div>
+    <h2>Light &amp; movement</h2>
+    <p>From the doorway, check what the player can see beyond the flame and where they can put their feet.</p>
+    <div class="grid">
+      <figure id="warm-edges-cooler-distance">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967" style="--x:-20.215%; --y:-19.792%; --zoom:1.6623">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/07_POL_Egypt_Temple-Interior.png?v=1723589967&amp;width=2048" alt="Warm edges, cooler distance">
+        </a>
+        <figcaption>
+          <h3>Warm edges, cooler distance</h3>
+          <p>The two bowls light the sides of the aisle. The doorway behind the figures stays cooler and dimmer. Place the flames outside the player’s line of sight to the exit and check that the silhouettes still separate at low fuel.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Brazier_01">Brazier 01</a> <a href="synty.html#SM_Prop_Brazier_01_Insert_01">Brazier 01 Insert 01</a></div>
+        </figcaption>
+      </figure>
+      <figure id="a-clear-floor-around-the-coffin">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:-34.180%; --y:-22.135%; --zoom:1.8124">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="A clear floor around the coffin">
+        </a>
+        <figcaption>
+          <h3>A clear floor around the coffin</h3>
+          <p>The stair, tile seams and raised platform pick out a change of level. Keep the approach and the turn around the sarcophagus free of pots. Test the escape route while looking back at the mummy.</p>
+          <div class="assets"><a href="synty.html#SM_Bld_Stairs_Straight_01">Stairs Straight 01</a> <a href="synty.html#SM_Prop_Sarcophagus_Holder_01">Sarcophagus Holder 01</a></div>
+        </figcaption>
+      </figure>
+      <figure id="debris-with-a-source">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:0.000%; --y:-27.604%; --zoom:2.3540">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="Debris with a source">
+        </a>
+        <figcaption>
+          <h3>Debris with a source</h3>
+          <p>Bones, coins and fragments collect beside the seated statues. Leave gaps between clusters. Put fallen stone beneath a damaged feature and keep the centre clear enough to read a pressure plate.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Limestone_Rubble_01">Limestone Rubble 01</a> <a href="synty.html#SM_Prop_Statue_Damaged_01">Statue Damaged 01</a></div>
+        </figcaption>
+      </figure>
+      <figure id="metal-catches-a-small-light">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967" style="--x:-51.270%; --y:-48.872%; --zoom:2.2705">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=2048" alt="Metal catches a small light">
+        </a>
+        <figcaption>
+          <h3>Metal catches a small light</h3>
+          <p>The rims of vessels and the edges of coin stacks catch the fire while their sides stay dark. Test the pickup against these highlights. If everything sparkles, dull the nearby props before brightening the relic.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="ritual">
+    <div class="eyebrow">03 / Room specific</div>
+    <h2>What happened here?</h2>
+    <p>Choose one activity or burial group. Repeating the same coffin, guards and treasure in every room weakens the clues.</p>
+    <div class="grid">
+      <figure id="crypt-upright-coffins">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967" style="--x:-34.277%; --y:-6.510%; --zoom:2.7162">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/19_POL_Egypt_Dunegon.png?v=1723589967&amp;width=2048" alt="Crypt · upright coffins">
+        </a>
+        <figcaption>
+          <h3>Crypt · upright coffins</h3>
+          <p>Painted lids lean against the back wall, with jars at their feet. Group secondary burials in a recess. Give the opening coffin a different orientation and enough clearance for the lid.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Sarcophagus_01">Sarcophagus 01</a> <a href="synty.html#SM_Prop_Sarcophagus_02">Sarcophagus 02</a></div>
+        </figcaption>
+      </figure>
+      <figure id="royal-tomb-the-reveal">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967" style="--x:-37.109%; --y:0.000%; --zoom:1.8028">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/10_POL_Egypt_TreasureRoom.png?v=1723589967&amp;width=2048" alt="Royal tomb · the reveal">
+        </a>
+        <figcaption>
+          <h3>Royal tomb · the reveal</h3>
+          <p>The tilted gold lid, dark opening and standing attendants form one group. From the relic pickup position, keep the lid and the mummy’s head visible together. Check that the player’s torch does not hide the opening.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Sarcophagus_02">Sarcophagus 02</a> <a href="synty.html#SM_Prop_Statue_01">Statue 01</a></div>
+        </figcaption>
+      </figure>
+      <figure id="embalming-room-four-jars">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967" style="--x:-41.309%; --y:-7.465%; --zoom:2.4556">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967&amp;width=2048" alt="Embalming room · four jars">
+        </a>
+        <figcaption>
+          <h3>Embalming room · four jars</h3>
+          <p>Four different heads form a single row on a painted stand. Repeat the spacing and let the dark mural frame the pale lids. Keep this group intact so it reads as a set across the room.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Canopic_Jar_01">Canopic Jar 01</a> <a href="synty.html#SM_Prop_Canopic_Jar_02">Canopic Jar 02</a> <a href="synty.html#SM_Prop_Canopic_Jar_03">Canopic Jar 03</a> <a href="synty.html#SM_Prop_Canopic_Jar_04">Canopic Jar 04</a></div>
+        </figcaption>
+      </figure>
+      <figure id="embalming-room-a-working-surface">
+        <a class="crop" href="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967" style="--x:-21.973%; --y:-42.622%; --zoom:1.8618">
+          <img loading="lazy" src="https://syntystore.com/cdn/shop/files/20_POL_Egypt_EmbalmingRoom.png?v=1723589967&amp;width=2048" alt="Embalming room · a working surface">
+        </a>
+        <figcaption>
+          <h3>Embalming room · a working surface</h3>
+          <p>Blades lie together on a low table beside the body, with a bowl underneath. Put tools within arm’s reach of the slab. A single lamp can show the relationship between the two surfaces.</p>
+          <div class="assets"><a href="synty.html#SM_Prop_Embalming_Table_01">Embalming Table 01</a> <a href="synty.html#SM_Prop_Embalming_Tool_01">Embalming Tool 01</a></div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="origins">
+    <div class="eyebrow">04 / Game studies</div>
+    <h2>Assassin’s Creed Origins</h2>
+    <p>What can the player pick out beyond the reach of a torch? Look for the change in stone at Khufu and the outlines of the ropes at Sneferu. Select an image to open its source.</p>
+    <div class="grid">
+      <figure>
+        <a href="https://www.neoseeker.com/assassins-creed-origins/walkthrough/The_Hyena"><img loading="lazy" referrerpolicy="no-referrer" src="https://cdn.staticneo.com/ew/5/50/AC_Origins_092.jpg" alt="A pale upright tablet against a dark inscribed stone chest"></a>
+        <figcaption><h3>Khufu · A pale stone against dark stone</h3><p>The tablet interrupts the long horizontal bands behind it. Try pale limestone against a charcoal plinth in the relic room. Stand at the entrance with the interaction prompt hidden. The shape should still tell you where to go.</p>
+          <div class="assets"><a href="https://www.neoseeker.com/assassins-creed-origins/walkthrough/The_Hyena">The Hyena · Neoseeker ↗</a></div>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://www.cheatcc.com/guides/assassin-s-creed-origins-guide-walkthrough/saqqara-nome-1/tomb-of-sneferu-location/"><img loading="lazy" referrerpolicy="no-referrer" src="https://cdn.cheatcc.com/guide_screens/aco/snef_slide.jpg" alt="Torchlight catches a timber frame on a suspended wooden platform"></a>
+        <figcaption><h3>Sneferu · Follow the rope</h3><p>The upright frame catches the flame while the boards below disappear into shadow. In the Unfinished Tomb, leave a clear gap behind the hook and rope. From the wheel, the player should see what rises and where it will stop.</p>
+          <div class="assets"><a href="https://www.cheatcc.com/guides/assassin-s-creed-origins-guide-walkthrough/saqqara-nome-1/tomb-of-sneferu-location/">Tomb of Sneferu · Cheat Code Central ↗</a></div>
+        </figcaption>
+      </figure>
+      <div><h3>Storeroom · Leave one crooked aisle</h3><p>Stack a chest on a low bench, tuck jars underneath and lean a broken lid against the opposite wall. Let the piles overlap in the doorway view, leaving a sliver of light between them. Keep the bend wide enough to retreat through in the dark.</p></div>
+      <div><h3>Siwa · Break the painted border</h3><p>In Hideaway, a crack runs through the painted figures. For a secret passage, carry a red stripe across several wall panels, then offset it at one seam. Put a little fallen plaster directly below. Reserve that pairing for a real shortcut.</p></div>
+    </div>
+    <p class="note">Game imagery © Ubisoft. See environment artist Emil Gruev’s <a href="https://nittobg.artstation.com/projects/lexJJ">Khufu gallery</a> for the shift from ramps to dressed stone. His <a href="https://nittobg.artstation.com/projects/3Yb4o">Amenemhat III study</a> carries Sobek through dry and submerged spaces. Try the same idea in the Court of Cats with a painted cat at the turn and a seated statue beyond it.</p>
+  </section>
+  <section id="sand">
+    <div class="eyebrow">05 / Atmosphere</div>
+    <h2>Sand, dust and shafts of light</h2>
+    <p>Let the torch reveal the tomb a few steps at a time. Up close, pick out flecks of blue and red on warm plaster. Across the dark room, leave one pale shape just visible.</p>
+    <div class="grid">
+      <figure>
+        <a href="https://www.cheatcc.com/guides/assassin-s-creed-origins-guide-walkthrough/isolated-desert-1/golden-tomb-location/"><img loading="lazy" referrerpolicy="no-referrer" src="https://cdn.cheatcc.com/guide_screens/aco/gt_beam.jpg" alt="A cool beam crosses a dark chamber beyond the orange torchlight"></a>
+        <figcaption><h3>Golden Tomb · Make the air visible</h3><p>The cool shaft stays distinct even beside the flame. Let a few dust motes catch the beam. Keep the air between the player and the far wall clear enough to see a silhouette move.</p>
+          <div class="assets"><a href="https://www.cheatcc.com/guides/assassin-s-creed-origins-guide-walkthrough/isolated-desert-1/golden-tomb-location/">Golden Tomb · Ubisoft via Cheat Code Central ↗</a></div>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://www.cheatcc.com/guides/assassin-s-creed-origins-guide-walkthrough/isolated-desert-1/golden-tomb-location/"><img loading="lazy" referrerpolicy="no-referrer" src="https://cdn.cheatcc.com/guide_screens/aco/gt_push.jpg" alt="A round mirror mounted on a sliding wooden frame catches the beam"></a>
+        <figcaption><h3>Golden Tomb · Show where the light stops</h3><p>Follow the shaft to the mirror, then look at the gap beyond it. The dark space makes it easy to see when the next length of beam appears. Keep the moving part and its target in the same view.</p>
+          <div class="assets"><a href="https://www.cheatcc.com/guides/assassin-s-creed-origins-guide-walkthrough/isolated-desert-1/golden-tomb-location/">Golden Tomb · Ubisoft via Cheat Code Central ↗</a></div>
+        </figcaption>
+      </figure>
+      <div><h3>Sand · Bury the bottom of the room</h3><p>Start a fan of sand under a split lintel. Bank it against one side of a pillar, bury the feet of a jar and let a thin tongue reach across the floor. Leave patches of worn paving in the walking line. Keep spike slots, pressure plates and stair edges exposed.</p></div>
+      <div><h3>Age · Preserve a few sharp details</h3><p>Wear away broad patches of plaster at shoulder height. Keep a painted eye, part of a red border and a few gold stars intact overhead. Stretch one web from a recessed lintel to the wall where the torch can catch its edge. Leave the centre of the doorway dark.</p></div>
+    </div>
+    <h3>Gold Rush puzzle idea · The buried sun</h3>
+    <p>A shaft through a broken ceiling hits a bronze mirror half buried in sand. Turn a wheel to lift it. The reflected spot climbs the opposite wall, passing over a painted procession. Stop when it fills the missing sun above a falcon’s head. A stone latch drops and sand spills from the opening shortcut. Let the wheel turn both ways so an overshoot is easy to correct.</p>
+  </section>
+  <section id="kv9">
+    <div class="eyebrow">06 / Valley of the Kings</div>
+    <h2>Two ceilings in one tomb</h2>
+    <p>In KV9, the tomb of Ramesses V and VI, the hall and burial chamber share a palette. The way the bands meet the wall tells you when you have arrived.</p>
+    <div class="grid">
+      <figure>
+        <a href="https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_69.jpg"><img loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_69.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_69.jpg" alt="Painted square piers flank a descending corridor beneath straight blue and gold ceiling bands"></a>
+        <figcaption><h3>Pillared hall · Carry the eye forward</h3><p>The nearest square pier has its own framed figure. Above it, straight bands continue towards the small opening. In a junction, align a single blue strip with the descent. Keep the lower stone plain so the edge of the stair stays visible.</p>
+          <div class="assets"><a href="https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_69.jpg">KV9 · DD 69 ↗</a><span>Diego Delso, <a href="https://delso.photo/">delso.photo</a> · License</span><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_54.jpg"><img loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_54.jpg/1280px-Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_54.jpg" alt="A dark vaulted ceiling with sweeping gold borders above the broken sarcophagus"></a>
+        <figcaption><h3>Burial chamber · Stop the line</h3><p>The dark ceiling curves down to a pale end wall. Its gold borders bend apart above the sarcophagus. Save that change of shape for the main tomb. Even with a flat ceiling, a dark inset and a band turning across the back wall can frame the coffin.</p>
+          <div class="assets"><a href="https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_54.jpg">KV9 · DD 54 ↗</a><span>Diego Delso, <a href="https://delso.photo/">delso.photo</a> · License</span><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="note">For a smaller stair, compare <a href="https://www.earthtrekkers.com/tomb-of-queen-nefertari-photos/">Nefertari’s tomb (QV66)</a>. The blue star field continues over the descent. Try a few widely spaced stars above a lintel and check whether they survive torchlight. Leave out the modern railings and strip lights.</p>
+  </section>
+  <section id="review">
+    <div class="eyebrow">07 / In game</div>
+    <h2>Review from the doorway</h2>
+    <p>Compare the <a href="index.html">room atlas</a> views at normal and low torch fuel. Walk the room in both directions.</p>
+    <div class="grid">
+      <div><h3>At the threshold</h3><p>Can you name the room from one feature? If a row of flames hides it, move the bowls to the sides. If every wall has a mural, strip one back to stone.</p></div>
+      <div><h3>On the way out</h3><p>Can you spot the step, trap and exit while backing away? Move loose props to the edges. Keep the brightest metal highlight on something worth approaching.</p></div>
+    </div>
+  </section>
+  <footer>POLYGON artwork © Synty Studios · <a href="reference-archive.html">Source gallery</a> · <a href="#top">Back to top ↑</a></footer>
+</main>
+<dialog aria-labelledby="title">
+  <div class="viewer-bar"><p id="title" aria-live="polite"></p><button id="toggle">Show detail</button><button id="close">Close</button></div>
+  <div id="frame"><img id="full-image" alt=""></div>
+  <p id="caption"></p>
+  <div class="viewer-bottom">
+    <button id="prev">← Previous</button>
+    <a id="original">Full size</a>
+    <button id="next">Next →</button>
+  </div>
+</dialog>
+<script>
+  const viewer = document.querySelector('dialog');
+  const links = [...document.querySelectorAll('.crop')];
+  const frame = document.querySelector('#frame');
+  const toggle = document.querySelector('#toggle');
+  function detail(enabled) {
+    frame.classList.toggle('detail', enabled);
+    toggle.textContent = enabled ? 'Show scene' : 'Show detail';
+  }
+  toggle.onclick = () => detail(!frame.classList.contains('detail'));
+  let current;
+  function show(index) {
+    current = (index + links.length) % links.length;
+    const link = links[current];
+    const image = document.querySelector('#full-image');
+    image.alt = link.querySelector('img').alt;
+    frame.style.cssText = link.style.cssText;
+    detail(false);
+    image.src = link.querySelector('img').src;
+    document.querySelector('#title').textContent = (current + 1) + ' / ' + links.length + ' · ' + image.alt;
+    document.querySelector('#caption').textContent = link.parentElement.querySelector('p').textContent;
+    document.querySelector('#original').href = link.href;
+    if (!viewer.open) viewer.showModal();
+  }
+  links.forEach((link, i) => {
+    link.onclick = event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || !viewer.showModal) return;
+      event.preventDefault();
+      show(i);
+    };
+  });
+  document.querySelector('#close').onclick = () => viewer.close();
+  document.querySelector('#prev').onclick = () => show(current - 1);
+  document.querySelector('#next').onclick = () => show(current + 1);
+  viewer.onkeydown = event => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  };
+</script>
+</body>
+</html>

@@ -285,3 +285,8 @@ for (const link of document.querySelectorAll(".feedback")) {
 dialog.addEventListener("close", () => { panel.hidden = true; });
 updateBadges();
 loadPlayerViews();
+
+const artLink = document.createElement('a');
+artLink.href = 'references.html';
+artLink.textContent = 'Art references';
+document.querySelector('.atlas-nav a[download]').before(artLink);
