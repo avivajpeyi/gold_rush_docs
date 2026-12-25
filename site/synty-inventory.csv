@@ -633,9 +633,9 @@ SM_Prop_Greeble_06,Props,0.728,1.199,0.195,733,res://scenes/environment/synty/li
 SM_Prop_Greeble_07,Props,0.747,1.178,0.149,910,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_07.tscn,,Skyless Ziggurat
 SM_Prop_Greeble_08,Props,0.652,1.097,0.179,337,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_08.tscn,,
 SM_Prop_Greeble_09,Props,0.802,1.007,0.142,600,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_09.tscn,,Jackals Jaw
-SM_Prop_Greeble_10,Props,1.112,0.798,0.101,476,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_10.tscn,,"Canopic Passage Islands, Hall of Two Jaws, Jackals Jaw, Keyed Route Threshold, Pit Planks Room, Rising Procession, Skyless Ziggurat, Sunken Shrine, Sunwheel Arena, Terraced Court"
+SM_Prop_Greeble_10,Props,1.112,0.798,0.101,476,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_10.tscn,,"Canopic Passage Islands, Hall of Two Jaws, Jackals Jaw, Keyed Route Threshold, Pit Planks Room, Rising Procession, Skyless Ziggurat, Sunken Shrine, Sunwheel Arena, Terraced Court, The Oracle's Chamber"
 SM_Prop_Greeble_11,Props,0.702,1.093,0.071,804,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_11.tscn,,"Jackals Jaw, Keyed Route Threshold, Sunwheel Arena, Terraced Court"
-SM_Prop_Greeble_12,Props,1.759,0.917,0.076,378,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_12.tscn,,"Dogleg Climb, Hundred Pillars, Jackals Jaw, Keyed Route Threshold, Sunken Sun, Terraced Court"
+SM_Prop_Greeble_12,Props,1.759,0.917,0.076,378,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_12.tscn,,"Dogleg Climb, Hundred Pillars, Jackals Jaw, Keyed Route Threshold, Sunken Sun, Terraced Court, The Oracle's Chamber"
 SM_Prop_Greeble_13,Props,0.486,0.943,0.066,250,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_13.tscn,,Court Of Cats
 SM_Prop_Greeble_14,Props,0.541,0.986,0.118,450,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_14.tscn,,Skyless Ziggurat
 SM_Prop_Greeble_15,Props,1.023,0.989,0.075,404,res://scenes/environment/synty/library/Props/SM_Prop_Greeble_15.tscn,,
@@ -694,14 +694,14 @@ SM_Prop_Pillow_02,Props,0.547,0.145,0.549,192,res://scenes/environment/synty/lib
 SM_Prop_Plank_01,Props,1.644,0.114,0.271,74,res://scenes/environment/synty/library/Props/SM_Prop_Plank_01.tscn,,
 SM_Prop_Plank_02,Props,1.709,0.106,0.272,78,res://scenes/environment/synty/library/Props/SM_Prop_Plank_02.tscn,,
 SM_Prop_Plate_01,Props,0.53,0.097,0.53,152,res://scenes/environment/synty/library/Props/SM_Prop_Plate_01.tscn,,
-SM_Prop_Plinth_01,Props,0.78,1.301,0.838,641,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_01.tscn,,"Chamber of Two Moments, The Fractured Timeline, The Sands of Time, The Turning Causeway"
+SM_Prop_Plinth_01,Props,0.78,1.301,0.838,641,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_01.tscn,,"Chamber of Two Moments, The Fractured Timeline, The Oracle's Chamber, The Sands of Time, The Turning Causeway"
 SM_Prop_Plinth_02,Props,1.639,1.269,3.068,470,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_02.tscn,,"Court Of Cats, Jackals Jaw, Keyed Route Threshold, Sunken Sun"
-SM_Prop_Plinth_03,Props,0.823,0.986,0.823,248,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_03.tscn,,"Chamber of Silence, Court Of Cats, Guardian's Bell, Jackals Jaw, Pit Planks Room, Rising Procession, The Oracle's Chamber"
+SM_Prop_Plinth_03,Props,0.823,0.986,0.823,248,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_03.tscn,,"Chamber of Silence, Court Of Cats, Guardian's Bell, Jackals Jaw, Pit Planks Room, Rising Procession"
 SM_Prop_Plinth_04,Props,1.574,0.829,0.94,754,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_04.tscn,,"Burial Hall Complex, Canopic Passage, Canopic Passage Chicane, Canopic Passage Islands, Chamber of Two Moments, Court Of Cats, Dogleg Climb, Hall of Two Jaws, Pit Planks Room, Sunken Sun, The Fractured Timeline, The Turning Causeway, Twin Court Crypt"
 SM_Prop_Plinth_05,Props,2.481,1.019,2.335,518,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_05.tscn,,"Hundred Pillars, Skyless Ziggurat, Switchback Ascent"
 SM_Prop_Plinth_06,Props,0.255,0.583,0.255,154,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_06.tscn,,The Turning Causeway
 SM_Prop_Plinth_07,Props,0.443,0.086,1.222,104,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_07.tscn,,Court Of Cats
-SM_Prop_Plinth_08,Props,0.436,0.508,0.436,186,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_08.tscn,,"Royal Mint, The Oracle's Chamber"
+SM_Prop_Plinth_08,Props,0.436,0.508,0.436,186,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_08.tscn,,Royal Mint
 SM_Prop_Plinth_09,Props,1.735,0.621,4.218,192,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_09.tscn,,
 SM_Prop_Plinth_10,Props,0.805,0.286,0.887,286,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_10.tscn,,"Burial Hall Complex, Canopic Passage Chicane, Court Of Cats, Dogleg Climb, Fallen Queen, House Of Linen, Jackals Jaw, Pit Planks Room, Rising Procession, Royal Mint, Scarab Chasm, Sundered Processional Court, Sunwheel Arena, Terraced Court, Twin Court Crypt, Unfinished Tomb"
 SM_Prop_Plinth_11,Props,1.143,0.28,1.143,510,res://scenes/environment/synty/library/Props/SM_Prop_Plinth_11.tscn,,"Canopic Passage Islands, Chamber of Silence, Chamber of Two Moments, Hall of Echoes, Hundred Pillars, Inner Route Landing, Jackals Jaw, Royal Mint, Skyless Ziggurat, Sunken Sun, The Fractured Timeline"

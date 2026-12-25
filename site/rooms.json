@@ -1366,13 +1366,13 @@
       },
       "doors": 1,
       "id": "two_moments",
-      "source_hash": "1caa31ac363f14bce38a6f86a4e14930d30373cc4777e56c64aa887a6ce2600b",
+      "source_hash": "0697f21dcbeb358dfb40703fcccf1c34909ec736d77df345c18d04eee2b2d48a",
       "image_hashes": {
-        "top.webp": "dc1d1442de9b74eb9a6bcad4a290887da9db97179a3f5c8b03c9b0cc3b79b659",
-        "interior-1.webp": "67f3da286f7f1395759ec4f1d5b1c84059ab96511e3a39fc8d1c5db3d55f9fa3",
-        "interior-2.webp": "bf8f8ca944c5f09c06a3f26b8716aef1f315afe9e672dd4c87b63672f86549b2"
+        "top.webp": "42dc174328947955405dda1fb7ebdf3f19581d8bb3085971eda0363a292d04a2",
+        "interior-1.webp": "9fece6ba2cb667a1c7d22856c370c10c30da141cdc700ceacac85d59455f4f25",
+        "interior-2.webp": "5db29c42e96aa2e9db3199a99664af4c42e1ff7db83d6db9c5ce2c213b5b3951"
       },
-      "images_updated_on": "2026-12-24",
+      "images_updated_on": "2026-12-25",
       "name": "Chamber of Two Moments",
       "kind": "Room",
       "category": "treasure",
@@ -7522,13 +7522,13 @@
       },
       "doors": 1,
       "id": "fractured_timeline",
-      "source_hash": "c72a14af1354be7f2d31ef940b44f93e8f260999d0baa40435a26c906087fc57",
+      "source_hash": "f3722591c3fda36981f882f96f0a61d09f55320f93f402c767c053d7304265b8",
       "image_hashes": {
-        "top.webp": "9c72846d319db435253b0765bf890622d0cd8a4c9e181d9281d140e708af47a4",
-        "interior-1.webp": "909d14ea78b0ebb0c2b20fe6d4b2847a065d9b19571c8f13a6298a68ccff9b69",
-        "interior-2.webp": "237727fe5a0d173ab08a81f702bd145a6ba37556ccf8eb39bf581b688f587aa0"
+        "top.webp": "3dfa10bc64bde8107ced7a069054d30570aeab0e36d8d543c3b654b3b565a130",
+        "interior-1.webp": "15704266db486a3f36ea72aa942da256eea7de64c4e6fa9e8dc2ddca397a0f61",
+        "interior-2.webp": "10504e79df957aef83e68281cf9269fdc0c89ed2e0217d4737189f684eaf6ba8"
       },
-      "images_updated_on": "2026-12-24",
+      "images_updated_on": "2026-12-25",
       "name": "The Fractured Timeline",
       "kind": "Room",
       "category": "treasure",
@@ -7598,13 +7598,13 @@
       },
       "doors": 1,
       "id": "oracle_chamber",
-      "source_hash": "2aa3311646dde9b8974764aafbbcc404e5cafffcf095720b855926f94e4c46b1",
+      "source_hash": "5de861f71f8ed0a3fc604fdf59e2cff19613804a898be7d3b9aa68e44d7d7542",
       "image_hashes": {
-        "top.webp": "c9fe252839a229ff39d1ac04ab243822a46c9fdbfb3421e21d69c78e9dd62041",
-        "interior-1.webp": "3d0f98ac0a3993d74a44a344e8e6f6c0f086b566c8b46767bee707d74b7e1b9e",
-        "interior-2.webp": "25f032b17ded0ee48ca8254f656b160090998d41821450dac198614cd89a94d6"
+        "top.webp": "270b96d364fd43778176abb8091e4bc50c31f876f3bf91003f24fdc0283e3594",
+        "interior-1.webp": "1e0095ec8b57cb8e379f9a7b65920de19a777c065cf3db6f035b7c8a28c92181",
+        "interior-2.webp": "48b62dd2f8b3fed902e1eef0836bf0d4f141910a65429b074f06b87373eacb2b"
       },
-      "images_updated_on": "2026-12-24",
+      "images_updated_on": "2026-12-25",
       "name": "The Oracle's Chamber",
       "kind": "Room",
       "category": "treasure",
