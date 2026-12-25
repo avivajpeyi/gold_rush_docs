@@ -16,8 +16,8 @@ revision `c697ca2f`), **114 spaces appeared** in 12,682 placements.
 [9 appeared in 1–5% of starts](https://avivajpeyi.github.io/gold_rush_docs/#frequency/rare).
 [0 went unseen](https://avivajpeyi.github.io/gold_rush_docs/#frequency/missed) in this sample.
 A repeated corridor counts once toward frequency and once per copy toward
-placements. A fallback counts only when it reaches play. The sample measures placement from
-Guardian Landing. Intro scenes, alternate modes and old saves can use other
+placements. A fallback counts only when it reaches play. Accepted generator revisions: 90 × revision 23, 9 × revision 22, 1 × revision 10.
+0 active entries were not included in the sample. Intro scenes, alternate modes and old saves can use other
 rooms. New entries stay unmeasured until the next sample.
 
 Grid dimensions are width × depth, then height in cells. The campaign uses
@@ -31,6 +31,21 @@ Use **Reward category → Relics & major treasure** for relic hosts, their
 experimental variants and major treasure rooms. Separate relic and major
 treasure filters, plus reward-first and footprint sorting, are also available.
 Categories describe authored roles. Rewards depend on the generated run.
+
+The design-tag filter includes authored puzzle and trap references, optional
+doorways, larger junctions, observed one-way exits and slides, experimental
+source variants, and elevation traits. Use **My tags** to mark favourites,
+review candidates or your own labels. These are browser-local and can be
+exported/imported as JSON; they never change the campaign or public catalogue.
+For shared design tags, add a `gallery_tags` string list to the room's entry in
+`levels/trenchbroom/migrated_rooms.json` and regenerate the atlas.
+
+The verticality details distinguish local reserved height, mesh envelope,
+door-marker elevation and the saved mummy-navmesh elevation range. This last
+measurement is a geometry-aware proxy, not a player-tested route or floor
+count. Unknown bakes are not counted. Sort by largest nav rise to find vertical
+rooms. An entrance treatment/experimental-studies section explains the
+independent entrance designs without double-counting their host rooms.
 
 **[Browse the searchable gallery](https://avivajpeyi.github.io/gold_rush_docs/)** ·
 [Capture metadata](site/rooms.json)
@@ -55,6 +70,10 @@ game root, after saving a room change:
 ```sh
 # Rebuild changed TrenchBroom architecture, then update only changed images:
 ./tools/trenchbroom_room.sh all-rebuild --room=long_gallery
+python3 tools/update_room_gallery.py
+
+# Refresh saved navigation elevation metrics after a navigation bake:
+godot --headless --path . --script tools/room_gallery_verticality.gd
 python3 tools/update_room_gallery.py
 
 # Fast freshness check; no renderer needed:

@@ -115,3 +115,47 @@ tbody th details p{margin:4px 0}
   .toolbar p#count{width:100%}
   .toolbar .search input{max-width:none}
 }
+
+
+/* Authored metrics and personal review tags. */
+.toolbar{flex-wrap:wrap;gap:12px 16px}
+.toolbar .filter select{max-width:205px}
+.toolbar .search input{width:min(32vw,300px)}
+.toolbar p#count{margin-left:auto}
+.atlas-shortcut{font-size:13px;margin:12px 0 0 0}
+.vertical-summary{color:#9ce1d1;font-variant-numeric:tabular-nums}
+.design-tags{display:flex;flex-wrap:wrap;gap:4px;margin:9px 0}
+.design-tags .tag{margin:0;font-size:10px;letter-spacing:.03em;color:#c4cbd1;border-color:#48525b}
+.campaign-tag{margin:5px 0;letter-spacing:.06em}
+.campaign-tag.appeared{color:#9ce1d1;border-color:#49776c}
+.campaign-tag.unseen,.campaign-tag.not_sampled{color:#d6c7a6;border-color:#74664b}
+.tag-tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px 14px;margin:8px 0;color:var(--muted);font-size:12px}
+.tag-tools button,.personal-tags button{font:inherit;border:1px solid #46515a;background:#20282c;color:#e8e2d7;border-radius:4px;padding:5px 8px}
+.tag-tools button:hover,.personal-tags button:hover{border-color:var(--gold);color:var(--gold)}
+.personal-tags{font-size:12px;font-weight:400}
+.personal-tags details{color:#b5cbd0;margin:5px 0}
+.personal-tags summary{color:var(--gold)}
+.personal-tags .quick-tags,.personal-tags .my-chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.personal-tags .quick-tags button[aria-pressed=true],.personal-tags .my-chips button{border-color:#96784a;color:#ffdca3}
+.personal-tags form{display:flex;flex-wrap:wrap;gap:5px;margin:5px 0}
+.personal-tags input{width:100%;min-height:32px;max-width:100%;padding:5px 7px;font-size:12px}
+.personal-tags .tag-editor-label{font-size:11px;color:var(--muted);font-weight:400}
+#tag-status{color:#e5b76a}
+.rank-labels,#ranking li{grid-template-columns:1.5fr .75fr .4fr .5fr 1.2fr .6fr}
+.supplementary{padding:22px 0;border-top:1px solid var(--line);margin-top:24px}
+.study-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.study-grid article{border:1px solid var(--line);padding:14px;border-radius:6px;background:#191e22}
+.study-grid article h3{font-size:15px;margin:8px 0}
+.study-grid article p{color:#c1c8ca;font-size:13px;line-height:1.5}
+.study-grid article a,.supplementary>p{font-size:13px}
+@media(min-width:1100px){
+ header .stats:has(button){grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:700px){
+ .toolbar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .toolbar .search,.toolbar p#count{grid-column:1/-1}
+ .toolbar .search input{width:100%;min-width:0}
+ .toolbar .filter{min-width:0}
+ .toolbar .filter select{width:100%;max-width:none;min-width:0}
+ #ranking li{grid-template-columns:1fr .75fr .75fr 1fr}
+}

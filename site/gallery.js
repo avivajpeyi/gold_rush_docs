@@ -4,6 +4,191 @@ const search = document.querySelector("#search");
 const kind = document.querySelector("#kind");
 const category = document.querySelector("#category");
 const sort = document.querySelector("#sort");
+const designTag = document.querySelector("#design-tag");
+const personalTag = document.querySelector("#personal-tag");
+const tagStatus = document.querySelector("#tag-status");
+const TAG_KEY = "gold-rush-atlas-room-tags-v1";
+const QUICK_TAGS = ["Review", "Favourite", "Improve", "Campaign candidate"];
+const validId = id => /^[A-Za-z0-9_-]{1,80}$/.test(id);
+const validTag = tag => typeof tag === "string" && tag.trim().length > 0 &&
+  tag.trim().length <= 40 && !/[\u0000-\u001f,|]/.test(tag);
+function normalizeTags(values) {
+  if (!Array.isArray(values) || values.length > 30 || values.some(t => !validTag(t))) {
+    throw new Error("Invalid room tags: use up to 30 labels of at most 40 characters.");
+  }
+  const unique = new Map();
+  for (const t of values) unique.set(t.trim().toLowerCase(), t.trim());
+  return [...unique.values()].sort((a, b) => a.localeCompare(b));
+}
+function parseTags(data) {
+  if (!data || data.version !== 1 || !data.rooms || typeof data.rooms !== "object" || Array.isArray(data.rooms)) {
+    throw new Error("This is not a Gold Rush room-tag file.");
+  }
+  const entries = Object.entries(data.rooms);
+  if (entries.length > 2000) throw new Error("Too many rooms in tag file.");
+  const result = Object.create(null);
+  for (const [id, values] of entries) {
+    if (!validId(id)) throw new Error("Invalid room ID in tag file.");
+    const labels = normalizeTags(values);
+    if (labels.length) result[id] = labels;
+  }
+  return result;
+}
+let tagsByRoom = Object.create(null);
+try {
+  const stored = localStorage.getItem(TAG_KEY);
+  if (stored) tagsByRoom = parseTags(JSON.parse(stored));
+} catch {
+  tagStatus.textContent = "Saved tags unavailable; you can still export new labels.";
+}
+const controlsByRoom = new Map();
+const tagList = row => tagsByRoom[row.id] || [];
+function saveTags() {
+  try {
+    localStorage.setItem(TAG_KEY, JSON.stringify({version: 1, rooms: tagsByRoom}));
+    tagStatus.textContent = "Tags saved on this device.";
+  } catch {
+    tagStatus.textContent = "Browser storage unavailable. Export tags before closing.";
+  }
+}
+function labelsFor(row) {
+  return (row.dataset.designTags || "").split("|").filter(Boolean);
+}
+function refreshTagFilter() {
+  const old = personalTag.value;
+  personalTag.querySelectorAll("option[data-tag]").forEach(o => o.remove());
+  const available = new Map();
+  for (const row of rows) for (const label of tagList(row)) available.set(label.toLowerCase(), label);
+  for (const [key, label] of [...available].sort((a,b) => a[1].localeCompare(b[1]))) {
+    const option = new Option(label, "tag:" + key);
+    option.dataset.tag = "yes";
+    personalTag.add(option);
+  }
+  if ([...personalTag.options].some(o => o.value === old)) personalTag.value = old;
+}
+function refreshEditor(row) {
+  const record = controlsByRoom.get(row.id);
+  if (!record) return;
+  const labels = tagList(row);
+  const lower = labels.map(t => t.toLowerCase());
+  record.summary.textContent = labels.length ? "Edit my tags (" + labels.length + ")" : "+ Tag room";
+  record.chips.replaceChildren();
+  for (const label of labels) {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.textContent = label + " ×";
+    chip.setAttribute("aria-label", "Remove tag " + label + " from " + row.dataset.name);
+    chip.addEventListener("click", () => setTags(row, labels.filter(t => t !== label)));
+    record.chips.appendChild(chip);
+  }
+  record.chips.hidden = !labels.length;
+  for (const btn of record.quick.children) btn.setAttribute("aria-pressed", lower.includes(btn.textContent.toLowerCase()));
+}
+function setTags(row, labels) {
+  try {
+    const next = normalizeTags(labels);
+    if (next.length) tagsByRoom[row.id] = next;
+    else delete tagsByRoom[row.id];
+    saveTags();
+    refreshEditor(row);
+    refreshTagFilter();
+    filterRooms();
+    return true;
+  } catch (error) {
+    tagStatus.textContent = error.message;
+    return false;
+  }
+}
+function buildTagEditors() {
+  const designLabels = new Set(rows.flatMap(labelsFor));
+  for (const label of [...designLabels].sort((a,b) => a.localeCompare(b))) designTag.add(new Option(label, label));
+  for (const row of rows) {
+    const parent = row.querySelector(".personal-tags");
+    if (!parent) continue;
+    const chips = document.createElement("div");
+    chips.className = "my-chips";
+    chips.setAttribute("aria-label", "My tags for " + row.dataset.name);
+    const editor = document.createElement("details");
+    const summary = document.createElement("summary");
+    editor.append(summary);
+    const quick = document.createElement("div");
+    quick.className = "quick-tags";
+    quick.setAttribute("aria-label", "Quick tags");
+    for (const label of QUICK_TAGS) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = label;
+      button.addEventListener("click", () => {
+        const labels = tagList(row);
+        const has = labels.some(t => t.toLowerCase() === label.toLowerCase());
+        setTags(row, has ? labels.filter(t => t.toLowerCase() !== label.toLowerCase()) : [...labels, label]);
+      });
+      quick.append(button);
+    }
+    const form = document.createElement("form");
+    const input = document.createElement("input");
+    input.type = "text";
+    input.maxLength = 40;
+    input.placeholder = "Custom tag…";
+    input.setAttribute("aria-label", "Custom tag for " + row.dataset.name);
+    const add = document.createElement("button");
+    add.textContent = "Add";
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      if (input.value.trim() && setTags(row, [...tagList(row), input.value])) input.value = "";
+    });
+    form.append(input, add);
+    editor.append(quick, form);
+    parent.append(chips, editor);
+    controlsByRoom.set(row.id, {chips, summary, quick});
+    refreshEditor(row);
+  }
+  refreshTagFilter();
+}
+document.querySelector("#export-tags").addEventListener("click", () => {
+  const file = new Blob([JSON.stringify({version: 1, rooms: tagsByRoom}, null, 2) + "\n"], {type:"application/json"});
+  const url = URL.createObjectURL(file);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "gold-rush-room-tags.json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+const tagFile = document.querySelector("#tag-file");
+document.querySelector("#import-tags").addEventListener("click", () => tagFile.click());
+tagFile.addEventListener("change", async () => {
+  const file = tagFile.files[0];
+  if (!file) return;
+  try {
+    if (file.size > 262144) throw new Error("Tag file is too large.");
+    const incoming = parseTags(JSON.parse(await file.text()));
+    // Merge instead of discarding existing reviews. IDs absent from the
+    // current catalogue are retained so temporary archive changes lose no tags.
+    const next = Object.assign(Object.create(null), tagsByRoom);
+    for (const [id, labels] of Object.entries(incoming)) {
+      const merged = new Map([...(next[id] || []), ...labels].map(t => [t.toLowerCase(), t]));
+      next[id] = normalizeTags([...merged.values()]);
+    }
+    tagsByRoom = next;
+    saveTags();
+    rows.forEach(refreshEditor);
+    refreshTagFilter();
+    filterRooms();
+  } catch (error) {
+    tagStatus.textContent = error.message;
+  } finally {
+    tagFile.value = "";
+  }
+});
+document.querySelector("#clear-tags").addEventListener("click", () => {
+  if (!confirm("Clear every personal room tag in this browser? Export first if you want to keep them.")) return;
+  tagsByRoom = Object.create(null);
+  personalTag.value = "";
+  saveTags();
+  rows.forEach(refreshEditor);
+  refreshTagFilter();
+  filterRooms();
+});
 const playerSection = document.querySelector("#player-views");
 const playerGrid = document.querySelector("#player-grid");
 const playerLighting = document.querySelector("#player-lighting");
@@ -153,7 +338,7 @@ function showRoom(row) {
   mode = "gallery";
   if (row.hidden) {
     scope = "all";
-    search.value = kind.value = category.value = "";
+    search.value = kind.value = category.value = designTag.value = personalTag.value = "";
   }
   filterRooms();
   row.scrollIntoView({block: "start"});
@@ -176,6 +361,7 @@ function makeRank(row) {
   item.append(link);
   add(d.width + " × " + d.depth + " m", "Plan");
   add(d.doors, "Doors");
+  add(d.navrise < 0 ? "—" : Number(d.navrise) + " m", "Nav rise");
   const rate = add(d.rate < 0 ? "—" : Number(d.rate) + "%", "Tombs");
   rate.className = "rank-rate";
   const meter = row.querySelector(".meter");
@@ -191,10 +377,17 @@ function filterRooms() {
   for (const row of rows) {
     const p = Number(row.dataset.rate);
     const matchesScope = scope === "all" || (scope === "seen" && p > 0) ||
-      (scope === "missed" && p === 0) || (scope === "rare" && p > 0 && p <= 5);
+      (scope === "missed" && p === 0) || (scope === "rare" && p > 0 && p <= 5) ||
+      (scope === "unsampled" && p < 0);
     const matchesCategory = category.value === "" || (category.value === "featured" ? row.dataset.category !== "standard" : row.dataset.category === category.value);
-    row.hidden = !matchesScope || !terms.every(term => row.dataset.search.includes(term)) ||
-      (kind.value !== "" && row.dataset.kind !== kind.value) || !matchesCategory;
+    const labels = tagList(row).map(t => t.toLowerCase());
+    const query = row.dataset.search + " " + labels.join(" ");
+    const matchesDesign = !designTag.value || labelsFor(row).includes(designTag.value);
+    const matchesPersonal = !personalTag.value || (personalTag.value === "tagged" && labels.length > 0) ||
+      (personalTag.value === "untagged" && labels.length === 0) ||
+      (personalTag.value.startsWith("tag:") && labels.includes(personalTag.value.slice(4)));
+    row.hidden = !matchesScope || !terms.every(term => query.includes(term)) ||
+      (kind.value !== "" && row.dataset.kind !== kind.value) || !matchesCategory || !matchesDesign || !matchesPersonal;
     rankRows.get(row).hidden = row.hidden;
     if (!row.hidden) count++;
   }
@@ -215,7 +408,7 @@ function sortRooms() {
     if (sort.value === "reward") difference = priority[x.category] - priority[y.category];
     if (sort.value === "common") difference = y.rate - x.rate;
     if (sort.value === "rare") difference = (x.rate < 0 ? 101 : x.rate) - (y.rate < 0 ? 101 : y.rate);
-    if (["area", "copies", "doors"].includes(sort.value)) difference = y[sort.value] - x[sort.value];
+    if (["area", "copies", "doors", "navrise", "reserve"].includes(sort.value)) difference = y[sort.value] - x[sort.value];
     return difference || x.name.localeCompare(y.name);
   });
   for (const row of ordered) {
@@ -227,6 +420,8 @@ function sortRooms() {
 search.addEventListener("input", filterRooms);
 kind.addEventListener("change", filterRooms);
 category.addEventListener("change", filterRooms);
+designTag.addEventListener("change", filterRooms);
+personalTag.addEventListener("change", filterRooms);
 sort.addEventListener("change", sortRooms);
 // Keep room anchors intact and let reviewers share the exact frequency subset.
 function selectView() {
@@ -244,7 +439,7 @@ for (const button of document.querySelectorAll("[data-scope]")) {
 function followAnchor() {
   const row = document.getElementById(location.hash.slice(1));
   if (row && rankRows.has(row)) return showRoom(row);
-  const match = /^#(frequency|gallery|torch)(?:\/(missed|seen|rare))?$/.exec(location.hash);
+  const match = /^#(frequency|gallery|torch)(?:\/(missed|seen|rare|unsampled))?$/.exec(location.hash);
   if (!match) return;
   mode = match[1] === "frequency" ? "usage" : match[1];
   scope = match[2] || "all";
@@ -252,6 +447,7 @@ function followAnchor() {
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", followAnchor);
+buildTagEditors();
 sortRooms();
 followAnchor();
 

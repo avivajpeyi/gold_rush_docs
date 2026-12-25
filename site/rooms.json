@@ -114,6 +114,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 7.98,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -0.55
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "fb56bedf619d167cee29cf8d9c7ada7311a7a120afa9a26c34b9e7a5545c658a"
+      },
+      "design_tags": [
+        "Experimental source",
+        "Nav rise 1–3 m",
+        "Optional doorway",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 16
@@ -247,6 +269,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.6,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -2.0,
+          -1.65
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f386dabd7401e6294430a025c6b46faa3ff1224a52e78d8c9b6cd017c64d3c60"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 100
@@ -464,6 +508,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "d9c15841c6f596cffb20097cbf7f44ebe55f48bca3abf8f03d138f291d5a64dd"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise 1–3 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 36
@@ -627,6 +693,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 9.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.15
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f6c23a4f73a52693708dd410144d4d7d03f5a7c3d9dd0ee9a05fd3335a44ba0e"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 11
@@ -776,6 +862,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 11.4,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -5.25,
+          -1.85
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "07e5103d3807944fb5d48cad1c1ca8cee2e03ecdfe0b1fb181b2c6e8df6843bd"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 11
@@ -916,6 +1024,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.84,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.15
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "9418c0754df5ffa686183c8ae74f4cfd3daf472fb56aea915a74a16a607f9597"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 10
@@ -1054,6 +1183,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.84,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "94485aea94523da81a80823b6cde1428dfc5834e157c5fee33199c728a6008fb"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 769
@@ -1292,6 +1440,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -5.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "aa889d089590fb523de37b46fece19cfd5501b0748986a4571c7007073786928"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Relic chamber"
+      ],
       "usage": {
         "connected": {
           "2": 6,
@@ -1431,6 +1600,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "af104edbe769f213f4fe075e6271cdc605d904642b5a885d7961aef2e9cd2b93"
+      },
+      "design_tags": [
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 14
@@ -1573,6 +1762,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "73ee61623a0da665001752c3878b8c0664a66817f7055ea8d668a82fdf05423b"
+      },
+      "design_tags": [
+        "Experimental source",
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 14
@@ -1715,6 +1925,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.63,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.93,
+          2.07
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "460381842fe214972c15fc117d61ca51559c6835b41b2b0e8af19d57533761ba"
+      },
+      "design_tags": [
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "2": 28
@@ -1871,6 +2100,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 4.42,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "73d71e05c425c5793a121bbf22e31b804b2f71a7164fa08e0e97307ff5428c9e"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 800
@@ -2099,6 +2347,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "7f5f207f3f853fe30844242dcc5e75203b5cccf4c15795eb676812f355da5b2d"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 29
@@ -2256,6 +2525,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "a233b155941d2e08e043462a14e53030e3833997a5f334db71acb7a30166def3"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 28
@@ -2412,6 +2702,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "1c5edebc568fe6643ce95a0d4e90c0a7332c543db212abf01d120456770d25fc"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 43
@@ -2573,6 +2884,29 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          2.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "7940250a4a006491323fcec00f0c295d53e0f1cdf2ae8ede04a6217fbd6dce01"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise ≥3 m",
+        "Puzzle",
+        "Single doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "1": 8
@@ -2698,6 +3032,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "33f719af45e028edd45aecbea46ebf2db3c3aa4730c35a66d35d0fc826a0e509"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 19
@@ -2834,6 +3190,30 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "48debefd498e9f429c619f74f1422606c20236961cd24ebe06be61a993da14fc"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "One-way exit",
+        "Puzzle",
+        "Single doorway",
+        "Slide"
+      ],
       "usage": {
         "connected": {
           "1": 82
@@ -3190,6 +3570,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.84,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "dff2d60b2da4edcb3cfba62741271183bd1eaca33c5afaa1dcab18a5a702ced1"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 28
@@ -3336,6 +3737,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          2.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "290bc382efa58810f85fb8e81f2defeaeb2ff1f1b0c18e2c2be95ebe525ba9ba"
+      },
+      "design_tags": [
+        "Nav rise ≥3 m",
+        "Single doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "1": 8
@@ -3491,6 +3913,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.2,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "5db685bef3f85f51e2d76ab927f256c200f97df3dbe45892f0b10fe2c7f3777a"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway",
+        "Puzzle"
+      ],
       "usage": {
         "connected": {
           "2": 8,
@@ -3688,6 +4132,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.99,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "fbd50e5e17f08908705ecbc27c84c261ce8f5c892f42b868c3075babaf795677"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 62,
@@ -3908,6 +4372,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 8,
+        "mesh_height_m": 6.6,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.2
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "7262879cae2ff82713c8e0f0880d31e4a03a7ceabcb3bccb0887e7891f417e41"
+      },
+      "design_tags": [
+        "Entrance",
+        "Nav rise ≥3 m",
+        "Optional doorway",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 13
@@ -4058,6 +4544,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 8.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "3a990b4325a1c5455650b3fa65310fc24e88fd27f85776c7189589c4724fff29"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 2
@@ -4199,6 +4707,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "470e173542f9b4c6567859de668e17bfa129372754747c6447a872bb292b4b3b"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 97
@@ -4425,6 +4955,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 5.6,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "259b415ab6ed9d1318e87dddb86e1fb68d2cbef1ff43dba109e182a682e390ef"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 18
@@ -4571,6 +5121,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 8,
+        "mesh_height_m": 7.8,
+        "socket_range_m": [
+          -2.0,
+          2.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f0aff978c4c620d502d2abebdf9ab5503565f02b8602a0405aaf7d2d775134fe"
+      },
+      "design_tags": [
+        "Different-height doors",
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "2": 10
@@ -4709,6 +5279,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 8,
+        "mesh_height_m": 12.1,
+        "socket_range_m": [
+          -2.0,
+          2.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "d4cafdf8f64f3bf2b79b38b9e70c3238c354566e5ecf73c003bbfa8150582afd"
+      },
+      "design_tags": [
+        "Different-height doors",
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 14
@@ -4851,6 +5442,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 8.04,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "5ada42b348df9037a891b568adc37c8c65fb1aa7e56f5de797a7c410157a3dcb"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 13
@@ -4980,6 +5590,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "1f0f35e91fb25e8778f5947a1260a6dfead9b3751e2863443336dafe295b1bf6"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 22
@@ -5149,6 +5781,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 15.23,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.93,
+          2.07
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "4b246f1dfa4cc99de7bc8c56f62f6474a6fd4f70e4f76fde09b87ac5f0d64809"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 2,
@@ -5316,6 +5970,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "e451d99cf2164292b30c673da55f61268dac87587ffc88b943212b0eeb20b131"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 8
@@ -5452,6 +6127,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.54,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b050afd620b936d996079f5c46c3e1b28942862a3353a69da03de5a04224236c"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "2": 100
@@ -5690,6 +6385,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 9.59,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -3.45,
+          0.45
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "39c6401bd1b062f28f7e62f97ed44132765af06c8e9f8342ac8df6cd5400b1de"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "3": 30
@@ -5859,6 +6574,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 6.94,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "996f53eca7b63852e885399d9fa827cf7481dba848b00778cdd74475e2b13eb9"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Entrance",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "3": 68
@@ -6046,6 +6782,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "d39b81f9b9a4f69fb457ab0c012b9877686532b699820d544eb3766eccb75e37"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 7
@@ -6170,6 +6928,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b7f4e07be0797bb657bd976a1f55c3d190c2334b568bfae7b2e2e931741b2a1a"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 22
@@ -6319,6 +7099,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 8.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "7f5d924699497fc08fdc788cbc2335ab072db9d50a84ec2935e990a425235317"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 81
@@ -6548,6 +7348,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "05791b5e7ee6fdb963b057bb305fb71c17f0bf94523fc6b507637011d7b0c21d"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 34,
@@ -6785,6 +7607,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 13.2,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -4.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "835a13b94314d0065c758d903949dff2cdc02204589bdb7c2edb995b31b6845e"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "2": 49,
@@ -6991,6 +7834,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.28,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          0.23
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "5d64e627fa383ab47e94fa2ed364fc54293aff9b9f19f8713b42b224050698fe"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise 1–3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 5
@@ -7146,6 +8010,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 23.25,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "410176f63c82b716383e4d9d67de822a94a71c121ed419f169a2022309036439"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Relic chamber",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 7,
@@ -7296,6 +8182,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.14,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "acf277258b99cd484a23768778d8fa4a25a0eb03a6a6d273b3f62308366afe12"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise 1–3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "3": 40
@@ -7475,6 +8382,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 12.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "17993074383218a69757a4f24b3e3b3ef0d8e9c02917ae0add9606a9e4eb573a"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 655
@@ -7703,6 +8631,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 6.8,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b283decd6526740eddf3189508053585a3ac9ad32786e9a7ef67d65133cb09b4"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 34
@@ -7875,6 +8823,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 4.92,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "620958bf6c984b206df9e153d6bd8e329c16f7aaf0bbdf656e2c3ee8cfc86280"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 93,
@@ -8125,6 +9093,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 14.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "81fac02f42d620aa053cb7ec92f65a6f332a99600272c8099d25971c6d801a91"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Relic chamber",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 5,
@@ -8292,6 +9282,29 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 14.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "4bd87def505bc564ffc456ec29f77ae3f7b6940023fd17fae0b22f0ad5ff81ea"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Experimental source",
+        "Nav rise ≥3 m",
+        "Relic chamber",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 8,
@@ -8429,6 +9442,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -2.9,
+          -1.45
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "1ace669c38733bee08b5e13c55ab67980cc6b89e5fe633ed5b269213fe23739b"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise 1–3 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 25
@@ -8601,6 +9636,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "49b351c017ec5d36351fead92b375ae4714c74954427a9bde95c41fbf0c3db3a"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 363
@@ -8831,6 +9887,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "0bb4ebd6e6807fc900d29a79ea8400b13137bfa6c66af2a291b0af9a954c9a68"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 79
@@ -9039,6 +10116,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 8.04,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.8
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "a867ea0e10fd3ed57755f342e96459373f306b32034a40c1568d6a2aec640bec"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 162
@@ -9249,6 +10345,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 8.04,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "6b86947e279e98ec84923934bdff9077c2a5033b6c0b2afb6278509f9bffa228"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 55
@@ -9416,6 +10531,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 8.04,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "2b1ecc4e514e00220418066328256b962c82688ad503d4e3dcc47b0c4ded1952"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 25
@@ -9569,6 +10703,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "e81144117196bd34b29c276b3ea130d5de3c2a260868c20dce8002039ed2938a"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "2": 30
@@ -9747,6 +10901,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.94,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "cbfa688d7205bafca744efc6c879c8bc40d0669155b0e27e6449e020f070d277"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "4": 100
@@ -9997,6 +11171,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 8.14,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          2.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "bc82829487afe6577eebcccff8cafb5c7d6ce474adedaa13da9432b12c4fdc68"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "3": 10,
@@ -10198,6 +11392,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -0.8
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "9209f25d003b4061d7c422b20816fd8f43a931ed9cefd34f12f87cfaf0fa4d9f"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise 1–3 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 1,
@@ -10429,6 +11645,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -3.4,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "e5fff252e1a17d8589792ca3c63d73ec9f4043c83be56adb33d09d68f0638de4"
+      },
+      "design_tags": [
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 9
@@ -10566,6 +11802,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -3.4,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "d4d5832b65bd0a3a1c8d29a12e93f5cfba936f4acac010c9090756ee136c2bd8"
+      },
+      "design_tags": [
+        "Experimental source",
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 3
@@ -10697,6 +11954,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "263df21219de7b84f673da759ddcae9898c0fd1ee4162cb07d7f10d8b353826c"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 6
@@ -10821,6 +12098,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "0ff417c52c8cc0b82ef402c5b79a299ac784fa4ecf41d91aa8c77170c8d323ed"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 20
@@ -10968,6 +12265,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.18,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.94,
+          -1.94
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "929edb62b0722204a991458171bcfa4d5d505880efd1f9a403683d5b55d5bf00"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 32
@@ -11128,6 +12446,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.18,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.94,
+          -1.94
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "baf70e7ce52b131d52a8b2147779116fbbd13fbbc1aee24d165db635dc427f19"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 32
@@ -11288,6 +12627,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.18,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.94,
+          -1.94
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "175f9b571c9ca414a76fb9abe425ede133870bb51471aab067ef1d4918599939"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 33
@@ -11449,6 +12809,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.18,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.94,
+          -1.94
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "66b6d1d85f247313dd73b1249775fca01f1db107c53191df123427f8a628c19a"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 96
@@ -11673,6 +13054,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "17103e98cf28cd6e068ca46023cb8d5b38eb6658eb4a3d27769bfc2f9bd39879"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 10
@@ -11811,6 +13212,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f4d3f9f9d3d51bce597a1a3603effd7718f05937d98bbd2c9de2a30a88d09d8f"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "2": 38
@@ -11977,6 +13398,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.42,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -0.4
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f355b15edf4cfa90e8170042dd158880cfc80751e5fe90717a27a08140e8b706"
+      },
+      "design_tags": [
+        "Nav rise 1–3 m"
+      ],
       "usage": {
         "connected": {
           "2": 98
@@ -12223,6 +13663,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.755,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "227b18df86f6f8def2db0cf1dd095cfede30f2eee7a0dfcdab1eeeb6aeebfd9a"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 2146,
@@ -12455,6 +13917,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 8,
+        "mesh_height_m": 12.1,
+        "socket_range_m": [
+          -2.0,
+          2.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "e75a29a91c18358ee7eda0247308e87b26e68a9891d3094d99d8df13e39ab065"
+      },
+      "design_tags": [
+        "Different-height doors",
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 46
@@ -12629,6 +14112,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 5.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b9ed9b9a1dd722db819734636c2fd6b1089d7d08636a8ac37e45cb7520ae84c0"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 8
@@ -12775,6 +14278,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -2.3,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "ddd17a543d1b00f3b05644cf9c0017ba5b8e2aef7acf2ac790eb8609b12d34c2"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 11,
@@ -12943,6 +14468,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 13.2,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -4.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "e8d3f507a19d64df52c1b3d991be57d1278e7a349c9cd18929951b5fb2b1262e"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "2": 11,
@@ -13127,6 +14673,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.44,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "236e4b31d6ffcc0285c41a99703cb82f82127b5d91d295d997744480341d015e"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 46,
@@ -13356,6 +14924,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 6.8,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "eb98b376b8614ec2121067fca291493ac255b1552a42a380402ffc4e45b1a9b5"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 100
@@ -13604,6 +15192,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 25.25,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          4.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "2e8cf8f646fad41a020c9138294f15a0eff441f76c5e71f7e7427eb0ff9d0b88"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Relic chamber",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 6,
@@ -13755,6 +15365,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 6.94,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          1.15
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "dabfec67948698dc277b9b142df8aa2caed57e51dbc5d310e9b2f998a62cc168"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Entrance",
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "3": 32
@@ -13926,6 +15557,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.32,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "5e42f204b226accc7c87fde9c073f87482c1dcad20d0d4ec3929dd2aefa311bb"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "3": 41
@@ -14106,6 +15757,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.32,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "a27422f510d2daf4dc62b46698541cae428ed8ea7ede673017177c8194e3f29b"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "3": 55
@@ -14290,6 +15961,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 8.7,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "aff2dcf126c1afe8e1011e861e2f22ebdc0e3a89ca751210f3253b932b810a57"
+      },
+      "design_tags": [
+        "Nav rise 1–3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 4
@@ -14432,6 +16123,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "5bb43b0c5f767b68f6a2c0158ead90d8a857473c612bf8570ce28d318f38dec2"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 100
@@ -14681,6 +16394,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.63,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.93,
+          2.07
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "70fc52ffc609a88644e35f4c888d8884acbe96d1f3dc65e3c3f0916635d2ec39"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "2": 1,
@@ -14814,6 +16548,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.6,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.6
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b9ef78660f675c313c9296219d02adfe1506c3b8e1a9389a0f410ff6832fee5d"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 100
@@ -15061,6 +16817,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.75,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "df5eb0ff57433f6da17e8fad7d9b07d18f8e7712423f1a866d73b6418d645661"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise 1–3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 11
@@ -15222,6 +16999,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 10.75,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          -0.4
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f9885838ad01b5f5fbb88954e94fed025d1cfc24ef5306ed522223a6a6138e35"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Experimental source",
+        "Nav rise ≥3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 5
@@ -15357,6 +17156,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.05,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -3.15,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "ce29f748a8655d012276198a86575862edc008df997e8af05518283c75ec215d"
+      },
+      "design_tags": [
+        "Nav rise 1–3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 3
@@ -15508,6 +17327,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 12,
+        "mesh_height_m": 16.14,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -4.95,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "0d23a5c4fa30aa41c7c6a72f86a2457d33b0f822b096b07ed1a1f97cb0868c06"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "3": 8,
@@ -15699,6 +17539,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 14.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -4.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b082331a2ab29d419e4f2ab55f8bb7cb80da9eddb27c3b7bc8f92522542345f6"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Relic chamber",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "1": 1,
@@ -15875,6 +17737,29 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 14.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -4.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "1946e222ab5122a76a3a42f92e4a4e2e4eb38a73df450442f2799c1d17154a15"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Experimental source",
+        "Nav rise ≥3 m",
+        "Relic chamber",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 10,
@@ -16045,6 +17930,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.75,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "10c0acdf66308441b32970d072056c941b8a7944c073ec86510c7e0ee6604d39"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise 1–3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 35
@@ -16230,6 +18136,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.75,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "ed3c6e5dd7d28337ebeee4c45148b38c2601b1145c5e4af9cf56148e7e92ee69"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Experimental source",
+        "Nav rise 1–3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 10
@@ -16390,6 +18318,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.75,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "d425fa7a697888a3428256b45b20f5cef25cd31c9e8769562c639b5f6f1674c4"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Experimental source",
+        "Nav rise 1–3 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 9
@@ -16529,6 +18479,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 8,
+        "mesh_height_m": 14.6,
+        "socket_range_m": [
+          -2.0,
+          2.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "71ad7be5974e816011f4b92550a489164fb6943db85094fad340869a9dad4e65"
+      },
+      "design_tags": [
+        "Different-height doors",
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "2": 5
@@ -16662,6 +18632,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 8,
+        "mesh_height_m": 7.8,
+        "socket_range_m": [
+          -2.0,
+          2.0
+        ],
+        "mummy_nav_range_m": [
+          -3.9,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "7db716edea1407f35b24b4b25ff74ae9e99ac3b89c28c65184d9e71e9bfd2806"
+      },
+      "design_tags": [
+        "Different-height doors",
+        "Nav rise ≥3 m"
+      ],
       "usage": {
         "connected": {
           "2": 17
@@ -16797,6 +18787,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "267608cf08048fa4b99cfe911e1f3cbc22011e5916cc9067e43027be10c67808"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 26
@@ -16940,6 +18952,30 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "28a934c70f6e730c8af6eb720d4aed55e2aa185d63efe58dc9e3fdd090841e90"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "One-way exit",
+        "Puzzle",
+        "Single doorway",
+        "Slide"
+      ],
       "usage": {
         "connected": {
           "1": 12
@@ -17131,6 +19167,30 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.3,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "8ec29987291a331ca95feb0eba3b65fadef2e9ea909f905ad4be05ed70ed4bc7"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "One-way exit",
+        "Puzzle",
+        "Single doorway",
+        "Slide"
+      ],
       "usage": {
         "connected": {
           "1": 72
@@ -17367,6 +19427,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.35,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "f21055d98064ade42d95790bb8339a23b5b21ee8ed112421c386e1fc92db6267"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 35
@@ -17520,6 +19599,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.9,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -4.25,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "81b36e3d38e6ee39d8664dcebb6eb97150b4a253c4ce7381663ed35e82f7cf22"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise 1–3 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 31
@@ -17688,6 +19789,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 4.22,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "cbed0b923f20ff48e2279561de82342c6468ca6b7ef9885f325b046a88cf9914"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 35,
@@ -17918,6 +20039,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.82,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b1704a02d9ccb1d072e3f7bd596ba7b3693b9f81c7d03902bf3a82c44a2d600d"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 787
@@ -18146,6 +20286,25 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.92,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "87a9c823b4912036ecf2b719676e6fbe7f1f6e82f958927c07203efd0ee1e584"
+      },
+      "design_tags": [
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 783
@@ -18384,6 +20543,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.34,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.92,
+          -1.92
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "ca85911fc9e3d33ec5661eee30e3d97f1f00289040bcf1c3c7c991533765b6db"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m"
+      ],
       "usage": {
         "connected": {
           "2": 49,
@@ -18604,6 +20783,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 11.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "2793762b6954a7aac4ae04fee1164cb853350c6880b6493459df2ee6aca39e74"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 10
@@ -18731,6 +20932,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.45,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "ceaa536a8fca7437b60672a3831aede2bb912f84af4d686a234746c19fa71064"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 4
@@ -18862,6 +21085,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 3.895,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "7cc8dd69c4e13a563376ff9cf64da034982cf30a32738b5bf75cc5e3b661b9bb"
+      },
+      "design_tags": [
+        "Nav rise <1 m",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "2": 99
@@ -19079,6 +21322,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 5.74,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "b0dc50deee3314755e686c0a42c7829272b6da1e6cef2f44ebccd745546a1e0f"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Single doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "1": 100
@@ -19306,6 +21571,26 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 8.04,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          0.1
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "d598c3940d4cc7987087ecaccf5a6911c0f173d4d72e4cc8fcbd5107febd1d21"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise 1–3 m"
+      ],
       "usage": {
         "connected": {
           "2": 9
@@ -19433,6 +21718,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -2.7,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "dbb1e40a23883f211219311053d8a8949f5150d9e3eb079c793d5f7486d70436"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise <1 m",
+        "Puzzle",
+        "Single doorway"
+      ],
       "usage": {
         "connected": {
           "1": 12
@@ -19592,6 +21899,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 8.75,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "aa8efaa68582939ba6637254e37d4d0510a50db2a5336a523839145b4396d555"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "4": 36
@@ -19768,6 +22096,28 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 15.31,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -5.94,
+          -1.94
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "17b2b855604bb37ab9ff42866abeae7c61339220ace9374e4de782bf41fc529a"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise ≥3 m",
+        "Optional doorway",
+        "Puzzle"
+      ],
       "usage": {
         "connected": {
           "2": 4,
@@ -19926,6 +22276,29 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 7.34,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.95,
+          -1.95
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "98fe4ea130ccecf6dc9e2b5606ad2caf1e3524ddfa0558b170633bd59f7290ec"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Major treasure",
+        "Nav rise <1 m",
+        "Optional doorway",
+        "Trap"
+      ],
       "usage": {
         "connected": {
           "1": 53,
@@ -20167,6 +22540,27 @@
           }
         ]
       },
+      "curated_tags": [],
+      "campaign_status": "appeared",
+      "verticality": {
+        "reserved_height_m": 14,
+        "mesh_height_m": 5.0,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -1.9,
+          -1.9
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "46ad895ac3d06cd9b40e02ae68f1f63d07bb090fe3c0244e0e6d4326e37c058f"
+      },
+      "design_tags": [
+        "3+ doorways",
+        "Nav rise <1 m",
+        "Optional doorway"
+      ],
       "usage": {
         "connected": {
           "3": 2
