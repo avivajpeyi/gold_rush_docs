@@ -1366,11 +1366,11 @@
       },
       "doors": 1,
       "id": "two_moments",
-      "source_hash": "0697f21dcbeb358dfb40703fcccf1c34909ec736d77df345c18d04eee2b2d48a",
+      "source_hash": "4154e19ebe9c9729cf158de55b8eca06a38a13d057bc25b13cdaf3276d1cc54c",
       "image_hashes": {
-        "top.webp": "42dc174328947955405dda1fb7ebdf3f19581d8bb3085971eda0363a292d04a2",
-        "interior-1.webp": "9fece6ba2cb667a1c7d22856c370c10c30da141cdc700ceacac85d59455f4f25",
-        "interior-2.webp": "5db29c42e96aa2e9db3199a99664af4c42e1ff7db83d6db9c5ce2c213b5b3951"
+        "top.webp": "f9e990099172883cc393f2c1419e289ace75930ba45bdac48296775d6933882c",
+        "interior-1.webp": "da1a2a981dd86bcdfc3e1b426227cb3ae5b9ee96e606ff57ecf0ffa0b1892902",
+        "interior-2.webp": "f4e10615e177b567f11a8d2e476ec043d74f4b44189cdb255d52392f62e87f70"
       },
       "images_updated_on": "2026-12-25",
       "name": "Chamber of Two Moments",
@@ -7522,11 +7522,11 @@
       },
       "doors": 1,
       "id": "fractured_timeline",
-      "source_hash": "f3722591c3fda36981f882f96f0a61d09f55320f93f402c767c053d7304265b8",
+      "source_hash": "556b2fe88cecbe1a69d9450610bdb4ca8ee137fe60a8742d347c017dd2d049d5",
       "image_hashes": {
-        "top.webp": "3dfa10bc64bde8107ced7a069054d30570aeab0e36d8d543c3b654b3b565a130",
-        "interior-1.webp": "15704266db486a3f36ea72aa942da256eea7de64c4e6fa9e8dc2ddca397a0f61",
-        "interior-2.webp": "10504e79df957aef83e68281cf9269fdc0c89ed2e0217d4737189f684eaf6ba8"
+        "top.webp": "2539b3a0e571150f3da94edc77ada887bd008b879e3ee5c5a616ea6b49ffdf4a",
+        "interior-1.webp": "d41d43fbfa65080a4944f92fbaa233d0f1c65217d20f9ccda84ea7f58ddd9dd6",
+        "interior-2.webp": "dfedd7481fdff9721838cab36bf5ad97e97791b3329164b1c7c528c1ef6d9095"
       },
       "images_updated_on": "2026-12-25",
       "name": "The Fractured Timeline",
@@ -7598,11 +7598,11 @@
       },
       "doors": 1,
       "id": "oracle_chamber",
-      "source_hash": "5de861f71f8ed0a3fc604fdf59e2cff19613804a898be7d3b9aa68e44d7d7542",
+      "source_hash": "ababd4a918230fdbe36c22e5e52d58fd29a6c669ffa5f4f20ec6ec941a6ba504",
       "image_hashes": {
-        "top.webp": "270b96d364fd43778176abb8091e4bc50c31f876f3bf91003f24fdc0283e3594",
-        "interior-1.webp": "1e0095ec8b57cb8e379f9a7b65920de19a777c065cf3db6f035b7c8a28c92181",
-        "interior-2.webp": "48b62dd2f8b3fed902e1eef0836bf0d4f141910a65429b074f06b87373eacb2b"
+        "top.webp": "c29c178093c41826463ba75758286dd8cf3ca46178c8e39d8a88b827fce01d62",
+        "interior-1.webp": "123871ac6c30d6f3533a3f6e1e250bb41b3219fa7db063de3cf978bc84231006",
+        "interior-2.webp": "d4c7f0acfcce4c7d17a97d7ba5f1b76ddfbbbe7600444d65fcf33f105fbf3064"
       },
       "images_updated_on": "2026-12-25",
       "name": "The Oracle's Chamber",
