@@ -193,19 +193,19 @@
           12,
           14,
           19,
+          20,
           22,
           23,
-          24,
           26,
-          30,
-          39,
+          32,
           46,
+          48,
           50,
+          52,
+          56,
           58,
           59,
           60,
-          65,
-          70,
           81,
           94
         ],
@@ -750,12 +750,12 @@
       },
       "usage": {
         "connected": {
-          "1": 26
+          "1": 29
         },
         "links_by_socket": {
-          "DOOR_B": 26
+          "DOOR_B": 29
         },
-        "placements": 26,
+        "placements": 29,
         "seeds": [
           1,
           6,
@@ -765,27 +765,30 @@
           18,
           22,
           29,
+          30,
           34,
+          36,
+          41,
           42,
           43,
           44,
-          45,
           47,
           51,
           54,
-          57,
-          70,
+          56,
+          68,
+          72,
           75,
           77,
           78,
           79,
-          83,
           85,
-          96,
+          87,
+          95,
           97
         ],
-        "tombs": 26,
-        "percent": 26.0
+        "tombs": 29,
+        "percent": 29.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -980,24 +983,26 @@
       },
       "usage": {
         "connected": {
-          "2": 20
+          "2": 21
         },
         "links_by_socket": {
-          "DOOR_B": 20,
-          "DOOR_F": 20
+          "DOOR_B": 21,
+          "DOOR_F": 21
         },
-        "placements": 20,
+        "placements": 21,
         "seeds": [
           11,
-          18,
           23,
+          24,
           34,
           42,
-          43,
           46,
+          52,
           59,
           60,
           63,
+          64,
+          65,
           71,
           73,
           74,
@@ -1005,12 +1010,11 @@
           85,
           87,
           91,
-          92,
           93,
           98
         ],
-        "tombs": 20,
-        "percent": 20.0
+        "tombs": 21,
+        "percent": 21.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -1256,27 +1260,28 @@
       },
       "usage": {
         "connected": {
-          "3": 9
+          "3": 10
         },
         "links_by_socket": {
-          "DOOR?_R": 9,
-          "DOOR_B": 9,
-          "DOOR_F": 9
+          "DOOR?_R": 10,
+          "DOOR_B": 10,
+          "DOOR_F": 10
         },
-        "placements": 9,
+        "placements": 10,
         "seeds": [
           10,
           13,
+          20,
           28,
           29,
-          45,
           51,
           53,
-          68,
-          80
+          80,
+          90,
+          96
         ],
-        "tombs": 9,
-        "percent": 9.0
+        "tombs": 10,
+        "percent": 10.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -1509,26 +1514,29 @@
       },
       "usage": {
         "connected": {
-          "2": 19
+          "2": 22
         },
         "links_by_socket": {
-          "DOOR?_B": 19,
-          "DOOR_F": 19
+          "DOOR?_B": 22,
+          "DOOR_F": 22
         },
-        "placements": 19,
+        "placements": 22,
         "seeds": [
           9,
           11,
           13,
           15,
+          18,
           19,
           22,
           24,
           27,
           31,
-          33,
+          32,
+          36,
+          38,
+          39,
           46,
-          48,
           55,
           60,
           72,
@@ -1537,8 +1545,8 @@
           86,
           97
         ],
-        "tombs": 19,
-        "percent": 19.0
+        "tombs": 22,
+        "percent": 22.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -1752,13 +1760,13 @@
       },
       "usage": {
         "connected": {
-          "2": 786
+          "2": 783
         },
         "links_by_socket": {
-          "DOOR_B": 786,
-          "DOOR_R": 786
+          "DOOR_B": 783,
+          "DOOR_R": 783
         },
-        "placements": 786,
+        "placements": 783,
         "seeds": [
           1,
           2,
@@ -2073,21 +2081,21 @@
         },
         "links_by_socket": {
           "DOOR_F": 10,
-          "DOOR_L": 8,
-          "DOOR_R": 4
+          "DOOR_L": 6,
+          "DOOR_R": 6
         },
         "placements": 10,
         "seeds": [
           4,
           20,
           28,
-          30,
-          41,
+          39,
+          45,
           46,
           50,
+          64,
           73,
-          81,
-          95
+          81
         ],
         "tombs": 10,
         "percent": 10.0
@@ -2364,13 +2372,13 @@
         },
         "placements": 7,
         "seeds": [
+          3,
           25,
-          30,
-          32,
-          70,
+          33,
+          39,
+          48,
           76,
-          77,
-          92
+          77
         ],
         "tombs": 7,
         "percent": 7.0
@@ -2599,17 +2607,17 @@
         "seeds": [
           13,
           14,
-          18,
           23,
-          33,
           43,
-          48,
+          45,
           51,
           55,
           63,
-          65,
+          64,
+          70,
           82,
           88,
+          92,
           98
         ],
         "tombs": 14,
@@ -2827,51 +2835,49 @@
       },
       "usage": {
         "connected": {
-          "2": 34
+          "2": 32
         },
         "links_by_socket": {
-          "DOOR_L": 34,
-          "DOOR_R": 34
+          "DOOR_L": 32,
+          "DOOR_R": 32
         },
-        "placements": 34,
+        "placements": 32,
         "seeds": [
           1,
+          3,
           5,
           6,
           8,
           10,
-          20,
+          23,
           26,
-          30,
+          32,
           33,
           37,
-          39,
-          41,
           42,
           44,
-          48,
+          45,
           50,
-          52,
+          56,
+          57,
           60,
           61,
           62,
           63,
+          68,
           69,
-          70,
           73,
           74,
-          78,
           79,
           80,
-          81,
-          83,
+          84,
           85,
           91,
           92,
           96
         ],
-        "tombs": 34,
-        "percent": 34.0
+        "tombs": 32,
+        "percent": 32.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -3119,13 +3125,13 @@
       },
       "usage": {
         "connected": {
-          "2": 757
+          "2": 759
         },
         "links_by_socket": {
-          "DOOR_B": 757,
-          "DOOR_R": 757
+          "DOOR_B": 759,
+          "DOOR_R": 759
         },
-        "placements": 757,
+        "placements": 759,
         "seeds": [
           1,
           2,
@@ -3425,54 +3431,51 @@
       },
       "usage": {
         "connected": {
-          "2": 37
+          "2": 34
         },
         "links_by_socket": {
-          "DOOR?_B": 37,
-          "DOOR_F": 37
+          "DOOR?_B": 34,
+          "DOOR_F": 34
         },
-        "placements": 37,
+        "placements": 34,
         "seeds": [
-          2,
-          3,
+          1,
           12,
           14,
-          17,
-          18,
-          20,
           22,
           23,
-          24,
           25,
           29,
           34,
-          35,
           37,
-          39,
+          38,
+          43,
+          48,
           49,
+          52,
           55,
-          56,
-          61,
           64,
-          68,
-          70,
+          65,
           71,
           72,
-          74,
           75,
+          76,
           80,
+          81,
           82,
+          83,
           85,
           86,
           89,
           91,
-          96,
+          94,
+          95,
           98,
           99,
           100
         ],
-        "tombs": 37,
-        "percent": 37.0
+        "tombs": 34,
+        "percent": 34.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -3707,50 +3710,54 @@
       },
       "usage": {
         "connected": {
-          "2": 33
+          "2": 37
         },
         "links_by_socket": {
-          "DOOR?_B": 33,
-          "DOOR_F": 33
+          "DOOR?_B": 37,
+          "DOOR_F": 37
         },
-        "placements": 33,
+        "placements": 37,
         "seeds": [
+          1,
+          2,
           5,
           6,
           12,
           16,
+          17,
           19,
           20,
           22,
+          23,
           24,
-          26,
           28,
-          37,
-          38,
-          40,
-          47,
+          30,
+          41,
+          44,
+          45,
           48,
           50,
           53,
           55,
-          57,
           58,
           60,
+          61,
           62,
+          64,
           66,
           67,
-          72,
+          68,
           77,
+          78,
           79,
-          81,
-          83,
-          87,
           89,
           91,
-          96
+          94,
+          96,
+          97
         ],
-        "tombs": 33,
-        "percent": 33.0
+        "tombs": 37,
+        "percent": 37.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -3985,36 +3992,39 @@
       },
       "usage": {
         "connected": {
-          "2": 33
+          "2": 34
         },
         "links_by_socket": {
-          "DOOR?_B": 33,
-          "DOOR_F": 33
+          "DOOR?_B": 34,
+          "DOOR_F": 34
         },
-        "placements": 33,
+        "placements": 34,
         "seeds": [
           1,
           3,
           4,
-          6,
           10,
           15,
           17,
+          21,
           29,
           33,
-          35,
-          39,
-          44,
+          37,
+          38,
+          40,
           50,
           51,
           52,
           56,
           57,
           59,
-          68,
-          70,
+          65,
+          67,
+          72,
           73,
-          80,
+          74,
+          77,
+          78,
           81,
           82,
           83,
@@ -4023,12 +4033,10 @@
           92,
           93,
           94,
-          96,
-          98,
           99
         ],
-        "tombs": 33,
-        "percent": 33.0
+        "tombs": 34,
+        "percent": 34.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -4255,28 +4263,25 @@
       },
       "usage": {
         "connected": {
-          "1": 12
+          "1": 9
         },
         "links_by_socket": {
-          "DOOR_F": 12
+          "DOOR_F": 9
         },
-        "placements": 12,
+        "placements": 9,
         "seeds": [
           1,
           19,
-          20,
-          26,
           28,
           34,
-          52,
-          57,
           58,
+          64,
           67,
           72,
-          98
+          78
         ],
-        "tombs": 12,
-        "percent": 12.0
+        "tombs": 9,
+        "percent": 9.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -4491,24 +4496,24 @@
         "placements": 28,
         "seeds": [
           1,
+          3,
           6,
           9,
           10,
           14,
           16,
-          18,
           21,
           24,
           25,
           28,
           33,
+          36,
+          38,
           39,
-          48,
-          52,
-          56,
           60,
           61,
           62,
+          68,
           69,
           72,
           73,
@@ -4516,7 +4521,7 @@
           82,
           88,
           90,
-          95,
+          96,
           100
         ],
         "tombs": 28,
@@ -4709,23 +4714,13 @@
       },
       "usage": {
         "connected": {
-          "1": 85
+          "1": 86
         },
         "links_by_socket": {
-          "DOOR_B": 85
+          "DOOR_B": 86
         },
-        "placements": 85,
+        "placements": 86,
         "returns": [
-          {
-            "bay": "east",
-            "seed": 2,
-            "slide": true
-          },
-          {
-            "bay": "east",
-            "seed": 3,
-            "slide": false
-          },
           {
             "bay": "west",
             "seed": 4,
@@ -4743,18 +4738,8 @@
           },
           {
             "bay": "east",
-            "seed": 20,
-            "slide": false
-          },
-          {
-            "bay": "east",
             "seed": 21,
-            "slide": true
-          },
-          {
-            "bay": "east",
-            "seed": 30,
-            "slide": true
+            "slide": false
           },
           {
             "bay": "west",
@@ -4763,22 +4748,22 @@
           },
           {
             "bay": "east",
+            "seed": 33,
+            "slide": false
+          },
+          {
+            "bay": "east",
             "seed": 35,
             "slide": false
           },
           {
             "bay": "east",
-            "seed": 38,
-            "slide": true
+            "seed": 36,
+            "slide": false
           },
           {
             "bay": "west",
-            "seed": 39,
-            "slide": true
-          },
-          {
-            "bay": "west",
-            "seed": 43,
+            "seed": 37,
             "slide": false
           },
           {
@@ -4788,8 +4773,23 @@
           },
           {
             "bay": "east",
+            "seed": 46,
+            "slide": false
+          },
+          {
+            "bay": "east",
+            "seed": 48,
+            "slide": false
+          },
+          {
+            "bay": "east",
             "seed": 49,
             "slide": false
+          },
+          {
+            "bay": "east",
+            "seed": 50,
+            "slide": true
           },
           {
             "bay": "west",
@@ -4797,8 +4797,8 @@
             "slide": false
           },
           {
-            "bay": "west",
-            "seed": 52,
+            "bay": "east",
+            "seed": 57,
             "slide": false
           },
           {
@@ -4807,14 +4807,19 @@
             "slide": true
           },
           {
+            "bay": "east",
+            "seed": 61,
+            "slide": false
+          },
+          {
             "bay": "west",
             "seed": 63,
             "slide": false
           },
           {
             "bay": "west",
-            "seed": 68,
-            "slide": true
+            "seed": 64,
+            "slide": false
           },
           {
             "bay": "east",
@@ -4822,23 +4827,8 @@
             "slide": false
           },
           {
-            "bay": "west",
-            "seed": 72,
-            "slide": true
-          },
-          {
-            "bay": "west",
-            "seed": 76,
-            "slide": true
-          },
-          {
             "bay": "east",
             "seed": 80,
-            "slide": false
-          },
-          {
-            "bay": "west",
-            "seed": 81,
             "slide": false
           },
           {
@@ -4848,6 +4838,7 @@
           }
         ],
         "seeds": [
+          1,
           2,
           3,
           4,
@@ -4860,9 +4851,9 @@
           14,
           15,
           16,
+          17,
           18,
           19,
-          20,
           21,
           22,
           23,
@@ -4883,12 +4874,12 @@
           38,
           39,
           40,
-          41,
           42,
           43,
           44,
           45,
           46,
+          47,
           48,
           49,
           50,
@@ -4901,13 +4892,13 @@
           57,
           59,
           60,
+          61,
           62,
           63,
           64,
           65,
           66,
           67,
-          68,
           69,
           70,
           72,
@@ -4915,11 +4906,10 @@
           74,
           76,
           77,
-          78,
           79,
           80,
-          81,
           82,
+          83,
           84,
           85,
           86,
@@ -4931,11 +4921,12 @@
           94,
           95,
           96,
+          97,
           98,
           99
         ],
-        "tombs": 85,
-        "percent": 85.0
+        "tombs": 86,
+        "percent": 86.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -5184,52 +5175,46 @@
       },
       "usage": {
         "connected": {
-          "2": 35
+          "2": 29
         },
         "links_by_socket": {
-          "DOOR?_B": 35,
-          "DOOR_F": 35
+          "DOOR?_B": 29,
+          "DOOR_F": 29
         },
-        "placements": 35,
+        "placements": 29,
         "seeds": [
-          1,
-          6,
           7,
           8,
           12,
           14,
           16,
-          18,
-          24,
-          33,
-          41,
-          43,
+          17,
+          35,
+          37,
+          38,
+          40,
           44,
-          48,
           49,
-          52,
+          50,
           53,
           54,
-          56,
           63,
+          64,
           66,
-          68,
           70,
           72,
           73,
           75,
-          80,
+          78,
           82,
-          83,
-          84,
           86,
           88,
           89,
-          97,
+          90,
           99
         ],
-        "tombs": 35,
-        "percent": 35.0
+        "tombs": 29,
+        "percent": 29.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -5435,25 +5420,23 @@
       },
       "usage": {
         "connected": {
-          "1": 9
+          "1": 7
         },
         "links_by_socket": {
-          "DOOR_F": 9
+          "DOOR_F": 7
         },
-        "placements": 9,
+        "placements": 7,
         "seeds": [
           8,
           33,
-          48,
+          46,
           49,
           53,
           66,
-          68,
-          69,
-          90
+          69
         ],
-        "tombs": 9,
-        "percent": 9.0
+        "tombs": 7,
+        "percent": 7.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -5690,18 +5673,19 @@
       },
       "usage": {
         "connected": {
-          "2": 4,
-          "3": 41,
-          "4": 10
+          "2": 2,
+          "3": 48,
+          "4": 8
         },
         "links_by_socket": {
-          "DOOR?_F": 48,
-          "DOOR?_L": 32,
-          "DOOR?_R": 54,
-          "DOOR_B": 37
+          "DOOR?_F": 52,
+          "DOOR?_L": 34,
+          "DOOR?_R": 52,
+          "DOOR_B": 42
         },
-        "placements": 55,
+        "placements": 58,
         "seeds": [
+          1,
           2,
           4,
           5,
@@ -5712,8 +5696,11 @@
           13,
           14,
           16,
+          17,
           18,
           19,
+          20,
+          21,
           23,
           26,
           28,
@@ -5722,24 +5709,24 @@
           32,
           34,
           35,
-          36,
           37,
-          39,
-          41,
+          38,
+          40,
           42,
+          43,
           44,
           50,
           51,
-          52,
           53,
           54,
-          56,
+          57,
           58,
           60,
           61,
           64,
+          65,
           66,
-          68,
+          70,
           72,
           75,
           77,
@@ -5747,19 +5734,18 @@
           79,
           80,
           81,
+          83,
           84,
           86,
           87,
-          90,
-          94,
           95,
           96,
           97,
           99,
           100
         ],
-        "tombs": 55,
-        "percent": 55.0
+        "tombs": 58,
+        "percent": 58.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -5984,15 +5970,15 @@
       },
       "usage": {
         "connected": {
-          "2": 64,
-          "3": 581
+          "2": 62,
+          "3": 579
         },
         "links_by_socket": {
-          "DOOR_B": 581,
-          "DOOR_L": 645,
-          "DOOR_R": 645
+          "DOOR_B": 579,
+          "DOOR_L": 641,
+          "DOOR_R": 641
         },
-        "placements": 645,
+        "placements": 641,
         "seeds": [
           1,
           2,
@@ -6283,22 +6269,22 @@
       },
       "usage": {
         "connected": {
-          "1": 17
+          "1": 18
         },
         "links_by_socket": {
-          "DOOR?_F": 17
+          "DOOR?_F": 18
         },
-        "placements": 17,
+        "placements": 18,
         "seeds": [
           5,
           13,
           15,
           21,
           28,
+          30,
+          41,
           43,
           47,
-          52,
-          56,
           62,
           63,
           67,
@@ -6306,10 +6292,11 @@
           73,
           75,
           76,
-          82
+          82,
+          90
         ],
-        "tombs": 17,
-        "percent": 17.0
+        "tombs": 18,
+        "percent": 18.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -6651,41 +6638,36 @@
       "extra_source_hash": "ade38cef7135bbf11be7c2557d1cb4f1cbf1b965fcfaa4b9aaa1e1238ccb6936",
       "usage": {
         "connected": {
-          "2": 10,
-          "3": 11
+          "2": 8,
+          "3": 8
         },
         "links_by_socket": {
-          "DOOR?_L": 2,
-          "DOOR?_R": 9,
-          "DOOR_B": 21,
-          "DOOR_F": 21
+          "DOOR?_L": 4,
+          "DOOR?_R": 4,
+          "DOOR_B": 16,
+          "DOOR_F": 16
         },
-        "placements": 21,
+        "placements": 16,
         "seeds": [
           2,
+          3,
           5,
           17,
-          18,
-          20,
-          21,
           23,
           33,
-          38,
-          40,
           41,
-          45,
           47,
-          52,
-          56,
+          48,
           57,
-          64,
           65,
+          70,
           76,
           78,
-          95
+          92,
+          94
         ],
-        "tombs": 21,
-        "percent": 21.0
+        "tombs": 16,
+        "percent": 16.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -6929,18 +6911,16 @@
       },
       "usage": {
         "connected": {
-          "3": 96
+          "3": 80
         },
         "links_by_socket": {
-          "DOOR?_R": 96,
-          "DOOR_B": 96,
-          "DOOR_F": 96
+          "DOOR?_R": 80,
+          "DOOR_B": 80,
+          "DOOR_F": 80
         },
-        "placements": 96,
+        "placements": 80,
         "seeds": [
           1,
-          2,
-          3,
           4,
           5,
           6,
@@ -6952,13 +6932,11 @@
           12,
           13,
           16,
-          17,
           18,
           19,
           20,
           21,
           22,
-          23,
           24,
           25,
           26,
@@ -6968,22 +6946,17 @@
           30,
           31,
           32,
-          33,
           34,
           35,
           36,
           37,
-          38,
           39,
           40,
-          41,
           42,
           43,
           44,
           45,
           46,
-          47,
-          48,
           49,
           50,
           51,
@@ -6992,26 +6965,21 @@
           54,
           55,
           56,
-          57,
           58,
           60,
           61,
           62,
           63,
           64,
-          65,
           66,
           67,
           68,
-          70,
           71,
           72,
           73,
           74,
           75,
-          76,
           77,
-          78,
           79,
           80,
           81,
@@ -7025,9 +6993,7 @@
           89,
           90,
           91,
-          92,
           93,
-          94,
           95,
           96,
           97,
@@ -7035,8 +7001,8 @@
           99,
           100
         ],
-        "tombs": 96,
-        "percent": 96.0
+        "tombs": 80,
+        "percent": 80.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -7251,42 +7217,51 @@
       },
       "usage": {
         "connected": {
-          "2": 25
+          "2": 34
         },
         "links_by_socket": {
-          "DOOR_B": 25,
-          "DOOR_F": 25
+          "DOOR_B": 34,
+          "DOOR_F": 34
         },
-        "placements": 25,
+        "placements": 34,
         "seeds": [
-          1,
           6,
           10,
           14,
           16,
+          17,
           21,
-          24,
           25,
           27,
           29,
+          30,
+          35,
+          36,
           37,
           38,
+          43,
+          45,
+          47,
           56,
           62,
+          65,
           69,
-          72,
+          74,
+          79,
           80,
+          81,
           82,
-          84,
           85,
           86,
           89,
-          90,
+          92,
           93,
+          94,
+          98,
           99
         ],
-        "tombs": 25,
-        "percent": 25.0
+        "tombs": 34,
+        "percent": 34.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -7501,27 +7476,25 @@
       },
       "usage": {
         "connected": {
-          "2": 10
+          "2": 8
         },
         "links_by_socket": {
-          "DOOR_L": 10,
-          "DOOR_R": 10
+          "DOOR_L": 8,
+          "DOOR_R": 8
         },
-        "placements": 10,
+        "placements": 8,
         "seeds": [
           4,
           24,
-          32,
-          36,
+          38,
           50,
-          56,
           59,
-          65,
           86,
-          88
+          88,
+          96
         ],
-        "tombs": 10,
-        "percent": 10.0
+        "tombs": 8,
+        "percent": 8.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -7737,28 +7710,31 @@
       },
       "usage": {
         "connected": {
-          "2": 11
+          "2": 14
         },
         "links_by_socket": {
-          "DOOR_F": 11,
-          "DOOR_R": 11
+          "DOOR_F": 14,
+          "DOOR_R": 14
         },
-        "placements": 11,
+        "placements": 14,
         "seeds": [
           15,
+          17,
           19,
           21,
           25,
+          30,
           31,
           39,
           54,
           63,
+          70,
           72,
           75,
           99
         ],
-        "tombs": 11,
-        "percent": 11.0
+        "tombs": 14,
+        "percent": 14.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -7972,32 +7948,31 @@
       },
       "usage": {
         "connected": {
-          "2": 15
+          "2": 14
         },
         "links_by_socket": {
-          "DOOR_B": 15,
-          "DOOR_F": 15
+          "DOOR_B": 14,
+          "DOOR_F": 14
         },
-        "placements": 15,
+        "placements": 14,
         "seeds": [
           4,
           8,
-          21,
+          18,
           22,
-          24,
-          40,
+          32,
+          38,
+          39,
+          43,
           44,
-          48,
           50,
-          52,
           55,
-          57,
-          78,
-          94,
+          84,
+          90,
           97
         ],
-        "tombs": 15,
-        "percent": 15.0
+        "tombs": 14,
+        "percent": 14.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -8204,31 +8179,32 @@
       },
       "usage": {
         "connected": {
-          "1": 15
+          "1": 16
         },
         "links_by_socket": {
-          "DOOR_B": 15
+          "DOOR_B": 16
         },
-        "placements": 15,
+        "placements": 16,
         "seeds": [
           22,
           23,
-          36,
+          32,
+          41,
           44,
-          45,
           47,
+          52,
           54,
           57,
           59,
+          65,
           76,
           78,
           80,
           84,
-          93,
-          96
+          93
         ],
-        "tombs": 15,
-        "percent": 15.0
+        "tombs": 16,
+        "percent": 16.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -8446,23 +8422,25 @@
       "usage": {
         "connected": {
           "2": 3,
-          "3": 22,
+          "3": 27,
           "4": 8
         },
         "links_by_socket": {
-          "DOOR?_F": 20,
-          "DOOR?_L": 30,
-          "DOOR?_R": 28,
+          "DOOR?_F": 24,
+          "DOOR?_L": 37,
+          "DOOR?_R": 32,
           "DOOR_B": 26
         },
-        "placements": 33,
+        "placements": 38,
         "seeds": [
+          3,
           5,
           6,
           7,
           8,
           12,
           16,
+          18,
           19,
           20,
           23,
@@ -8470,29 +8448,32 @@
           35,
           36,
           37,
-          41,
           45,
           46,
           47,
-          48,
           49,
           50,
           51,
+          52,
           53,
           55,
-          57,
-          65,
+          56,
+          64,
           67,
-          68,
+          70,
           73,
+          76,
+          78,
           80,
+          82,
+          84,
           86,
-          92,
           93,
+          94,
           98
         ],
-        "tombs": 33,
-        "percent": 33.0
+        "tombs": 38,
+        "percent": 38.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -8761,26 +8742,21 @@
       },
       "usage": {
         "connected": {
-          "2": 9
+          "2": 4
         },
         "links_by_socket": {
-          "DOOR?_B": 9,
-          "DOOR_F": 9
+          "DOOR?_B": 4,
+          "DOOR_F": 4
         },
-        "placements": 9,
+        "placements": 4,
         "seeds": [
           8,
           21,
-          24,
-          36,
-          57,
-          64,
-          68,
           75,
           90
         ],
-        "tombs": 9,
-        "percent": 9.0
+        "tombs": 4,
+        "percent": 4.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -9330,22 +9306,23 @@
       },
       "usage": {
         "connected": {
-          "3": 30
+          "3": 26
         },
         "links_by_socket": {
-          "DOOR_B": 30,
-          "DOOR_F": 30,
-          "DOOR_R": 30
+          "DOOR_B": 26,
+          "DOOR_F": 26,
+          "DOOR_R": 26
         },
-        "placements": 30,
+        "placements": 26,
         "seeds": [
           2,
+          3,
           7,
           13,
           15,
           23,
           26,
-          33,
+          36,
           40,
           48,
           50,
@@ -9356,22 +9333,17 @@
           59,
           62,
           64,
-          65,
           66,
-          70,
           75,
           76,
           78,
           80,
           82,
-          83,
           86,
-          94,
-          95,
           98
         ],
-        "tombs": 30,
-        "percent": 30.0
+        "tombs": 26,
+        "percent": 26.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -9650,14 +9622,14 @@
       },
       "usage": {
         "connected": {
-          "3": 65
+          "3": 69
         },
         "links_by_socket": {
-          "DOOR_B": 65,
-          "DOOR_L": 65,
-          "DOOR_R": 65
+          "DOOR_B": 69,
+          "DOOR_L": 69,
+          "DOOR_R": 69
         },
-        "placements": 65,
+        "placements": 69,
         "seeds": [
           1,
           2,
@@ -9670,9 +9642,9 @@
           14,
           15,
           16,
-          17,
           18,
           19,
+          20,
           21,
           22,
           23,
@@ -9683,16 +9655,18 @@
           29,
           30,
           32,
+          33,
           34,
           35,
-          36,
           37,
+          38,
           39,
           40,
           41,
           44,
           45,
           47,
+          48,
           49,
           50,
           52,
@@ -9703,9 +9677,10 @@
           59,
           60,
           61,
+          64,
+          65,
           66,
           68,
-          70,
           73,
           75,
           76,
@@ -9717,16 +9692,17 @@
           85,
           87,
           88,
+          90,
           91,
+          92,
           94,
-          95,
           96,
           97,
           99,
           100
         ],
-        "tombs": 65,
-        "percent": 65.0
+        "tombs": 69,
+        "percent": 69.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -9913,24 +9889,25 @@
       },
       "usage": {
         "connected": {
-          "1": 8
+          "1": 9
         },
         "links_by_socket": {
-          "DOOR_B": 8
+          "DOOR_B": 9
         },
-        "placements": 8,
+        "placements": 9,
         "seeds": [
-          1,
+          3,
           51,
           67,
+          68,
+          78,
           80,
           81,
-          84,
-          95,
+          83,
           100
         ],
-        "tombs": 8,
-        "percent": 8.0
+        "tombs": 9,
+        "percent": 9.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -10117,35 +10094,32 @@
       },
       "usage": {
         "connected": {
-          "1": 19
+          "1": 16
         },
         "links_by_socket": {
-          "DOOR_B": 19
+          "DOOR_B": 16
         },
-        "placements": 19,
+        "placements": 16,
         "seeds": [
           4,
           5,
           7,
           8,
           15,
-          17,
-          20,
+          18,
           27,
-          30,
-          32,
           37,
           58,
           63,
           70,
           77,
+          83,
           85,
           87,
-          94,
           97
         ],
-        "tombs": 19,
-        "percent": 19.0
+        "tombs": 16,
+        "percent": 16.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -10340,15 +10314,14 @@
       },
       "usage": {
         "connected": {
-          "2": 79
+          "2": 69
         },
         "links_by_socket": {
-          "DOOR_B": 79,
-          "DOOR_F": 79
+          "DOOR_B": 69,
+          "DOOR_F": 69
         },
-        "placements": 79,
+        "placements": 69,
         "seeds": [
-          1,
           2,
           3,
           4,
@@ -10356,36 +10329,31 @@
           6,
           8,
           9,
-          10,
           13,
           14,
           17,
           18,
           19,
           20,
-          21,
           22,
           23,
+          24,
           26,
           27,
           28,
           30,
           32,
           33,
-          36,
-          37,
-          38,
-          39,
           40,
           41,
           42,
           43,
+          44,
           45,
           46,
+          47,
           48,
-          50,
           51,
-          52,
           53,
           54,
           55,
@@ -10401,6 +10369,7 @@
           65,
           66,
           67,
+          68,
           69,
           70,
           71,
@@ -10408,28 +10377,23 @@
           73,
           74,
           75,
-          77,
+          76,
           78,
-          79,
           80,
-          81,
-          82,
           83,
           84,
           86,
           87,
           88,
           89,
-          90,
           92,
           93,
-          95,
-          97,
+          94,
           99,
           100
         ],
-        "tombs": 79,
-        "percent": 79.0
+        "tombs": 69,
+        "percent": 69.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -10685,17 +10649,17 @@
       },
       "usage": {
         "connected": {
-          "2": 41,
-          "3": 50,
-          "4": 5
+          "2": 46,
+          "3": 49,
+          "4": 3
         },
         "links_by_socket": {
-          "DOOR?_B": 59,
-          "DOOR?_F": 69,
-          "DOOR?_L": 62,
-          "DOOR?_R": 62
+          "DOOR?_B": 57,
+          "DOOR?_F": 71,
+          "DOOR?_L": 67,
+          "DOOR?_R": 56
         },
-        "placements": 96,
+        "placements": 98,
         "seeds": [
           1,
           2,
@@ -10752,6 +10716,7 @@
           54,
           55,
           56,
+          57,
           58,
           59,
           60,
@@ -10774,6 +10739,7 @@
           77,
           78,
           79,
+          80,
           81,
           82,
           83,
@@ -10794,8 +10760,8 @@
           99,
           100
         ],
-        "tombs": 96,
-        "percent": 96.0
+        "tombs": 98,
+        "percent": 98.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -11091,25 +11057,25 @@
       },
       "usage": {
         "connected": {
-          "2": 44,
-          "3": 7
+          "2": 41,
+          "3": 9
         },
         "links_by_socket": {
-          "DOOR?_L": 51,
-          "DOOR_B": 39,
-          "DOOR_F": 19
+          "DOOR?_L": 50,
+          "DOOR_B": 41,
+          "DOOR_F": 18
         },
-        "placements": 51,
+        "placements": 50,
         "seeds": [
           2,
-          3,
           7,
           8,
           10,
           14,
           15,
           17,
-          18,
+          20,
+          23,
           26,
           27,
           28,
@@ -11117,44 +11083,43 @@
           32,
           34,
           37,
-          39,
+          38,
           40,
-          41,
-          43,
-          44,
-          46,
-          47,
           49,
           51,
           53,
           54,
           55,
+          57,
           59,
           61,
           62,
           63,
+          65,
           66,
           67,
+          68,
           69,
           70,
           71,
           73,
           74,
+          76,
           78,
+          81,
           82,
-          84,
+          83,
           85,
           86,
           89,
-          90,
-          92,
+          96,
           97,
           98,
           99,
           100
         ],
-        "tombs": 51,
-        "percent": 51.0
+        "tombs": 50,
+        "percent": 50.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -11421,6 +11386,7 @@
           15,
           26,
           29,
+          32,
           35,
           40,
           44,
@@ -11428,7 +11394,6 @@
           51,
           66,
           69,
-          70,
           83,
           84,
           98,
@@ -11688,26 +11653,28 @@
       "usage": {
         "connected": {
           "2": 6,
+          "3": 1,
           "4": 1
         },
         "links_by_socket": {
-          "DOOR_B": 3,
-          "DOOR_F": 7,
-          "DOOR_L": 3,
+          "DOOR_B": 4,
+          "DOOR_F": 8,
+          "DOOR_L": 4,
           "DOOR_R": 3
         },
-        "placements": 7,
+        "placements": 8,
         "seeds": [
           24,
+          41,
+          48,
+          52,
           53,
-          65,
-          70,
           76,
-          83,
+          94,
           99
         ],
-        "tombs": 7,
-        "percent": 7.0
+        "tombs": 8,
+        "percent": 8.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -12113,14 +12080,14 @@
       },
       "usage": {
         "connected": {
-          "3": 41
+          "3": 44
         },
         "links_by_socket": {
-          "DOOR?_B": 41,
-          "DOOR?_R": 41,
-          "DOOR_F": 41
+          "DOOR?_B": 44,
+          "DOOR?_R": 44,
+          "DOOR_F": 44
         },
-        "placements": 41,
+        "placements": 44,
         "seeds": [
           1,
           6,
@@ -12128,30 +12095,31 @@
           11,
           13,
           14,
+          17,
+          18,
           19,
           27,
           28,
           29,
-          30,
           31,
-          32,
           34,
           36,
+          39,
           40,
           41,
           44,
           49,
           50,
           51,
-          52,
+          56,
           57,
           60,
           62,
           63,
-          64,
+          65,
           67,
-          68,
           69,
+          70,
           72,
           74,
           75,
@@ -12160,12 +12128,14 @@
           83,
           86,
           87,
-          94,
+          90,
+          92,
           95,
+          96,
           100
         ],
-        "tombs": 41,
-        "percent": 41.0
+        "tombs": 44,
+        "percent": 44.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -12444,14 +12414,14 @@
       },
       "usage": {
         "connected": {
-          "3": 690
+          "3": 698
         },
         "links_by_socket": {
-          "DOOR_B": 690,
-          "DOOR_L": 690,
-          "DOOR_R": 690
+          "DOOR_B": 698,
+          "DOOR_L": 698,
+          "DOOR_R": 698
         },
-        "placements": 690,
+        "placements": 698,
         "seeds": [
           1,
           2,
@@ -12769,48 +12739,50 @@
       },
       "usage": {
         "connected": {
-          "2": 31
+          "2": 33
         },
         "links_by_socket": {
-          "DOOR_B": 31,
-          "DOOR_F": 31
+          "DOOR_B": 33,
+          "DOOR_F": 33
         },
-        "placements": 31,
+        "placements": 33,
         "seeds": [
-          2,
+          3,
+          6,
           10,
           11,
           12,
           14,
-          20,
           24,
+          32,
           34,
-          40,
+          38,
+          41,
           43,
-          48,
-          52,
-          57,
+          44,
+          45,
+          46,
+          50,
           58,
           62,
+          65,
           66,
           71,
-          72,
           73,
-          76,
           77,
           78,
+          81,
           82,
-          83,
           85,
           86,
+          87,
+          90,
           91,
-          92,
-          97,
           99,
           100
         ],
-        "tombs": 31,
-        "percent": 31.0
+        "tombs": 33,
+        "percent": 33.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -13035,15 +13007,15 @@
       },
       "usage": {
         "connected": {
-          "2": 95,
-          "3": 603
+          "2": 88,
+          "3": 628
         },
         "links_by_socket": {
-          "DOOR_B": 603,
-          "DOOR_L": 698,
-          "DOOR_R": 698
+          "DOOR_B": 628,
+          "DOOR_L": 716,
+          "DOOR_R": 716
         },
-        "placements": 698,
+        "placements": 716,
         "seeds": [
           1,
           2,
@@ -13364,36 +13336,35 @@
       },
       "usage": {
         "connected": {
-          "2": 6,
+          "2": 5,
           "3": 8,
           "4": 1
         },
         "links_by_socket": {
           "DOOR_B": 9,
-          "DOOR_F": 15,
-          "DOOR_L": 7,
+          "DOOR_F": 14,
+          "DOOR_L": 6,
           "DOOR_R": 9
         },
-        "placements": 15,
+        "placements": 14,
         "seeds": [
-          18,
           21,
           22,
           25,
+          33,
+          38,
           40,
           47,
-          52,
-          57,
+          56,
           63,
+          65,
           67,
           84,
           85,
-          93,
-          94,
-          96
+          93
         ],
-        "tombs": 15,
-        "percent": 15.0
+        "tombs": 14,
+        "percent": 14.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -13684,35 +13655,35 @@
       },
       "usage": {
         "connected": {
-          "2": 9,
-          "3": 10
+          "2": 10,
+          "3": 9
         },
         "links_by_socket": {
-          "DOOR_B": 8,
+          "DOOR_B": 10,
           "DOOR_F": 19,
-          "DOOR_L": 14,
-          "DOOR_R": 7
+          "DOOR_L": 13,
+          "DOOR_R": 5
         },
         "placements": 19,
         "seeds": [
           2,
           6,
           8,
-          17,
           19,
           23,
           26,
           27,
           31,
+          32,
           34,
-          39,
+          36,
           43,
-          48,
           51,
           61,
-          64,
-          68,
           72,
+          83,
+          92,
+          96,
           97
         ],
         "tombs": 19,
@@ -13976,36 +13947,41 @@
       },
       "usage": {
         "connected": {
-          "1": 20
+          "1": 25
         },
         "links_by_socket": {
-          "DOOR_B": 20
+          "DOOR_B": 25
         },
-        "placements": 20,
+        "placements": 25,
         "seeds": [
           2,
           11,
           12,
+          17,
           19,
+          20,
           26,
           35,
-          41,
           42,
+          45,
           49,
           50,
           51,
           53,
-          65,
+          56,
+          64,
           66,
           67,
-          83,
           86,
           91,
+          92,
+          94,
+          95,
           98,
           99
         ],
-        "tombs": 20,
-        "percent": 20.0
+        "tombs": 25,
+        "percent": 25.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -14241,15 +14217,15 @@
       },
       "usage": {
         "connected": {
-          "4": 422
+          "4": 419
         },
         "links_by_socket": {
-          "DOOR?_B": 422,
-          "DOOR?_F": 422,
-          "DOOR?_L": 422,
-          "DOOR?_R": 422
+          "DOOR?_B": 419,
+          "DOOR?_F": 419,
+          "DOOR?_L": 419,
+          "DOOR?_R": 419
         },
-        "placements": 422,
+        "placements": 419,
         "seeds": [
           1,
           2,
@@ -14289,6 +14265,7 @@
           37,
           38,
           39,
+          40,
           41,
           42,
           43,
@@ -14316,7 +14293,6 @@
           65,
           66,
           67,
-          68,
           69,
           70,
           71,
@@ -14344,12 +14320,13 @@
           93,
           94,
           95,
+          96,
           97,
           98,
           99
         ],
-        "tombs": 96,
-        "percent": 96.0
+        "tombs": 97,
+        "percent": 97.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -14592,16 +14569,17 @@
       },
       "usage": {
         "connected": {
-          "3": 86
+          "3": 87
         },
         "links_by_socket": {
-          "DOOR_B": 86,
-          "DOOR_Mask": 86,
-          "DOOR_Scarab": 86
+          "DOOR_B": 87,
+          "DOOR_Mask": 87,
+          "DOOR_Scarab": 87
         },
-        "placements": 86,
+        "placements": 87,
         "seeds": [
           1,
+          2,
           3,
           4,
           5,
@@ -14615,12 +14593,12 @@
           15,
           16,
           17,
-          18,
           19,
           20,
           21,
           22,
           23,
+          24,
           25,
           26,
           27,
@@ -14635,6 +14613,8 @@
           36,
           37,
           38,
+          39,
+          41,
           42,
           43,
           44,
@@ -14656,7 +14636,6 @@
           62,
           63,
           64,
-          65,
           66,
           68,
           69,
@@ -14683,13 +14662,12 @@
           92,
           94,
           95,
-          96,
           97,
           98,
           100
         ],
-        "tombs": 86,
-        "percent": 86.0
+        "tombs": 87,
+        "percent": 87.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -14883,16 +14861,15 @@
       },
       "usage": {
         "connected": {
-          "2": 151
+          "2": 147
         },
         "links_by_socket": {
-          "DOOR_F": 151,
-          "DOOR_R": 151
+          "DOOR_F": 147,
+          "DOOR_R": 147
         },
-        "placements": 151,
+        "placements": 147,
         "seeds": [
           2,
-          3,
           4,
           5,
           6,
@@ -14908,6 +14885,7 @@
           17,
           18,
           19,
+          20,
           21,
           22,
           23,
@@ -14917,7 +14895,7 @@
           27,
           28,
           29,
-          30,
+          32,
           33,
           34,
           35,
@@ -14928,13 +14906,14 @@
           40,
           41,
           42,
-          43,
+          45,
           46,
           47,
+          48,
           49,
           50,
+          52,
           55,
-          57,
           58,
           59,
           60,
@@ -14944,18 +14923,16 @@
           65,
           66,
           67,
-          68,
-          70,
           72,
           73,
           75,
-          76,
           77,
           79,
           80,
           81,
           82,
           83,
+          84,
           85,
           86,
           89,
@@ -14964,13 +14941,12 @@
           93,
           94,
           95,
-          96,
           98,
           99,
           100
         ],
-        "tombs": 77,
-        "percent": 77.0
+        "tombs": 75,
+        "percent": 75.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -15184,42 +15160,51 @@
       },
       "usage": {
         "connected": {
-          "2": 30
+          "2": 46
         },
         "links_by_socket": {
-          "DOOR_B": 30,
-          "DOOR_F": 30
+          "DOOR_B": 46,
+          "DOOR_F": 46
         },
-        "placements": 30,
+        "placements": 46,
         "seeds": [
           6,
+          10,
           14,
           16,
-          18,
+          17,
+          20,
+          23,
+          24,
           27,
-          32,
-          33,
           34,
-          35,
-          37,
-          40,
+          36,
+          38,
+          43,
           44,
           46,
-          50,
+          48,
+          52,
           53,
           55,
           60,
+          61,
           62,
+          64,
           67,
+          68,
+          70,
           72,
-          80,
+          78,
+          87,
           88,
-          92,
-          94,
+          95,
+          96,
+          98,
           100
         ],
-        "tombs": 25,
-        "percent": 25.0
+        "tombs": 34,
+        "percent": 34.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -15433,40 +15418,46 @@
       },
       "usage": {
         "connected": {
-          "2": 23
+          "2": 29
         },
         "links_by_socket": {
-          "DOOR_B": 23,
-          "DOOR_F": 23
+          "DOOR_B": 29,
+          "DOOR_F": 29
         },
-        "placements": 23,
+        "placements": 29,
         "seeds": [
           1,
           6,
           14,
           15,
           16,
-          18,
-          20,
+          23,
+          24,
+          30,
           34,
-          36,
+          35,
           37,
-          38,
-          41,
           42,
-          44,
+          43,
+          45,
+          48,
           50,
+          57,
+          64,
+          70,
           71,
-          74,
-          81,
+          72,
+          78,
+          82,
           83,
-          84,
           90,
+          94,
+          97,
           98,
           99
         ],
-        "tombs": 23,
-        "percent": 23.0
+        "tombs": 29,
+        "percent": 29.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -15681,48 +15672,54 @@
       },
       "usage": {
         "connected": {
-          "2": 31
+          "2": 37
         },
         "links_by_socket": {
-          "DOOR?_B": 31,
-          "DOOR_F": 31
+          "DOOR?_B": 37,
+          "DOOR_F": 37
         },
-        "placements": 31,
+        "placements": 37,
         "seeds": [
+          1,
+          3,
           4,
           9,
           10,
           14,
-          17,
           18,
+          23,
+          24,
           25,
-          26,
           27,
           29,
           30,
           32,
+          33,
           34,
+          35,
+          36,
           37,
+          38,
           44,
-          45,
           46,
+          47,
+          50,
           58,
           59,
-          61,
-          64,
-          67,
           69,
           72,
           74,
           75,
+          81,
           82,
-          87,
           88,
           91,
-          93
+          92,
+          93,
+          96
         ],
-        "tombs": 31,
-        "percent": 31.0
+        "tombs": 37,
+        "percent": 37.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -16357,35 +16354,33 @@
       },
       "usage": {
         "connected": {
-          "3": 6,
-          "4": 35
+          "3": 7,
+          "4": 31
         },
         "links_by_socket": {
-          "DOOR_B": 39,
-          "DOOR_F": 39,
-          "DOOR_L": 41,
-          "DOOR_R": 39
+          "DOOR_B": 36,
+          "DOOR_F": 36,
+          "DOOR_L": 36,
+          "DOOR_R": 37
         },
-        "placements": 41,
+        "placements": 38,
         "seeds": [
           2,
           5,
+          6,
           7,
           14,
           15,
-          17,
           19,
           20,
           22,
           24,
           25,
-          30,
+          26,
           32,
+          33,
           35,
-          36,
           37,
-          39,
-          41,
           42,
           44,
           45,
@@ -16394,24 +16389,23 @@
           53,
           55,
           61,
+          65,
           66,
+          68,
           70,
           77,
           81,
-          83,
           84,
           87,
           88,
-          90,
           91,
-          92,
           96,
           97,
           99,
           100
         ],
-        "tombs": 41,
-        "percent": 41.0
+        "tombs": 38,
+        "percent": 38.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -17082,15 +17076,14 @@
       },
       "usage": {
         "connected": {
-          "2": 7
+          "2": 6
         },
         "links_by_socket": {
-          "DOOR_B": 7,
-          "DOOR_F": 7
+          "DOOR_B": 6,
+          "DOOR_F": 6
         },
-        "placements": 7,
+        "placements": 6,
         "seeds": [
-          48,
           77,
           79,
           82,
@@ -17098,8 +17091,8 @@
           93,
           99
         ],
-        "tombs": 7,
-        "percent": 7.0
+        "tombs": 6,
+        "percent": 6.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -17315,34 +17308,28 @@
       },
       "usage": {
         "connected": {
-          "2": 17
+          "2": 11
         },
         "links_by_socket": {
-          "DOOR_B": 17,
-          "DOOR_F": 17
+          "DOOR_B": 11,
+          "DOOR_F": 11
         },
-        "placements": 17,
+        "placements": 11,
         "seeds": [
           12,
           19,
           25,
-          30,
-          38,
           40,
-          41,
-          43,
+          45,
           52,
           54,
           55,
-          57,
-          65,
-          83,
+          56,
           85,
-          88,
-          95
+          88
         ],
-        "tombs": 17,
-        "percent": 17.0
+        "tombs": 11,
+        "percent": 11.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -17569,16 +17556,16 @@
           10,
           12,
           16,
-          17,
-          20,
           21,
+          36,
           37,
+          38,
           50,
           77,
           79,
           81,
           82,
-          94,
+          96,
           97
         ],
         "tombs": 15,
@@ -17787,32 +17774,30 @@
       },
       "usage": {
         "connected": {
-          "1": 16
+          "1": 14
         },
         "links_by_socket": {
-          "DOOR_B": 16
+          "DOOR_B": 14
         },
-        "placements": 16,
+        "placements": 14,
         "seeds": [
           2,
+          3,
           4,
           6,
           7,
           10,
-          33,
+          24,
           40,
           45,
-          48,
           61,
-          83,
           87,
-          90,
           92,
           98,
           99
         ],
-        "tombs": 16,
-        "percent": 16.0
+        "tombs": 14,
+        "percent": 14.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -18287,13 +18272,13 @@
       },
       "usage": {
         "connected": {
-          "2": 34
+          "2": 33
         },
         "links_by_socket": {
-          "DOOR?_B": 34,
-          "DOOR_F": 34
+          "DOOR?_B": 33,
+          "DOOR_F": 33
         },
-        "placements": 34,
+        "placements": 33,
         "seeds": [
           1,
           4,
@@ -18316,7 +18301,6 @@
           55,
           58,
           61,
-          64,
           67,
           70,
           73,
@@ -18330,8 +18314,8 @@
           97,
           100
         ],
-        "tombs": 34,
-        "percent": 34.0
+        "tombs": 33,
+        "percent": 33.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -19129,30 +19113,28 @@
       },
       "usage": {
         "connected": {
-          "2": 13
+          "2": 11
         },
         "links_by_socket": {
-          "DOOR_B": 13,
-          "DOOR_F": 13
+          "DOOR_B": 11,
+          "DOOR_F": 11
         },
-        "placements": 13,
+        "placements": 11,
         "seeds": [
-          3,
           6,
           7,
           28,
           31,
-          39,
+          43,
           49,
           61,
           62,
           67,
-          70,
           86,
           94
         ],
-        "tombs": 13,
-        "percent": 13.0
+        "tombs": 11,
+        "percent": 11.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -19367,13 +19349,13 @@
       },
       "usage": {
         "connected": {
-          "2": 39
+          "2": 42
         },
         "links_by_socket": {
-          "DOOR?_B": 39,
-          "DOOR_F": 39
+          "DOOR?_B": 42,
+          "DOOR_F": 42
         },
-        "placements": 39,
+        "placements": 42,
         "seeds": [
           1,
           9,
@@ -19383,40 +19365,43 @@
           17,
           18,
           19,
+          20,
           21,
           23,
+          26,
+          32,
           33,
           35,
-          37,
-          38,
-          44,
-          45,
-          46,
-          47,
+          36,
+          41,
+          50,
           53,
           55,
+          56,
+          57,
           62,
           63,
           64,
+          65,
           67,
           68,
-          70,
           71,
           72,
           73,
-          74,
           75,
-          78,
+          76,
+          80,
           81,
           82,
-          87,
-          90,
+          83,
+          84,
+          92,
           93,
-          95,
+          96,
           100
         ],
-        "tombs": 39,
-        "percent": 39.0
+        "tombs": 42,
+        "percent": 42.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -19995,17 +19980,17 @@
       },
       "usage": {
         "connected": {
-          "2": 2200,
-          "3": 63,
-          "4": 16
+          "2": 2259,
+          "3": 56,
+          "4": 19
         },
         "links_by_socket": {
-          "DOOR?_B": 1142,
-          "DOOR?_F": 1148,
-          "DOOR?_L": 1187,
-          "DOOR?_R": 1176
+          "DOOR?_B": 1163,
+          "DOOR?_F": 1161,
+          "DOOR?_L": 1218,
+          "DOOR?_R": 1220
         },
-        "placements": 2279,
+        "placements": 2334,
         "seeds": [
           1,
           2,
@@ -20305,13 +20290,13 @@
       },
       "usage": {
         "connected": {
-          "2": 41
+          "2": 40
         },
         "links_by_socket": {
-          "DOOR_B": 41,
-          "DOOR_F": 41
+          "DOOR_B": 40,
+          "DOOR_F": 40
         },
-        "placements": 41,
+        "placements": 40,
         "seeds": [
           2,
           4,
@@ -20323,40 +20308,39 @@
           14,
           15,
           16,
+          17,
           19,
+          20,
           21,
           24,
           25,
           27,
           30,
           31,
-          32,
-          36,
           38,
           39,
-          41,
           47,
           50,
           54,
-          56,
           59,
           63,
           65,
           66,
-          68,
           69,
+          70,
           72,
           75,
           76,
           77,
           86,
           88,
+          90,
           93,
           96,
           99
         ],
-        "tombs": 41,
-        "percent": 41.0
+        "tombs": 40,
+        "percent": 40.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -20571,27 +20555,28 @@
       },
       "usage": {
         "connected": {
-          "2": 10
+          "2": 11
         },
         "links_by_socket": {
-          "DOOR_B": 10,
-          "DOOR_F": 10
+          "DOOR_B": 11,
+          "DOOR_F": 11
         },
-        "placements": 10,
+        "placements": 11,
         "seeds": [
-          3,
           14,
+          17,
+          18,
           22,
-          32,
           35,
           58,
           63,
           72,
           74,
-          89
+          89,
+          95
         ],
-        "tombs": 10,
-        "percent": 10.0
+        "tombs": 11,
+        "percent": 11.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -20837,39 +20822,34 @@
       },
       "usage": {
         "connected": {
-          "2": 14,
-          "3": 6
+          "2": 10,
+          "3": 5
         },
         "links_by_socket": {
-          "DOOR?_R": 20,
-          "DOOR_B": 20,
-          "DOOR_F": 6
+          "DOOR?_R": 15,
+          "DOOR_B": 15,
+          "DOOR_F": 5
         },
-        "placements": 20,
+        "placements": 15,
         "seeds": [
           8,
           14,
           25,
           27,
-          32,
-          33,
-          36,
-          41,
           42,
           44,
           54,
           57,
-          64,
-          65,
+          70,
           74,
-          80,
+          83,
           84,
           86,
           89,
-          96
+          95
         ],
-        "tombs": 20,
-        "percent": 20.0
+        "tombs": 15,
+        "percent": 15.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -21105,26 +21085,23 @@
       },
       "usage": {
         "connected": {
-          "2": 12,
+          "2": 14,
           "3": 5,
-          "4": 20
+          "4": 18
         },
         "links_by_socket": {
-          "DOOR?_East_F": 36,
-          "DOOR?_R": 27,
-          "DOOR_B": 22,
+          "DOOR?_East_F": 35,
+          "DOOR?_R": 25,
+          "DOOR_B": 21,
           "DOOR_F": 34
         },
         "placements": 37,
         "seeds": [
-          3,
           11,
           15,
-          17,
           20,
           21,
           22,
-          23,
           24,
           27,
           28,
@@ -21132,28 +21109,31 @@
           31,
           34,
           36,
+          39,
           40,
           41,
           42,
           44,
           45,
+          47,
+          48,
           50,
           52,
-          57,
+          56,
+          65,
           67,
           71,
           74,
-          78,
           79,
-          81,
-          82,
           85,
           87,
           89,
+          90,
           91,
+          92,
           93,
-          94,
-          95
+          95,
+          97
         ],
         "tombs": 37,
         "percent": 37.0
@@ -21393,17 +21373,17 @@
       },
       "usage": {
         "connected": {
-          "2": 40,
-          "3": 51,
-          "4": 3
+          "2": 43,
+          "3": 49,
+          "4": 4
         },
         "links_by_socket": {
-          "DOOR?_B": 64,
-          "DOOR?_F": 53,
-          "DOOR?_L": 65,
-          "DOOR?_R": 63
+          "DOOR?_B": 60,
+          "DOOR?_F": 55,
+          "DOOR?_L": 61,
+          "DOOR?_R": 73
         },
-        "placements": 94,
+        "placements": 96,
         "seeds": [
           1,
           2,
@@ -21460,6 +21440,7 @@
           54,
           55,
           56,
+          57,
           58,
           59,
           60,
@@ -21477,16 +21458,17 @@
           73,
           74,
           75,
+          76,
           77,
           78,
           79,
+          80,
           81,
           82,
           83,
           84,
           85,
           86,
-          87,
           88,
           89,
           90,
@@ -21500,8 +21482,8 @@
           99,
           100
         ],
-        "tombs": 94,
-        "percent": 94.0
+        "tombs": 96,
+        "percent": 96.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -22116,14 +22098,14 @@
       },
       "usage": {
         "connected": {
-          "2": 4,
-          "3": 11
+          "2": 3,
+          "3": 12
         },
         "links_by_socket": {
-          "DOOR_B": 10,
+          "DOOR_B": 9,
           "DOOR_F": 15,
-          "DOOR_L": 9,
-          "DOOR_R": 7
+          "DOOR_L": 10,
+          "DOOR_R": 8
         },
         "placements": 15,
         "seeds": [
@@ -22132,15 +22114,15 @@
           12,
           13,
           16,
-          33,
+          17,
           35,
+          57,
           59,
           62,
           75,
           79,
           88,
           89,
-          90,
           91
         ],
         "tombs": 15,
@@ -22508,38 +22490,35 @@
       },
       "usage": {
         "connected": {
-          "3": 35
+          "3": 31
         },
         "links_by_socket": {
-          "DOOR_B": 35,
-          "DOOR_L": 35,
-          "DOOR_R": 35
+          "DOOR_B": 31,
+          "DOOR_L": 31,
+          "DOOR_R": 31
         },
-        "placements": 35,
+        "placements": 31,
         "seeds": [
           5,
           6,
           8,
           9,
           12,
-          20,
+          17,
           27,
           31,
-          33,
-          38,
+          36,
           42,
           43,
           46,
-          48,
           51,
           55,
           56,
           62,
           63,
-          64,
-          65,
           67,
           69,
+          70,
           71,
           72,
           74,
@@ -22548,13 +22527,12 @@
           84,
           86,
           89,
-          90,
-          92,
           93,
+          95,
           98
         ],
-        "tombs": 35,
-        "percent": 35.0
+        "tombs": 31,
+        "percent": 31.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -22759,40 +22737,37 @@
       },
       "usage": {
         "connected": {
-          "3": 49
+          "3": 46
         },
         "links_by_socket": {
-          "DOOR_F": 49,
-          "DOOR_L": 49,
-          "DOOR_R": 49
+          "DOOR_F": 46,
+          "DOOR_L": 46,
+          "DOOR_R": 46
         },
-        "placements": 49,
+        "placements": 46,
         "seeds": [
+          1,
+          2,
+          3,
           5,
           6,
           8,
           9,
           12,
           17,
-          18,
-          21,
           22,
-          23,
-          24,
           27,
           28,
           30,
           32,
           34,
           35,
-          37,
-          39,
+          38,
           41,
           42,
           44,
           45,
-          46,
-          48,
+          47,
           49,
           50,
           52,
@@ -22803,23 +22778,23 @@
           64,
           65,
           69,
-          72,
+          70,
           74,
+          76,
           78,
-          81,
+          80,
           82,
-          83,
+          84,
           85,
           87,
           89,
-          95,
-          96,
-          97,
-          98,
+          90,
+          92,
+          94,
           100
         ],
-        "tombs": 49,
-        "percent": 49.0
+        "tombs": 46,
+        "percent": 46.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -23024,18 +22999,15 @@
       },
       "usage": {
         "connected": {
-          "3": 47
+          "3": 48
         },
         "links_by_socket": {
-          "DOOR_F": 47,
-          "DOOR_L": 47,
-          "DOOR_R": 47
+          "DOOR_F": 48,
+          "DOOR_L": 48,
+          "DOOR_R": 48
         },
-        "placements": 47,
+        "placements": 48,
         "seeds": [
-          1,
-          2,
-          3,
           4,
           10,
           11,
@@ -23043,18 +23015,22 @@
           14,
           15,
           16,
+          18,
           19,
           20,
+          21,
+          23,
+          24,
           25,
           26,
           29,
           31,
           33,
           36,
-          38,
+          37,
           40,
           43,
-          47,
+          46,
           51,
           55,
           56,
@@ -23065,24 +23041,24 @@
           66,
           67,
           68,
-          70,
           71,
+          72,
           73,
           75,
-          76,
           77,
-          80,
-          84,
+          81,
+          83,
           86,
           88,
-          90,
-          92,
           93,
-          94,
+          95,
+          96,
+          97,
+          98,
           99
         ],
-        "tombs": 47,
-        "percent": 47.0
+        "tombs": 48,
+        "percent": 48.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -23277,29 +23253,31 @@
       },
       "usage": {
         "connected": {
-          "2": 12
+          "2": 14
         },
         "links_by_socket": {
-          "DOOR_B": 12,
-          "DOOR_F": 12
+          "DOOR_B": 14,
+          "DOOR_F": 14
         },
-        "placements": 12,
+        "placements": 14,
         "seeds": [
           6,
           14,
           16,
           26,
           27,
+          30,
           34,
           37,
-          56,
+          48,
           69,
           75,
           81,
-          90
+          83,
+          92
         ],
-        "tombs": 12,
-        "percent": 12.0
+        "tombs": 14,
+        "percent": 14.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -23873,31 +23851,28 @@
       },
       "usage": {
         "connected": {
-          "2": 1,
-          "3": 5,
-          "4": 4
+          "2": 2,
+          "3": 3,
+          "4": 2
         },
         "links_by_socket": {
-          "DOOR?_Side_L": 6,
-          "DOOR?_Side_R": 7,
-          "DOOR_L": 10,
-          "DOOR_R": 10
+          "DOOR?_Side_L": 4,
+          "DOOR?_Side_R": 3,
+          "DOOR_L": 7,
+          "DOOR_R": 7
         },
-        "placements": 10,
+        "placements": 7,
         "seeds": [
           1,
-          3,
-          17,
           22,
+          45,
           55,
+          56,
           62,
-          71,
-          81,
-          94,
-          95
+          71
         ],
-        "tombs": 10,
-        "percent": 10.0
+        "tombs": 7,
+        "percent": 7.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -24500,30 +24475,34 @@
       },
       "usage": {
         "connected": {
-          "2": 3,
+          "2": 7,
           "3": 5,
           "4": 1
         },
         "links_by_socket": {
-          "DOOR?_L": 5,
-          "DOOR?_R": 2,
-          "DOOR_B": 9,
-          "DOOR_F": 9
+          "DOOR?_L": 6,
+          "DOOR?_R": 1,
+          "DOOR_B": 13,
+          "DOOR_F": 13
         },
-        "placements": 9,
+        "placements": 13,
         "seeds": [
-          3,
           7,
           19,
+          30,
+          41,
           53,
           60,
           62,
+          65,
           81,
+          83,
           90,
+          94,
           97
         ],
-        "tombs": 9,
-        "percent": 9.0
+        "tombs": 13,
+        "percent": 13.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -24779,28 +24758,28 @@
       },
       "usage": {
         "connected": {
-          "2": 5,
-          "3": 3
+          "2": 8,
+          "3": 1
         },
         "links_by_socket": {
-          "DOOR?_L": 2,
-          "DOOR?_R": 1,
-          "DOOR_B": 8,
-          "DOOR_F": 8
+          "DOOR?_L": 1,
+          "DOOR_B": 9,
+          "DOOR_F": 9
         },
-        "placements": 8,
+        "placements": 9,
         "seeds": [
           1,
           10,
+          17,
+          38,
           46,
           56,
           66,
           80,
-          83,
           99
         ],
-        "tombs": 8,
-        "percent": 8.0
+        "tombs": 9,
+        "percent": 9.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -25034,20 +25013,22 @@
       },
       "usage": {
         "connected": {
-          "2": 14
+          "2": 16
         },
         "links_by_socket": {
-          "DOOR_B": 14,
-          "DOOR_F": 14
+          "DOOR_B": 16,
+          "DOOR_F": 16
         },
-        "placements": 14,
+        "placements": 16,
         "seeds": [
           1,
           2,
+          3,
           4,
           9,
           25,
           30,
+          33,
           49,
           50,
           58,
@@ -25057,8 +25038,8 @@
           88,
           89
         ],
-        "tombs": 14,
-        "percent": 14.0
+        "tombs": 16,
+        "percent": 16.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -25294,51 +25275,47 @@
       },
       "usage": {
         "connected": {
-          "3": 9,
-          "4": 35
+          "3": 10,
+          "4": 31
         },
         "links_by_socket": {
-          "DOOR_B": 42,
-          "DOOR_F": 41,
-          "DOOR_L": 42,
-          "DOOR_R": 42
+          "DOOR_B": 39,
+          "DOOR_F": 40,
+          "DOOR_L": 35,
+          "DOOR_R": 40
         },
-        "placements": 44,
+        "placements": 41,
         "seeds": [
-          1,
           3,
           4,
-          6,
           8,
           9,
           10,
           11,
           12,
           16,
-          17,
-          18,
           20,
+          21,
           26,
           27,
           28,
-          30,
-          33,
+          32,
           35,
-          39,
+          38,
           42,
-          43,
           44,
-          46,
           48,
+          50,
           53,
           54,
           57,
           64,
-          65,
+          68,
           71,
           72,
           73,
           74,
+          76,
           77,
           78,
           84,
@@ -25346,12 +25323,13 @@
           89,
           90,
           91,
-          92,
+          94,
+          96,
           97,
           100
         ],
-        "tombs": 44,
-        "percent": 44.0
+        "tombs": 41,
+        "percent": 41.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -25605,27 +25583,27 @@
       },
       "usage": {
         "connected": {
-          "2": 8,
-          "3": 6,
+          "2": 6,
+          "3": 8,
           "4": 1
         },
         "links_by_socket": {
-          "DOOR_B": 10,
+          "DOOR_B": 9,
           "DOOR_F": 15,
-          "DOOR_L": 5,
+          "DOOR_L": 8,
           "DOOR_R": 8
         },
         "placements": 15,
         "seeds": [
-          3,
           5,
           9,
           14,
-          36,
-          45,
+          18,
           49,
           58,
           60,
+          68,
+          70,
           74,
           77,
           78,
@@ -25976,37 +25954,37 @@
       },
       "usage": {
         "connected": {
-          "2": 9,
-          "3": 7,
-          "4": 3
+          "2": 7,
+          "3": 10,
+          "4": 2
         },
         "links_by_socket": {
-          "DOOR_B": 10,
+          "DOOR_B": 9,
           "DOOR_F": 19,
-          "DOOR_L": 12,
-          "DOOR_R": 10
+          "DOOR_L": 11,
+          "DOOR_R": 13
         },
         "placements": 19,
         "seeds": [
           1,
+          3,
           7,
           15,
           29,
-          32,
+          30,
           37,
-          38,
           42,
           44,
           54,
           55,
-          56,
           66,
           69,
           71,
           80,
           82,
           87,
-          92
+          90,
+          95
         ],
         "tombs": 19,
         "percent": 19.0
@@ -26315,46 +26293,51 @@
       },
       "usage": {
         "connected": {
-          "4": 27
+          "4": 32
         },
         "links_by_socket": {
-          "DOOR?_L": 27,
-          "DOOR?_R": 27,
-          "DOOR_B": 27,
-          "DOOR_F": 27
+          "DOOR?_L": 32,
+          "DOOR?_R": 32,
+          "DOOR_B": 32,
+          "DOOR_F": 32
         },
-        "placements": 27,
+        "placements": 32,
         "seeds": [
           4,
           5,
           9,
           10,
+          17,
           18,
           24,
           29,
+          30,
+          32,
+          36,
           37,
           38,
+          39,
+          41,
           43,
+          45,
           46,
           49,
           51,
           55,
           58,
           59,
+          68,
           69,
           70,
           74,
           85,
           88,
-          90,
-          92,
           93,
           95,
-          96,
           98
         ],
-        "tombs": 27,
-        "percent": 27.0
+        "tombs": 32,
+        "percent": 32.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -26623,14 +26606,14 @@
           2,
           4,
           5,
+          18,
           20,
           37,
           54,
           72,
           75,
           84,
-          89,
-          94
+          89
         ],
         "tombs": 11,
         "percent": 11.0
@@ -26905,14 +26888,14 @@
           31,
           35,
           40,
+          57,
           58,
           59,
           61,
-          64,
-          68,
           78,
           87,
-          91
+          91,
+          96
         ],
         "tombs": 14,
         "percent": 14.0
@@ -27382,29 +27365,27 @@
       },
       "usage": {
         "connected": {
-          "2": 12
+          "2": 10
         },
         "links_by_socket": {
-          "DOOR_B": 12,
-          "DOOR_F": 12
+          "DOOR_B": 10,
+          "DOOR_F": 10
         },
-        "placements": 12,
+        "placements": 10,
         "seeds": [
           5,
           7,
           14,
           16,
+          20,
           27,
-          30,
-          38,
-          41,
-          68,
+          65,
           69,
-          93,
-          96
+          90,
+          93
         ],
-        "tombs": 12,
-        "percent": 12.0
+        "tombs": 10,
+        "percent": 10.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -27611,33 +27592,35 @@
       },
       "usage": {
         "connected": {
-          "1": 31
+          "1": 33
         },
         "links_by_socket": {
-          "DOOR_B": 31
+          "DOOR_B": 33
         },
-        "placements": 31,
+        "placements": 33,
         "seeds": [
           3,
           4,
           9,
           10,
-          17,
-          18,
           19,
+          24,
           29,
+          30,
+          32,
           33,
-          36,
-          38,
+          40,
           42,
           43,
           45,
           46,
-          52,
+          47,
+          50,
           53,
           55,
+          56,
+          57,
           59,
-          61,
           72,
           73,
           78,
@@ -27645,13 +27628,13 @@
           85,
           88,
           89,
-          90,
           91,
+          92,
           95,
           99
         ],
-        "tombs": 31,
-        "percent": 31.0
+        "tombs": 33,
+        "percent": 33.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -27893,12 +27876,12 @@
       },
       "usage": {
         "connected": {
-          "1": 26
+          "1": 21
         },
         "links_by_socket": {
-          "DOOR_B": 26
+          "DOOR_B": 21
         },
-        "placements": 26,
+        "placements": 21,
         "returns": [
           {
             "bay": "east",
@@ -27907,7 +27890,12 @@
           },
           {
             "bay": "east",
-            "seed": 6,
+            "seed": 2,
+            "slide": false
+          },
+          {
+            "bay": "east",
+            "seed": 3,
             "slide": false
           },
           {
@@ -27927,17 +27915,17 @@
           },
           {
             "bay": "east",
-            "seed": 23,
+            "seed": 24,
             "slide": false
           },
           {
             "bay": "east",
-            "seed": 24,
-            "slide": true
+            "seed": 25,
+            "slide": false
           },
           {
             "bay": "east",
-            "seed": 25,
+            "seed": 26,
             "slide": false
           },
           {
@@ -27952,22 +27940,17 @@
           },
           {
             "bay": "east",
+            "seed": 32,
+            "slide": false
+          },
+          {
+            "bay": "east",
             "seed": 47,
             "slide": false
           },
           {
             "bay": "west",
-            "seed": 48,
-            "slide": false
-          },
-          {
-            "bay": "west",
-            "seed": 57,
-            "slide": false
-          },
-          {
-            "bay": "west",
-            "seed": 65,
+            "seed": 52,
             "slide": false
           },
           {
@@ -27982,23 +27965,8 @@
           },
           {
             "bay": "west",
-            "seed": 74,
-            "slide": false
-          },
-          {
-            "bay": "west",
             "seed": 75,
             "slide": true
-          },
-          {
-            "bay": "west",
-            "seed": 78,
-            "slide": false
-          },
-          {
-            "bay": "west",
-            "seed": 79,
-            "slide": false
           },
           {
             "bay": "west",
@@ -28012,17 +27980,7 @@
           },
           {
             "bay": "west",
-            "seed": 90,
-            "slide": false
-          },
-          {
-            "bay": "west",
-            "seed": 95,
-            "slide": false
-          },
-          {
-            "bay": "east",
-            "seed": 97,
+            "seed": 96,
             "slide": false
           },
           {
@@ -28033,34 +27991,29 @@
         ],
         "seeds": [
           1,
-          6,
+          2,
+          3,
           11,
           13,
           15,
-          23,
           24,
           25,
+          26,
           27,
           29,
+          32,
           47,
-          48,
-          57,
-          65,
+          52,
           67,
           73,
-          74,
           75,
-          78,
-          79,
           84,
           86,
-          90,
-          95,
-          97,
+          96,
           99
         ],
-        "tombs": 26,
-        "percent": 26.0
+        "tombs": 21,
+        "percent": 21.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -28302,12 +28255,12 @@
       },
       "usage": {
         "connected": {
-          "1": 74
+          "1": 79
         },
         "links_by_socket": {
-          "DOOR_B": 74
+          "DOOR_B": 79
         },
-        "placements": 74,
+        "placements": 79,
         "returns": [
           {
             "bay": "east",
@@ -28322,6 +28275,11 @@
           {
             "bay": "east",
             "seed": 12,
+            "slide": false
+          },
+          {
+            "bay": "west",
+            "seed": 18,
             "slide": false
           },
           {
@@ -28341,13 +28299,33 @@
           },
           {
             "bay": "west",
-            "seed": 56,
-            "slide": true
+            "seed": 68,
+            "slide": false
           },
           {
             "bay": "west",
             "seed": 71,
             "slide": false
+          },
+          {
+            "bay": "east",
+            "seed": 72,
+            "slide": true
+          },
+          {
+            "bay": "west",
+            "seed": 74,
+            "slide": false
+          },
+          {
+            "bay": "east",
+            "seed": 76,
+            "slide": true
+          },
+          {
+            "bay": "west",
+            "seed": 90,
+            "slide": true
           },
           {
             "bay": "west",
@@ -28356,7 +28334,7 @@
           }
         ],
         "seeds": [
-          2,
+          1,
           3,
           4,
           5,
@@ -28368,53 +28346,55 @@
           14,
           15,
           16,
+          17,
           18,
           19,
           21,
           22,
-          24,
+          23,
           25,
           26,
           27,
           28,
           29,
+          30,
           31,
           32,
-          33,
           34,
           36,
           37,
-          38,
           39,
           40,
           41,
           42,
           43,
           44,
+          45,
           46,
           47,
-          48,
           49,
           50,
           51,
+          52,
           54,
           55,
           56,
+          57,
           58,
           59,
           60,
-          61,
           62,
           63,
-          64,
           65,
           66,
+          68,
           69,
           70,
           71,
           72,
           73,
           74,
+          76,
           77,
           82,
           83,
@@ -28423,16 +28403,19 @@
           86,
           87,
           89,
+          90,
           91,
+          92,
           93,
           94,
+          95,
           96,
           98,
           99,
           100
         ],
-        "tombs": 74,
-        "percent": 74.0
+        "tombs": 79,
+        "percent": 79.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -28679,49 +28662,55 @@
       },
       "usage": {
         "connected": {
-          "2": 32
+          "2": 38
         },
         "links_by_socket": {
-          "DOOR_B": 32,
-          "DOOR_F": 32
+          "DOOR_B": 38,
+          "DOOR_F": 38
         },
-        "placements": 32,
+        "placements": 38,
         "seeds": [
           1,
+          2,
           6,
           14,
+          17,
           20,
           22,
           29,
-          30,
-          33,
-          35,
+          36,
+          37,
           38,
+          40,
+          41,
+          43,
           44,
-          47,
           48,
-          50,
-          56,
           58,
           61,
           62,
           63,
+          64,
           66,
+          68,
           69,
-          70,
           71,
+          72,
           73,
+          74,
+          78,
+          80,
           82,
-          84,
           85,
+          87,
           89,
           92,
           94,
-          98,
+          96,
           100
         ],
-        "tombs": 32,
-        "percent": 32.0
+        "tombs": 38,
+        "percent": 38.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -28943,43 +28932,44 @@
       },
       "usage": {
         "connected": {
-          "1": 27
+          "1": 28
         },
         "links_by_socket": {
-          "DOOR_B": 27
+          "DOOR_B": 28
         },
-        "placements": 27,
+        "placements": 28,
         "seeds": [
+          6,
           8,
           9,
           10,
-          20,
+          21,
           25,
           27,
           28,
-          30,
           31,
-          35,
+          33,
           38,
+          39,
           40,
           44,
-          45,
-          48,
-          51,
           54,
+          57,
           59,
           66,
           67,
           73,
           74,
           75,
-          81,
+          83,
+          87,
           89,
-          97,
+          90,
+          96,
           98
         ],
-        "tombs": 27,
-        "percent": 27.0
+        "tombs": 28,
+        "percent": 28.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -29237,15 +29227,15 @@
       },
       "usage": {
         "connected": {
-          "2": 31,
-          "3": 612
+          "2": 30,
+          "3": 626
         },
         "links_by_socket": {
-          "DOOR_B": 612,
-          "DOOR_L": 643,
-          "DOOR_R": 643
+          "DOOR_B": 626,
+          "DOOR_L": 656,
+          "DOOR_R": 656
         },
-        "placements": 643,
+        "placements": 656,
         "seeds": [
           1,
           2,
@@ -29543,13 +29533,13 @@
       },
       "usage": {
         "connected": {
-          "2": 799
+          "2": 786
         },
         "links_by_socket": {
-          "DOOR_B": 799,
-          "DOOR_R": 799
+          "DOOR_B": 786,
+          "DOOR_R": 786
         },
-        "placements": 799,
+        "placements": 786,
         "seeds": [
           1,
           2,
@@ -29847,13 +29837,13 @@
       },
       "usage": {
         "connected": {
-          "2": 782
+          "2": 787
         },
         "links_by_socket": {
-          "DOOR_B": 782,
-          "DOOR_R": 782
+          "DOOR_B": 787,
+          "DOOR_R": 787
         },
-        "placements": 782,
+        "placements": 787,
         "seeds": [
           1,
           2,
@@ -30162,15 +30152,15 @@
       },
       "usage": {
         "connected": {
-          "2": 54,
-          "3": 593
+          "2": 59,
+          "3": 580
         },
         "links_by_socket": {
-          "DOOR_B": 593,
-          "DOOR_L": 647,
-          "DOOR_R": 647
+          "DOOR_B": 580,
+          "DOOR_L": 639,
+          "DOOR_R": 639
         },
-        "placements": 647,
+        "placements": 639,
         "seeds": [
           1,
           2,
@@ -30461,28 +30451,26 @@
       },
       "usage": {
         "connected": {
-          "1": 12
+          "1": 10
         },
         "links_by_socket": {
-          "DOOR_B": 12
+          "DOOR_B": 10
         },
-        "placements": 12,
+        "placements": 10,
         "seeds": [
-          2,
           4,
           8,
           12,
+          17,
           35,
           42,
-          52,
+          45,
           60,
-          64,
           71,
-          76,
           77
         ],
-        "tombs": 12,
-        "percent": 12.0
+        "tombs": 10,
+        "percent": 10.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -30722,26 +30710,30 @@
       },
       "usage": {
         "connected": {
-          "1": 10
+          "1": 14
         },
         "links_by_socket": {
-          "DOOR_B": 10
+          "DOOR_B": 14
         },
-        "placements": 10,
+        "placements": 14,
         "seeds": [
           13,
           31,
+          39,
           55,
-          64,
+          57,
           66,
+          70,
           74,
           78,
           81,
           82,
-          89
+          89,
+          92,
+          95
         ],
-        "tombs": 10,
-        "percent": 10.0
+        "tombs": 14,
+        "percent": 14.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -31039,6 +31031,7 @@
           40,
           41,
           42,
+          43,
           44,
           45,
           46,
@@ -31060,7 +31053,6 @@
           62,
           63,
           64,
-          65,
           66,
           67,
           68,
@@ -31758,30 +31750,29 @@
       },
       "usage": {
         "connected": {
-          "2": 13
+          "2": 12
         },
         "links_by_socket": {
-          "DOOR_B": 13,
-          "DOOR_F": 13
+          "DOOR_B": 12,
+          "DOOR_F": 12
         },
-        "placements": 13,
+        "placements": 12,
         "seeds": [
-          1,
           14,
-          17,
           19,
           22,
-          24,
-          46,
+          37,
+          40,
           60,
           63,
           74,
           78,
           79,
-          84
+          81,
+          96
         ],
-        "tombs": 13,
-        "percent": 13.0
+        "tombs": 12,
+        "percent": 12.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -32007,34 +31998,31 @@
       },
       "usage": {
         "connected": {
-          "1": 18
+          "1": 15
         },
         "links_by_socket": {
-          "DOOR_B": 18
+          "DOOR_B": 15
         },
-        "placements": 18,
+        "placements": 15,
         "seeds": [
-          3,
           13,
           29,
+          30,
           31,
           34,
-          38,
           40,
           43,
           46,
+          48,
           55,
-          64,
-          68,
           71,
           74,
           79,
           81,
-          89,
-          92
+          89
         ],
-        "tombs": 18,
-        "percent": 18.0
+        "tombs": 15,
+        "percent": 15.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -32250,32 +32238,35 @@
       },
       "usage": {
         "connected": {
-          "4": 30
+          "4": 35
         },
         "links_by_socket": {
-          "DOOR?_L": 30,
-          "DOOR?_R": 30,
-          "DOOR_B": 30,
-          "DOOR_F": 30
+          "DOOR?_L": 35,
+          "DOOR?_R": 35,
+          "DOOR_B": 35,
+          "DOOR_F": 35
         },
-        "placements": 30,
+        "placements": 35,
         "seeds": [
-          3,
           6,
           12,
+          20,
           21,
           22,
           23,
           25,
           31,
+          33,
           34,
-          38,
-          39,
           43,
           45,
+          52,
+          56,
           60,
           61,
+          65,
           67,
+          68,
           71,
           73,
           76,
@@ -32283,16 +32274,18 @@
           79,
           80,
           82,
+          83,
           85,
           87,
           89,
+          92,
           93,
-          96,
+          94,
           97,
           100
         ],
-        "tombs": 30,
-        "percent": 30.0
+        "tombs": 35,
+        "percent": 35.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -32538,15 +32531,16 @@
       },
       "usage": {
         "connected": {
-          "3": 16
+          "3": 15
         },
         "links_by_socket": {
-          "DOOR?_R": 16,
-          "DOOR_B": 16,
-          "DOOR_F": 16
+          "DOOR?_R": 15,
+          "DOOR_B": 15,
+          "DOOR_F": 15
         },
-        "placements": 16,
+        "placements": 15,
         "seeds": [
+          3,
           8,
           11,
           16,
@@ -32554,18 +32548,16 @@
           26,
           28,
           31,
-          38,
+          32,
           39,
-          45,
           46,
           49,
           52,
           69,
-          73,
-          95
+          73
         ],
-        "tombs": 16,
-        "percent": 16.0
+        "tombs": 15,
+        "percent": 15.0
       },
       "placements": {
         "scope": "design_sites_not_population",
@@ -32793,13 +32785,13 @@
       },
       "usage": {
         "connected": {
-          "1": 36,
-          "2": 42,
-          "3": 22
+          "1": 48,
+          "2": 40,
+          "3": 12
         },
         "links_by_socket": {
-          "DOOR?_B": 41,
-          "DOOR?_R": 45,
+          "DOOR?_B": 28,
+          "DOOR?_R": 36,
           "DOOR_F": 100
         },
         "placements": 100,
@@ -33173,24 +33165,24 @@
           "4": 1
         },
         "links_by_socket": {
-          "DOOR?_B": 7,
+          "DOOR?_B": 5,
           "DOOR?_L": 5,
-          "DOOR_F": 11,
-          "DOOR_R": 10
+          "DOOR_F": 12,
+          "DOOR_R": 11
         },
         "placements": 12,
         "seeds": [
-          21,
-          26,
-          30,
+          23,
           35,
-          39,
+          41,
           44,
-          50,
+          45,
+          46,
           54,
+          56,
           62,
           74,
-          84,
+          81,
           87
         ],
         "tombs": 12,
@@ -33269,7 +33261,7 @@
     }
   ],
   "campaign": {
-    "commit": "87d7ac018276bf18c3a1fd0e61f790eb84cac8c3",
+    "commit": "432bb9576a4b0d934fe161b1860f3919e20f9e39",
     "mode": "cyclic_two_key",
     "starts": [
       {
@@ -33369,7 +33361,7 @@
       },
       {
         "active": 20,
-        "revision": 24,
+        "revision": 23,
         "seed": 20
       },
       {
@@ -33429,7 +33421,7 @@
       },
       {
         "active": 32,
-        "revision": 23,
+        "revision": 24,
         "seed": 32
       },
       {
@@ -33449,7 +33441,7 @@
       },
       {
         "active": 36,
-        "revision": 23,
+        "revision": 24,
         "seed": 36
       },
       {
@@ -33464,7 +33456,7 @@
       },
       {
         "active": 39,
-        "revision": 24,
+        "revision": 23,
         "seed": 39
       },
       {
@@ -33484,7 +33476,7 @@
       },
       {
         "active": 43,
-        "revision": 24,
+        "revision": 23,
         "seed": 43
       },
       {
@@ -33589,7 +33581,7 @@
       },
       {
         "active": 64,
-        "revision": 24,
+        "revision": 23,
         "seed": 64
       },
       {
@@ -33609,7 +33601,7 @@
       },
       {
         "active": 68,
-        "revision": 24,
+        "revision": 22,
         "seed": 68
       },
       {
@@ -33729,7 +33721,7 @@
       },
       {
         "active": 92,
-        "revision": 23,
+        "revision": 24,
         "seed": 92
       },
       {
@@ -33749,7 +33741,7 @@
       },
       {
         "active": 96,
-        "revision": 22,
+        "revision": 24,
         "seed": 96
       },
       {
