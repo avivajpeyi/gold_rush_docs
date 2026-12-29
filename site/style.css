@@ -176,3 +176,10 @@ tbody th details p{margin:4px 0}
  #inspection-views .top-view .capture-label,#inspection-views .top-view .feedback{margin-left:0}
  .interior-grid{gap:10px}
 }
+
+/* Native, ordinary-light campaign views, distinct from inspection shots. */
+.campaign-eye-views{border-top:1px solid rgba(255,255,255,.12);padding-top:12px;margin-top:16px}
+.campaign-eye-views h3{font-size:14px;margin:0 0 4px}
+.campaign-eye-views p{font-size:11px;color:#c4cbd1;margin:0 0 12px}
+.campaign-eye-shot{display:block;border-radius:5px;overflow:hidden}
+.campaign-eye-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#151210}

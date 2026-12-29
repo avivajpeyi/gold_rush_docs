@@ -616,3 +616,62 @@ const artLink = document.createElement('a');
 artLink.href = 'references.html';
 artLink.textContent = 'Art references';
 document.querySelector('.atlas-nav a[download]').before(artLink);
+
+// Fresh, staged native campaign photographs are separate from the fixed
+// inspection receipts. A missing or older optional manifest leaves the atlas
+// and its filters/placement overlays untouched.
+async function loadCampaignEyeViews() {
+  try {
+    const response = await fetch("player-eye/views.json", {cache: "no-cache"});
+    if (!response.ok) return;
+    const manifest = await response.json();
+    if (!Array.isArray(manifest.views)) return;
+    const byRoom = new Map();
+    for (const view of manifest.views) {
+      if (!view || !/^[A-Za-z0-9_-]+$/.test(view.room) ||
+          !/^[A-Za-z0-9_-]+\.webp$/.test(view.file) ||
+          !/^[a-f0-9]{64}$/.test(view.sha256) || !Number.isInteger(view.seed)) continue;
+      const row = document.getElementById(view.room);
+      if (!row || row.tagName !== "TR") continue;
+      const target = row.querySelector(".interior-views");
+      if (!target) continue;
+      let block = byRoom.get(view.room);
+      if (!block) {
+        const section = document.createElement("section");
+        section.className = "campaign-eye-views";
+        const heading = document.createElement("h3");
+        heading.textContent = "In-game views";
+        const caption = document.createElement("p");
+        caption.textContent = "Native campaign lighting · staged player camera";
+        block = document.createElement("div");
+        block.className = "interior-grid";
+        section.append(heading, caption, block);
+        target.append(section);
+        byRoom.set(view.room, block);
+      }
+      const figure = document.createElement("div");
+      figure.className = "capture-view";
+      const link = document.createElement("a");
+      link.className = "campaign-eye-shot";
+      link.href = `player-eye/${view.file}?v=${view.sha256.slice(0,12)}`;
+      link.target = "_blank";
+      link.rel = "noopener";
+      const image = document.createElement("img");
+      image.src = link.href;
+      image.width = view.width;
+      image.height = view.height;
+      image.loading = "lazy";
+      image.decoding = "async";
+      image.alt = `${row.dataset.name} · ${view.label}`;
+      link.append(image);
+      const label = document.createElement("div");
+      label.className = "capture-label";
+      label.textContent = `${view.label} · seed ${view.seed} · rev ${view.revision} · ${Math.round(view.fuel / view.max_fuel * 100)}% torch`;
+      figure.append(link, label);
+      block.append(figure);
+    }
+  } catch {
+    // Optional in-game views must never block the atlas.
+  }
+}
+loadCampaignEyeViews();

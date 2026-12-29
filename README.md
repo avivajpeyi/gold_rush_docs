@@ -73,6 +73,15 @@ callbacks are disabled and door seals are open. Fixed-seed inert edge dressing
 preserves authored gameplay clearances. Mesh bounds include the surrounding stonework. Normal torch visibility and play
 feel need an in-game review. The relic sanctum is an insert, not a separate room.
 
+Rooms with **In-game views** also contain native first-person photographs from
+naturally generated tombs, using the actual torch and room lighting, real
+connected doors and dressing. Supported, staged player poses freeze character
+movement; they are not unguided playtest footage. Their separate
+[receipts](site/player-eye/views.json) record the game commit, seed, generator
+revision, local eye/aim, FOV, torch fuel, door state and image checksum. Dark
+views are evidence of actual visibility, rather than exposure-adjusted art
+renders. Inspection images and their receipts remain unchanged.
+
 ## Keep it current
 
 This repository is the `room-gallery` submodule of the game repository. From the
