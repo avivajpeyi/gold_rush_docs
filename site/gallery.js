@@ -670,6 +670,12 @@ async function loadCampaignEyeViews() {
       figure.append(link, label);
       block.append(figure);
     }
+    const summary = document.getElementById("campaign-eye-summary");
+    if (summary && byRoom.size) {
+      const images = Array.from(byRoom.values()).reduce((n, block) => n + block.children.length, 0);
+      summary.hidden = false;
+      summary.textContent = `In-game photography: ${images} native first-person views across ${byRoom.size} of ${rows.length} rooms. Look for “In-game views” below each room's inspection images.`;
+    }
   } catch {
     // Optional in-game views must never block the atlas.
   }
