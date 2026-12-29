@@ -651,6 +651,7 @@ async function loadCampaignEyeViews() {
       }
       const figure = document.createElement("div");
       figure.className = "capture-view";
+      figure.dataset.exposure = view.baseline ? view.stage : "original";
       const link = document.createElement("a");
       link.className = "campaign-eye-shot";
       link.href = `player-eye/${view.file}?v=${view.sha256.slice(0,12)}`;
@@ -669,6 +670,31 @@ async function loadCampaignEyeViews() {
       label.textContent = `${view.label} · seed ${view.seed} · rev ${view.revision} · ${Math.round(view.fuel / view.max_fuel * 100)}% torch`;
       figure.append(link, label);
       block.append(figure);
+    }
+    for (const [id, grid] of byRoom) {
+      const cards = Array.from(grid.children);
+      if (!cards.some(card => card.dataset.exposure === "full")) continue;
+      const controls = document.createElement("div");
+      controls.className = "torch-comparison";
+      controls.setAttribute("role", "group");
+      controls.setAttribute("aria-label", "Torch comparison for " + document.getElementById(id).dataset.name);
+      const activate = mode => {
+        for (const card of cards) card.hidden = card.dataset.exposure !== mode;
+        for (const button of controls.children) {
+          button.setAttribute("aria-pressed", String(button.value === mode));
+        }
+      };
+      for (const [mode, label] of [["full", "Full torch"], ["low", "8% torch"], ["original", "Before · full"]]) {
+        if (!cards.some(card => card.dataset.exposure === mode)) continue;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = label;
+        button.value = mode;
+        button.addEventListener("click", () => activate(mode));
+        controls.append(button);
+      }
+      grid.before(controls);
+      activate("full");
     }
     const summary = document.getElementById("campaign-eye-summary");
     if (summary && byRoom.size) {

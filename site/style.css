@@ -183,3 +183,9 @@ tbody th details p{margin:4px 0}
 .campaign-eye-views p{font-size:11px;color:#c4cbd1;margin:0 0 12px}
 .campaign-eye-shot{display:block;border-radius:5px;overflow:hidden}
 .campaign-eye-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#151210}
+
+.torch-comparison{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.torch-comparison button{font:inherit;font-size:12px;padding:7px 12px;background:#211e1a;color:#e4ded6;border:1px solid #726558;border-radius:5px;cursor:pointer}
+.torch-comparison button[aria-pressed=true]{background:#efc47e;color:#21180a;border-color:#efc47e}
+.torch-comparison button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.campaign-eye-views [hidden]{display:none}
