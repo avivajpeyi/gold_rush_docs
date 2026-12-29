@@ -6400,6 +6400,882 @@
       "requested_seed": 76,
       "revision": 25,
       "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-falling_causeway-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Entry",
+      "live_doors": {
+        "DOOR?_B": "canopic_bend",
+        "DOOR_F": "silent_king"
+      },
+      "local_aim": [
+        -7.0,
+        -1.0,
+        -3.0
+      ],
+      "local_eye": [
+        -8.0,
+        -0.419999599456787,
+        -10.5
+      ],
+      "max_fuel": 100.0,
+      "role": "falling_causeway",
+      "room": "falling_causeway",
+      "sha256": "ddf4a899701c50bb495f77ce67f2e916f18e8936b57bd67f5d1dcae0de7dd4ae",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-falling_causeway-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Return",
+      "live_doors": {
+        "DOOR?_B": "canopic_bend",
+        "DOOR_F": "silent_king"
+      },
+      "local_aim": [
+        -8.0,
+        -2.0,
+        -10.5
+      ],
+      "local_eye": [
+        -3.814697265625e-06,
+        -0.419999599456787,
+        10.0000038146973
+      ],
+      "max_fuel": 100.0,
+      "role": "falling_causeway",
+      "room": "falling_causeway",
+      "sha256": "c76a08f42588618d41e893bd50bfa322e46813aae4b0985dcd10ddb8405d6c30",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-guardians_bell-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 0",
+      "live_doors": {
+        "DOOR_B": "two_winds"
+      },
+      "local_aim": [
+        0.0,
+        -0.1,
+        -9.0
+      ],
+      "local_eye": [
+        0.0,
+        -0.419999599456787,
+        10.5
+      ],
+      "max_fuel": 100.0,
+      "role": "guardians_bell",
+      "room": "guardians_bell",
+      "sha256": "c3bc5325ba9590c83afb0fe3cec2b9e64ee610fb52ba213174839224a2aee0d6",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-guardians_bell-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 1",
+      "live_doors": {
+        "DOOR_B": "two_winds"
+      },
+      "local_aim": [
+        0.0,
+        -0.4,
+        -2.0
+      ],
+      "local_eye": [
+        10.0,
+        -0.419999599456787,
+        1.0
+      ],
+      "max_fuel": 100.0,
+      "role": "guardians_bell",
+      "room": "guardians_bell",
+      "sha256": "a7c76d61051d384414e52531661cd1e760138a404ba9032330ce2a95195ace59",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-house_of_the_west-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Procession along the painted wall",
+      "live_doors": {
+        "DOOR?_0_B": "star_well",
+        "DOOR?_1_B": "junction_room",
+        "DOOR?_L": "canopic_bend",
+        "DOOR?_R": "rhythm_corridor"
+      },
+      "local_aim": [
+        0.5,
+        -0.35,
+        -2.6
+      ],
+      "local_eye": [
+        -4.09999847412109,
+        -0.419999599456787,
+        3.38000106811523
+      ],
+      "max_fuel": 100.0,
+      "role": "house_of_the_west",
+      "room": "house_of_the_west",
+      "sha256": "457b4d1820615f0f8efc16c55ea35d805e100a2e481a87577964e93117548247",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-house_of_the_west-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Sarcophagus beneath the solar disc",
+      "live_doors": {
+        "DOOR?_0_B": "star_well",
+        "DOOR?_1_B": "junction_room",
+        "DOOR?_L": "canopic_bend",
+        "DOOR?_R": "rhythm_corridor"
+      },
+      "local_aim": [
+        0.0,
+        -0.42,
+        -2.86
+      ],
+      "local_eye": [
+        0.0,
+        -0.420000553131104,
+        2.60000038146973
+      ],
+      "max_fuel": 100.0,
+      "role": "house_of_the_west",
+      "room": "house_of_the_west",
+      "sha256": "8d0e7b6fe64b87ed816d20a61616efd00ea568ada1ee0a2df77c9ba83f4843ad",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-sundered_processional_court-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "The intact portico and the broken crossing beyond",
+      "live_doors": {
+        "DOOR?_R": "two_winds",
+        "DOOR_B": "inner_route_landing",
+        "DOOR_F": "junction_room"
+      },
+      "local_aim": [
+        -1.83,
+        0.61,
+        -2.24
+      ],
+      "local_eye": [
+        0.21999979019165,
+        -0.420000553131104,
+        -13.7000007629395
+      ],
+      "max_fuel": 100.0,
+      "role": "sundered_processional_court",
+      "room": "sundered_processional_court",
+      "sha256": "b3cb74f6a012711e5b0a426e2165c440576f2e7a21f109455ddb32351af38f07",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-83-sundered_processional_court-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "The royal barge on its stone cradle below the causeway",
+      "live_doors": {
+        "DOOR?_R": "two_winds",
+        "DOOR_B": "inner_route_landing",
+        "DOOR_F": "junction_room"
+      },
+      "local_aim": [
+        -6.34,
+        -1.16,
+        -0.31
+      ],
+      "local_eye": [
+        -0.210000038146973,
+        -0.420000553131104,
+        -2.43000030517578
+      ],
+      "max_fuel": 100.0,
+      "role": "sundered_processional_court",
+      "room": "sundered_processional_court",
+      "sha256": "6e1e6cc3dfeae5e59345d926e4699487571cf103045e080de9cc6efa9e2d8013",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 83,
+      "requested_seed": 83,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-2-skyless_ziggurat-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "The twin guardians beneath the stepped sanctuary",
+      "live_doors": {
+        "DOOR_F": "sun_needle",
+        "DOOR_L": "silent_king",
+        "DOOR_R": "scribe_court"
+      },
+      "local_aim": [
+        0.0,
+        6.0,
+        -3.0
+      ],
+      "local_eye": [
+        -4.0,
+        -0.419999599456787,
+        -22.5
+      ],
+      "max_fuel": 100.0,
+      "role": "main_relic",
+      "room": "skyless_ziggurat",
+      "sha256": "ef858d42cae3760d357010246169d41f945ace8a98bbd2391ad75b7fe41378e9",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 2,
+      "requested_seed": 2,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-2-skyless_ziggurat-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "The summit from the western terrace",
+      "live_doors": {
+        "DOOR_F": "sun_needle",
+        "DOOR_L": "silent_king",
+        "DOOR_R": "scribe_court"
+      },
+      "local_aim": [
+        0.0,
+        6.0,
+        -4.0
+      ],
+      "local_eye": [
+        -17.0000019073486,
+        2.58000016212463,
+        10.0
+      ],
+      "max_fuel": 100.0,
+      "role": "main_relic",
+      "room": "skyless_ziggurat",
+      "sha256": "dbaa1f85170ceb074c24009f4a603c4ed61f94af2d2c12995742e8216d53e8f5",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 2,
+      "requested_seed": 2,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-2-sundered_processional_court_sprawling-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 0",
+      "live_doors": {
+        "DOOR_B": "rhythm_corridor",
+        "DOOR_F": "dual_route_gallery"
+      },
+      "local_aim": [
+        0.0,
+        -2.0,
+        3.0
+      ],
+      "local_eye": [
+        -4.00000286102295,
+        -0.420000076293945,
+        -17.0
+      ],
+      "max_fuel": 100.0,
+      "role": "sundered_processional_court_sprawling",
+      "room": "sundered_processional_court_sprawling",
+      "sha256": "ccbe49aaaf22d79a3778b21f30e87f4449c6d93813dc8a8c4d21f742ab761074",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 2,
+      "requested_seed": 2,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-2-sundered_processional_court_sprawling-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 1",
+      "live_doors": {
+        "DOOR_B": "rhythm_corridor",
+        "DOOR_F": "dual_route_gallery"
+      },
+      "local_aim": [
+        0.0,
+        -1.0,
+        11.0
+      ],
+      "local_eye": [
+        -4.50000286102295,
+        -2.42000007629395,
+        4.99999952316284
+      ],
+      "max_fuel": 100.0,
+      "role": "sundered_processional_court_sprawling",
+      "room": "sundered_processional_court_sprawling",
+      "sha256": "39ed364b46686a582ea70721a4ebe93ce801abe7fd749d44368872714cd9d286",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 2,
+      "requested_seed": 2,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-5-sunwheel_arena_sprawling-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 0",
+      "live_doors": {
+        "DOOR?_L": "l_shaped_passage",
+        "DOOR?_R": "rhythm_corridor",
+        "DOOR_B": "canopic_bend",
+        "DOOR_F": "junction_room"
+      },
+      "local_aim": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "local_eye": [
+        0.0,
+        -0.420000553131104,
+        -17.0
+      ],
+      "max_fuel": 100.0,
+      "role": "sunwheel_arena_sprawling",
+      "room": "sunwheel_arena_sprawling",
+      "sha256": "c9f6bc342364a12741b04ac0e3a43a2308a721a4c24ccc3cc8d6a434a043e35b",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 5,
+      "requested_seed": 5,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-5-sunwheel_arena_sprawling-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 1",
+      "live_doors": {
+        "DOOR?_L": "l_shaped_passage",
+        "DOOR?_R": "rhythm_corridor",
+        "DOOR_B": "canopic_bend",
+        "DOOR_F": "junction_room"
+      },
+      "local_aim": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_eye": [
+        15.9999980926514,
+        -0.420000553131104,
+        13.0
+      ],
+      "max_fuel": 100.0,
+      "role": "sunwheel_arena_sprawling",
+      "room": "sunwheel_arena_sprawling",
+      "sha256": "1c850aa1fc13288bfd2f7b1b6ae648e0faa4a8f0bbf8c2dc3232e1a02f5b4e5f",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 5,
+      "requested_seed": 5,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-5-terraced_court-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "A painted audience gate frames the ascent from the low entrance",
+      "live_doors": {
+        "DOOR_B": "jackal_watch",
+        "DOOR_F": "scribe_court"
+      },
+      "local_aim": [
+        -0.7,
+        -0.56,
+        0.55
+      ],
+      "local_eye": [
+        0.0,
+        -2.41999959945679,
+        -10.7740001678467
+      ],
+      "max_fuel": 100.0,
+      "role": "terraced_court",
+      "room": "terraced_court",
+      "sha256": "853a5e01882d72cf2517f70a957851db2a4f597af105e3cf7058f4cef1c45a69",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 5,
+      "requested_seed": 5,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-5-terraced_court-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "The raised litter beneath the high doorway",
+      "live_doors": {
+        "DOOR_B": "jackal_watch",
+        "DOOR_F": "scribe_court"
+      },
+      "local_aim": [
+        0.1,
+        -0.846,
+        7.34
+      ],
+      "local_eye": [
+        -1.53000068664551,
+        -0.420000314712524,
+        1.36499977111816
+      ],
+      "max_fuel": 100.0,
+      "role": "terraced_court",
+      "room": "terraced_court",
+      "sha256": "8c3ef8db0cd18ae4274d50dea8c81fd789d1f235ca94c9d917c9d9840cac6cdb",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 5,
+      "requested_seed": 5,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-44-counterweight_well-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Lower lift, timber head and counterweight guides",
+      "live_doors": {
+        "DOOR_F": "jackal_watch"
+      },
+      "local_aim": [
+        -1.8,
+        1.1,
+        -5.25
+      ],
+      "local_eye": [
+        -0.750000476837158,
+        -0.420000076293945,
+        -8.44999980926514
+      ],
+      "max_fuel": 100.0,
+      "role": "counterweight_well",
+      "room": "counterweight_well",
+      "sha256": "ea17b9ce94be23d0d21c8e740687b8e300e91203d69108f42edc7cab3a21c3af",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 44,
+      "requested_seed": 44,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-44-counterweight_well-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Upper lift and the gallery mechanism",
+      "live_doors": {
+        "DOOR_F": "jackal_watch"
+      },
+      "local_aim": [
+        2.1,
+        2.05,
+        3.75
+      ],
+      "local_eye": [
+        4.0,
+        1.57999992370605,
+        1.25
+      ],
+      "max_fuel": 100.0,
+      "role": "counterweight_well",
+      "room": "counterweight_well",
+      "sha256": "c6036835410ce77fc9a218b6b0b85368ffccaa32a23ea07c8d6ac1b8866825a3",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 44,
+      "requested_seed": 44,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-44-sunken_sun_sprawling-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "From F doorway",
+      "live_doors": {
+        "DOOR_B": "rhythm_corridor",
+        "DOOR_F": "canopic_bend"
+      },
+      "local_aim": [
+        -4.0,
+        -0.45,
+        29.4
+      ],
+      "local_eye": [
+        -4.0,
+        -0.420000076293945,
+        -18.5999984741211
+      ],
+      "max_fuel": 100.0,
+      "role": "main_relic",
+      "room": "sunken_sun_sprawling",
+      "sha256": "7be5c03ea11593e5311da5c2c7d23201ae2433a845efb3116643f32fc42cd871",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 44,
+      "requested_seed": 44,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-44-sunken_sun_sprawling-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "From B doorway",
+      "live_doors": {
+        "DOOR_B": "rhythm_corridor",
+        "DOOR_F": "canopic_bend"
+      },
+      "local_aim": [
+        -4.0,
+        -0.45,
+        -29.4
+      ],
+      "local_eye": [
+        -4.0,
+        -0.420000076293945,
+        18.6000003814697
+      ],
+      "max_fuel": 100.0,
+      "role": "main_relic",
+      "room": "sunken_sun_sprawling",
+      "sha256": "9b12f91dd716698456d34897a6375c880950cc46bf4c97374fc03b42a1090c6f",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 44,
+      "requested_seed": 44,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-26-sunwheel_guardians_sprawling-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 0",
+      "live_doors": {
+        "DOOR?_L": "jackal_watch",
+        "DOOR?_R": "two_winds",
+        "DOOR_B": "scribe_court",
+        "DOOR_F": "l_shaped_passage"
+      },
+      "local_aim": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "local_eye": [
+        0.0,
+        -0.420000553131104,
+        -17.0
+      ],
+      "max_fuel": 100.0,
+      "role": "sunwheel_guardians_sprawling",
+      "room": "sunwheel_guardians_sprawling",
+      "sha256": "21f0135c8d877a394ee0c4520d154849163eb98b58d69e15c0ef3c616537a969",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 26,
+      "requested_seed": 26,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-26-sunwheel_guardians_sprawling-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "View 1",
+      "live_doors": {
+        "DOOR?_L": "jackal_watch",
+        "DOOR?_R": "two_winds",
+        "DOOR_B": "scribe_court",
+        "DOOR_F": "l_shaped_passage"
+      },
+      "local_aim": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_eye": [
+        16.0,
+        -0.420000553131104,
+        13.0
+      ],
+      "max_fuel": 100.0,
+      "role": "sunwheel_guardians_sprawling",
+      "room": "sunwheel_guardians_sprawling",
+      "sha256": "f0978a96af874ac1a410bdbfd7684cc8236f1ce2f0eab605a1a1dc3ff33c3c43",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 26,
+      "requested_seed": 26,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-41-burial_hall_complex_sprawling-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Entry",
+      "live_doors": {
+        "DOOR_B": "canopic_bend",
+        "DOOR_R": "l_shaped_passage"
+      },
+      "local_aim": [
+        1.5,
+        1.4,
+        -6.8
+      ],
+      "local_eye": [
+        4.0,
+        -0.419999599456787,
+        10.5
+      ],
+      "max_fuel": 100.0,
+      "role": "burial_hall_complex_sprawling",
+      "room": "burial_hall_complex_sprawling",
+      "sha256": "b0e792ef8439cf1690776725cca06067ac06d58d5f37997f8a6882e8bf110173",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 41,
+      "requested_seed": 41,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "a6af85ac-41-burial_hall_complex_sprawling-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Upper Recognition",
+      "live_doors": {
+        "DOOR_B": "canopic_bend",
+        "DOOR_R": "l_shaped_passage"
+      },
+      "local_aim": [
+        4.0,
+        -0.5,
+        4.0
+      ],
+      "local_eye": [
+        -10.0,
+        2.57999992370605,
+        -5.0
+      ],
+      "max_fuel": 100.0,
+      "role": "burial_hall_complex_sprawling",
+      "room": "burial_hall_complex_sprawling",
+      "sha256": "421603b09cbd9496f47cc4210e14552699e25f76d066e509d9f39cfde780556c",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 41,
+      "requested_seed": 41,
+      "revision": 25,
+      "game_commit": "a6af85acff36db75fa1838ad227e9f89c374cf25"
+    },
+    {
+      "file": "4ee4351a-17-opening_courts-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Closed south wall and paired guardians",
+      "live_doors": {
+        "DOOR?_F": "sun_needle"
+      },
+      "local_aim": [
+        0.0,
+        -0.15,
+        9.2
+      ],
+      "local_eye": [
+        0.0,
+        -0.420000076293945,
+        6.29999923706055
+      ],
+      "max_fuel": 100.0,
+      "role": "opening_courts",
+      "room": "opening_courts",
+      "sha256": "47e3f12aacebf3d47f3f0c8673e217fd5af28595fe8f000bc4899727d92704b9",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 17,
+      "requested_seed": 17,
+      "revision": 25,
+      "game_commit": "4ee4351a0cdbe90ce14bc097f5b4c9a6ae7162c6"
+    },
+    {
+      "file": "4ee4351a-17-opening_courts-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "South court and closed former stairwell",
+      "live_doors": {
+        "DOOR?_F": "sun_needle"
+      },
+      "local_aim": [
+        0.0,
+        -0.3,
+        9.2
+      ],
+      "local_eye": [
+        -4.0,
+        -0.420000076293945,
+        6.0
+      ],
+      "max_fuel": 100.0,
+      "role": "opening_courts",
+      "room": "opening_courts",
+      "sha256": "82e0c9c4a20ea2e652e6e0e354b7ab8efd5f2c3c372e314c77d17916998ebc52",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 17,
+      "requested_seed": 17,
+      "revision": 25,
+      "game_commit": "4ee4351a0cdbe90ce14bc097f5b4c9a6ae7162c6"
+    },
+    {
+      "file": "4ee4351a-100-anubis_burial_chamber-01.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Processional aisle from the entry threshold",
+      "live_doors": {
+        "DOOR?_B": "junction_room"
+      },
+      "local_aim": [
+        -5.15,
+        -0.55,
+        -3.5
+      ],
+      "local_eye": [
+        -5.19999694824219,
+        -0.420000076293945,
+        8.15999984741211
+      ],
+      "max_fuel": 100.0,
+      "role": "anubis_burial_chamber",
+      "room": "anubis_burial_chamber",
+      "sha256": "12ee6905f241b052df1d49b0e67f411e91de65150def3d5d971aaa2fce34b932",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 100,
+      "requested_seed": 100,
+      "revision": 25,
+      "game_commit": "4ee4351a0cdbe90ce14bc097f5b4c9a6ae7162c6"
+    },
+    {
+      "file": "4ee4351a-100-anubis_burial_chamber-02.webp",
+      "fov": 78.0,
+      "fuel": 100.0,
+      "height": 720,
+      "label": "Burial stair and the Anubis bay",
+      "live_doors": {
+        "DOOR?_B": "junction_room"
+      },
+      "local_aim": [
+        5.5,
+        1.1,
+        -9.5
+      ],
+      "local_eye": [
+        4.5,
+        -0.420000076293945,
+        -1.90000057220459
+      ],
+      "max_fuel": 100.0,
+      "role": "anubis_burial_chamber",
+      "room": "anubis_burial_chamber",
+      "sha256": "50a56a4953ef3b1ffe3a9081e8cb2c0d7920d65d183aad531018615c80b10657",
+      "source": "staged native campaign player-eye; actors frozen, traps not deliberately frozen; no added lights",
+      "width": 1280,
+      "seed": 100,
+      "requested_seed": 100,
+      "revision": 25,
+      "game_commit": "4ee4351a0cdbe90ce14bc097f5b4c9a6ae7162c6"
     }
   ]
 }
