@@ -627,7 +627,11 @@ async function loadCampaignEyeViews() {
     const manifest = await response.json();
     if (!Array.isArray(manifest.views)) return;
     const byRoom = new Map();
-    for (const view of manifest.views) {
+    // Some rooms were photographed on multiple seeds. Preserve the original
+    // viewpoint order even if later runs were published in another order.
+    const order = new Map(manifest.views.map((v, i) => [v?.file, i]));
+    const rank = v => order.get(v?.baseline || v?.file) ?? manifest.views.length;
+    for (const view of [...manifest.views].sort((a, b) => rank(a) - rank(b))) {
       if (!view || !/^[A-Za-z0-9_-]+$/.test(view.room) ||
           !/^[A-Za-z0-9_-]+\.webp$/.test(view.file) ||
           !/^[a-f0-9]{64}$/.test(view.sha256) || !Number.isInteger(view.seed)) continue;
@@ -652,6 +656,7 @@ async function loadCampaignEyeViews() {
       const figure = document.createElement("div");
       figure.className = "capture-view";
       figure.dataset.exposure = view.baseline ? view.stage : "original";
+      figure.dataset.pose = view.baseline || view.file;
       const link = document.createElement("a");
       link.className = "campaign-eye-shot";
       link.href = `player-eye/${view.file}?v=${view.sha256.slice(0,12)}`;
