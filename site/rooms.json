@@ -12604,7 +12604,7 @@
           ],
           "file": "interior-3.webp",
           "label": "From DOOR_R doorway",
-          "sha256": "4f51803218c54d9b0adc33e0318bb662662b023c4c5b17a39bc3c6989c77d637",
+          "sha256": "894fc8fb0364d7915c5671529c6382d11abc63570d83b320ea51e07ac0e6162d",
           "source": "doorway",
           "target": [
             -5.4,
@@ -12620,7 +12620,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from south west · elevation -2.0 m",
-          "sha256": "cb3f40ab974a30ccc3b91ec846d35dc4d3e751039825a41be93a883ac8caf27a",
+          "sha256": "cd79450c408c34448f3c0de9f6ceabf0207994aa03db22ab60aadc546ff8294f",
           "source": "floor-supported sample",
           "target": [
             4.473,
@@ -12635,16 +12635,16 @@
       },
       "doors": 3,
       "id": "jackal_watch",
-      "source_hash": "79646570bb6e75edaf514ad90e708f791ddedd759f56615582109be54d4a7990",
+      "source_hash": "bd94878bdb99eccb8caa2e1b0cb87feee5e6e6fcbcfd5aa55b877e61ace5a054",
       "image_hashes": {
         "top.webp": "e975a3e98fc096f2583dc155491a539761eb0fcee122ed3ed1595e3e0deba966",
         "interior-1.webp": "fe908882b14f4057917a23ef84c408eb678cd3ea66b677fb97904f512b755147",
         "interior-2.webp": "dd21abe7fef37b1ecd0ce91525f5868458a936a6738463d79473b08d871916f0",
-        "interior-3.webp": "4f51803218c54d9b0adc33e0318bb662662b023c4c5b17a39bc3c6989c77d637",
-        "interior-4.webp": "cb3f40ab974a30ccc3b91ec846d35dc4d3e751039825a41be93a883ac8caf27a"
+        "interior-3.webp": "894fc8fb0364d7915c5671529c6382d11abc63570d83b320ea51e07ac0e6162d",
+        "interior-4.webp": "cd79450c408c34448f3c0de9f6ceabf0207994aa03db22ab60aadc546ff8294f"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "cd8f907d0b0ebc2aaa1789b992b066d62b7717f6e17d811ade3e23e5e9a40faf",
+      "extra_source_hash": "c6806fc0da854a732e6a940cdf0af476d6bbe796cf2c57510e64537054bb6286",
       "name": "Jackal Watch",
       "kind": "Room",
       "category": "standard",
