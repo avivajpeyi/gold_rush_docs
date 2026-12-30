@@ -15488,7 +15488,7 @@
           ],
           "file": "interior-3.webp",
           "label": "From f",
-          "sha256": "c7b080a2636c3eac30a7468322e3c5c5d05467bbee1ec193ee38e1a2ac7345ae",
+          "sha256": "89e93634fd163520200d51f25a393f0b303e0d12b1c067e965cfbe1ff9ed661c",
           "source": "curated review pose",
           "target": [
             -0.4,
@@ -15504,7 +15504,7 @@
           ],
           "file": "interior-4.webp",
           "label": "From b",
-          "sha256": "dce17feb4ba155e379506d95513e1138d7e6b21253236776849cfb0909164295",
+          "sha256": "0b2fcc51c764995dc245daa976a22b99dbf4959aaaf139aef1477c438107d5a5",
           "source": "curated review pose",
           "target": [
             0.4,
@@ -15519,16 +15519,16 @@
       },
       "doors": 4,
       "id": "obelisk_junction",
-      "source_hash": "ee7bc162c0a3f9ed27f533275b992f6a5fc23eedbae8d5bf05e053c19685fe29",
+      "source_hash": "3fc8f095a1c23d7fe5547ddc06b30bfea90d54063de883d06d58a470c1c3c1e9",
       "image_hashes": {
-        "top.webp": "0ded01ea8e65e1cee99a9009f931964ee8e0e16e4c6bc6e7889227a2ef14ad51",
-        "interior-1.webp": "aabe864a4a2eae47cc033486fdaea84da9898fd6ba309f869a688f649d1409fe",
-        "interior-2.webp": "d236815f4ded9f8fa2f45ffc3746da3165d101bdb8913188c8a55a2d57c6959e",
-        "interior-3.webp": "c7b080a2636c3eac30a7468322e3c5c5d05467bbee1ec193ee38e1a2ac7345ae",
-        "interior-4.webp": "dce17feb4ba155e379506d95513e1138d7e6b21253236776849cfb0909164295"
+        "top.webp": "ee894cdddad86def1adc44d0ec12fd8e18553a7661bec5c4beb00d30926e697c",
+        "interior-1.webp": "f2aea169c065fc95862dd45eaf9ac0f54616ec5862a3cfcbc8eb6ec56fd893ea",
+        "interior-2.webp": "7da5ec54a9f63d297f987762aa8202d83386cad21063cbc77a532bf0253b78df",
+        "interior-3.webp": "89e93634fd163520200d51f25a393f0b303e0d12b1c067e965cfbe1ff9ed661c",
+        "interior-4.webp": "0b2fcc51c764995dc245daa976a22b99dbf4959aaaf139aef1477c438107d5a5"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "685db5a6f1db299e427f1fc7875ed120f8d5b4be3f149a5138cc45978113c7b5",
+      "extra_source_hash": "991f4cb4ba7075441e6f62ee941d2889bcc8bae2898a5a2143b12dc6a1b73253",
       "name": "Obelisk Junction",
       "kind": "Room",
       "category": "standard",
