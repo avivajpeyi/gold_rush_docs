@@ -437,7 +437,7 @@ for (const button of document.querySelectorAll("[data-scope]")) {
   button.addEventListener("click", () => { scope = button.dataset.scope; selectView(); });
 }
 function followAnchor() {
-  const row = document.getElementById(location.hash.slice(1));
+  const row = document.getElementById(location.hash.slice(1))?.closest("tr");
   if (row && rankRows.has(row)) return showRoom(row);
   const match = /^#(frequency|gallery|torch)(?:\/(missed|seen|rare|unsampled))?$/.exec(location.hash);
   if (!match) return;
@@ -611,11 +611,6 @@ for (const link of document.querySelectorAll(".feedback")) {
 dialog.addEventListener("close", () => { panel.hidden = true; });
 updateBadges();
 loadPlayerViews();
-
-const artLink = document.createElement('a');
-artLink.href = 'references.html';
-artLink.textContent = 'Art references';
-document.querySelector('.atlas-nav a[download]').before(artLink);
 
 // Fresh, staged native campaign photographs are separate from the fixed
 // inspection receipts. A missing or older optional manifest leaves the atlas
