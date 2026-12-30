@@ -6632,7 +6632,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Return",
-          "sha256": "af5ef69a651e7b2cad90799dcd29da72fee4bb92328efda59e6f7b9df5a04c90",
+          "sha256": "b4c24a9734ec2076f31d6710e25e814c7ea4caddbf5bffd5df515ed93c9f312d",
           "source": "authored review marker",
           "target": [
             0.0,
@@ -6648,7 +6648,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from north west · elevation -2.0 m",
-          "sha256": "f59383197313a1f294d1781453c355ac91d0cf62b55be2472e3ef4eab8b0bd3e",
+          "sha256": "5b5d9dcc61330e2f33aa2587913b43ecca48bc69bee36db88d80c960f38cc432",
           "source": "floor-supported sample",
           "target": [
             2.0,
@@ -6663,16 +6663,16 @@
       },
       "doors": 3,
       "id": "dart_court_v2",
-      "source_hash": "0e864f268d681006f3ba1211f99b8c5c25b2756bd71712808a00f5f733aa4daf",
+      "source_hash": "529c6ffd646cb46e63c022ddedb9eea9b8e263f09df4cb32025b5279c8279ea1",
       "image_hashes": {
-        "top.webp": "e8de71818ea3e053718371ec09cb7cc898f3aedf248a2eb9cbe5fc7beea16b50",
-        "interior-1.webp": "c8b648f1a4b9622b1305e2f675f2d34cbae61041b01ac4b81a53dcb488b08d4e",
+        "top.webp": "d9b4f49f58ea2dad3711bc2e061df559a8be401edfa6b546cde98a81c5d2691f",
+        "interior-1.webp": "5a9128b44b5ffd9c512b3c54f8e4f42e57280a2d43a6bc55106a4ccd222405c9",
         "interior-2.webp": "cf895aba56071821ead54cec3a2328219904d7d5803f7689383dd066f5278ac6",
-        "interior-3.webp": "af5ef69a651e7b2cad90799dcd29da72fee4bb92328efda59e6f7b9df5a04c90",
-        "interior-4.webp": "f59383197313a1f294d1781453c355ac91d0cf62b55be2472e3ef4eab8b0bd3e"
+        "interior-3.webp": "b4c24a9734ec2076f31d6710e25e814c7ea4caddbf5bffd5df515ed93c9f312d",
+        "interior-4.webp": "5b5d9dcc61330e2f33aa2587913b43ecca48bc69bee36db88d80c960f38cc432"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "b194408e16627961e5e42571eef91b36e11ff602ff6c3ad720b15dd60807f70c",
+      "extra_source_hash": "1ba437935401b8c43a8ff587eb3e30b5e710b0eed1097a578d24322bb2fc4da2",
       "name": "Dart Court V2",
       "kind": "Room",
       "category": "standard",
@@ -7202,7 +7202,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from north west · elevation -4.0 m",
-          "sha256": "dc115e24fb3172dbc9630a74c3b2a620997cc13e9486832df8788a44aa409865",
+          "sha256": "94680b10b6cb264b14c1392eb481b13c48c30e2f33143dafc1ed65bfc97390a5",
           "source": "floor-supported sample",
           "target": [
             -8.0,
@@ -7218,7 +7218,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from north west · elevation -3.0 m",
-          "sha256": "b582f2e018b5b03c1a7d1303d9ac3a649c1226ec5b3131547af7d094ca242591",
+          "sha256": "9201d218fdfbb604b742ca237f8de67528a5f8e9f0067bc644f149a284020708",
           "source": "floor-supported sample",
           "target": [
             -4.0,
@@ -7233,16 +7233,16 @@
       },
       "doors": 2,
       "id": "diagonal_tribune",
-      "source_hash": "0dc44516d117cd7de2ae08d7e912c9a0b52840a020e7fd4f248eccd01e3045f2",
+      "source_hash": "2ed4cb8c03680f828017b03f8a2e6260b4e1ef6526748fd42f65f84d81d61455",
       "image_hashes": {
-        "top.webp": "a4ec58f4d04c1fe7b159c6a4924b08fe9c7849aef6cc4fb6d763318aefdd654e",
-        "interior-1.webp": "68b961edfb7da3f31b25914459b90902b5547eb9afc46f45e92ab71c8e43aa9c",
-        "interior-2.webp": "0deb42369d2ebb676adee6eaac06a46214a03d077d399443da91274bdc86fbdb",
-        "interior-3.webp": "dc115e24fb3172dbc9630a74c3b2a620997cc13e9486832df8788a44aa409865",
-        "interior-4.webp": "b582f2e018b5b03c1a7d1303d9ac3a649c1226ec5b3131547af7d094ca242591"
+        "top.webp": "d87617ed31ed0e9b57b420d8e324f724e93d85b12257b4b48c364aa0397aafa8",
+        "interior-1.webp": "95735910b82a63b40d92251dab413af0bc68e22bbef653d6318d917de179f7c6",
+        "interior-2.webp": "f2cee08eeef6801d078cf8c01527be5c0f9fefa82a0aff9070527fb95728deb9",
+        "interior-3.webp": "94680b10b6cb264b14c1392eb481b13c48c30e2f33143dafc1ed65bfc97390a5",
+        "interior-4.webp": "9201d218fdfbb604b742ca237f8de67528a5f8e9f0067bc644f149a284020708"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "2e12b581960917e786d8218b26e5da42b75b34a73a2a586b522aad36cf9cb4b5",
+      "extra_source_hash": "25e9f8d9d1bf7c870f86e5db1e6f88611f9636040e62a7797cb480f847c18527",
       "name": "Diagonal Tribune",
       "kind": "Room",
       "category": "standard",
@@ -30756,7 +30756,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from west · elevation -2.0 m",
-          "sha256": "360230818476a38e612fa33f69ece5db26d64146fac8d5ba18366c6a2a18258a",
+          "sha256": "695c23b279c4486ac1cb2db4f65d32e426fbb182e9b26d53ce7d127b19e1c766",
           "source": "floor-supported sample",
           "target": [
             5.311,
@@ -30772,7 +30772,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from east · elevation -2.0 m",
-          "sha256": "60432ccecbbb5e857da812a56156ee906fc1aa1553eb249de5c5e5d51eb31e3d",
+          "sha256": "85d08d0b0c7197364dd59e6ebbfa7350224bf256fa3cde262cdf43f7cde809de",
           "source": "floor-supported sample",
           "target": [
             -5.311,
@@ -30787,16 +30787,16 @@
       },
       "doors": 1,
       "id": "treasure_room",
-      "source_hash": "eb500efa811645b126de79378f602fe365f53490d79af569a704d00508e17372",
+      "source_hash": "65a4a8f3c444e9741038f062b83a2a0b895abe74f0ae7e268b1d1cf70af26aa6",
       "image_hashes": {
-        "top.webp": "05e4ddf1e31cd53451aab0a3b964aaf104633394689a981920523e73ce52e8b5",
+        "top.webp": "5ff1bc6633db5f3527dc0bdbfb7bc8288fbf1030636e0a40bbf1de52ea2a367c",
         "interior-1.webp": "40c8184bbe22a0226b70c1cd91c28c4d6b9c0469a7ad4e81fe336fa2b7036cbf",
-        "interior-2.webp": "39c273667817871c208dfbd56bf4cfcd2f8fc6af49b58222347cc409d02cd196",
-        "interior-3.webp": "360230818476a38e612fa33f69ece5db26d64146fac8d5ba18366c6a2a18258a",
-        "interior-4.webp": "60432ccecbbb5e857da812a56156ee906fc1aa1553eb249de5c5e5d51eb31e3d"
+        "interior-2.webp": "9248f7f16d320f12d5aa0fdd540302f208a32169300be70c85bdce3cc71b5358",
+        "interior-3.webp": "695c23b279c4486ac1cb2db4f65d32e426fbb182e9b26d53ce7d127b19e1c766",
+        "interior-4.webp": "85d08d0b0c7197364dd59e6ebbfa7350224bf256fa3cde262cdf43f7cde809de"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "5b942ed926af5e80efe2aeba429125ef453b1b12a1598e320f928a458a2e8d47",
+      "extra_source_hash": "dddec3581d0e42d52358db2c2e51ef719cd7696261c580eaf406c248dd8e9407",
       "name": "Treasure Room",
       "kind": "Room",
       "category": "treasure",
