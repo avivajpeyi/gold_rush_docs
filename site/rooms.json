@@ -8983,7 +8983,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Return",
-          "sha256": "4f8f7fbef698117be576d16178c48f0b2f1cf7a3d952296e1f4230f4bf113479",
+          "sha256": "7521b5c3786e7f239af630fdbc392cbce098112c4d9669fde4413cdcae6f064c",
           "source": "authored review marker",
           "target": [
             0.0,
@@ -8999,7 +8999,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from north east · elevation -2.0 m",
-          "sha256": "692f55d6f06b469d5ff52ec43fe14c67401423e37666c867e3c126624706c458",
+          "sha256": "47e6ffb0045e955d94fcb143c9251f8639b17efd0db3aead29c4f0e243c7c3d5",
           "source": "floor-supported sample",
           "target": [
             2.668,
@@ -9014,16 +9014,16 @@
       },
       "doors": 3,
       "id": "grand_hypostyle_hall",
-      "source_hash": "f75d59a067f1cdc3560ca9ff4ca432381dc9831e7e87da99262760ed94131e8d",
+      "source_hash": "1b4649e633edc761029afd013f2ae26d402de47ba284acb2a275bc4ff53f2afe",
       "image_hashes": {
-        "top.webp": "9a35555177eb2f1845aabce216b3969c37983a941b9b5b04e8eb244461219c84",
-        "interior-1.webp": "b285016a212ce2ff0b92b47321a97908c5d83d92fedef7c47053d71501f3b4a2",
-        "interior-2.webp": "7d81f21339c77958451711d99e4585fc4aa4e1e0e990df83fbf18e1b487847e6",
-        "interior-3.webp": "4f8f7fbef698117be576d16178c48f0b2f1cf7a3d952296e1f4230f4bf113479",
-        "interior-4.webp": "692f55d6f06b469d5ff52ec43fe14c67401423e37666c867e3c126624706c458"
+        "top.webp": "ec4cb52c37b04028fd0bd102d6993e7b9264c053b86c49bb8bdc2947851bb61b",
+        "interior-1.webp": "b9b4ff85d4ec6289b5cb6bbcd68bd4432bd2ac6e3c875430d416cb3ed323890d",
+        "interior-2.webp": "2dcb6c7ce849c276d11abf0a8b9f0b37b524225ef85f0bc7839662e29417fbd9",
+        "interior-3.webp": "7521b5c3786e7f239af630fdbc392cbce098112c4d9669fde4413cdcae6f064c",
+        "interior-4.webp": "47e6ffb0045e955d94fcb143c9251f8639b17efd0db3aead29c4f0e243c7c3d5"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "b621c84a891f69ec1b9a7434998e0b71d7fbaaf29467c06109d4246a4cc6d3ca",
+      "extra_source_hash": "788dd1f26a0960171879a4674d72e21879881037cde97e0ebf60b83669eb80b4",
       "name": "Grand Hypostyle Hall",
       "kind": "Room",
       "category": "standard",
@@ -9091,7 +9091,7 @@
           0.45
         ],
         "walkable_level_count": null,
-        "mummy_nav_resource_sha256": "39c6401bd1b062f28f7e62f97ed44132765af06c8e9f8342ac8df6cd5400b1de"
+        "mummy_nav_resource_sha256": "c5941c1f6454c172bfe2608d81ecaa20a528858836e24bd98eb75ecf27cf9879"
       },
       "design_tags": [
         "3+ doorways",
@@ -11695,7 +11695,7 @@
           ],
           "file": "interior-3.webp",
           "label": "From DOOR?_R doorway",
-          "sha256": "8cda67dcf938493f678b21158bb4b0153c8729f5a82af9ac561b7105fe0ca846",
+          "sha256": "fe7ec16da8d1dab3c695dd693328e82372506ee96612364166642b084e6aa5a9",
           "source": "doorway",
           "target": [
             -13.4,
@@ -11711,7 +11711,7 @@
           ],
           "file": "interior-4.webp",
           "label": "East threshold",
-          "sha256": "81eb311f66c9e545d03a30ed98546ef74c252fb7c552643e67abc118826c314c",
+          "sha256": "e11402372360cee6c5e97e6cdf899157c88ef705887614e253d24345f28b1ce7",
           "source": "curated review pose",
           "target": [
             11.657,
@@ -11726,16 +11726,16 @@
       },
       "doors": 3,
       "id": "hypostyle_hall",
-      "source_hash": "8f7fa954a8182f13e3f17846d442b1d10203845a60879aa4908391b423bd6788",
+      "source_hash": "2566059ca063a1f7323ee8596e9e36e0b8f3f9a30a142921f2f0442733c11900",
       "image_hashes": {
-        "top.webp": "f093d2ab53ed2c1d85097e0224df73c88f978720a4e6cab804b46e7511e516f9",
-        "interior-1.webp": "6c9ae071cce3cd30cb5ac5b376ab4d253469dcf6d5ce3782bf8948dbf830c7e2",
-        "interior-2.webp": "235b489fa90caf5cf9eaffd6cc418dfe7e70c7f1dac6ddf467a62dfc9ec0ed9e",
-        "interior-3.webp": "8cda67dcf938493f678b21158bb4b0153c8729f5a82af9ac561b7105fe0ca846",
-        "interior-4.webp": "81eb311f66c9e545d03a30ed98546ef74c252fb7c552643e67abc118826c314c"
+        "top.webp": "1ba67ecde8e478665ae81fcfb4f6f6046e7fb2eecc178a67edbf8d8f4cb7e69d",
+        "interior-1.webp": "305556f6708f551c5500eee6bcc9e6669ca0923be6a7dcae83c1840ba2c99bef",
+        "interior-2.webp": "7e63ff07f613c0e13b76d1aa4a5f1c786ce45252cedce10e048af74f58cec90d",
+        "interior-3.webp": "fe7ec16da8d1dab3c695dd693328e82372506ee96612364166642b084e6aa5a9",
+        "interior-4.webp": "e11402372360cee6c5e97e6cdf899157c88ef705887614e253d24345f28b1ce7"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "daa595ac7cf6641f4117222c9ea62762b0659e80a55506834dbe67a54fd70a43",
+      "extra_source_hash": "61c768989b5d7a4e09b377622777ac33ce507bb8e1cb2fdbd4ca63edf478a38b",
       "name": "Hypostyle Hall",
       "kind": "Room",
       "category": "standard",
@@ -11803,7 +11803,7 @@
           0.1
         ],
         "walkable_level_count": null,
-        "mummy_nav_resource_sha256": "acf277258b99cd484a23768778d8fa4a25a0eb03a6a6d273b3f62308366afe12"
+        "mummy_nav_resource_sha256": "7abc0d49f91faf0506526fea7b3085df9a750513b9c72d689398b4a580f37bfa"
       },
       "design_tags": [
         "3+ doorways",
@@ -19088,7 +19088,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from north east · elevation -1.6 m",
-          "sha256": "0ff00d5d2705cf57c90324177140b04990a6141f1a287e3bfa6cbe2558393d6d",
+          "sha256": "66c5dc663e3f6e6d30a92a7a0a9a3035038045db61f4de4ddf2a2e3492b74295",
           "source": "floor-supported sample",
           "target": [
             5.333,
@@ -19104,7 +19104,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from west · elevation -2.0 m",
-          "sha256": "739ffb41c81b02f51db8e17314e877622e98551844b217fd958f801b8ed04fc9",
+          "sha256": "35b03d2f3c0db46f2cf42c106c19e7fa00378677d9ec8f29e47332bbedbf9f18",
           "source": "floor-supported sample",
           "target": [
             4.66,
@@ -19119,16 +19119,16 @@
       },
       "doors": 2,
       "id": "queens_gallery",
-      "source_hash": "ca3c74bb7ada1665d62eaca165de386df996b63538d02f865990e12d1fa41592",
+      "source_hash": "65c4d789bfc66532a94210b70fe92411bf6f39c45a98bfae101a3b1c5e72d8b1",
       "image_hashes": {
-        "top.webp": "8785507bf0f3ed35a4285c7c7f8ab62d5b675b4ac4077c49aaf8d02e181d3dd4",
-        "interior-1.webp": "a85739f8f6ca0494af01f8bb532a50e8684d4ec078c6d8cb252221d6e2d10b5a",
-        "interior-2.webp": "39b8178607bae3d0f6cd8ed898669ad7716eb548ee44b579a2a728ab19d0eece",
-        "interior-3.webp": "0ff00d5d2705cf57c90324177140b04990a6141f1a287e3bfa6cbe2558393d6d",
-        "interior-4.webp": "739ffb41c81b02f51db8e17314e877622e98551844b217fd958f801b8ed04fc9"
+        "top.webp": "9bd471316858aa084ff3dc6eaf72ff4dfb976ab58cde728acd42e4d2d1076ce7",
+        "interior-1.webp": "c9093db46bec9affc6331e5ab11673b8b3ff2412db1385b55acc228a893eb9e3",
+        "interior-2.webp": "d88519ec74567c34afffc074d8c9f8cab1a6066d513c2d5492f2a2f9a2053c82",
+        "interior-3.webp": "66c5dc663e3f6e6d30a92a7a0a9a3035038045db61f4de4ddf2a2e3492b74295",
+        "interior-4.webp": "35b03d2f3c0db46f2cf42c106c19e7fa00378677d9ec8f29e47332bbedbf9f18"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "0425a73d77f92324d87c3add56cb09cc5cdfba9c9e5320e5d889db6a2eced465",
+      "extra_source_hash": "2ce6f7582008b0a4cadeb01f149964c4a949e5139056abfd15f389640ffbc58b",
       "name": "Queen’s Gallery",
       "kind": "Room",
       "category": "standard",
@@ -19186,7 +19186,7 @@
           -0.4
         ],
         "walkable_level_count": null,
-        "mummy_nav_resource_sha256": "f355b15edf4cfa90e8170042dd158880cfc80751e5fe90717a27a08140e8b706"
+        "mummy_nav_resource_sha256": "6fb019d51caadd9251cf31cc38a1f77a0ec30d58f55b9ea2f531570144c71432"
       },
       "design_tags": [
         "Nav rise 1–3 m"
@@ -26680,7 +26680,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from south west · elevation -2.0 m",
-          "sha256": "5ec1cbb21f1c40b902e5cf400bfb15afff8d2f1828d84a09211ca41c509f855b",
+          "sha256": "3ae20ad7faf2eb166aec2194b1aad77e674197fd7d2af05df36256bcd85013a6",
           "source": "floor-supported sample",
           "target": [
             2.0,
@@ -26695,16 +26695,16 @@
       },
       "doors": 2,
       "id": "switchback_ascent",
-      "source_hash": "39d5ad02a82e5824649f9abae146cc25e566df4bf8897bdd6a8a7e5a40954ba0",
+      "source_hash": "5924bb46a0bdf67e1bbf56219961fba8639c46090467c4bd539fd96fc1665cbe",
       "image_hashes": {
-        "top.webp": "99af28b587e17dcb3df2e58738d8363834cc197a11ae2dd0567bbe5ece3d3a37",
-        "interior-1.webp": "06862865467ce4ea72af7f2ba0d538160fa6e4e31204828e1c47fd0894d9af96",
-        "interior-2.webp": "0ab432da3676d6f70a112a9627858425c19afdbc6507a3e48e28abfc4c0946ec",
+        "top.webp": "af8d621463c5ae1d6d88e6edccba9bd3a348bd9bff1915e066bb01474610a9e4",
+        "interior-1.webp": "e66b8bd7d412891fbe6a37099008cfc92c912c91b63196117c86e5cd45eb976b",
+        "interior-2.webp": "18e53e8f889e319e0e74f7652d209366520355e55444d3ce895061d29ca9ff3f",
         "interior-3.webp": "cbf168c1c1596b91c72dd69d83ede990805b1e7468f5b2b419d58d6df26c8cf9",
-        "interior-4.webp": "5ec1cbb21f1c40b902e5cf400bfb15afff8d2f1828d84a09211ca41c509f855b"
+        "interior-4.webp": "3ae20ad7faf2eb166aec2194b1aad77e674197fd7d2af05df36256bcd85013a6"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "547c1584882c1db1378ee5244ee2aba4e0aa15ebcd48da8d2a8af14ce796aff8",
+      "extra_source_hash": "b0c0467f3fe3ca8c553f51bf7c2a2748b9c9668bef448473d0e32de162eceeeb",
       "name": "Switchback Ascent",
       "kind": "Room",
       "category": "standard",
