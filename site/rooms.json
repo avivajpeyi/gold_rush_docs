@@ -8438,7 +8438,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from north west · elevation -2.0 m",
-          "sha256": "ff637edfd738e7bb3ee7ac92c5cf47fe8c2c66faf44c3e4f38fc8625e047606b",
+          "sha256": "f03410007528195ed304c131d076b583218d1e7c5ed84fa396153452e433ee22",
           "source": "floor-supported sample",
           "target": [
             2.0,
@@ -8454,7 +8454,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from north east · elevation -2.0 m",
-          "sha256": "22fed427036413d80f5b83ceaedeed0c2eac42c3644e9ba3a3466eb7019d0f2e",
+          "sha256": "a5f18493e6c86d290f7f445663cbce612bcf73eb17e218800864dd2c3a6b0467",
           "source": "floor-supported sample",
           "target": [
             -0.942,
@@ -8469,16 +8469,16 @@
       },
       "doors": 2,
       "id": "falling_causeway",
-      "source_hash": "2016a802364aa5a7f008257435fe37246ba654ddb9d555f471fd32f10f2315b9",
+      "source_hash": "10df130f0939b91e385a52af118b460f1fe00781ab93c53d8574e8642c70910e",
       "image_hashes": {
-        "top.webp": "971fa9158e2411232945e888bb48b1004c19107ac65bf9ae3661aeb97121d60d",
-        "interior-1.webp": "90513929565abf9e2bb10d0ac789f90ecab77245d354b28e9db740252ba2410a",
-        "interior-2.webp": "4275f7a2f963939cf93696df5de47f1b66b1bc70a68763b834ad233500c29e6a",
-        "interior-3.webp": "ff637edfd738e7bb3ee7ac92c5cf47fe8c2c66faf44c3e4f38fc8625e047606b",
-        "interior-4.webp": "22fed427036413d80f5b83ceaedeed0c2eac42c3644e9ba3a3466eb7019d0f2e"
+        "top.webp": "135f798b5ea57510a5b751e1573e2c4b5d9b1d53a8729d6f57000028c34f6dc3",
+        "interior-1.webp": "02e80b5c512f050076ee9bb7d0a0bf9fdb379eeaff9fe78f83decad93045d14a",
+        "interior-2.webp": "4c2a48a144716ce74a8f00cbb5b64070d4e5e03f41a3f63bdd91994030be93b0",
+        "interior-3.webp": "f03410007528195ed304c131d076b583218d1e7c5ed84fa396153452e433ee22",
+        "interior-4.webp": "a5f18493e6c86d290f7f445663cbce612bcf73eb17e218800864dd2c3a6b0467"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "f468a85b9222f29fc17c7bec8d5e62087f1c655eec14147d19554db10b41a187",
+      "extra_source_hash": "a67ad2e9db47889bf82326091891c15cfe860eb542513508fa5235f54ba84a73",
       "name": "Falling Causeway",
       "kind": "Room",
       "category": "standard",
@@ -20242,7 +20242,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Entry",
-          "sha256": "5940b3705d6d9dca8ddf74e399b2fc6df967a8713c201280973baf556a2c9043",
+          "sha256": "fabef6a0d64efc80ffbb8c3e7de395cdd128f0d20f21b90fce1ec38a794b1a1d",
           "source": "authored review marker",
           "target": [
             0.0,
@@ -20258,7 +20258,7 @@
           ],
           "file": "interior-4.webp",
           "label": "From DOOR_B doorway",
-          "sha256": "3a519acfc5ce0fe38abf287108f26851c900a56dfa7fb385478c30309a0be79c",
+          "sha256": "0f2af0b5673b7340aeb29985e1452c9682bc26f97ad1e1856f61743e01f32f49",
           "source": "doorway",
           "target": [
             8.0,
@@ -20273,16 +20273,16 @@
       },
       "doors": 3,
       "id": "rolling_suns_quarry",
-      "source_hash": "8d33af3905c0437a487ec8fbafec1e5c1eac8ee6f0a6f0198fc77c2a79463202",
+      "source_hash": "d76b18bfbcb76647b0e4f5e49a56e75700bb39a1659437e660141e70a601a9a7",
       "image_hashes": {
-        "top.webp": "ed71f6e59810320e9f1597c126628a8b26cf0e19074e2f1a8d54d5a0dc03b407",
-        "interior-1.webp": "782b4eebaff5fbf838be12c2eb77e1a40e19c11cccedbf647249994eda6dbf61",
-        "interior-2.webp": "81a0a872b7d06df283d4075ed124449b4228503c074a9e87abb1c731803dc3b5",
-        "interior-3.webp": "5940b3705d6d9dca8ddf74e399b2fc6df967a8713c201280973baf556a2c9043",
-        "interior-4.webp": "3a519acfc5ce0fe38abf287108f26851c900a56dfa7fb385478c30309a0be79c"
+        "top.webp": "46d0c5585abe4b646865051ad9cff19ad2d0ffca03a50b59c1319da2996a0f31",
+        "interior-1.webp": "3259281e65d5a32e729066e12afafc426467165df790125d7cfaa62be55e239b",
+        "interior-2.webp": "05f64e3e2c15feee0c8ac2eff87202d36a5c7a7eecb9c0a0b1f1b5ca116505c5",
+        "interior-3.webp": "fabef6a0d64efc80ffbb8c3e7de395cdd128f0d20f21b90fce1ec38a794b1a1d",
+        "interior-4.webp": "0f2af0b5673b7340aeb29985e1452c9682bc26f97ad1e1856f61743e01f32f49"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "a9d554fd2b531e5411d502c887a20c7dced45fffc996e57e7111cb30cf5c98dc",
+      "extra_source_hash": "1e26da97945be01761bc1fd40066d6286d37564c5f4494950e9297ee86f84fbb",
       "name": "Rolling Suns Quarry",
       "kind": "Room",
       "category": "standard",
