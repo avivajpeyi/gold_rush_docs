@@ -643,7 +643,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from north east · elevation -2.0 m",
-          "sha256": "8116d0480e5a360dc227620643995211b4149e86c1b7b96b1948bdab41c162b7",
+          "sha256": "0703f4b210406ecb238e3fb157388fc909ac2621b21329b3cef5ccd980ba46a2",
           "source": "floor-supported sample",
           "target": [
             -4.667,
@@ -659,7 +659,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from west · elevation -2.0 m",
-          "sha256": "6c158bf6a73321f757a60e702d56b31bc77cf48ae815e23487c2304b1ab0b9a5",
+          "sha256": "a0b1b6c62f8169e0f153800b1dfd083d1817234c5cfa5c3c1298acc0fbf244fb",
           "source": "floor-supported sample",
           "target": [
             7.305,
@@ -674,16 +674,16 @@
       },
       "doors": 1,
       "id": "awakening_gods",
-      "source_hash": "d7d4689e52dc86d598b91b748fbe8db245c51201d4904ee04e037154842a9784",
+      "source_hash": "168d5000a4c0a3cf4e877928660f736c0c02966c5934bb989e7955e4e667e932",
       "image_hashes": {
-        "top.webp": "34e832632ac3219227f8b7cba09ac35cd9a44f5bdc2ef6bb10eb59fb22abdfe1",
+        "top.webp": "5322de379d547187962ace54c46289a9845b34a81d80c89a19c88e925d2bf856",
         "interior-1.webp": "1b2f8ddddf00a813bcbf3763ef42e02c30a738266b44490e382986e4c940187a",
         "interior-2.webp": "d94bd5d7258fbb40d5e5e64761dd4e6aa61de306d19cdc86580e7feb8e8401a1",
-        "interior-3.webp": "8116d0480e5a360dc227620643995211b4149e86c1b7b96b1948bdab41c162b7",
-        "interior-4.webp": "6c158bf6a73321f757a60e702d56b31bc77cf48ae815e23487c2304b1ab0b9a5"
+        "interior-3.webp": "0703f4b210406ecb238e3fb157388fc909ac2621b21329b3cef5ccd980ba46a2",
+        "interior-4.webp": "a0b1b6c62f8169e0f153800b1dfd083d1817234c5cfa5c3c1298acc0fbf244fb"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "e609658cd6341d59f629da9e39fdf57cf9cb7ea265ffeb645c0d569e27f71fd5",
+      "extra_source_hash": "0d3e00f008e30893655cab7018cf56da685c1a574f2ee9e69d4494afabf187cd",
       "name": "Awakening of the Gods",
       "kind": "Room",
       "category": "treasure",
@@ -15862,7 +15862,7 @@
           ],
           "file": "interior-3.webp",
           "label": "West ascent",
-          "sha256": "677856304716cb476b7f55edd5621f6ca4fc46a9d93ff65bf39d79a5f28a65c0",
+          "sha256": "a14fe74fd080d95501aff890f518ab983c9994f938c7e41ecea2b9c4a80f184e",
           "source": "curated review pose",
           "target": [
             -4.0,
@@ -15878,7 +15878,7 @@
           ],
           "file": "interior-4.webp",
           "label": "West fields",
-          "sha256": "6881cc7596a18627e8eaef94087bf9834e8181e651123b44f27c170283355257",
+          "sha256": "c6670b3b41666435798fde9b054195a9ae695c50a5b0ad1644fca2e6142443d2",
           "source": "curated review pose",
           "target": [
             -11.694,
@@ -15893,16 +15893,16 @@
       },
       "doors": 4,
       "id": "obelisk_terrace",
-      "source_hash": "679ce0671f0cb17e0c41310cee2569060fa7c6390c4119eb69100a7c857b97cd",
+      "source_hash": "6ca76288f1c575d0f2ea2548c52d49575c214f2e7fa67ab4426f0ae5826c98a3",
       "image_hashes": {
-        "top.webp": "6e9cecc7bda14d87a821713595a93c36374ee53ca7b4568a3748d1cee7aaf3c4",
-        "interior-1.webp": "0b4664d2f5161c4aa93b2b7156e4a3f050d5be97df25fcc8586122e874079286",
-        "interior-2.webp": "0bd81395eb10438bb86d93b4aa1dc3de8ca26d5a18cf328494e7178472b5bb43",
-        "interior-3.webp": "677856304716cb476b7f55edd5621f6ca4fc46a9d93ff65bf39d79a5f28a65c0",
-        "interior-4.webp": "6881cc7596a18627e8eaef94087bf9834e8181e651123b44f27c170283355257"
+        "top.webp": "ad4127061f70776a35ea07717f23d077e5726ceeb44b8a984c07694eed9efa67",
+        "interior-1.webp": "0e590f599ba034550af5d7c463aa8fb08fed451cf4cde5b22ae9bceb95e54fea",
+        "interior-2.webp": "307072b95128156187e337e1c4858e925d0eb59c7026f9165129a2538c34d4d1",
+        "interior-3.webp": "a14fe74fd080d95501aff890f518ab983c9994f938c7e41ecea2b9c4a80f184e",
+        "interior-4.webp": "c6670b3b41666435798fde9b054195a9ae695c50a5b0ad1644fca2e6142443d2"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "46a82f042d056ddc7bc3545d63ed52c6dee24a232ecbae87c1a96322bf1e7550",
+      "extra_source_hash": "5e8fe864f2767b5bec85597724b77cf622e02a305121781578072f06db799aaa",
       "name": "Obelisk Terrace",
       "kind": "Room",
       "category": "standard",
@@ -27124,7 +27124,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from east · elevation -2.0 m",
-          "sha256": "4ea7c87b76814ad0b725caa60858624130c76a06d33778de7746059ceffe5b67",
+          "sha256": "f0bbbc4f3037b4e604674f7cbe55ed8bf3d3b4de1014dc8cdec7da752cb09b3b",
           "source": "floor-supported sample",
           "target": [
             -7.305,
@@ -27140,7 +27140,7 @@
           ],
           "file": "interior-4.webp",
           "label": "Interior from west · elevation -2.0 m",
-          "sha256": "bde9d8171d9f8a05651843f5ecec86bed9348fae196cf9ae73ae3490c1f51808",
+          "sha256": "a9c7453556fb63486e779fcf17a3e16b375477a1f25fa04886ce640560706b59",
           "source": "floor-supported sample",
           "target": [
             4.667,
@@ -27155,16 +27155,16 @@
       },
       "doors": 1,
       "id": "breathing_walls",
-      "source_hash": "1152ede11a67acc646a0cf9472826af7852aae723e17670bf9447179c523dc8a",
+      "source_hash": "b8935977bf119957bb0d4cff1eadc30e99ed19b06db6f791d0cc6558e9740f73",
       "image_hashes": {
-        "top.webp": "fda9db0c1967b922964926335a64bc4482aaf1107af84ce18e9e005d6c903b07",
-        "interior-1.webp": "61f725544cd6a81d8ffbe3f552f6cc0f3efae3849ce14ac494a0701f99188498",
-        "interior-2.webp": "cdd73b75ed0cbb102bc4d40223d45afd75df04de335e0615e3b33f93c5bfa0a3",
-        "interior-3.webp": "4ea7c87b76814ad0b725caa60858624130c76a06d33778de7746059ceffe5b67",
-        "interior-4.webp": "bde9d8171d9f8a05651843f5ecec86bed9348fae196cf9ae73ae3490c1f51808"
+        "top.webp": "b73ad0df9d3a3424df236570aee10026b8440f30a8ed0f48d331f72c990cfe54",
+        "interior-1.webp": "9ef19ca555a324f9a1ff5a55833a071b2c97d3922e8567a3cd1094c007c44d59",
+        "interior-2.webp": "93f6678204c5d529a2b5cd6348ec35d0b3c4aa6939aee5b38ff8d07b5c072b87",
+        "interior-3.webp": "f0bbbc4f3037b4e604674f7cbe55ed8bf3d3b4de1014dc8cdec7da752cb09b3b",
+        "interior-4.webp": "a9c7453556fb63486e779fcf17a3e16b375477a1f25fa04886ce640560706b59"
       },
       "images_updated_on": "2026-12-30",
-      "extra_source_hash": "5723ed620d5ec82f2a2f430d178d420e88b9b1e23499c8a864517210378baeda",
+      "extra_source_hash": "f89377ebc9bcb71836219c59924f1b23d8eb7e49433d04535ed052c433e8f644",
       "name": "The Breathing Walls",
       "kind": "Room",
       "category": "treasure",
