@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "room_count": 118,
-  "image_count": 590,
-  "supplemental_reviewed_rooms": 118,
+  "room_count": 119,
+  "image_count": 595,
+  "supplemental_reviewed_rooms": 119,
   "capture": {
     "size": [
       960,
@@ -10794,6 +10794,182 @@
           "relic": 0,
           "archer": 1,
           "mummy": 2,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
+      }
+    },
+    {
+      "bounds": {
+        "origin": [
+          -8.0,
+          -3.6,
+          -12.0
+        ],
+        "size": [
+          16.0,
+          13.5,
+          24.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            46.65,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            3.15,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            -4.0,
+            -0.4,
+            10.5
+          ],
+          "file": "interior-1.webp",
+          "label": "View 0",
+          "target": [
+            0.0,
+            -0.74,
+            4.0
+          ]
+        },
+        {
+          "eye": [
+            0.33,
+            -1.45,
+            2.68
+          ],
+          "file": "interior-2.webp",
+          "label": "View 3",
+          "target": [
+            -3.0,
+            -0.6,
+            -1.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.617,
+            -4.0
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from north · elevation -2.2 m",
+          "sha256": "2eb049afdad454c521bb2664126b37e1e5f3c40541775e681bbc082f2a113518",
+          "source": "floor-supported sample",
+          "target": [
+            0.0,
+            -1.116,
+            5.988
+          ]
+        },
+        {
+          "eye": [
+            -1.4,
+            -1.45,
+            2.6
+          ],
+          "file": "interior-4.webp",
+          "label": "View 2",
+          "sha256": "c1440cea29d56dd5737829ed8b241745d47fa6853af064b4744234a46c664669",
+          "source": "authored review marker",
+          "target": [
+            2.5,
+            -0.12,
+            0.5
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 15,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "hanging_flame",
+      "source_hash": "adf8814488e32846f4e210838954e190016cd9395e214e0cf7938bff5ba96367",
+      "image_hashes": {
+        "top.webp": "4fafba7d23fe13447fe9be92a7c76d9fbcc14601e63f0747dc4159852b9ffe4e",
+        "interior-1.webp": "80f314f23204945a2f11d3dceb644536c621ff2c82e1ddb7acc765dbd2a6faff",
+        "interior-2.webp": "d5f4ad72984ea23a1f9df836e4999a3d90a7e2e797143bbf6b526e6a9fa29087",
+        "interior-3.webp": "2eb049afdad454c521bb2664126b37e1e5f3c40541775e681bbc082f2a113518",
+        "interior-4.webp": "c1440cea29d56dd5737829ed8b241745d47fa6853af064b4744234a46c664669"
+      },
+      "images_updated_on": "2026-12-31",
+      "extra_source_hash": "18e023bfc65475226968017e4fa89262e432a2b94567b0cf4712349f12383416",
+      "name": "Hanging Flame",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/hanging_flame.tscn",
+      "map": "res://levels/trenchbroom/maps/hanging_flame.map",
+      "curated_tags": [],
+      "layout": {
+        "size_in_voxels": [
+          2,
+          1,
+          3
+        ],
+        "voxel_scale_m": [
+          8,
+          4,
+          8
+        ],
+        "footprint_m": [
+          16,
+          24
+        ],
+        "sockets": [
+          {
+            "name": "DOOR_B",
+            "position_m": [
+              -4.0,
+              0.0,
+              12.0
+            ],
+            "side": "S",
+            "optional": false
+          }
+        ]
+      },
+      "campaign_status": "not_sampled",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 13.5,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -2.95,
+          -1.4
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "60637e6baa0c6c20c3d9c1a9598fbc6cffff0a46baec1dcc149010586539559d"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise 1–3 m",
+        "Puzzle",
+        "Single doorway"
+      ],
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
           "sentinel": 0
         },
         "runtime_unmapped": [
