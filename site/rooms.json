@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "room_count": 119,
-  "image_count": 595,
-  "supplemental_reviewed_rooms": 119,
+  "room_count": 120,
+  "image_count": 600,
+  "supplemental_reviewed_rooms": 120,
   "capture": {
     "size": [
       960,
@@ -15765,6 +15765,182 @@
         ],
         "counts_by_kind": {
           "gold": 2,
+          "relic": 0,
+          "archer": 0,
+          "mummy": 0,
+          "sentinel": 0
+        },
+        "runtime_unmapped": [
+          "Seeded route/exploration/gap gold and variable trap/roaming actor positions are not mapped.",
+          "Markers show authored origins and documented conditional posts, not a live descent or guaranteed counts."
+        ]
+      }
+    },
+    {
+      "bounds": {
+        "origin": [
+          -12.0,
+          -3.25,
+          -8.0
+        ],
+        "size": [
+          24.0,
+          9.1,
+          16.0
+        ]
+      },
+      "captures": [
+        {
+          "eye": [
+            0.0,
+            40.4,
+            0.0
+          ],
+          "file": "top.webp",
+          "label": "Top down · roof removed",
+          "target": [
+            0.0,
+            1.3,
+            0.0
+          ]
+        },
+        {
+          "eye": [
+            0.0,
+            -0.42,
+            7.13
+          ],
+          "file": "interior-1.webp",
+          "label": "From the entry winch toward the crossing",
+          "target": [
+            -0.25,
+            -1.47,
+            0.45
+          ]
+        },
+        {
+          "eye": [
+            -3.61,
+            1.07,
+            -4.83
+          ],
+          "file": "interior-2.webp",
+          "label": "The two loads from the west gallery",
+          "target": [
+            0.45,
+            -1.63,
+            1.5
+          ]
+        },
+        {
+          "eye": [
+            4.0,
+            -1.2,
+            2.667
+          ],
+          "file": "interior-3.webp",
+          "label": "Interior from south east · elevation -2.8 m",
+          "sha256": "f5c51a9a8f5f30d78a8cc71c53a4a495693e52cd287f17497dfa1bdd5d8b840d",
+          "source": "floor-supported sample",
+          "target": [
+            -6.0,
+            -1.2,
+            2.667
+          ]
+        },
+        {
+          "eye": [
+            -8.0,
+            -0.45,
+            5.333
+          ],
+          "file": "interior-4.webp",
+          "label": "Interior from south west · elevation -2.0 m",
+          "sha256": "d696ccd7434dc9bb384f0b68fe10342fc64a8af4054a24d0c451ba53b164368a",
+          "source": "floor-supported sample",
+          "target": [
+            2.0,
+            -0.45,
+            5.333
+          ]
+        }
+      ],
+      "cutaway": {
+        "hidden_overhead_nodes": 3,
+        "removed_roof_triangles": 0
+      },
+      "doors": 1,
+      "id": "masons_chamber",
+      "source_hash": "69bd8aa5a421da621044281886a43fe33d1adae61b130920327e8ea62a00bf0c",
+      "image_hashes": {
+        "top.webp": "9ea7713b6488a80f2ef830548b54ea10258f69d3a5d279f23947da00b617ac41",
+        "interior-1.webp": "212e0b3ed2a26f37fb178b6deeb4a1060494b73bc47fa337e46728d32cd42159",
+        "interior-2.webp": "231a0445dc01e637569dc63ae9c22a1617e5482d416560feb0bf721ed74af0c5",
+        "interior-3.webp": "f5c51a9a8f5f30d78a8cc71c53a4a495693e52cd287f17497dfa1bdd5d8b840d",
+        "interior-4.webp": "d696ccd7434dc9bb384f0b68fe10342fc64a8af4054a24d0c451ba53b164368a"
+      },
+      "images_updated_on": "2026-12-31",
+      "extra_source_hash": "1b1d0a5af11943da9f2ab5ef79fd7c6a248bf3e5dfc85c5098ace7d3e0154ceb",
+      "name": "Mason’s Chamber",
+      "kind": "Room",
+      "category": "treasure",
+      "scene": "res://scenes/dungeon/procedural/rooms/masons_chamber.tscn",
+      "map": "res://levels/trenchbroom/maps/masons_chamber.map",
+      "curated_tags": [],
+      "layout": {
+        "size_in_voxels": [
+          3,
+          1,
+          2
+        ],
+        "voxel_scale_m": [
+          8,
+          4,
+          8
+        ],
+        "footprint_m": [
+          24,
+          16
+        ],
+        "sockets": [
+          {
+            "name": "DOOR_B",
+            "position_m": [
+              0.0,
+              0.0,
+              8.0
+            ],
+            "side": "S",
+            "optional": false
+          }
+        ]
+      },
+      "campaign_status": "not_sampled",
+      "verticality": {
+        "reserved_height_m": 4,
+        "mesh_height_m": 9.1,
+        "socket_range_m": [
+          0.0,
+          0.0
+        ],
+        "mummy_nav_range_m": [
+          -2.65,
+          -0.4
+        ],
+        "walkable_level_count": null,
+        "mummy_nav_resource_sha256": "8cdf2534c8d3e1b841b42314c433ebbcfd848795d7ae78892399484a167c0ca2"
+      },
+      "design_tags": [
+        "Major treasure",
+        "Nav rise 1–3 m",
+        "Puzzle",
+        "Single doorway"
+      ],
+      "placements": {
+        "scope": "design_sites_not_population",
+        "markers": [],
+        "counts_by_kind": {
+          "gold": 0,
           "relic": 0,
           "archer": 0,
           "mummy": 0,
