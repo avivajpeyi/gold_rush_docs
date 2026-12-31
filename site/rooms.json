@@ -27331,7 +27331,7 @@
       },
       "doors": 1,
       "id": "arrow_gallery",
-      "source_hash": "53f01ba20a7cf0a002afdd983412a39f0410a30be0b9fac613c36df45935780a",
+      "source_hash": "509b6fc86b0cf34f79d0ff81101920f549dc17662d506a4ac5e43983e8cbf392",
       "image_hashes": {
         "top.webp": "ad8308147bcacd1bd8aef713beb89cc492b8db00100f1fed9001c07354372647",
         "interior-1.webp": "8a4e41f17a2a3aea157f7c0da9451965d7afabbe37e167525cda2f4524804754",
@@ -27340,7 +27340,7 @@
         "interior-4.webp": "a76f6a7a1ba65de16bf79eb4abbb230e065d0358f74350e6f6f2bc9909e61d54"
       },
       "images_updated_on": "2026-12-31",
-      "extra_source_hash": "3a09e9291f85ae4fb301d746e6970dfe2ca9e0b61b4a27519fd8ea0b506a66d4",
+      "extra_source_hash": "3472a039e2dacce4d2bb02385bd9312b4c8d7fe3f575423fef5d292f49428918",
       "name": "The Arrow Gallery",
       "kind": "Room",
       "category": "treasure",
