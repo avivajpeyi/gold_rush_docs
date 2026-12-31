@@ -27300,7 +27300,7 @@
           ],
           "file": "interior-3.webp",
           "label": "Interior from west · elevation -2.0 m",
-          "sha256": "6194eedfe67a7bbfd1d5cd0efc7e774784fa8d462917cb5ba70f0fb6ce2d5d84",
+          "sha256": "68e4a940c02e7dc16335b6cc7f90057f4e542a2e258eafee3d6071cbce8e9a3c",
           "source": "floor-supported sample",
           "target": [
             7.305,
@@ -27331,16 +27331,16 @@
       },
       "doors": 1,
       "id": "arrow_gallery",
-      "source_hash": "509b6fc86b0cf34f79d0ff81101920f549dc17662d506a4ac5e43983e8cbf392",
+      "source_hash": "4cdcf0dae711cd38fb5b86ced1dc347c7e99cc96f6e13b21c7d179a39e830196",
       "image_hashes": {
-        "top.webp": "ad8308147bcacd1bd8aef713beb89cc492b8db00100f1fed9001c07354372647",
-        "interior-1.webp": "8a4e41f17a2a3aea157f7c0da9451965d7afabbe37e167525cda2f4524804754",
-        "interior-2.webp": "2484c0072f697563fff52e12e087007c078726cb924a8bf5ba28c5f5d433721f",
-        "interior-3.webp": "6194eedfe67a7bbfd1d5cd0efc7e774784fa8d462917cb5ba70f0fb6ce2d5d84",
+        "top.webp": "2ee33c595544aa5f9bd747d1d647b42c9a1a80ea57c8e3effbe394358dd6a601",
+        "interior-1.webp": "bb7fb5c0974b3226d5415962a6eee7c5a3149c428e0c2f7d751f7cae6802acc0",
+        "interior-2.webp": "c0fb4c0c989b847b9d102a4dc5e329c498ef0339f4fe1d986ecb8af2fc4fe1b1",
+        "interior-3.webp": "68e4a940c02e7dc16335b6cc7f90057f4e542a2e258eafee3d6071cbce8e9a3c",
         "interior-4.webp": "a76f6a7a1ba65de16bf79eb4abbb230e065d0358f74350e6f6f2bc9909e61d54"
       },
       "images_updated_on": "2026-12-31",
-      "extra_source_hash": "3472a039e2dacce4d2bb02385bd9312b4c8d7fe3f575423fef5d292f49428918",
+      "extra_source_hash": "87c79bbbdd6d4ce077e9351da6eb01f2fb3afcc097a0819552bd354e93ea9f98",
       "name": "The Arrow Gallery",
       "kind": "Room",
       "category": "treasure",
@@ -27388,7 +27388,7 @@
           -1.9
         ],
         "walkable_level_count": null,
-        "mummy_nav_resource_sha256": "ea58b8677bf4a6ad25ad7ca892ce4f7ae1d04f30c951483500e7172dc54c2019"
+        "mummy_nav_resource_sha256": "1e3edaf8902a28b561ddd41afd18098ccaf899c8452d4e3ee0f17567037198d2"
       },
       "design_tags": [
         "Major treasure",
