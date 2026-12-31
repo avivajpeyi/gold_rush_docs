@@ -15871,7 +15871,7 @@
       },
       "doors": 1,
       "id": "masons_chamber",
-      "source_hash": "69bd8aa5a421da621044281886a43fe33d1adae61b130920327e8ea62a00bf0c",
+      "source_hash": "711315786e85979618a67e98539bd5e9ab7afb823f578110c4e174aed6c5f8e3",
       "image_hashes": {
         "top.webp": "9ea7713b6488a80f2ef830548b54ea10258f69d3a5d279f23947da00b617ac41",
         "interior-1.webp": "212e0b3ed2a26f37fb178b6deeb4a1060494b73bc47fa337e46728d32cd42159",
@@ -15880,7 +15880,7 @@
         "interior-4.webp": "d696ccd7434dc9bb384f0b68fe10342fc64a8af4054a24d0c451ba53b164368a"
       },
       "images_updated_on": "2026-12-31",
-      "extra_source_hash": "1b1d0a5af11943da9f2ab5ef79fd7c6a248bf3e5dfc85c5098ace7d3e0154ceb",
+      "extra_source_hash": "5df47b3f8110d45985010b16296cd228e15b78457995553cda846ba2da55a1db",
       "name": "Mason’s Chamber",
       "kind": "Room",
       "category": "treasure",
